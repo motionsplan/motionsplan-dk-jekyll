@@ -7,7 +7,7 @@
   <div id="passion-wizard-header" style="border-bottom: 2px solid #f1f5f9; padding-bottom: 16px; margin-bottom: 24px;">
     <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; flex-wrap: wrap; gap: 8px;">
       <div>
-        <strong style="margin: 0; font-size: 1.25rem; font-weight: 800; color: #0f172a;">🔥 Passionsskalaen: Din Drivkraft</strong>
+        <strong style="margin: 0; font-size: 1.25rem; font-weight: 800; color: #0f172a;">🔥 Test din træningspassion</strong>
         <span id="passion-step-counter" style="font-size: 0.8rem; font-weight: 700; color: #64748b;">Udsagn 1 af 12</span>
       </div>
       <span id="passion-step-pct" style="background: #fef3c7; color: #d97706; font-size: 0.75rem; font-weight: 800; padding: 6px 12px; border-radius: 20px;">8% færdig</span>
@@ -24,15 +24,15 @@
     
     <div style="margin-bottom: 24px; min-height: 70px;">
       <span id="passion-q-category" style="font-size: 0.72rem; font-weight: 800; color: #d97706; text-transform: uppercase; letter-spacing: 0.5px; display: block; margin-bottom: 6px;">
-        Indstilling til sporten
+        Test din træningspassion
       </span>
       <strong id="passion-q-text" style="margin: 0; font-size: 1.15rem; font-weight: 700; color: #0f172a; line-height: 1.4;">
         Udsagn indlæses...
       </strong>
     </div>
 
-    <!-- FLOTTE SVARKNAPPER (5 MULIGHEDER) -->
-    <div id="passion-options-container" style="display: flex; flex-direction: column; gap: 10px; margin-bottom: 24px;">
+    <!-- SVARKNAPPER (7 MULIGHEDER) -->
+    <div id="passion-options-container" style="display: flex; flex-direction: column; gap: 8px; margin-bottom: 24px;">
       <!-- Knapper genereres i JS -->
     </div>
 
@@ -50,7 +50,7 @@
   <div id="passion-results" style="display: none;">
     <div style="text-align: center; margin-bottom: 20px;">
       <span style="background: #fef3c7; color: #b45309; font-size: 0.75rem; font-weight: 800; padding: 6px 14px; border-radius: 20px;">🎉 Profil Kortlagt!</span>
-      <strong style="color: #0f172a; margin: 10px 0 0 0; font-size: 1.5rem;">Din Passionsprofil</strong>
+      <strong style="color: #0f172a; margin: 10px 0 0 0; font-size: 1.5rem; display: block;">Din Træningspassionsprofil</strong>
     </div>
 
     <!-- COMPARISON METERS -->
@@ -58,23 +58,23 @@
       
       <!-- HARMONISK BOKS -->
       <div style="background: #f0fdf4; border: 1.5px solid #bbf7d0; border-radius: 14px; padding: 18px; text-align: center;">
-        <span style="font-size: 0.75rem; font-weight: 800; color: #166534; text-transform: uppercase; letter-spacing: 0.5px;">Harmonisk Passion</span>
+        <span style="font-size: 0.75rem; font-weight: 800; color: #166534; text-transform: uppercase; letter-spacing: 0.5px;">Harmonisk passion</span>
         <div style="font-size: 2.8rem; font-weight: 900; color: #15803d; margin: 4px 0;">
-          <span id="hp-score">0</span> <small style="font-size: 1.2rem; color: #166534;">/ 5</small>
+          <span id="hp-score">0</span> <small style="font-size: 1.1rem; color: #166534;">/ 42</small>
         </div>
         <p style="margin: 0; font-size: 0.78rem; color: #166534; line-height: 1.35;">
-          Sund, frivillig og berigende drivkraft.
+          Samlet score mellem 6 og 42 (vejledende: mindst 25).
         </p>
       </div>
 
-      <!-- OBSESSIV BOKS -->
+      <!-- TVANGSPRÆGET BOKS -->
       <div style="background: #fef2f2; border: 1.5px solid #fecaca; border-radius: 14px; padding: 18px; text-align: center;">
-        <span style="font-size: 0.75rem; font-weight: 800; color: #991b1b; text-transform: uppercase; letter-spacing: 0.5px;">Obsessiv Passion</span>
+        <span style="font-size: 0.75rem; font-weight: 800; color: #991b1b; text-transform: uppercase; letter-spacing: 0.5px;">Tvangspræget passion</span>
         <div style="font-size: 2.8rem; font-weight: 900; color: #b91c1c; margin: 4px 0;">
-          <span id="op-score">0</span> <small style="font-size: 1.2rem; color: #991b1b;">/ 5</small>
+          <span id="op-score">0</span> <small style="font-size: 1.1rem; color: #991b1b;">/ 42</small>
         </div>
         <p style="margin: 0; font-size: 0.78rem; color: #991b1b; line-height: 1.35;">
-          Stiv, tvangsbetonet og identitetsbundet drivkraft.
+          Samlet score mellem 6 og 42 (vejledende: max/under 20).
         </p>
       </div>
 
@@ -97,7 +97,7 @@
 
   <!-- KILDEANGIVELSE / FOOTER -->
   <div style="border-top: 1px solid #f1f5f9; margin-top: 24px; padding-top: 12px; display: flex; justify-content: space-between; align-items: center; font-size: 0.75rem; color: #94a3b8; flex-wrap: wrap; gap: 8px;">
-    <span>📌 <b>Kilde:</b> Vallerand et al. (2003). <i>The Passion Scale</i>.</span>
+    <span>📌 <b>Kilde:</b> Vallerand et al. (2003). <i>The Passion Scale</i>. Dansk oversættelse/formidling: Mia Beck Lichtenstein.</span>
     <span>&copy; motionsplan.dk</span>
   </div>
 
@@ -105,29 +105,31 @@
 
 <script>
 (function() {
-  const STORAGE_KEY = 'motionsplan_passion_state';
+  const STORAGE_KEY = 'motionsplan_passion_state_v2';
 
   const items = [
-    { id: 1, type: 'HP', text: "Min sport giver mig mulighed for at udtrykke og udfolde min personlighed." },
-    { id: 2, type: 'OP', text: "Jeg føler en uimodståelig trang og et indre pres for konstant at skulle træne." },
-    { id: 3, type: 'HP', text: "Min sport er i god og sund harmoni med de andre ting og prioriteter i mit liv." },
-    { id: 4, type: 'OP', text: "Min selvtillid og mit selvværd er helt afhængigt af mine præstationer i min sport." },
-    { id: 5, type: 'HP', text: "Min passion for min sport gør, at jeg oplever uforglemmelige og berigende øjeblikke." },
-    { id: 6, type: 'OP', text: "Jeg oplever stærk skyldfølelse og uro, hvis jeg springer et træningspas over." },
-    { id: 7, type: 'HP', text: "Jeg har kontrol over min sport – det er mig, der styrer sporten, ikke omvendt." },
-    { id: 8, type: 'OP', text: "Min sport skaber ofte konflikter med min familie, venner, studie eller arbejde." },
-    { id: 9, type: 'HP', text: "Når jeg er færdig med at træne, giver det mig ny energi og overskud til min hverdag." },
-    { id: 10, type: 'OP', text: "Jeg har overordentlig svært ved at styre min trang til at træne, selv når jeg er skadet." },
-    { id: 11, type: 'HP', text: "Jeg vælger helt af egen fri vilje at dyrke min sport, fordi jeg elsker aktiviteten." },
-    { id: 12, type: 'OP', text: "Det er fuldstændig umuligt for mig at forestille mig et meningsfuldt liv uden min sport." }
+    { id: 1, type: 'HP', part: 'Test din træningspassion', text: "Min træning er i overensstemmelse med andre aktiviteter i mit liv" },
+    { id: 2, type: 'HP', part: 'Test din træningspassion', text: "Jeg opdager nye ting gennem min træning, som får mig til at værdsætte den endnu mere" },
+    { id: 3, type: 'HP', part: 'Test din træningspassion', text: "Min træning afspejler de kvaliteter, jeg kan lide ved mig selv" },
+    { id: 4, type: 'HP', part: 'Test din træningspassion', text: "Min træning giver mig mulighed for at få mange forskellige oplevelser" },
+    { id: 5, type: 'HP', part: 'Test din træningspassion', text: "Min træning harmonerer godt med andre ting, som er en del af mig" },
+    { id: 6, type: 'HP', part: 'Test din træningspassion', text: "Min træning passer godt ind i resten af mit liv" },
+    { id: 7, type: 'OP', part: 'Test din træningspassion - fortsat', text: "Hvis jeg kunne, ville jeg bruge al min tid på træning" },
+    { id: 8, type: 'OP', part: 'Test din træningspassion - fortsat', text: "Jeg har svært ved at kontrollere min trang til at træne" },
+    { id: 9, type: 'OP', part: 'Test din træningspassion - fortsat', text: "Jeg føler mig nærmest besat af træning" },
+    { id: 10, type: 'OP', part: 'Test din træningspassion - fortsat', text: "Min træning er det eneste, der virkelig tænder mig" },
+    { id: 11, type: 'OP', part: 'Test din træningspassion - fortsat', text: "Min træning er så spændende, at jeg nogle gange mister kontrollen over den" },
+    { id: 12, type: 'OP', part: 'Test din træningspassion - fortsat', text: "Jeg føler, at min træning styrer mig" }
   ];
 
   const options = [
-    { val: 1, label: "Helt uenig" },
-    { val: 2, label: "Delvis uenig" },
-    { val: 3, label: "Hverken / eller" },
-    { val: 4, label: "Delvis enig" },
-    { val: 5, label: "Helt enig" }
+    { val: 1, label: "1 – Slet ikke enig" },
+    { val: 2, label: "2 – Ganske lidt enig" },
+    { val: 3, label: "3 – Lidt enig" },
+    { val: 4, label: "4 – Moderat enig" },
+    { val: 5, label: "5 – Overvejende enig" },
+    { val: 6, label: "6 – Stærkt enig" },
+    { val: 7, label: "7 – Meget stærkt enig" }
   ];
 
   let currentStep = 0;
@@ -152,20 +154,16 @@
     const totalQ = items.length;
     const pct = Math.round(((currentStep + 1) / totalQ) * 100);
 
-    // Opdater Header & Progress
     document.getElementById('passion-step-counter').textContent = `Udsagn ${currentStep + 1} af ${totalQ}`;
     document.getElementById('passion-step-pct').textContent = `${pct}% færdig`;
     document.getElementById('passion-progress-bar').style.width = `${pct}%`;
 
-    // Opdater Tekst & Kategori
-    document.getElementById('passion-q-category').textContent = item.type === 'HP' ? 'Harmonisk Drivkraft' : 'Obsessiv Drivkraft';
-    document.getElementById('passion-q-text').textContent = `${currentStep + 1}. "${item.text}"`;
+    document.getElementById('passion-q-category').textContent = item.part;
+    document.getElementById('passion-q-text').textContent = `${item.id}. "${item.text}"`;
 
-    // Vis/skjul "Forrige" knap
     const prevBtn = document.getElementById('passion-prev-btn');
     prevBtn.style.visibility = currentStep > 0 ? 'visible' : 'hidden';
 
-    // Render Flotte Svarknapper
     const optionsContainer = document.getElementById('passion-options-container');
     optionsContainer.innerHTML = '';
 
@@ -175,12 +173,12 @@
       const isSelected = selectedVal === opt.val;
       const btn = document.createElement('button');
       btn.type = 'button';
-      
+
       btn.style.cssText = `
         width: 100%;
-        padding: 13px 18px;
+        padding: 11px 16px;
         border-radius: 12px;
-        font-size: 0.95rem;
+        font-size: 0.92rem;
         font-weight: 700;
         text-align: left;
         cursor: pointer;
@@ -196,7 +194,7 @@
 
       btn.innerHTML = `
         <span>${opt.label}</span>
-        <span style="width: 20px; height: 20px; border-radius: 50%; border: ${isSelected ? '6px solid #d97706' : '2px solid #cbd5e1'}; background: #ffffff;"></span>
+        <span style="width: 18px; height: 18px; border-radius: 50%; border: ${isSelected ? '5px solid #d97706' : '2px solid #cbd5e1'}; background: #ffffff; flex-shrink: 0;"></span>
       `;
 
       btn.addEventListener('click', function() {
@@ -221,61 +219,57 @@
     let hpSum = 0, opSum = 0;
 
     items.forEach(item => {
-      const val = parseInt(userAnswers[item.id] || '3');
+      const val = parseInt(userAnswers[item.id] || '1');
       if (item.type === 'HP') hpSum += val;
       else if (item.type === 'OP') opSum += val;
     });
 
-    const hpAvg = parseFloat((hpSum / 6).toFixed(1));
-    const opAvg = parseFloat((opSum / 6).toFixed(1));
-
-    // Skjul Wizard UI & Vis Resultater
     document.getElementById('passion-wizard-header').style.display = 'none';
     document.getElementById('passion-quiz-step-container').style.display = 'none';
-    
+
     const resultsDiv = document.getElementById('passion-results');
     resultsDiv.style.display = 'block';
 
-    document.getElementById('hp-score').textContent = hpAvg;
-    document.getElementById('op-score').textContent = opAvg;
+    document.getElementById('hp-score').textContent = hpSum;
+    document.getElementById('op-score').textContent = opSum;
 
     const analysisBox = document.getElementById('passion-analysis-box');
 
-    if (hpAvg >= 3.8 && opAvg <= 2.8) {
+    const healthyBalance = hpSum > opSum;
+    const highHarmonious = hpSum >= 25;
+    const lowObsessive = opSum < 20;
+
+    let statusIntro = healthyBalance
+      ? `Din score for <b>harmonisk passion (${hpSum})</b> ligger over din score for <b>tvangspræget passion (${opSum})</b>, hvilket peger på, at din passion overvejende er sund.`
+      : `Din score for <b>tvangspræget passion (${opSum})</b> ligger på niveau med eller over din score for <b>harmonisk passion (${hpSum})</b>, hvilket er et opmærksomhedspunkt for balancen i din træning.`;
+
+    if (highHarmonious && lowObsessive && healthyBalance) {
       analysisBox.style.background = '#f0fdf4';
       analysisBox.style.border = '1px solid #bbf7d0';
       analysisBox.style.color = '#14532d';
       analysisBox.innerHTML = `
-        <b>🌟 Ideel Passionsprofil (Sund & Harmonisk):</b><br>
-        Du dyrker din sport med en stærk, sund og berigende drivkraft. Sporten giver dig energi og overskud i hverdagen uden at tvinge sig ind over dine relationer eller dit selvværd.
+        <b>🌟 Sund og afbalanceret træningspassion:</b><br>
+        ${statusIntro} Du ligger på harmonisk passion (vejledende mindst 25) og under 20 på tvangspræget passion – et stærkt udgangspunkt for glæde, overskud og bæredygtig træning.
       `;
-    } else if (opAvg >= 3.5 && hpAvg >= 3.5) {
+    } else if (healthyBalance) {
       analysisBox.style.background = '#fffbeb';
       analysisBox.style.border = '1px solid #fde68a';
       analysisBox.style.color = '#78350f';
       analysisBox.innerHTML = `
-        <b>⚠️ Høj Drivkraft med Obsessive Træk:</b><br>
-        Du har en enorm passion for din sport, men den obsessive score viser, at træningen til tider tager kontrollen over dig. Vær opmærksom på at undgå skyldfølelse på hviledage og byg et selvværd op, der rækker ud over dine resultatlister.
+        <b>⚖️ Overvejende harmonisk, men vær opmærksom på niveauerne:</b><br>
+        ${statusIntro} Som vejledende pejlemærke bør harmonisk passion helst ligge mindst på 25 og tvangspræget passion under 20 (og samtidig ligge under harmonisk passion).
       `;
-    } else if (opAvg >= 3.8 && hpAvg < 3.5) {
+    } else {
       analysisBox.style.background = '#fef2f2';
       analysisBox.style.border = '1px solid #fecaca';
       analysisBox.style.color = '#7f1d1d';
       analysisBox.innerHTML = `
-        <b>🚨 Høj Obsessiv Belastning:</b><br>
-        Din passion er stærkt præget af indre tvang, skyldfølelse og identitetsafhængighed. Sporten har overtaget kontrollen, hvilket øger din risiko for overtræning, skader og udbrændthed. Det anbefales at arbejde med mental fleksibilitet og restitutionskultur.
-      `;
-    } else {
-      analysisBox.style.background = '#eff6ff';
-      analysisBox.style.border = '1px solid #bfdbfe';
-      analysisBox.style.color = '#1e3a8a';
-      analysisBox.innerHTML = `
-        <b>Sammensat Passionsprofil:</b><br>
-        Du har en afbalanceret indstilling til din sport. Du besidder gode elementer af sund glæde, men holder samtidig sporten på en tilpas afstand i forhold til hverdagens øvrige gøremål.
+        <b>⚠️ Opmærksomhed på tvangspræget passion:</b><br>
+        ${statusIntro} Som vejledende pejlemærke bør tvangspræget passion helst ligge under 20 og lavere end harmonisk passion (som gerne er mindst 25), så træningen bliver ved med at give overskud frem for indre pres.
       `;
     }
 
-    renderChart(hpAvg, opAvg);
+    renderChart(hpSum, opSum);
     resultsDiv.scrollIntoView({ behavior: 'smooth' });
   }
 
@@ -286,9 +280,9 @@
     chartInstance = new Chart(ctx, {
       type: 'bar',
       data: {
-        labels: ['Harmonisk Passion (Sund)', 'Obsessiv Passion (Tvangsbetonet)'],
+        labels: ['Harmonisk passion', 'Tvangspræget passion'],
         datasets: [{
-          label: 'Point (1-5)',
+          label: 'Samlet score (6–42)',
           data: [hp, op],
           backgroundColor: ['rgba(34, 197, 94, 0.7)', 'rgba(239, 68, 68, 0.7)'],
           borderColor: ['#16a34a', '#dc2626'],
@@ -301,16 +295,15 @@
         maintainAspectRatio: false,
         scales: {
           y: {
-            min: 1,
-            max: 5,
-            ticks: { stepSize: 1 }
+            min: 6,
+            max: 42,
+            ticks: { stepSize: 6 }
           }
         }
       }
     });
   }
 
-  // Event Listeners
   document.getElementById('passion-prev-btn').addEventListener('click', function() {
     if (currentStep > 0) {
       currentStep--;
@@ -326,9 +319,8 @@
     renderStep();
   });
 
-  // Start Op
   loadSaved();
-  
+
   if (Object.keys(userAnswers).length >= items.length) {
     calculateAndShowResults();
   } else {

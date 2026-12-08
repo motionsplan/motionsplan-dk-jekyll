@@ -58,7 +58,7 @@ Studiet af [Cotton et al. (2003)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1
 
 ---
 
-## Test om du har tegn på en spiseforstyrrelse
+## Test om du har tegn på en spiseforstyrrelse (SCOFF)
 
 Nedenfor kan du gennemføre den interaktive selvtest. Testen består af **4 primære spørgsmål**, der afdækker din spiseadfærd og dit forhold til krop og vægt, samt **2 supplerende spørgsmål**, der hjælper med at nuancere resultatet.
 
