@@ -1,4 +1,4 @@
-<div class="jump-profile-widget">
+<div class="jump-profile-widget mp-timer-app">
   
   <!-- Info Modal -->
   <div class="jump-info-modal" style="display: none;">
@@ -10,15 +10,15 @@
       <button class="modal-close-btn" type="button" aria-label="Luk modal">✖</button>
     </div>
     <div class="modal-body">
-      <p style="font-size: 0.85rem; line-height: 1.5; color: #495057;">
+      <p style="font-size: 0.85rem; line-height: 1.5; color: var(--mc-text, #334155);">
         <strong>SÅDAN UDFØRES DE 3 HOP:</strong><br>
         1. <strong>Squat Jump (SJ):</strong> Start nede i bøjede knæ (90°), hold stillingen i 2 sekunder og hop eksplosivt UDEN modbevægelse nedad. Hænder på hoften.<br>
         2. <strong>Countermovement Jump (CMJ):</strong> Stå strakt, lav et hurtigt dyp/modbevægelse og hop direkte op. Hænder fikseret på hoften.<br>
         3. <strong>Abalakov (ABK):</strong> Samme dyp som CMJ, men med frit, eksplosivt armtræk frem og opad.
       </p>
 
-      <h5 style="font-size: 0.88rem; font-weight: 800; color: #212529; margin: 14px 0 6px 0;">Vurderingskriterier</h5>
-      <ul style="font-size: 0.82rem; color: #495057; padding-left: 18px; margin: 0;">
+      <h5 style="font-size: 0.88rem; font-weight: 800; color: var(--mc-heading, #0f172a); margin: 14px 0 6px 0;">Vurderingskriterier</h5>
+      <ul style="font-size: 0.82rem; color: var(--mc-text, #334155); padding-left: 18px; margin: 0;">
         <li><strong>Forspændingseffekt (CMJ vs SJ):</strong> Normalværdi +5% til +15%. Måler evnen til at udnytte elastisk energi i sener/muskler (SSC).</li>
         <li><strong>Armtrækseffekt (ABK vs CMJ):</strong> Normalværdi +10% til +18%. Måler helkropskoordination og impulsoverførsel fra armene.</li>
       </ul>
@@ -202,145 +202,13 @@
         </tr>
       </thead>
       <tbody class="log-tbody">
-        <tr class="empty-row"><td colspan="7" style="color: #adb5bd;">Ingen gemte test endnu</td></tr>
+        <tr class="empty-row"><td colspan="7" style="color: var(--mc-text-muted, #64748b);">Ingen gemte test endnu</td></tr>
       </tbody>
     </table>
   </div>
 
 </div>
 
-<style>
-.jump-profile-widget {
-  background: #ffffff; border: 2px solid #e9ecef; border-radius: 16px; padding: 18px;
-  max-width: 680px; width: 100%; margin: 2rem auto; text-align: center; font-family: system-ui, -apple-system, sans-serif;
-  box-shadow: 0 8px 24px rgba(0,0,0,0.08); box-sizing: border-box; position: relative; overflow: hidden;
-}
-.jump-profile-widget * { box-sizing: border-box; }
-
-/* INTERAKTIV ZONE OG FULDSKÆRMSKNAP */
-.jump-interactive-zone { position: relative; width: 100%; }
-.jump-interactive-zone:fullscreen {
-  background: #ffffff; padding: 20px; overflow-y: auto; display: flex; flex-direction: column; gap: 12px;
-}
-
-.jump-topbar { display: flex; flex-direction: column; gap: 8px; margin-bottom: 12px; text-align: left; }
-.jump-header-card { background: #e7f5ff; border: 1px solid #a5d8ff; border-radius: 12px; padding: 10px 12px; }
-.card-title-row { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
-.card-title { font-weight: 800; font-size: 0.95rem; color: #1e293b; display: flex; align-items: center; gap: 6px; }
-.info-icon-btn { background: transparent; border: none; font-size: 1.0rem; cursor: pointer; padding: 0 2px; }
-.card-desc { font-size: 0.76rem; color: #475569; margin-top: 3px; line-height: 1.35; }
-
-.btn-widget-fullscreen {
-  background: #ffffff; border: 1px solid #a5d8ff; border-radius: 6px;
-  font-size: 0.95rem; width: 30px; height: 30px; cursor: pointer;
-  display: flex; align-items: center; justify-content: center; color: #1c7ed6;
-  box-shadow: 0 1px 3px rgba(0,0,0,0.05); transition: background 0.15s ease, color 0.15s ease;
-  flex-shrink: 0;
-}
-.btn-widget-fullscreen:hover { background: #228be6; color: #ffffff; }
-
-/* Modal */
-.jump-info-modal { position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: #ffffff; z-index: 35; padding: 20px; display: flex; flex-direction: column; text-align: left; }
-.modal-header { display: flex; justify-content: space-between; align-items: flex-start; padding-bottom: 10px; border-bottom: 2px solid #f1f3f5; }
-.modal-title-text { font-size: 1rem; font-weight: 800; color: #212529; margin: 0; }
-.modal-subtitle-text { font-size: 0.75rem; color: #868e96; }
-.modal-close-btn { background: #f1f3f5; border: none; font-size: 1rem; width: 30px; height: 30px; border-radius: 50%; cursor: pointer; }
-.modal-body { flex: 1; overflow-y: auto; margin-top: 10px; }
-
-/* Grid med 3 kort side om side */
-.jump-sides-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-bottom: 12px; }
-@media (max-width: 580px) {
-  .jump-sides-grid { grid-template-columns: 1fr; }
-}
-
-.side-card {
-  background: #ffffff; border: 2px solid #dee2e6; border-radius: 14px; padding: 10px 8px;
-  transition: all 0.2s ease-in-out; position: relative; display: flex; flex-direction: column; justify-content: space-between;
-}
-.side-card.card-sj { border-color: #74c0fc; background: #f4f9ff; }
-.side-card.card-cmj { border-color: #63e6be; background: #e6fcf5; }
-.side-card.card-abk { border-color: #ff8787; background: #fff5f5; }
-
-.side-card-header {
-  display: flex; flex-direction: column; align-items: center; justify-content: center;
-  gap: 2px; margin-bottom: 4px; min-height: 34px; text-align: center;
-}
-.header-sj .card-main-title { color: #1c7ed6; }
-.header-cmj .card-main-title { color: #0ca678; }
-.header-abk .card-main-title { color: #e03131; }
-
-.card-main-title { font-size: 0.88rem; font-weight: 900; line-height: 1.1; }
-.card-sub-title { font-size: 0.68rem; font-weight: 700; color: #495057; opacity: 0.85; line-height: 1; }
-
-.side-svg-container { width: 100%; margin-bottom: 4px; }
-
-.single-input-wrapper { display: flex; justify-content: center; align-items: center; margin-top: 4px; }
-.input-box { display: flex; align-items: center; gap: 4px; }
-
-/* Skjul spin-pile */
-.jump-input::-webkit-outer-spin-button,
-.jump-input::-webkit-inner-spin-button {
-  -webkit-appearance: none; margin: 0;
-}
-.jump-input {
-  -moz-appearance: textfield; appearance: textfield;
-  width: 58px; text-align: center; border: 1.5px solid #ced4da; border-radius: 6px;
-  font-size: 0.95rem; font-weight: 900; color: #212529; background: #ffffff; padding: 4px 2px; outline: none;
-}
-.jump-input:focus { border-color: #228be6; }
-.input-unit { font-size: 0.75rem; font-weight: 800; color: #64748b; }
-
-/* Stats Section */
-.jump-stats-wrapper { margin-top: 14px; text-align: left; }
-.section-title { font-size: 0.85rem; font-weight: 800; margin: 0 0 6px 0; color: #343a40; }
-
-.jump-stats-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; }
-.stat-box { background: #f8f9fa; border: 1px solid #e9ecef; border-radius: 10px; padding: 8px 4px; display: flex; flex-direction: column; align-items: center; text-align: center; }
-.stat-box.highlight-box { background: #fff9db; border-color: #fcc419; }
-.stat-box.ok-box { background: #ebfbee; border-color: #b2f2bb; }
-.stat-box.alert-box { background: #ffe3e3; border-color: #ff6b6b; }
-
-.stat-value { font-size: 1.25rem; font-weight: 900; color: #212529; line-height: 1; }
-.stat-label { font-size: 0.58rem; font-weight: 800; color: #868e96; margin-top: 3px; }
-.stat-sub { font-size: 0.68rem; font-weight: 800; color: #1c7ed6; margin-top: 2px; }
-
-/* Chart Section */
-.jump-chart-wrapper { margin-top: 14px; text-align: left; background: #f8f9fa; border: 1px solid #e9ecef; border-radius: 12px; padding: 10px; }
-.chart-container { background: #ffffff; border: 1px solid #dee2e6; border-radius: 8px; padding: 6px; width: 100%; }
-.chart-legend { display: flex; justify-content: center; gap: 14px; margin-top: 6px; font-size: 0.70rem; font-weight: 700; color: #6c757d; }
-.legend-item { display: flex; align-items: center; gap: 4px; }
-.legend-dot { width: 10px; height: 10px; border-radius: 3px; }
-.legend-dot.sj { background: #228be6; }
-.legend-dot.cmj { background: #0ca678; }
-.legend-dot.abk { background: #e03131; }
-
-/* Gem & Billed Knapper på samme linje */
-.jump-actions-row { display: flex; gap: 8px; margin-top: 12px; width: 100%; }
-.jump-actions-row .btn {
-  flex: 1; padding: 10px; font-size: 0.85rem; font-weight: 800; border-radius: 10px;
-  border: none; cursor: pointer; transition: background 0.15s ease;
-}
-.btn--save-result { background: #0f172a; color: #ffffff; box-shadow: 0 4px 12px rgba(15, 23, 42, 0.15); }
-.btn--save-result:hover { background: #1e293b; }
-
-.btn--screenshot { background: #228be6; color: #ffffff; box-shadow: 0 4px 12px rgba(34, 139, 230, 0.2); }
-.btn--screenshot:hover { background: #1c7ed6; }
-
-.save-status-msg { font-size: 0.75rem; font-weight: 800; color: #2b8a3e; margin-top: 6px; text-align: center; }
-
-/* Log Tabel */
-.jump-log-wrapper { margin-top: 14px; text-align: left; border-top: 1px solid #e9ecef; padding-top: 10px; width: 100%; display: block; box-sizing: border-box; }
-.log-header-row { display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px; width: 100%; }
-.log-title { font-size: 0.85rem; font-weight: 800; margin: 0; color: #343a40; }
-.btn--clear-log { background: transparent; border: none; color: #fa5252; font-weight: 800; font-size: 0.75rem; cursor: pointer; }
-
-.jump-log-table { width: 100% !important; display: table !important; border-collapse: collapse; font-size: 0.76rem; table-layout: fixed; margin: 0; }
-.jump-log-table th { background: #f8f9fa; padding: 6px 4px; border-bottom: 2px solid #dee2e6; text-align: center; font-weight: 800; color: #495057; }
-.jump-log-table td { padding: 6px 4px; border-bottom: 1px solid #f1f3f5; text-align: center; vertical-align: middle; }
-
-.btn-delete-row { background: transparent; border: none; color: #fa5252; font-size: 0.85rem; cursor: pointer; opacity: 0.7; transition: opacity 0.15s; padding: 0 4px; }
-.btn-delete-row:hover { opacity: 1.0; }
-</style>
 
 <script type="module">
 // ROBUST MODUL-IMPORT MED FALLBACK

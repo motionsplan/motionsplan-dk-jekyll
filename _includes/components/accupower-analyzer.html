@@ -1,5 +1,5 @@
 <!-- Force Deck Studio - IMTP, CMJ & DJ Analyzer (Jekyll Include) -->
-<div class="imtp-analyzer-widget fd-analyzer-widget" id="fd-widget-container">
+<div class="imtp-analyzer-widget fd-analyzer-widget mp-timer-app" id="fd-widget-container">
   
   <!-- Info Modal -->
   <div class="imtp-info-modal fd-info-modal" id="fd-info-modal" style="display: none;">
@@ -11,7 +11,7 @@
       <button class="modal-close-btn" type="button" aria-label="Luk modal">✖</button>
     </div>
     <div class="modal-body">
-      <p style="font-size: 0.85rem; line-height: 1.5; color: #495057;">
+      <p style="font-size: 0.85rem; line-height: 1.5; color: var(--mc-text, #334155);">
         <strong>SÅDAN BRUGER DU MODULET:</strong><br>
         1. Træk din <code>.acp</code> eller <code>.acp2</code> fil direkte ind i widgetten.<br>
         2. Modulet genkender automatisk, om der er tale om IMTP, CMJ eller Drop Jump, og låser til den korrekte analyse.<br>
@@ -70,7 +70,7 @@
 
     <!-- RESULTAT BEREGNINGER (3x3 GRID MED 9 STATS) -->
     <div class="imtp-stats-wrapper fd-stats-wrapper">
-      <div class="section-title">Testanalyse & Nøgletal <span id="current-test-label" style="color: #228be6; font-size: 0.80rem; margin-left: 6px;"></span></div>
+      <div class="section-title">Testanalyse & Nøgletal <span id="current-test-label" style="color: var(--mp-primary-text); font-size: 0.80rem; margin-left: 6px;"></span></div>
       <div class="imtp-stats-grid fd-stats-grid" id="fd-stats-grid">
         <div class="stat-box highlight-box"><span class="stat-label">STATUS</span><span class="stat-value">Klar</span><span class="stat-sub">Venter på .acp fil</span></div>
         <div class="stat-box"><span class="stat-label">TESTTYPE</span><span class="stat-value">Auto</span><span class="stat-sub">Detekteres automatisk</span></div>
@@ -126,7 +126,7 @@
           </tr>
         </thead>
         <tbody class="log-tbody">
-          <tr class="empty-row"><td colspan="9" style="color: #adb5bd;">Ingen gemte målinger endnu</td></tr>
+          <tr class="empty-row"><td colspan="9" style="color: var(--mc-text-muted, #64748b);">Ingen gemte målinger endnu</td></tr>
         </tbody>
       </table>
     </div>
@@ -134,132 +134,6 @@
 
 </div>
 
-<style>
-.fd-analyzer-widget {
-  background: #ffffff; border: 2px solid #e9ecef; border-radius: 16px; padding: 18px;
-  max-width: 780px; width: 100%; margin: 2rem auto; text-align: center; font-family: system-ui, -apple-system, sans-serif;
-  box-shadow: 0 8px 24px rgba(0,0,0,0.08); box-sizing: border-box; position: relative; overflow: hidden;
-  transition: border-color 0.2s ease, background-color 0.2s ease;
-}
-.fd-analyzer-widget * { box-sizing: border-box; }
-.fd-analyzer-widget.is-widget-dragover { border-color: #228be6 !important; background-color: #f4f9ff !important; }
-
-.fd-interactive-zone { position: relative; width: 100%; }
-.fd-interactive-zone:fullscreen {
-  background: #ffffff; padding: 20px; overflow-y: auto; display: flex; flex-direction: column; gap: 12px;
-}
-
-.fd-topbar { display: flex; flex-direction: column; gap: 8px; margin-bottom: 10px; text-align: left; }
-.fd-header-card { background: #e7f5ff; border: 1px solid #a5d8ff; border-radius: 12px; padding: 10px 12px; }
-.card-title-row { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 8px; }
-.card-title { font-weight: 800; font-size: 0.95rem; color: #1e293b; display: flex; align-items: center; gap: 6px; }
-
-.info-icon-btn {
-  background: #d0ebff; border: 1px solid #74c0fc; color: #1c7ed6; border-radius: 50%;
-  width: 22px; height: 22px; font-size: 0.80rem; font-weight: 800; cursor: pointer;
-  display: inline-flex; align-items: center; justify-content: center; padding: 0; line-height: 1;
-}
-
-.btn-widget-fullscreen {
-  background: #ffffff; border: 1px solid #a5d8ff; border-radius: 6px;
-  font-size: 0.95rem; width: 30px; height: 30px; cursor: pointer; color: #1c7ed6;
-  display: inline-flex; align-items: center; justify-content: center;
-  transition: background 0.15s ease, color 0.15s ease; flex-shrink: 0;
-}
-.btn-widget-fullscreen:hover { background: #228be6; color: #ffffff; }
-
-/* TABS */
-.fd-tabs { display: flex; background: #ffffff; border-radius: 8px; padding: 3px; gap: 4px; border: 1px solid #c5e4ff; flex-wrap: wrap; }
-.fd-tab {
-  padding: 6px 12px; font-size: 0.75rem; font-weight: 800; color: #64748b; border: none;
-  background: transparent; border-radius: 6px; cursor: pointer; transition: all 0.15s ease; flex: 1; min-width: 75px; text-align: center;
-}
-.fd-tab:hover { color: #1c7ed6; }
-.fd-tab.active { background: #228be6; color: #ffffff; box-shadow: 0 2px 6px rgba(34, 139, 230, 0.25); }
-
-/* MODAL */
-.fd-info-modal { position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: #ffffff; z-index: 35; padding: 20px; display: flex; flex-direction: column; text-align: left; }
-.modal-header { display: flex; justify-content: space-between; align-items: flex-start; padding-bottom: 10px; border-bottom: 2px solid #f1f3f5; }
-.modal-title-text { font-size: 1rem; font-weight: 800; color: #212529; margin: 0; }
-.modal-subtitle-text { font-size: 0.75rem; color: #868e96; }
-.modal-close-btn { background: #f1f3f5; border: none; font-size: 0.90rem; font-weight: 800; width: 28px; height: 28px; border-radius: 50%; cursor: pointer; }
-.modal-body { flex: 1; overflow-y: auto; margin-top: 10px; }
-
-/* 2-KOLONNE INPUT GRID */
-.fd-input-grid { display: grid; grid-template-columns: 1fr 1.3fr; gap: 10px; margin-bottom: 12px; }
-@media (max-width: 580px) { .fd-input-grid { grid-template-columns: 1fr; } }
-
-.fd-weight-card {
-  background: #f8fafc; border: 1.5px solid #cbd5e1; border-radius: 12px; padding: 12px;
-  display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center;
-}
-.weight-card-title { font-size: 0.82rem; font-weight: 800; color: #334155; margin-bottom: 6px; }
-.weight-input-wrapper { display: flex; align-items: center; gap: 4px; }
-.option-input::-webkit-outer-spin-button, .option-input::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
-.option-input {
-  -moz-appearance: textfield; appearance: textfield;
-  width: 65px; text-align: center; border: 1.5px solid #cbd5e1; border-radius: 6px;
-  font-size: 0.90rem; font-weight: 900; color: #0f172a; padding: 4px; outline: none; background: #ffffff;
-}
-.option-input:focus { border-color: #228be6; }
-.weight-unit { font-size: 0.72rem; font-weight: 800; color: #64748b; }
-.weight-sub-text { font-size: 0.62rem; color: #64748b; margin-top: 4px; line-height: 1.2; }
-
-.fd-drop-zone {
-  border: 2px dashed #94a3b8; border-radius: 12px; padding: 12px; background: #f8fafc;
-  cursor: pointer; transition: all 0.2s ease; display: flex; flex-direction: column;
-  justify-content: center; align-items: center; text-align: center;
-}
-.fd-drop-zone:hover, .fd-drop-zone.is-dragover { border-color: #228be6; background: #e7f5ff; }
-.drop-zone-title { font-size: 0.85rem; font-weight: 800; color: #1e293b; }
-.drop-zone-sub { font-size: 0.70rem; color: #64748b; margin-top: 2px; }
-.file-name-display { font-size: 0.73rem; font-weight: 800; color: #2563eb; margin-top: 4px; word-break: break-all; }
-
-/* 3x3 STATS GRID */
-.fd-stats-wrapper { margin-top: 8px; text-align: left; }
-.section-title { font-size: 0.85rem; font-weight: 800; margin: 0 0 6px 0; color: #343a40; }
-.fd-stats-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; }
-@media (max-width: 580px) { .fd-stats-grid { grid-template-columns: repeat(2, 1fr); } }
-
-.stat-box { background: #f8f9fa; border: 1px solid #e9ecef; border-radius: 10px; padding: 8px 4px; display: flex; flex-direction: column; align-items: center; text-align: center; }
-.stat-box.highlight-box { background: #fff9db; border-color: #fcc419; }
-.stat-label { font-size: 0.58rem; font-weight: 800; color: #868e96; margin-bottom: 3px; text-transform: uppercase; }
-.stat-value { font-size: 1.15rem; font-weight: 900; color: #212529; line-height: 1.1; }
-.stat-sub { font-size: 0.60rem; font-weight: 700; color: #1c7ed6; margin-top: 2px; }
-
-/* CHART SECTION */
-.fd-chart-wrapper { margin-top: 14px; text-align: left; background: #f8f9fa; border: 1px solid #e9ecef; border-radius: 12px; padding: 10px; }
-.chart-container { background: #ffffff; border: 1px solid #dee2e6; border-radius: 8px; padding: 6px; width: 100%; height: 260px; overflow: hidden; }
-.fd-interactive-zone:fullscreen .chart-container { height: 380px; }
-#fd-svg-chart { width: 100%; height: 100%; display: block; }
-
-/* ACTIONS ROW */
-.fd-actions-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; width: 100%; }
-.fd-actions-row .btn {
-  flex: 1; min-width: 130px; padding: 10px; font-size: 0.85rem; font-weight: 800; border-radius: 10px;
-  border: none; cursor: pointer; transition: background 0.15s ease, opacity 0.15s ease; color: #ffffff; text-align: center;
-}
-.btn--save-result { background: #0f172a; box-shadow: 0 4px 12px rgba(15, 23, 42, 0.15); }
-.btn--save-result:hover { background: #1e293b; }
-.btn--screenshot { background: #228be6; box-shadow: 0 4px 12px rgba(34, 139, 230, 0.2); }
-.btn--screenshot:hover { background: #1c7ed6; }
-.btn--excel { background: #107c41; box-shadow: 0 4px 12px rgba(16, 124, 65, 0.2); }
-.btn--excel:hover { background: #0c5e31; }
-
-.save-status-msg { font-size: 0.75rem; font-weight: 800; color: #2b8a3e; margin-top: 6px; text-align: center; }
-
-/* LOG TABLE */
-.fd-log-wrapper { margin-top: 14px; text-align: left; border-top: 1px solid #e9ecef; padding-top: 10px; width: 100%; display: block; box-sizing: border-box; }
-.log-header-row { display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px; width: 100%; }
-.log-title { font-size: 0.85rem; font-weight: 800; margin: 0; color: #343a40; }
-.btn--clear-log { background: transparent; border: none; color: #fa5252; font-weight: 800; font-size: 0.75rem; cursor: pointer; }
-
-.fd-log-table { width: 100% !important; border-collapse: collapse; font-size: 0.70rem; margin: 0; }
-.fd-log-table th { background: #f8f9fa; padding: 6px 4px; border-bottom: 2px solid #dee2e6; text-align: center; font-weight: 800; color: #495057; white-space: nowrap; }
-.fd-log-table td { padding: 6px 4px; border-bottom: 1px solid #f1f3f5; text-align: center; vertical-align: middle; white-space: nowrap; }
-.btn-delete-row { background: transparent; border: none; color: #fa5252; font-size: 0.80rem; font-weight: 800; cursor: pointer; opacity: 0.7; padding: 0 4px; }
-.btn-delete-row:hover { opacity: 1.0; }
-</style>
 
 <script type="module">
 let StorageAdapterModule;

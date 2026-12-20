@@ -7,6 +7,8 @@ let sharedCtx = null;
 
 export const CUE_PRESETS = {
   beep:         [{ freq: 800,  dur: 0.15, gain: 0.25 }],
+  countdown:    [{ freq: 600,  dur: 0.15, gain: 0.22 }],
+  measure:      [{ freq: 1000, dur: 0.40, gain: 0.40 }],
   pip:          [{ freq: 800,  dur: 0.12, gain: 0.25 }],
   click:        [{ freq: 600,  dur: 0.08, gain: 0.20 }],
   line:         [{ freq: 800,  dur: 0.12, gain: 0.20 }],

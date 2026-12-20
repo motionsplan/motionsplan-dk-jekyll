@@ -1,4 +1,4 @@
-<div class="cadence-widget">
+<div class="cadence-widget mp-timer-app">
   
   <!-- Info Modal -->
   <div class="cadence-info-modal" style="display: none;">
@@ -10,7 +10,7 @@
       <button class="modal-close-btn" type="button" aria-label="Luk modal">✖</button>
     </div>
     <div class="modal-body">
-      <p style="font-size: 0.85rem; line-height: 1.5; color: #495057;">
+      <p style="font-size: 0.85rem; line-height: 1.5; color: var(--mc-text, #334155);">
         <strong>HVAD ER LØBEKADENCE?</strong><br>
         Løbekadence måles i <strong>SPM (Steps Per Minute)</strong> – dvs. det samlede antal skridt, dine fødder tager på ét minut (både højre og venstre fod).<br><br>
         <strong>HVORFOR ER EN HØJERE KADENCE GODT?</strong><br>
@@ -19,8 +19,8 @@
         • <strong>Er 180 SPM magisk?</strong> 180 SPM blev gjort kendt af løbecoachen Jack Daniels fra OL, men den optimale kadence afhænger af højde, benlængde og tempo (typisk mellem 165–185 SPM for motionsløbere).
       </p>
 
-      <h5 style="font-size: 0.88rem; font-weight: 800; color: #212529; margin: 14px 0 6px 0;">Vurderingsskala</h5>
-      <ul style="font-size: 0.82rem; color: #495057; padding-left: 18px; margin: 0;">
+      <h5 style="font-size: 0.88rem; font-weight: 800; color: var(--mc-heading, #0f172a); margin: 14px 0 6px 0;">Vurderingsskala</h5>
+      <ul style="font-size: 0.82rem; color: var(--mc-text, #334155); padding-left: 18px; margin: 0;">
         <li><strong>Under 160 SPM:</strong> Lav kadence / Mange lange skridt (Høj belastning på hæl & knæ).</li>
         <li><strong>160 – 174 SPM:</strong> Moderat kadence (Udmærket til roligt turtempo).</li>
         <li><strong>175 – 185 SPM:</strong> Optimal kadence (God fremdrift og lav led-belastning).</li>
@@ -178,134 +178,6 @@
 
 </div>
 
-<style>
-.cadence-widget {
-  background: #ffffff; border: 2px solid #e9ecef; border-radius: 16px; padding: 18px;
-  max-width: 640px; width: 100%; margin: 2rem auto; text-align: center; font-family: system-ui, -apple-system, sans-serif;
-  box-shadow: 0 8px 24px rgba(0,0,0,0.08); box-sizing: border-box; position: relative; overflow: hidden;
-}
-.cadence-widget * { box-sizing: border-box; }
-
-.cadence-topbar { display: flex; flex-direction: column; gap: 8px; margin-bottom: 12px; text-align: left; }
-.cadence-header-card { background: #e7f5ff; border: 1px solid #a5d8ff; border-radius: 12px; padding: 10px 12px; }
-.card-title-row { display: flex; align-items: center; justify-content: space-between; gap: 6px; }
-.card-title { font-weight: 800; font-size: 0.95rem; color: #1e293b; }
-.info-icon-btn { background: transparent; border: none; font-size: 1.1rem; cursor: pointer; padding: 2px 4px; border-radius: 6px; }
-.card-desc { font-size: 0.76rem; color: #475569; margin-top: 3px; line-height: 1.35; }
-
-/* Status Banner */
-.cadence-status-banner {
-  background: #d3f9d8; border: 1px solid #8ce99a; color: #2b8a3e; font-size: 0.82rem; font-weight: 800;
-  padding: 8px 12px; border-radius: 8px; margin-bottom: 10px; text-align: center;
-}
-
-/* Modal */
-.cadence-info-modal { position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: #ffffff; z-index: 20; padding: 20px; display: flex; flex-direction: column; text-align: left; }
-.modal-header { display: flex; justify-content: space-between; align-items: flex-start; padding-bottom: 10px; border-bottom: 2px solid #f1f3f5; }
-.modal-title-text { font-size: 1rem; font-weight: 800; color: #212529; margin: 0; }
-.modal-subtitle-text { font-size: 0.75rem; color: #868e96; }
-.modal-close-btn { background: #f1f3f5; border: none; font-size: 1rem; width: 30px; height: 30px; border-radius: 50%; cursor: pointer; }
-.modal-body { flex: 1; overflow-y: auto; margin-top: 10px; }
-
-/* Topbar Subrow */
-.topbar-subrow { display: flex; align-items: center; justify-content: space-between; gap: 6px; margin-top: 2px; flex-wrap: wrap; }
-.btn-toggle-group { display: inline-flex; background: #f1f3f5; padding: 2px; border-radius: 8px; border: 1px solid #ced4da; }
-.toggle-btn { background: transparent; border: none; padding: 5px 10px; font-size: 0.78rem; font-weight: 800; color: #495057; border-radius: 6px; cursor: pointer; }
-.toggle-btn.active { background: #228be6; color: #ffffff; }
-
-.wakelock-status { font-size: 0.70rem; font-weight: bold; color: #2b8a3e; background: #ebfbee; border: 1px solid #b2f2bb; padding: 3px 6px; border-radius: 12px; opacity: 0; margin-left: auto; }
-.wakelock-status.active { opacity: 1; }
-
-/* Metronome Card */
-.metronome-card, .counter-card { background: #f8f9fa; border: 1.5px solid #dee2e6; border-radius: 14px; padding: 14px; margin-bottom: 12px; }
-
-.spm-big-display-container {
-  display: flex; align-items: center; justify-content: center; gap: 16px; margin-bottom: 12px;
-}
-.spm-main-text { font-size: 3.8rem; font-weight: 900; color: #1e293b; line-height: 1; font-variant-numeric: tabular-nums; }
-.spm-main-text small { font-size: 1.0rem; font-weight: 800; color: #868e96; margin-left: 2px; }
-
-.foot-indicator {
-  font-size: 1.2rem; font-weight: 900; padding: 8px 12px; border-radius: 10px; background: #e9ecef; color: #adb5bd;
-  transition: all 0.08s ease; opacity: 0.4;
-}
-.foot-indicator.active-left { background: #228be6; color: #ffffff; opacity: 1; transform: scale(1.1); }
-.foot-indicator.active-right { background: #e03131; color: #ffffff; opacity: 1; transform: scale(1.1); }
-
-/* Presets */
-.presets-row { display: flex; align-items: center; justify-content: center; gap: 6px; margin-bottom: 12px; flex-wrap: wrap; }
-.presets-label { font-size: 0.72rem; font-weight: 800; color: #495057; }
-.btn-preset { background: #ffffff; border: 1px solid #ced4da; border-radius: 6px; padding: 4px 8px; font-size: 0.75rem; font-weight: 800; color: #343a40; cursor: pointer; }
-.btn-preset.active-preset { background: #228be6; color: #ffffff; border-color: #1c7ed6; }
-
-/* Slider & Controls */
-.tempo-control-box { margin-bottom: 12px; }
-.slider-row { display: flex; align-items: center; gap: 10px; }
-.btn-step-adj { background: #ffffff; border: 1px solid #ced4da; border-radius: 6px; padding: 6px 12px; font-size: 0.85rem; font-weight: 900; color: #212529; cursor: pointer; }
-.slider-row input[type=range] { flex: 1; accent-color: #228be6; cursor: pointer; height: 6px; }
-
-.sound-select-row { display: flex; align-items: center; justify-content: center; gap: 8px; margin-bottom: 14px; }
-.sound-label { font-size: 0.75rem; font-weight: 800; color: #495057; }
-.sound-select-dropdown { border: 1px solid #ced4da; border-radius: 6px; padding: 4px 8px; font-size: 0.78rem; font-weight: 800; color: #212529; background: #ffffff; outline: none; }
-
-.btn-giant-play {
-  width: 100%; padding: 14px; font-size: 1.15rem; font-weight: 900; border-radius: 10px; border: none; cursor: pointer; color: white; background: #228be6;
-  box-shadow: 0 4px 12px rgba(34, 139, 230, 0.35); transition: background 0.15s ease, transform 0.1s ease;
-}
-.btn-giant-play.is-playing { background: #fa5252; box-shadow: 0 4px 12px rgba(250, 82, 82, 0.35); }
-.btn-giant-play:active { transform: scale(0.98); }
-
-/* Counter Tab Styles */
-.counter-mode-selector { display: flex; gap: 6px; margin-bottom: 12px; }
-.btn-cnt-mode { flex: 1; padding: 8px; font-size: 0.75rem; font-weight: 800; border-radius: 8px; border: 1px solid #ced4da; background: #ffffff; color: #495057; cursor: pointer; }
-.btn-cnt-mode.active { background: #1c7ed6; color: #ffffff; border-color: #1864ab; }
-
-.submode-box { text-align: center; }
-.submode-desc { font-size: 0.76rem; color: #495057; margin: 0 0 10px 0; font-weight: 600; }
-
-.timer-config-row { display: flex; align-items: center; justify-content: center; gap: 8px; margin-bottom: 8px; }
-.config-label { font-size: 0.75rem; font-weight: 800; color: #495057; }
-.config-dropdown { border: 1px solid #ced4da; border-radius: 6px; padding: 3px 6px; font-size: 0.75rem; font-weight: 800; color: #212529; background: #ffffff; outline: none; }
-
-.btn-tap-giant {
-  width: 100%; height: 90px; background: #228be6; color: #ffffff; border: none; border-radius: 12px;
-  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px;
-  cursor: pointer; box-shadow: 0 4px 12px rgba(34, 139, 230, 0.3); transition: transform 0.08s ease, background 0.15s ease;
-}
-.btn-tap-giant:active { transform: scale(0.97); background: #1c7ed6; }
-.btn-tap-giant span { font-size: 0.95rem; font-weight: 900; }
-.btn-tap-giant small { font-size: 0.70rem; opacity: 0.85; font-weight: 700; }
-
-.btn-reset-tap { background: transparent; border: none; color: #fa5252; font-size: 0.75rem; font-weight: 800; margin-top: 8px; cursor: pointer; }
-
-.timer-countdown-display { font-size: 2.2rem; font-weight: 900; color: #1e293b; margin-bottom: 8px; font-variant-numeric: tabular-nums; }
-.step-counter-input-row { display: flex; align-items: center; justify-content: center; gap: 8px; margin-bottom: 12px; font-size: 0.78rem; font-weight: 800; color: #495057; }
-.step-counter-input-row input { width: 70px; padding: 6px; border: 1px solid #ced4da; border-radius: 6px; font-size: 0.95rem; font-weight: 900; text-align: center; }
-
-.btn-start-cnt-timer { width: 100%; padding: 10px; font-size: 0.92rem; font-weight: 900; border-radius: 8px; border: none; background: #2b8a3e; color: #ffffff; cursor: pointer; }
-.btn-start-cnt-timer.is-running { background: #fa5252; }
-
-.measured-result-box { margin-top: 14px; background: #ebfbee; border: 1.5px solid #b2f2bb; border-radius: 10px; padding: 10px; text-align: center; }
-.res-title { font-size: 0.70rem; font-weight: 800; color: #2b8a3e; }
-.res-spm-val { font-size: 2.2rem; font-weight: 900; color: #2b8a3e; line-height: 1.1; }
-.res-spm-val small { font-size: 0.80rem; }
-.btn-use-in-metronome { margin-top: 6px; background: #228be6; color: #ffffff; border: none; border-radius: 6px; padding: 6px 12px; font-size: 0.75rem; font-weight: 800; cursor: pointer; }
-
-/* Analysis Section */
-.cadence-analysis-card { text-align: left; margin-top: 14px; }
-.analysis-title { font-size: 0.85rem; font-weight: 800; margin: 0 0 6px 0; color: #343a40; }
-.analysis-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
-@media (max-width: 480px) { .analysis-grid { grid-template-columns: 1fr; } }
-
-.stat-box { background: #f8f9fa; border: 1px solid #e9ecef; border-radius: 10px; padding: 10px 8px; display: flex; flex-direction: column; align-items: center; text-align: center; }
-.stat-box.ok-box { background: #ebfbee; border-color: #b2f2bb; }
-.stat-box.warning-box { background: #fff4e6; border-color: #ffd8a8; }
-.stat-box.alert-box { background: #ffe3e3; border-color: #ff6b6b; }
-
-.stat-value { font-size: 1.25rem; font-weight: 900; color: #212529; line-height: 1.1; }
-.stat-label { font-size: 0.60rem; font-weight: 800; color: #868e96; margin-top: 3px; }
-.stat-sub { font-size: 0.70rem; font-weight: 800; color: #1c7ed6; margin-top: 2px; }
-</style>
 
 <script>
 (function() {

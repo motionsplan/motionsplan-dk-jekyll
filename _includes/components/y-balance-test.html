@@ -1,4 +1,4 @@
-<div class="ybalance-widget">
+<div class="ybalance-widget mp-timer-app">
   
   <!-- Info Modal -->
   <div class="ybalance-info-modal" style="display: none;">
@@ -10,7 +10,7 @@
       <button class="modal-close-btn" type="button" aria-label="Luk modal">✖</button>
     </div>
     <div class="modal-body">
-      <p style="font-size: 0.85rem; line-height: 1.5; color: #495057;">
+      <p style="font-size: 0.85rem; line-height: 1.5; color: var(--mc-text, #334155);">
         <strong>SÅDAN UDFØRES TESTEN:</strong><br>
         1. Mål atletens <strong>benlængde (cm)</strong> fra ASIS til den mediale malleol.<br>
         2. Atleten står på ét ben på midterpladen og rækker ud med det modsat ben i 3 retninger:<br>
@@ -20,8 +20,8 @@
         3. Registrer den bedste godkendte rækkevidde i cm (3 forsøg pr. retning).
       </p>
 
-      <h5 style="font-size: 0.88rem; font-weight: 800; color: #212529; margin: 14px 0 6px 0;">Klinisk vurdering & Skadesrisiko</h5>
-      <ul style="font-size: 0.82rem; color: #495057; padding-left: 18px; margin: 0;">
+      <h5 style="font-size: 0.88rem; font-weight: 800; color: var(--mc-heading, #0f172a); margin: 14px 0 6px 0;">Klinisk vurdering & Skadesrisiko</h5>
+      <ul style="font-size: 0.82rem; color: var(--mc-text, #334155); padding-left: 18px; margin: 0;">
         <li><strong>Anterior asymmetri &gt; 4,0 cm:</strong> Indikerer op til 2.5–4x øget risiko for skader i underekstremiteten.</li>
         <li><strong>Composite Score &lt; 89-95%:</strong> Indikerer nedsat samlet dynamisk balance (afhænger af idræt og køn).</li>
       </ul>
@@ -254,7 +254,7 @@
         </tr>
       </thead>
       <tbody class="log-tbody">
-        <tr class="empty-row"><td colspan="5" style="color: #adb5bd;">Ingen gemte test endnu</td></tr>
+        <tr class="empty-row"><td colspan="5" style="color: var(--mc-text-muted, #64748b);">Ingen gemte test endnu</td></tr>
       </tbody>
     </table>
   </div>
@@ -266,139 +266,6 @@
 
 </div>
 
-<style>
-.ybalance-widget {
-  background: #ffffff; border: 2px solid #e9ecef; border-radius: 16px; padding: 20px;
-  max-width: 680px; width: 100%; margin: 2rem auto; text-align: center; font-family: system-ui, -apple-system, sans-serif;
-  box-shadow: 0 8px 24px rgba(0,0,0,0.08); box-sizing: border-box; position: relative; overflow: hidden;
-}
-.ybalance-widget * { box-sizing: border-box; }
-
-.ybalance-topbar { display: flex; flex-direction: column; gap: 10px; margin-bottom: 14px; text-align: left; }
-.ybalance-header-card { background: #e7f5ff; border: 1px solid #a5d8ff; border-radius: 12px; padding: 12px 14px; }
-.card-title-row { display: flex; align-items: center; justify-content: space-between; gap: 6px; }
-.card-title { font-weight: 800; font-size: 0.95rem; color: #1e293b; }
-.info-icon-btn { background: transparent; border: none; font-size: 1.1rem; cursor: pointer; padding: 2px 4px; border-radius: 6px; }
-.card-desc { font-size: 0.78rem; color: #475569; margin-top: 4px; line-height: 1.35; }
-
-/* Modal */
-.ybalance-info-modal { position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: #ffffff; z-index: 20; padding: 20px; display: flex; flex-direction: column; text-align: left; }
-.modal-header { display: flex; justify-content: space-between; align-items: flex-start; padding-bottom: 10px; border-bottom: 2px solid #f1f3f5; }
-.modal-title-text { font-size: 1rem; font-weight: 800; color: #212529; margin: 0; }
-.modal-subtitle-text { font-size: 0.75rem; color: #868e96; }
-.modal-close-btn { background: #f1f3f5; border: none; font-size: 1rem; width: 30px; height: 30px; border-radius: 50%; cursor: pointer; }
-.modal-body { flex: 1; overflow-y: auto; margin-top: 10px; }
-
-/* Topbar Settings */
-.topbar-subrow { display: flex; align-items: center; justify-content: flex-start; gap: 10px; margin-top: 4px; }
-.btn-toggle-group { display: inline-flex; background: #f1f3f5; padding: 2px; border-radius: 8px; border: 1px solid #ced4da; }
-.toggle-btn { background: transparent; border: none; padding: 3px 8px; font-size: 0.75rem; font-weight: 700; color: #495057; border-radius: 6px; cursor: pointer; }
-.toggle-btn.active { background: #228be6; color: #ffffff; }
-
-.wakelock-status { font-size: 0.70rem; font-weight: bold; color: #2b8a3e; background: #ebfbee; border: 1px solid #b2f2bb; padding: 3px 6px; border-radius: 12px; opacity: 0; margin-left: auto; }
-.wakelock-status.active { opacity: 1; }
-
-/* Benlængde Card */
-.limb-length-card {
-  background: #f8f9fa; border: 2px solid #ced4da; border-radius: 12px; padding: 10px 14px;
-  display: flex; align-items: center; justify-content: center; gap: 8px; flex-wrap: wrap; margin-bottom: 14px;
-}
-.limb-label { font-size: 0.85rem; font-weight: 800; color: #212529; }
-.limb-input {
-  width: 90px; text-align: center; border: 2px solid #228be6; border-radius: 8px;
-  font-size: 0.95rem; font-weight: 900; color: #1c7ed6; padding: 5px; outline: none; background: #ffffff;
-}
-.limb-hint { font-size: 0.70rem; color: #868e96; font-weight: 600; }
-
-/* Grid med 2 kort (Venstre / Højre) */
-.ybalance-sides-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 14px; }
-@media (max-width: 580px) {
-  .ybalance-sides-grid { grid-template-columns: 1fr; }
-}
-
-.side-card {
-  background: #ffffff; border: 2px solid #dee2e6; border-radius: 14px; padding: 12px;
-  transition: all 0.2s ease-in-out; position: relative; display: flex; flex-direction: column;
-}
-.side-card.active-card-left { border-color: #74c0fc; background: #f4f9ff; }
-.side-card.active-card-right { border-color: #ff8787; background: #fff5f5; }
-
-.side-card-header { font-size: 0.82rem; font-weight: 900; margin-bottom: 8px; height: 22px; display: flex; align-items: center; justify-content: center; }
-.left-header { color: #1c7ed6; }
-.right-header { color: #e03131; }
-
-.side-svg-container { width: 100%; margin-bottom: 10px; }
-
-/* Inputs styling */
-.inputs-column { display: flex; flex-direction: column; gap: 6px; width: 100%; }
-.input-field-group { display: flex; align-items: center; justify-content: space-between; gap: 6px; }
-.field-label { font-size: 0.72rem; font-weight: 800; color: #495057; text-align: left; }
-.yb-input {
-  width: 70px; text-align: center; border: 1px solid #ced4da; border-radius: 6px;
-  font-size: 0.85rem; font-weight: 900; color: #212529; background: #ffffff; padding: 4px; outline: none;
-}
-.yb-input:focus { border-color: #228be6; }
-
-.side-score-footer { font-size: 0.80rem; font-weight: 900; color: #212529; margin-top: 10px; text-align: center; background: #ffffff; border-radius: 8px; padding: 6px; border: 1px solid #e9ecef; }
-
-/* Stats & Tabel */
-.ybalance-stats-wrapper { margin-top: 16px; text-align: left; }
-.section-title { font-size: 0.88rem; font-weight: 800; margin: 0 0 8px 0; color: #343a40; }
-
-.ybalance-stats-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-bottom: 10px; }
-.stat-box { background: #f8f9fa; border: 1px solid #e9ecef; border-radius: 10px; padding: 10px 6px; display: flex; flex-direction: column; align-items: center; text-align: center; }
-.stat-box.highlight-box { background: #e7f5ff; border-color: #a5d8ff; }
-.stat-box.alert-box { background: #ffe3e3; border-color: #ff6b6b; }
-.stat-box.ok-box { background: #ebfbee; border-color: #b2f2bb; }
-
-.stat-value { font-size: 1.25rem; font-weight: 900; color: #212529; line-height: 1; }
-.stat-label { font-size: 0.62rem; font-weight: 800; color: #868e96; margin-top: 4px; }
-.stat-sub { font-size: 0.70rem; font-weight: 800; color: #1c7ed6; margin-top: 2px; }
-
-/* DETALJETABEL MED 100% BREDDE */
-.table-card {
-  background: #ffffff; border: 1px solid #dee2e6; border-radius: 12px; padding: 8px;
-  width: 100%; box-sizing: border-box; overflow: hidden; margin-top: 10px;
-}
-.yb-detail-table {
-  width: 100% !important; display: table !important; border-collapse: collapse;
-  font-size: 0.80rem; table-layout: fixed; margin: 0;
-}
-.yb-detail-table th {
-  background: #f8f9fa; padding: 8px 4px; border-bottom: 2px solid #dee2e6;
-  text-align: center; font-weight: 800; color: #495057;
-}
-.yb-detail-table td {
-  padding: 8px 4px; border-bottom: 1px solid #f1f3f5;
-  text-align: center; vertical-align: middle; color: #212529;
-}
-
-.yb-detail-table th:nth-child(1), .yb-detail-table td:nth-child(1) { width: 34%; text-align: left; padding-left: 10px; }
-.yb-detail-table th:nth-child(2), .yb-detail-table td:nth-child(2) { width: 22%; }
-.yb-detail-table th:nth-child(3), .yb-detail-table td:nth-child(3) { width: 22%; }
-.yb-detail-table th:nth-child(4), .yb-detail-table td:nth-child(4) { width: 22%; font-weight: 900; }
-
-.diff-cell { font-weight: 900; }
-
-/* Log Tabel */
-.ybalance-log-wrapper { margin-top: 18px; text-align: left; border-top: 1px solid #e9ecef; padding-top: 12px; width: 100%; display: block; box-sizing: border-box; }
-.log-header-row { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; width: 100%; }
-.log-title { font-size: 0.88rem; font-weight: 800; margin: 0; color: #343a40; }
-.btn--clear-log { background: transparent; border: none; color: #fa5252; font-weight: 800; font-size: 0.75rem; cursor: pointer; }
-
-.ybalance-log-table { width: 100% !important; display: table !important; border-collapse: collapse; font-size: 0.78rem; table-layout: fixed; margin: 0; }
-.ybalance-log-table th { background: #f8f9fa; padding: 8px 4px; border-bottom: 2px solid #dee2e6; text-align: center; font-weight: 800; color: #495057; }
-.ybalance-log-table td { padding: 8px 4px; border-bottom: 1px solid #f1f3f5; text-align: center; vertical-align: middle; }
-
-/* Billed knap */
-.ybalance-screenshot-wrapper { margin-top: 16px; width: 100%; }
-.btn--screenshot {
-  width: 100%; padding: 12px; font-size: 0.95rem; font-weight: 800; border-radius: 10px;
-  border: none; background: #228be6; color: #ffffff; cursor: pointer;
-  box-shadow: 0 4px 12px rgba(34, 139, 230, 0.25); transition: background 0.15s ease;
-}
-.btn--screenshot:hover { background: #1c7ed6; }
-</style>
 
 <script>
 document.addEventListener("DOMContentLoaded", function() {

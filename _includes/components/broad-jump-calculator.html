@@ -1,4 +1,4 @@
-<div class="broad-jump-widget">
+<div class="broad-jump-widget mp-timer-app">
   
   <!-- TOPBAR -->
   <div class="bj-topbar">
@@ -75,100 +75,13 @@
         </tr>
       </thead>
       <tbody id="bj-log-tbody">
-        <tr class="empty-row"><td colspan="5" style="color: #adb5bd;">Ingen gemte hop endnu</td></tr>
+        <tr class="empty-row"><td colspan="5" style="color: var(--mc-text-muted, #64748b);">Ingen gemte hop endnu</td></tr>
       </tbody>
     </table>
   </div>
 
 </div>
 
-<style>
-.broad-jump-widget {
-  background: #ffffff; border: 2px solid #e9ecef; border-radius: 16px; padding: 20px;
-  max-width: 620px; width: 100%; margin: 2rem auto; font-family: system-ui, -apple-system, sans-serif;
-  box-shadow: 0 8px 24px rgba(0,0,0,0.06); box-sizing: border-box; text-align: left;
-}
-.broad-jump-widget * { box-sizing: border-box; }
-
-.bj-header-card { background: #ebfbee; border: 1px solid #b2f2bb; border-radius: 12px; padding: 12px 14px; margin-bottom: 16px; }
-.bj-title { font-weight: 800; font-size: 1.05rem; color: #1e293b; display: block; }
-.bj-desc { font-size: 0.78rem; color: #475569; margin: 3px 0 0 0; line-height: 1.35; }
-
-.bj-main-card { background: #f8f9fa; border: 1.5px solid #e9ecef; border-radius: 14px; padding: 16px; }
-
-.bj-gender-row { display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; flex-wrap: wrap; gap: 8px; }
-.gender-label { font-size: 0.80rem; font-weight: 800; color: #475569; }
-
-.btn-toggle-group { display: inline-flex; background: #ffffff; padding: 2px; border-radius: 8px; border: 1px solid #ced4da; }
-.toggle-btn { background: transparent; border: none; padding: 4px 10px; font-size: 0.78rem; font-weight: 700; color: #495057; border-radius: 6px; cursor: pointer; }
-.toggle-btn.active { background: #2b8a3e; color: #ffffff; }
-
-/* Input & Slider */
-.bj-input-section { background: #ffffff; border: 1px solid #dee2e6; border-radius: 12px; padding: 16px; text-align: center; margin-bottom: 14px; }
-.bj-value-display { display: flex; align-items: baseline; justify-content: center; gap: 4px; margin-bottom: 10px; }
-
-/* Skjul browserens standard spinde-pile på number inputs */
-.bj-number-field::-webkit-outer-spin-button,
-.bj-number-field::-webkit-inner-spin-button {
-  -webkit-appearance: none;
-  margin: 0;
-}
-
-.bj-number-field {
-  -moz-appearance: textfield;
-  appearance: textfield;
-  font-size: 2.8rem;
-  font-weight: 900;
-  color: #0f172a;
-  border: none;
-  background: transparent;
-  width: 160px;
-  padding: 0;
-  text-align: center;
-  outline: none;
-  line-height: 1;
-}
-.bj-number-field:focus { border-bottom: 2px solid #2b8a3e; }
-.bj-unit { font-size: 1.2rem; font-weight: 800; color: #64748b; }
-
-.bj-slider-wrapper { padding: 0 8px; }
-.bj-slider {
-  width: 100%; height: 8px; border-radius: 5px; background: #e2e8f0; outline: none;
-  -webkit-appearance: none; cursor: pointer;
-}
-.bj-slider::-webkit-slider-thumb {
-  -webkit-appearance: none; appearance: none; width: 22px; height: 22px; border-radius: 50%;
-  background: #2b8a3e; cursor: pointer; box-shadow: 0 2px 6px rgba(0,0,0,0.2);
-}
-.slider-marks { display: flex; justify-content: space-between; font-size: 0.65rem; font-weight: 700; color: #94a3b8; margin-top: 6px; }
-
-/* Feedback Boxes */
-.bj-feedback-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 14px; }
-@media (max-width: 480px) { .bj-feedback-grid { grid-template-columns: 1fr; } }
-
-.feedback-box { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px; padding: 10px; text-align: center; }
-.feedback-box.highlight-box { background: #fff9db; border-color: #fcc419; }
-
-.fb-label { font-size: 0.62rem; font-weight: 800; color: #64748b; text-transform: uppercase; display: block; margin-bottom: 2px; }
-.fb-val { font-size: 1.05rem; font-weight: 900; color: #0f172a; }
-
-.btn-save-bj {
-  width: 100%; padding: 11px; font-size: 0.88rem; font-weight: 800; border-radius: 8px;
-  border: none; background: #0f172a; color: #ffffff; cursor: pointer; transition: background 0.15s ease;
-}
-.btn-save-bj:hover { background: #1e293b; }
-.bj-status-msg { font-size: 0.75rem; font-weight: 800; color: #2b8a3e; text-align: center; margin-top: 6px; }
-
-/* Log Table */
-.bj-log-wrapper { margin-top: 16px; border-top: 1px solid #e9ecef; padding-top: 12px; }
-.log-header-row { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; }
-.log-title { font-size: 0.85rem; font-weight: 800; margin: 0; color: #343a40; }
-.btn-clear-log { background: transparent; border: none; color: #fa5252; font-weight: 800; font-size: 0.75rem; cursor: pointer; }
-
-.bj-log-table { width: 100%; border-collapse: collapse; font-size: 0.76rem; text-align: center; }
-.bj-log-table th { background: #f8f9fa; padding: 6px 4px; border-bottom: 2px solid #dee2e6; font-weight: 800; color: #495057; }
-.bj-log-table td { padding: 6px 4px; border-bottom: 1px solid #f1f3f5; }
-</style>
 <script type="module">
 import { StorageAdapter } from '/assets/js/core/StorageAdapter.js';
 

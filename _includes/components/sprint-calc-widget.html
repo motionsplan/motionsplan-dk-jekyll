@@ -1,4 +1,4 @@
-<div class="sprint-calc-widget">
+<div class="sprint-calc-widget mp-timer-app">
   
   <!-- Info Modal -->
   <div class="sprint-info-modal" style="display: none;">
@@ -10,7 +10,7 @@
       <button class="modal-close-btn" type="button" aria-label="Luk modal">✖</button>
     </div>
     <div class="modal-body">
-      <p style="font-size: 0.85rem; line-height: 1.5; color: #495057;">
+      <p style="font-size: 0.85rem; line-height: 1.5; color: var(--mc-text, #334155);">
         <strong>SÅDAN BRUGER DU MODULET:</strong><br>
         1. <strong>Opret distancer:</strong> Indtast dine split-mærker (fx 5m, 10m, 20m, 25m, 30m).<br>
         2. <strong>Live Timer:</strong> Tryk 'START SPRINT' (eller Space/Enter) og derefter 'SPLIT' ved hver passage.<br>
@@ -115,7 +115,7 @@
         </tr>
       </thead>
       <tbody class="log-tbody" id="results-table-body">
-        <tr class="empty-row"><td colspan="5" style="color: #adb5bd;">Ingen gemte test endnu</td></tr>
+        <tr class="empty-row"><td colspan="5" style="color: var(--mc-text-muted, #64748b);">Ingen gemte test endnu</td></tr>
       </tbody>
     </table>
   </div>
@@ -128,169 +128,6 @@
 
 </div>
 
-<style>
-.sprint-calc-widget {
-  background: #ffffff; border: 2px solid #e9ecef; border-radius: 16px; padding: 18px;
-  max-width: 680px; width: 100%; margin: 2rem auto; text-align: center; font-family: system-ui, -apple-system, sans-serif;
-  box-shadow: 0 8px 24px rgba(0,0,0,0.08); box-sizing: border-box; position: relative; overflow: hidden;
-}
-.sprint-calc-widget * { box-sizing: border-box; }
-
-.sprint-topbar { display: flex; flex-direction: column; gap: 8px; margin-bottom: 12px; text-align: left; }
-.sprint-header-card { background: #e7f5ff; border: 1px solid #a5d8ff; border-radius: 12px; padding: 10px 12px; }
-.card-title-row { display: flex; align-items: center; justify-content: space-between; gap: 6px; }
-.card-title { font-weight: 800; font-size: 0.95rem; color: #1e293b; display: flex; align-items: center; gap: 6px; }
-.info-icon-btn { background: transparent; border: none; font-size: 1.0rem; cursor: pointer; padding: 0 2px; }
-.card-desc { font-size: 0.76rem; color: #475569; margin-top: 3px; line-height: 1.35; }
-
-/* Modal */
-.sprint-info-modal { position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: #ffffff; z-index: 30; padding: 20px; display: flex; flex-direction: column; text-align: left; }
-.modal-header { display: flex; justify-content: space-between; align-items: flex-start; padding-bottom: 10px; border-bottom: 2px solid #f1f3f5; }
-.modal-title-text { font-size: 1rem; font-weight: 800; color: #212529; margin: 0; }
-.modal-subtitle-text { font-size: 0.75rem; color: #868e96; }
-.modal-close-btn { background: #f1f3f5; border: none; font-size: 1rem; width: 30px; height: 30px; border-radius: 50%; cursor: pointer; }
-.modal-body { flex: 1; overflow-y: auto; margin-top: 10px; }
-
-/* Topbar Subrow */
-.topbar-subrow { display: flex; align-items: center; justify-content: flex-start; gap: 10px; margin-top: 2px; flex-wrap: wrap; }
-.setting-item { display: flex; align-items: center; gap: 6px; }
-.setting-label { font-size: 0.78rem; font-weight: 800; color: #495057; }
-
-.btn-toggle-group { display: inline-flex; background: #f1f3f5; padding: 2px; border-radius: 8px; border: 1px solid #ced4da; }
-.toggle-btn { background: transparent; border: none; padding: 4px 10px; font-size: 0.78rem; font-weight: 700; color: #495057; border-radius: 6px; cursor: pointer; }
-.toggle-btn.active { background: #228be6; color: #ffffff; }
-
-.wakelock-status { font-size: 0.70rem; font-weight: bold; color: #2b8a3e; background: #ebfbee; border: 1px solid #b2f2bb; padding: 3px 6px; border-radius: 12px; opacity: 0; margin-left: auto; }
-.wakelock-status.active { opacity: 1; }
-
-/* LYSEBLÅ INDTASTNINGS-KORT */
-.sprint-input-card {
-  background: #aed6f1; border: 1.5px solid #85c1e9; border-radius: 12px 12px 0 0;
-  padding: 14px; text-align: left;
-}
-.input-card-header { margin-bottom: 12px; }
-.input-card-title { display: block; font-size: 0.95rem; font-weight: 900; color: #1b4f72; margin-bottom: 2px; }
-.input-card-subtitle { display: block; font-size: 0.72rem; font-weight: 700; color: #2874a6; }
-
-/* Live Timer Section */
-.live-timer-section {
-  background: #ffffff; border: 2px solid #3498db; border-radius: 10px; padding: 12px;
-  margin-bottom: 12px; text-align: center; position: relative;
-}
-.live-timer-section:fullscreen {
-  display: flex; flex-direction: column; justify-content: center; align-items: center;
-  padding: 2rem; background: #0f172a; border: none; border-radius: 0;
-}
-.live-timer-section:fullscreen .live-timer-display { font-size: 6rem; color: #38bdf8; }
-.live-timer-section:fullscreen .live-timer-instructions { font-size: 1.2rem; color: #94a3b8; }
-.live-timer-section:fullscreen .btn-live-action { font-size: 1.8rem; padding: 20px; max-width: 500px; }
-
-.btn-timer-fullscreen {
-  position: absolute; top: 8px; right: 8px; background: #f1f5f9; border: 1px solid #cbd5e1;
-  border-radius: 6px; font-size: 0.95rem; width: 32px; height: 32px; cursor: pointer;
-  display: flex; align-items: center; justify-content: center; color: #475569; z-index: 5;
-}
-.btn-timer-fullscreen:hover { background: #e2e8f0; }
-
-.live-timer-display { font-size: 3.0rem; font-weight: 900; color: #1b4f72; font-variant-numeric: tabular-nums; line-height: 1; }
-.live-timer-instructions { font-size: 0.78rem; font-weight: 800; color: #2874a6; margin: 6px 0 10px 0; }
-.btn-live-action {
-  width: 100%; padding: 14px 12px; font-size: 1.05rem; font-weight: 900; border-radius: 8px;
-  border: none; background: #2e86c1; color: white; cursor: pointer; box-shadow: 0 3px 8px rgba(46, 134, 193, 0.3);
-  transition: transform 0.05s ease, background-color 0.15s ease; outline: none;
-  touch-action: manipulation; -webkit-tap-highlight-color: transparent;
-}
-.btn-live-action:active, .btn-live-action.is-pressed { transform: scale(0.97); }
-
-/* Splits Table */
-.splits-table-wrapper { width: 100%; overflow-x: auto; margin-bottom: 12px; }
-.splits-input-table { width: 100%; border-collapse: collapse; font-size: 0.82rem; }
-.splits-input-table th { padding: 6px 4px; text-align: center; font-weight: 800; color: #1b4f72; border-bottom: 1.5px solid #85c1e9; }
-.splits-input-table td { padding: 6px 4px; text-align: center; vertical-align: middle; }
-
-.num-input-dist::-webkit-outer-spin-button,
-.num-input-dist::-webkit-inner-spin-button,
-.num-input-sec::-webkit-outer-spin-button,
-.num-input-sec::-webkit-inner-spin-button,
-.num-input-ms::-webkit-outer-spin-button,
-.num-input-ms::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
-.num-input-dist, .num-input-sec, .num-input-ms { -moz-appearance: textfield; appearance: textfield; }
-
-.split-num-badge { font-weight: 800; color: #2874a6; font-size: 0.85rem; }
-.num-input-dist {
-  width: 62px; padding: 6px 2px; border: 1.5px solid #85c1e9; border-radius: 6px;
-  font-size: 0.90rem; font-weight: 700; text-align: center; outline: none; background: #ffffff; color: #1b4f72;
-}
-
-.time-input-group { display: inline-flex; align-items: center; gap: 3px; }
-.num-input-sec, .num-input-ms {
-  width: 50px; padding: 6px 2px; border: 1.5px solid #85c1e9; border-radius: 6px;
-  font-size: 0.90rem; font-weight: 700; text-align: center; outline: none; background: #ffffff; color: #1b4f72;
-}
-.time-sep-text { font-size: 0.75rem; font-weight: 700; color: #1b4f72; }
-
-.calc-output-cell {
-  background: #d4e6f1; border: 1px solid #85c1e9; border-radius: 6px; padding: 6px 2px;
-  font-size: 0.85rem; font-weight: 800; color: #1b4f72; min-height: 32px; display: flex; align-items: center; justify-content: center;
-}
-
-.btn-remove-row { background: transparent; border: none; color: #e74c3c; font-weight: 900; font-size: 1.1rem; cursor: pointer; padding: 2px 4px; }
-
-.input-actions-row { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
-.btn-add-split {
-  background: #ffffff; border: 1.5px solid #2874a6; color: #1b4f72; padding: 8px 12px;
-  border-radius: 6px; font-size: 0.82rem; font-weight: 800; cursor: pointer; transition: background 0.15s ease;
-}
-.btn-add-split:hover { background: #ebf5fb; }
-
-.btn-calc-green {
-  background: #27ae60; color: #ffffff; border: none; padding: 10px 22px;
-  border-radius: 6px; font-size: 0.92rem; font-weight: 900; cursor: pointer;
-  box-shadow: 0 3px 8px rgba(39, 174, 96, 0.3); transition: background 0.15s ease;
-}
-.btn-calc-green:hover { background: #219653; }
-
-/* MØRKEBLÅ RESULTAT-KORT */
-.sprint-output-card {
-  background: #1b4f72; border: 1.5px solid #154360; border-radius: 0 0 12px 12px;
-  padding: 14px; text-align: left; color: #ffffff; margin-bottom: 12px;
-}
-.output-card-title { font-size: 0.92rem; font-weight: 900; color: #ffffff; margin-bottom: 10px; }
-
-.output-results-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; }
-@media (max-width: 480px) { .output-results-grid { grid-template-columns: 1fr; } }
-
-.output-box { display: flex; flex-direction: column; gap: 3px; }
-.output-label { font-size: 0.65rem; font-weight: 800; color: #d4e6f1; text-transform: uppercase; letter-spacing: 0.02em; }
-.output-value-field {
-  background: #aed6f1; border-radius: 6px; padding: 8px 10px; font-size: 0.95rem; font-weight: 900;
-  color: #1b4f72; text-align: left; min-height: 38px; display: flex; align-items: center;
-}
-.output-box.highlight-output .output-value-field {
-  background: #ffffff; color: #1b4f72; border: 2px solid #27ae60; font-size: 1.05rem;
-}
-
-/* Log Table */
-.sprint-log-wrapper { margin-top: 14px; text-align: left; border-top: 1px solid #e9ecef; padding-top: 10px; width: 100%; display: block; box-sizing: border-box; }
-.log-header-row { display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px; width: 100%; }
-.log-title { font-size: 0.85rem; font-weight: 800; margin: 0; color: #343a40; }
-.btn--clear-log { background: transparent; border: none; color: #fa5252; font-weight: 800; font-size: 0.75rem; cursor: pointer; }
-
-.sprint-log-table { width: 100% !important; display: table !important; border-collapse: collapse; font-size: 0.78rem; table-layout: fixed; margin: 0; }
-.sprint-log-table th { background: #f8f9fa; padding: 8px 4px; border-bottom: 2px solid #dee2e6; text-align: center; font-weight: 800; color: #495057; }
-.sprint-log-table td { padding: 6px 4px; border-bottom: 1px solid #f1f3f5; text-align: center; vertical-align: middle; }
-
-.btn-toggle-details { background: #e7f5ff; border: 1px solid #74c0fc; color: #1c7ed6; font-size: 0.72rem; font-weight: 800; padding: 3px 6px; border-radius: 5px; cursor: pointer; }
-
-.details-row td { background: #f8f9fa; padding: 8px !important; text-align: left !important; }
-.details-mini-table { width: 100%; border-collapse: collapse; font-size: 0.72rem; background: #ffffff; border: 1px solid #ced4da; border-radius: 6px; }
-.details-mini-table th { background: #e9ecef; padding: 4px; font-weight: 800; color: #495057; }
-.details-mini-table td { padding: 4px; border-bottom: 1px solid #f1f3f5; text-align: center !important; }
-
-/* Bottom Action Buttons */
-.sprint-bottom-actions { display: flex; gap: 8px; margin-top: 12px; width: 100%; }
-.sprint-bottom-actions .btn--action { flex: 1; padding: 10px; font-size: 0.82rem; font-weight: 800; border-radius: 8px; border: 1px solid #ced4da; background: #f8f9fa; color: #343a40; cursor: pointer; }
-</style>
 
 <script type="module">
 import { StorageAdapter } from '/assets/js/core/StorageAdapter.js';
@@ -392,30 +229,8 @@ import { StorageAdapter } from '/assets/js/core/StorageAdapter.js';
 
     function playSound(type) {
       if (selectedSound === 'off') return;
-      try {
-        initAudioContext();
-        const osc = audioCtx.createOscillator();
-        const gain = audioCtx.createGain();
-        osc.connect(gain); gain.connect(audioCtx.destination);
-        const now = audioCtx.currentTime;
-
-        if (type === 'start') {
-          osc.frequency.value = 1000;
-          gain.gain.setValueAtTime(0.3, now);
-          gain.gain.exponentialRampToValueAtTime(0.001, now + 0.25);
-          osc.start(now); osc.stop(now + 0.25);
-        } else if (type === 'split') {
-          osc.frequency.value = 1200;
-          gain.gain.setValueAtTime(0.3, now);
-          gain.gain.exponentialRampToValueAtTime(0.001, now + 0.2);
-          osc.start(now); osc.stop(now + 0.2);
-        } else if (type === 'stop') {
-          osc.frequency.value = 1500;
-          gain.gain.setValueAtTime(0.4, now);
-          gain.gain.exponentialRampToValueAtTime(0.001, now + 0.35);
-          osc.start(now); osc.stop(now + 0.35);
-        }
-      } catch (e) {}
+      if (window.mpAudio) window.mpAudio.playCue(type);
+      else import('/assets/js/lib/audio.js').then((m) => m.playCue(type)).catch(() => {});
     }
 
     async function requestWakeLock() {
