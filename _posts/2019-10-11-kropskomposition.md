@@ -83,7 +83,7 @@ I praksis er 2C-, 3C- og 4C-modellerne de mest anvendte til vurdering af kropsko
 
 ### 3C-modellen (3 Kompartmenter)
 
-3C-modellen opdeler den fedtfrie masse i to særskilte komponenter, hvilket blandt andet udnyttes ved [DEXA-scanninger](/dexa-scanning/):
+3C-modellen opdeler den fedtfrie masse i to særskilte komponenter, hvilket blandt andet udnyttes ved DEXA-scanninger:
 
 1. **Fedtmasse**
 2. **Blødt magert væv (LST / Lean Soft Tissue):** Muskler, organer og væske.
@@ -151,8 +151,6 @@ Metoden er historisk set guldstandarden for 2C-modellen, men den kan ikke adskil
 ### 2. DEXA-scanning (Dual Energy X-Ray Absorptiometry)
 
 DEXA-scanning anvender svage røntgenstråler med to forskellige energiniveauer til at skelne mellem knoglemineraler, fedtfrit blødvæv og fedtmasse (3C/4C-model). DEXA giver desuden mulighed for regional segmentanalyse (f.eks. opdeling på arme, ben og torso).
-
-[Læs alt om DEXA-scanning](/dexa-scanning/){: .btn .btn--large .btn--success }
 
 {% include figure image_path="/assets/images/cdn.shopify.com/1047px-DEXA_scanner_in_use_ALSPAC_grande-962adfd6.jpg" caption="DEXA-scanner i brug. Kilde: [Nick Smith photography](https://nicksmithphotography.com/) [📷](https://cdn.shopify.com/s/files/1/0832/8945/files/1047px-DEXA_scanner_in_use_ALSPAC_grande.jpg?8848881564353978401){: rel='nofollow noopener' }" alt="DEXA Scanner" %}
 

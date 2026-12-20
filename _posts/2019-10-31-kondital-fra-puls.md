@@ -69,7 +69,7 @@ breadcrumbs: true
 
 Du kan estimere dit kondital kun ved hjælp af din puls med denne anerkendte metode fra danske forskere. Det bliver næsten ikke lettere.
 
-Det kan normalt være både hårdt og besværligt at lave en fuld [konditionstest](/konditionstests/), men forskerne [Uth et al. (2004)](https://doi.org/10.1007/s00421-003-0988-y) har udviklet en formel (*The Heart Rate Ratio Method*), hvor du slipper for udmattende løb eller cykling. 
+Det kan normalt være både hårdt og besværligt at lave en fuld [konditionstest](/kondition/tests/), men forskerne [Uth et al. (2004)](https://doi.org/10.1007/s00421-003-0988-y) har udviklet en formel (*The Heart Rate Ratio Method*), hvor du slipper for udmattende løb eller cykling. 
 
 Alt du skal bruge, er to tal: Din **hvilepuls** og din **maxpuls**.
 

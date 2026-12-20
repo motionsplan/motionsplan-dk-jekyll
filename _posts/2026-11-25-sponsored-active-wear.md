@@ -18,7 +18,7 @@ faq:
   - question: Hvilke mærker laver træningstights til tung styrketræning?
     answer: EYDA, Born Primitive og Röhnisch laver komprimerende træningstights, der er særdeles velegnede til tung styrketræning. Fokus på perfekt pasform, et *squat-proof* ydre uden gennemsigtighed og fravær af generende sømme udgør grundstammen i deres design. Materialets tykkelse sørger for, at core-muskulaturen støttes under de tunge løft.
   - question: Hvorfor har svedtransport fysiologisk betydning?
-    answer: "Hvis huden ikke kan ånde, stiger kernetemperaturen hurtigt under intenst arbejde. Manglende fordampning dræner kroppens ressourcer, da den skal bruge energi på at køle blodet frem for at sende ilt til de aktive muskler. Derfor er tekniske materialer en vigtig del af træningsoplevelsen – læs også mere om [hvordan kroppen regulerer varme og sved](/undgaa-sved/) og [hvordan du beregner kalorieforbrænding ved træning](/cykling-kalorier/)."
+    answer: "Hvis huden ikke kan ånde, stiger kernetemperaturen hurtigt under intenst arbejde. Manglende fordampning dræner kroppens ressourcer, da den skal bruge energi på at køle blodet frem for at sende ilt til de aktive muskler. Derfor er tekniske materialer en vigtig del af træningsoplevelsen – læs også mere om [hvordan kroppen regulerer varme og sved](/undgaa-sved-i-ojnene/) og [hvordan du beregner kalorieforbrænding ved træning](https://www.cykel-ruter.dk/cykling-kalorier/)."
 last_modified_at: 2026-11-25T16:00:00.000Z
 permalink: /active-wear-women/
 ---
