@@ -23,7 +23,7 @@ jobs:
       - name: ⚡️ Install system dependencies
         run: |
           sudo apt-get update
-          sudo apt-get install -y --no-install-recommends build-essential ca-certificates curl libgsl-dev libffi-dev liblapacke-dev libopenblas-dev
+          sudo apt-get install -y --no-install-recommends build-essential ca-certificates curl libffi-dev
           sudo gem install bundler:${{ env.BUNDLER_VERSION }}
 
       - name: Setup Ruby

@@ -9,7 +9,7 @@ console.log("🚀 Starter udvidet multi-pass mapping (med Zercher & Core-contain
 
 // 1. Definér stier
 const exercisesDir = path.resolve(__dirname, '../_data/exercises');
-const rawDir = path.join(exercisesDir, 'raw');
+const rawDir = path.resolve(__dirname, 'raw-data/exercises');
 const outputPath = path.join(exercisesDir, 'exercises_mapping.json');
 
 const hasanPath = path.join(rawDir, 'hasaneyldrm/exercises.json');

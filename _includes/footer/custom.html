@@ -3,70 +3,73 @@
 if ("serviceWorker" in navigator) {
   window.addEventListener("load", function () {
     navigator.serviceWorker
-      .register("{{ '/pwabuilder-sw.js' | relative_url }}", {
-        scope: "./"
-      })
-      .then(function (reg) {
-        console.log("[{{ site.title }}] Service worker er registreret for scope: " + reg.scope);
-      })
+      .register("{{ '/pwabuilder-sw.js' | relative_url }}", { scope: "./" })
       .catch(function (err) {
-        console.error("[{{ site.title }}] Service worker kunne ikke registreres:", err);
+        console.error("[{{ site.title }}] Service worker fejl:", err);
       });
   });
 }
 </script>
 {% endif %}
 
-{% if page.mathjax or site.mathjax %}
-<script>
-  MathJax = {
-    tex: {
-      inlineMath: [['$', '$'], ['\\(', '\\)']],
-      displayMath: [['$$', '$$'], ['\\[', '\\]']]
-    },
-    svg: {
-      fontCache: 'global'
-    }
-  };
-</script>
-<script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
-{% endif %}
-
-{% comment %}
-    NEW IMPLEMENTATION AF BEREGNERE
-{% endcomment %}
+{% comment %} Lazy-load ES-module beregnere kun på sider med [data-calculator] {% endcomment %}
 <script type="module">
   document.addEventListener('DOMContentLoaded', async () => {
-    const calculators = document.querySelectorAll('[data-calculator]');
+    const calculators = [...document.querySelectorAll('[data-calculator]')];
+    if (!calculators.length) return;
 
-    for (const calc of calculators) {
-      const calcType = calc.dataset.calculator;
-      
-      // Henter specifikt UI-modul fra data-ui-module, hvis det findes, ellers standardnavnet
-      const uiModule = calc.dataset.uiModule || `${calcType}-ui`;
-
-      try {
-        const module = await import(`/assets/js/ui/${uiModule}.js`);
-        module.initCalculator?.(calc);
-      } catch (err) {
-        console.error(`Fejl ved indlæsning af beregner [${calcType}] via [${uiModule}]:`, err);
-      }
-    }
+    await Promise.allSettled(
+      calculators.map(async (calc) => {
+        const calcType = calc.dataset.calculator;
+        const uiModule = calc.dataset.uiModule || `${calcType}-ui`;
+        try {
+          const mod = await import(`/assets/js/ui/${uiModule}.js`);
+          mod.initCalculator?.(calc);
+        } catch (err) {
+          console.error(`Fejl ved indlæsning af beregner [${calcType}] via [${uiModule}]:`, err);
+        }
+      })
+    );
   });
 </script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
 
+{% comment %} Transparent lazy-loading proxy for html2canvas (0 KB før første klik på 'Gem billede') {% endcomment %}
 <script>
-document.addEventListener('DOMContentLoaded', function () {
-  var tocHeaders = document.querySelectorAll('.toc header');
-  tocHeaders.forEach(function (header) {
-    header.addEventListener('click', function (e) {
-      e.preventDefault();
-      var tocContainer = header.closest('.toc');
-      if (tocContainer) {
-        tocContainer.classList.toggle('is-open');
-      }
+(function () {
+  var CDN_URL = 'https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js';
+  var loadPromise = null;
+
+  function loadHtml2Canvas() {
+    if (loadPromise) return loadPromise;
+    loadPromise = new Promise(function (resolve, reject) {
+      var s = document.createElement('script');
+      s.src = CDN_URL;
+      s.async = true;
+      s.onload = function () {
+        if (typeof window.html2canvas === 'function' && window.html2canvas !== lazyProxy) {
+          resolve(window.html2canvas);
+        } else {
+          reject(new Error('html2canvas blev indlæst, men registrerede ikke window.html2canvas'));
+        }
+      };
+      s.onerror = function () {
+        loadPromise = null;
+        reject(new Error('Kunne ikke hente html2canvas fra CDN'));
+      };
+      document.head.appendChild(s);
     });
-  });
-});
+    return loadPromise;
+  }
+
+  function lazyProxy() {
+    var args = arguments;
+    return loadHtml2Canvas().then(function (realFn) {
+      return realFn.apply(window, args);
+    });
+  }
+
+  if (typeof window.html2canvas !== 'function') {
+    window.html2canvas = lazyProxy;
+  }
+})();
 </script>
