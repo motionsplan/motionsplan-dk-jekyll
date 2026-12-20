@@ -22,8 +22,8 @@ layout: none
             "type": "image/png"
         },
         {
-            "src": "/maskable-icon-512x512.png",
-            "sizes": "196x196",
+            "src": "{{ "/maskable-icon-512x512.png" | relative_url }}",
+            "sizes": "512x512",
             "type": "image/png",
             "purpose": "any maskable"
           }

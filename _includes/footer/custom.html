@@ -2,8 +2,21 @@
 <script>
 if ("serviceWorker" in navigator) {
   window.addEventListener("load", function () {
+    var rootUrl = "{{ '/' | relative_url }}";
+    var expectedScope = new URL(rootUrl, window.location.origin).href;
+
     navigator.serviceWorker
-      .register("{{ '/pwabuilder-sw.js' | relative_url }}", { scope: "/" })
+      .register("{{ '/pwabuilder-sw.js' | relative_url }}", { scope: rootUrl })
+      .then(function () {
+        return navigator.serviceWorker.getRegistrations();
+      })
+      .then(function (registrations) {
+        registrations.forEach(function (reg) {
+          if (reg.scope !== expectedScope) {
+            reg.unregister();
+          }
+        });
+      })
       .catch(function (err) {
         console.error("[{{ site.title }}] Service worker fejl:", err);
       });
