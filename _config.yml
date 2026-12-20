@@ -390,11 +390,6 @@ defaults:
       sitemap: false
       search: false
 
-# Midlertidig jQuery-bro KUN til de sidste legacy-beregnere i assets/js/bundle.js
-after_footer_scripts:
-  - https://cdn.jsdelivr.net/npm/jquery@3.7.1/dist/jquery.min.js
-  - /assets/js/bundle.js
-
 card_badges:
   beregner:          { label: "Beregner",          icon: "fas fa-calculator" }
   værktøj:           { label: "Værktøj",           icon: "fas fa-tools" }

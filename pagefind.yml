@@ -1,0 +1,21 @@
+site: _site
+force_language: da
+exclude_selectors:
+  - "[data-pagefind-ignore]"
+  - ".masthead"
+  - ".breadcrumbs"
+  - ".sidebar"
+  - ".sidebar__right"
+  - ".toc"
+  - ".page__signup"
+  - ".page__meta"
+  - ".page__meta-edit"
+  - ".page__related"
+  - ".page__footer"
+  - ".pagination"
+  - ".author-card"
+  - ".author__avatar"
+  - ".author__content"
+  - ".author__urls-wrapper"
+  - "nav"
+  - "footer"

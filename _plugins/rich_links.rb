@@ -46,7 +46,7 @@ Jekyll::Hooks.register [:pages, :documents], :post_render do |page|
 
       if icon
         # Byg det nye link med tilgængeligt billede og CSS-klasse
-        "<img style='height: 44px;' class=\"exercise-icon\" src=\"#{icon}\" alt=\"\" aria-hidden=\"true\"> <a #{before_href}href=\"#{href_path}/#{extra_params}\"#{after_href}>#{content}</a>"
+        "<img class=\"exercise-icon\" src=\"#{icon}\" alt=\"\" aria-hidden=\"true\"> <a #{before_href}href=\"#{href_path}/#{extra_params}\"#{after_href}>#{content}</a>"
       else
         match
       end
