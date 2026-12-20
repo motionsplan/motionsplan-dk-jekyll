@@ -14,7 +14,7 @@ categories:
 tags:
 - beregner
 last_modified_at: '2026-08-01T10:00:00Z'
-toc: 'true'
+toc: true
 meta:
   name: Udregn kroppens overfladeareal
   equipment: vægt

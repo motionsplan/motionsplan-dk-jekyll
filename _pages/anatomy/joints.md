@@ -45,11 +45,11 @@ feature_row:
   title: Kugleled
   excerpt: Et kugleled er det mest bevægelige led i kroppen. Der er et kugleled i hoften mellem lårbenet og hofteskålen og
     i skulderleddet.
-toc: 'true'
+toc: true
 sidebar:
   nav: anatomi
 last_modified_at: '2022-04-24T08:14:14Z'
-breadcrumbs: 'true'
+breadcrumbs: true
 faq:
 - question: Hvad er et led?
   answer: Et led er der hvor to eller flere knogler støder sammen til en forbindelse uanset om, der kan være bevægelse eller

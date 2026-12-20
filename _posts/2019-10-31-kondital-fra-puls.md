@@ -63,8 +63,8 @@ tags:
 - tracking
 - beregner
 last_modified_at: '2026-09-13T14:50:00Z'
-toc: 'true'
-breadcrumbs: 'true'
+toc: true
+breadcrumbs: true
 ---
 
 Du kan estimere dit kondital kun ved hjælp af din puls med denne anerkendte metode fra danske forskere. Det bliver næsten ikke lettere.

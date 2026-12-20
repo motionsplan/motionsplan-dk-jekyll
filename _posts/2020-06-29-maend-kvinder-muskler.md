@@ -17,7 +17,7 @@ tags:
 - træningslære
 - faq
 last_modified_at: '2026-07-26T08:14:14Z'
-toc: 'true'
+toc: true
 gallery:
 - image_path: https://www.researchgate.net/profile/Toshiyuki_Kurihara/publication/280967218/figure/fig1/AS:278998157414416@1443529753097/Representative-axial-magnetic-resonance-images-of-the-upper-arm-a-and-thigh-b-Left.png
   url: https://www.researchgate.net/profile/Toshiyuki_Kurihara/publication/280967218/figure/fig1/AS:278998157414416@1443529753097/Representative-axial-magnetic-resonance-images-of-the-upper-arm-a-and-thigh-b-Left.png

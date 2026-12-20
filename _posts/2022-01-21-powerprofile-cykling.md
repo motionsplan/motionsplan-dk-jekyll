@@ -13,7 +13,7 @@ tags:
   - test
   - cykeltest
 last_modified_at: '2022-01-20T08:14:14Z'
-toc: 'true'
+toc: true
 meta:
   name: Powerprofil på cykel
   measures: powerprofil

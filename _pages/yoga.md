@@ -10,13 +10,13 @@ header:
   credit: https://images.unsplash.com/photo-1593810451137-5dc55105dace
   teaser: /assets/images/unsplash/photo-1593810451137-5dc55105dace.jpg
   caption: Yoga
-author_profile: 'false'
-toc: 'true'
+author_profile: false
+toc: true
 categories:
 - Træning
 tag:
 - træningsformer
-breadcrumbs: 'true'
+breadcrumbs: true
 classes: wide
 feature_row_restitution:
 - image_path: /assets/images/unsplash/photo-1470777639313-60af88918203.jpg

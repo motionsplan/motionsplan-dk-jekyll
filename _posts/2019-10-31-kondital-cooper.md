@@ -74,7 +74,7 @@ tags:
 - aerob test
 - featured
 - populær
-popular: 'true'
+popular: true
 last_modified_at: '2026-09-06T10:14:14Z'
 templates:
   - id: "cooper_tabel_doc"

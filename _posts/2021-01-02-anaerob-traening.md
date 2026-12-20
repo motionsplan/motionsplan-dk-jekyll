@@ -16,7 +16,7 @@ tags:
 - anaerob træning
 - energisystemer
 last_modified_at: '2026-07-21T10:14:14Z'
-toc: 'true'
+toc: true
 faq:
 - question: Hvad er anaerob træning?
   answer: Anaerob træning er højintensiv træning, hvor kroppen leverer energi uden brug af ilt. Det sker under kortvarige, eksplosive belastninger som sprint, tung styrketræning eller HIIT-intervaller.

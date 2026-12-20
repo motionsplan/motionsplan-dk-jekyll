@@ -14,7 +14,7 @@ tags:
 - træning
 - faq
 last_modified_at: '2021-01-29T08:14:14Z'
-toc: 'true'
+toc: true
 ---
 
 Jeg får ofte spørgsmålet om, man kan træne når man tager penicillin og antibiotika af mine elever på højskolen, så jeg har skrevet en lille guide?

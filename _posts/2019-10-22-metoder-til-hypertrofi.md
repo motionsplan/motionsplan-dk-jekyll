@@ -16,7 +16,7 @@ tags:
 - muskler
 - træningsplanlægning
 last_modified_at: '2020-06-06T23:14:14Z'
-toc: 'true'
+toc: true
 meta:
   name: Vægt i hypertrofi waves
   equipment: ingen

@@ -13,7 +13,7 @@ categories:
 tags:
 - træningszoner
 last_modified_at: '2026-08-22T12:00:00Z'
-toc: 'true'
+toc: true
 
 decision_tree_find:
   question: "Hvordan vil du finde/fastsætte dine zoner?"

@@ -16,7 +16,7 @@ tags:
 - træningslære
 - fysiologi
 last_modified_at: '2026-08-01T10:00:00Z'
-toc: 'true'
+toc: true
 faq:
 - question: Hvorfor bliver man øm i musklerne efter træning?
   answer: 'Muskelømhed (DOMS) skyldes primært mikroskopiske ødelæggelser i muskelcellerne samt en mild betændelsesreaktion (inflammation), som opstår, når du belaster musklerne hårdere eller anderledes, end de er vant til.'

@@ -34,7 +34,7 @@ tools:
     measures: ["Løbetid", "Konkurrencetid", "Forventet tid"]  # 🎯 Output-parametre fra beregneren
     anchor: "#calculator"
     category_schema: "HealthAndFitnessApplication"
-breadcrumbs: 'true'
+breadcrumbs: true
 ---
 
 Riegels formel til at udregne konkurrencetider til løb er af ældre dato, men en enkel måde at udregne løbetider på andre distancer på ud fra aktuelle løbetider.

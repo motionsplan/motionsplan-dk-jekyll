@@ -23,7 +23,7 @@ tools:
     anchor: "#vaerktoej-til-loebekadence-metronom--kadencemaaler"
     category_schema: "HealthAndFitnessApplication"
 last_modified_at: '2026-08-08T12:00:00Z'
-toc: 'true'
+toc: true
 garmin_metronom:
 - image_path: /assets/images/blog/lobekadence-garmin-metronom-1.jpg
 - image_path: /assets/images/blog/lobekadence-garmin-metronom-2.jpg

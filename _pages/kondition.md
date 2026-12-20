@@ -36,10 +36,10 @@ feature_row_kondital:
   url: /kondital/
   btn_label: Se konditionstabel og kondital
   btn_class: btn--info
-author_profile: 'true'
+author_profile: true
 system:
 - fitnessinstruktør
-toc: 'true'
+toc: true
 faq:
   - question: Hvad er kondition?
     answer: Kondition refererer til kroppens evne til at optage, transportere og bruge ilt under fysisk aktivitet. En god kondition er forbundet med bedre udholdenhed og sundhed.
@@ -60,7 +60,7 @@ faq:
     answer: Kondition kan måles ved hjælp af forskellige tests, såsom Cooper-testen, 2400-meter testen eller en direkte VO2max-måling i et laboratorium.
   - question: Hvorfor er kondition vigtig for sundheden?
     answer: En god kondition reducerer risikoen for hjertekarsygdomme, diabetes og for tidlig død. Det forbedrer også den generelle livskvalitet og evnen til at udføre daglige aktiviteter.
-breadcrumbs: 'true'
+breadcrumbs: true
 last_modified_at: '2025-02-12T22:21:26Z'
 ---
 

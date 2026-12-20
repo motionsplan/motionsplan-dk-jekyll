@@ -24,7 +24,7 @@ tags:
 - populær
 - begynder
 last_modified_at: '2025-03-22T08:14:14Z'
-toc: 'true'
+toc: true
 gallery:
 - image_path: /assets/images/pinterest/rippetoe-deadlift.jpg
   url: /assets/images/pinterest/rippetoe-deadlift.jpg

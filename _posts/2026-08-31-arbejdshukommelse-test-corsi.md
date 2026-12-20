@@ -48,7 +48,7 @@ tools:
     anchor: "#widget"
     category_schema: "HealthAndFitnessApplication"
 last_modified_at: '2026-08-31T23:30:00Z'
-toc: 'true'
+toc: true
 ---
 
 Hvordan kan en fodboldspiller kigge ned på bolden for at drible, og samtidig lægge en millimeterpræcis aflevering til en medspiller 20 meter væk? Hemmeligheden ligger i det, hjerneforskere kalder **den visuospatiale arbejdshukommelse**.

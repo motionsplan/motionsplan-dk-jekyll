@@ -19,7 +19,7 @@ tags:
 classes: wide
 toc: true
 author_profile: true
-breadcrumb: true
+breadcrumbs: true
 ---
 
 At blive optaget på **Politiskolen** er en drøm for mange, men vejen dertil kræver grundig forberedelse. Politiets optagelsesprøve er sammensat til at vurdere både din fysiske form, dine skriftlige danskfærdigheder, din kognitive kapacitet og din personlige egnethed som politibetjent.

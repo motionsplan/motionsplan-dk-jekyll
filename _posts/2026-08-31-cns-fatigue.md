@@ -49,7 +49,7 @@ tools:
     anchor: "#widget"
     category_schema: "HealthAndFitnessApplication"
 last_modified_at: '2026-03-06T23:14:14Z'
-toc: 'true'
+toc: true
 ---
 
 Finger Tapping Test er blevet foreslået, som en biomarkør på træthed i centralnervesystemet. I gamle dage brugte man en blyanttest til at teste CNS-fatigue, men det er noget lettere at lave med en smartphone.

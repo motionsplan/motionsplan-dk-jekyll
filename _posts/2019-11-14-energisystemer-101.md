@@ -18,7 +18,7 @@ tags:
 - anaerob træning
 - aerob træning
 last_modified_at: '2026-08-06T23:14:14Z'
-toc: 'true'
+toc: true
 sorting_matrices:
   energisystemer:
     title: "⚡ Aerob vs. Anaerob Energiomsætning"

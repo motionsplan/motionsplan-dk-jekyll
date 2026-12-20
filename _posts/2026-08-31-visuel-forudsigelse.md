@@ -48,7 +48,7 @@ tools:
     anchor: "#widget"
     category_schema: "HealthAndFitnessApplication"
 last_modified_at: '2026-08-31T23:45:00Z'
-toc: 'true'
+toc: true
 ---
 
 Hvordan kan en tennisspiller returnere en serv på 220 km/t, når det biologisk tager næsten lige så lang tid for synssignalet blot at nå frem til hjernen? Svaret er, at eliteatleter *reagerer* ikke på bolden – de **forudsiger** den.

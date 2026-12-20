@@ -26,7 +26,7 @@ tags:
   - skader
   - udstyr
 last_modified_at: '2026-08-08T12:00:00Z'
-toc: 'true'
+toc: true
 ---
 
 Kompressionstøj har i mange år været anvendt i sundhedsvæsenet som behandling til patienter med dårligt blodomløb og hævede ben. I dag har de lange, stramme strømper opnået enorm popularitet blandt både løbere, cykelryttere og triatleter.

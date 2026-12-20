@@ -16,7 +16,7 @@ tags:
   - gennemsnitshøjde
   - kropskomposition
 last_modified_at: '2026-11-15T14:45:00Z'
-toc: 'true'
+toc: true
 faq:
   - question: Hvad er gennemsnitshøjden for kvinder i Danmark?
     answer: Den gennemsnitlige danske kvinde er 167,2 cm høj (og op mod 169,5 cm blandt 19-årige unge voksne i nyere internationale opgørelser). Det placerer danske kvinder blandt de allerhøjeste i verden.

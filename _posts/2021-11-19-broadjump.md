@@ -62,7 +62,7 @@ tools:
     category_schema: "HealthAndFitnessApplication"
 
 last_modified_at: '2026-08-16T19:40:00Z'
-toc: 'true'
+toc: true
 ---
 
 Broad Jump, også kaldet stående længdespring, er en test af eksplosiv styrke, hvor du springer så langt som muligt fra en stående position.

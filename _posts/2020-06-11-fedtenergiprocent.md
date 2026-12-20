@@ -20,7 +20,7 @@ tags:
   - guide
   - fedtenergiprocent
 last_modified_at: '2026-08-29T21:00:00Z'
-toc: 'true'
+toc: true
 faq:
   - question: Hvad er forskellen på fedtprocent og fedtenergiprocent i mad?
     answer: Fedtprocent angiver hvor mange gram fedt der er pr. 100 gram fødevare (vægtprocent). Fedtenergiprocent (E%) angiver hvor stor en del af den samlede energi (kalorier), der stammer fra fedt. Da fedt indeholder næsten dobbelt så meget energi pr. gram som protein og kulhydrat, er fedtenergiprocenten altid højere end vægtprocenten.

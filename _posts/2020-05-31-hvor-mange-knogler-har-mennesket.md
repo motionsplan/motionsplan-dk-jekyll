@@ -19,7 +19,7 @@ tags:
 - knogler
 - skelettet
 last_modified_at: '2026-11-15T15:00:00Z'
-toc: 'true'
+toc: true
 sidebar:
   nav: anatomi
 faq:

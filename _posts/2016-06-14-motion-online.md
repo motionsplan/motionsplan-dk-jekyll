@@ -12,7 +12,7 @@ categories:
 tags:
   - website
 last_modified_at: '2025-08-08T12:00:00Z'
-toc: 'true'
+toc: true
 ---
 
 Mange danskere søger stadig efter **"Motion Online"** (eller **MOL**), når de skal bruge klassiske fysiologiske værktøjer som RM-beregnere, Cooper-tests, BMI-skemaer og konditalstests. 

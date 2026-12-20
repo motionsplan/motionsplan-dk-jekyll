@@ -49,7 +49,7 @@ tools:
     anchor: "#widget"
     category_schema: "HealthAndFitnessApplication"
 last_modified_at: '2026-10-17T18:00:00Z'
-toc: 'true'
+toc: true
 ---
 
 Hvor [Corsi Block-Tapping testen](/arbejdshukommelse-test/) måler, hvor mange stationære positioner din hjerne kan huske i en sekvens, stiller virkeligheden på en sportsbane helt andre krav. En modstander står sjældent stille i tre sekunder og venter på, at du husker vedkommendes position. Spilsituationen flytter sig konstant.

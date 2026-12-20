@@ -20,9 +20,9 @@ tags:
 - væske
 - kost & ernæring
 - featured
-popular: 'true'
+popular: true
 last_modified_at: '2022-12-02T10:14:14Z'
-toc: 'true'
+toc: true
 meta:
   name: Beregn vandindtag på en dag
   equipment: vægt

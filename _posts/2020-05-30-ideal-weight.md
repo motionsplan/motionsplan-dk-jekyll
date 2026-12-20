@@ -33,7 +33,7 @@ tools:
     anchor: "#calculator"
     category_schema: "HealthAndFitnessApplication"
 last_modified_at: '2026-11-15T16:00:00Z'
-toc: 'true'
+toc: true
 faq:
 - question: Hvad er idealvægt?
   answer: Idealvægt er et forsøg på at give et bud på, hvilken kropsvægt der teoretisk set vil give dig det længste liv med færrest sygdomme. Idealvægt er altså et mål for, hvornår du er sund i forhold til livslængde og helbred, og udregnes oftest ud fra højde, køn og kropsbygning – med et naturligt sundt spænd på omkring ±6 kg.

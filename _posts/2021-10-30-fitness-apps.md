@@ -14,7 +14,7 @@ tags:
 - træning
 - hjemmetræning
 last_modified_at: '2023-01-01T08:14:14Z'
-toc: 'true'
+toc: true
 skadefri:
 - image_path: /assets/images/apps/skadefri-1.jpg
   url: /assets/images/apps/skadefri-1.jpg

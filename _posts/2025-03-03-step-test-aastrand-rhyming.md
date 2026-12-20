@@ -55,8 +55,8 @@ tags:
 - indirekte test
 - steptest
 last_modified_at: '2026-07-27T10:00:00Z'
-toc: 'true'
-breadcrumbs: 'true'
+toc: true
+breadcrumbs: true
 faq:
   - question: "Hvornår og hvordan måler jeg min puls under Åstrand-testen?"
     answer: "Til forskel fra mange andre steptests skal du måle din puls MENS du stadig stepper i slutningen af testen. Mål din puls ved henholdsvis 5:00 minutter og 6:00 minutter. Hvis de to målinger afviger med højst 5 slag pr. minut, har din krop opnået steady state, og du bruger gennemsnittet af de to tal som din testpuls."

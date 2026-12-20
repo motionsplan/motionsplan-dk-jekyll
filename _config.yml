@@ -1,137 +1,80 @@
-# Welcome to Jekyll!
-#
-# This config file is meant for settings that affect your entire site, values
-# which you are expected to set up once and rarely need to edit after that.
-# For technical reasons, this file is *NOT* reloaded automatically when you use
-# `jekyll serve`. If you change this file, please restart the server process.
+# Motionsplan.dk — Jekyll Configuration (Minimal Craft)
+# Bemærk: filen genindlæses ikke automatisk under `jekyll build --watch` / `npm start`.
 
 theme: minimal-craft
-minimal_mistakes_skin:   "default" # "air", "aqua", "contrast", "dark", "dirt", "neon", "mint", "plum" "sunrise"
 
-# Improvements of pictures
+# Billed-CDN (Cloudinary fetch)
 image_cdn: "https://res.cloudinary.com/nipuzl73/image/fetch/"
 image_cdn_params: "f_auto,q_auto:eco"
-version: "1.0"
+version: "2.0"
 
-ads: 'ezoic'
+ads: "ezoic"
 
-# Jekyll specific
+# Jekyll-specifikt
 future: false
+timezone: Europe/Copenhagen
 
 # Site Settings
-email                    : "lars@motionsplan.dk"
-locale                   : "da"
-title                    : "Motionsplan"
-title_separator          : false # '-' # false # ""
-subtitle                 : "Alt om test og træning"
-name                     : "Motionsplan"
-description              : "Alt om test og træning til styrketræning, konditionstræning, cardio, yoga, løb og træning - med de videnskabelige briller. Samt et væld af træningsøvelser og træningsprogrammer."
-url                      : "https://www.motionsplan.dk" # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
-baseurl                  : "" # the subpath of your site, e.g. "/blog"
-repository               : "motionsplan/motionsplan-dk-jekyll" # GitHub username/repo-name e.g. "mmistakes/minimal-mistakes"
-logo                     : "/assets/images/logo-40x40.png" # path of logo image to display in the masthead, e.g. "/assets/images/88x88.png"
-teaser                   : # path of fallback teaser image, e.g. "/assets/images/500x300.png"
-breadcrumbs              : true # true, false (default)
-words_per_minute         : 200
-comments:
-  provider               : "false" # false # "custom" # false # "disqus" # "staticman_v2" # false (default), "disqus", "discourse", "facebook", "google-plus", "staticman", "custom"
-  disqus:
-    shortname            : "motionsplan-dk"
-  graphcomment:
-    id                   : "motionsplan"
-staticman:
-  branch                 : "master"
-atom_feed:
-  path                   : # blank (default) uses feed.xml
-
+email: "lars@motionsplan.dk"
+locale: "da"
+title: "Motionsplan"
+title_separator: false
+subtitle: "Alt om test og træning"
+name: "Motionsplan"
+description: "Alt om test og træning til styrketræning, konditionstræning, cardio, yoga, løb og træning - med de videnskabelige briller. Samt et væld af træningsøvelser og træningsprogrammer."
+url: "https://www.motionsplan.dk"
+baseurl: ""
+repository: "motionsplan/motionsplan-dk-jekyll"
+logo: "/assets/images/logo-40x40.png"
+teaser:
+og_image: "/android-chrome-512x512.png"
+breadcrumbs: true
+words_per_minute: 200
 date_format: "%-d. %b, %Y"
 
+atom_feed:
+  path: # tom = feed.xml
+
+comments:
+  provider: false
+
+# Nyhedsbrev (Mailchimp)
 signup:
   enabled: true
-  provider: mailchimp # false
+  provider: mailchimp
   url: https://motionsplan.us2.list-manage.com/subscribe/post?u=c17bb696b7624b69cbd0acaff&amp;id=90126d39b0&amp;f_id=004c40e0f0
   recaptcha: b_c17bb696b7624b69cbd0acaff_90126d39b0
 
-# reCaptcha
-# Register your domain at https://www.google.com/recaptcha/ and choose reCAPTCHA V2
-# reCaptcha:
-#  enabled: true
-#  siteKey: "6LdCtVoUAAAAADcxG1WekIUuEuJy3YPoQ8DtbzK8"
-#  # Encrypt reCaptcha secret key using Staticman /encrypt endpoint
-#  # For more information, https://staticman.net/docs/encryption
-#  secret: "B6TmweBhBmEXsUUZKFEXOuFbAOHGBluvOCpsyTzAR+jjB5IkDNXzQo2NmMt8alWLWHh1HentKbOWAOx7HCl7AH3qgSeGWIvaTV99lKC8IakuyWGd2ZJR+eGxqN5RbmiNA1e4NXT4Z3DEMzq89iM/1VFkjSOY+LqAtWkdpJQTIGQ="
+# SEO Verification
+google_site_verification:
+bing_site_verification: 47BA759FF44194382E7F9A4BB31E8ABE
+yandex_site_verification: c7c90c6d780c629d
 
-
-# SEO Related
-google_site_verification : # XrBJvDdRdqOQQEbceemaTB2Ufx4g2Ir0wTN9dKIjc9M
-bing_site_verification   : 47BA759FF44194382E7F9A4BB31E8ABE
-alexa_site_verification  :
-yandex_site_verification : c7c90c6d780c629d
-
-
-# Social Sharing
+# Social Sharing & Schema.org
 twitter:
-  username               : "motionsplan"
+  username: "motionsplan"
 facebook:
-  username               : "motionsplan"
-  app_id                 : 145274118551
-  publisher              : https://www.facebook.com/motionsplan/
-og_image                 : # Open Graph/Twitter default site image
+  username: "motionsplan"
+  app_id: 145274118551
+  publisher: https://www.facebook.com/motionsplan/
 
-# For specifying social profiles
-# - https://developers.google.com/structured-data/customize/social-profiles
 social:
-  type                   : "Organization" # Person or Organization (defaults to Person)
-  name                   : # If the user or organization name differs from the site's name
-  links: # An array of links to social media profiles
+  type: "Organization"
+  name:
+  links:
     - "https://www.facebook.com/motionsplan/"
     - "https://www.pinterest.dk/motionsplan/"
     - "https://www.instagram.com/motionsplan/"
 
-
-# Site search
+# Site Search (Pagefind)
 search: true
 search_provider: pagefind
 
-google: # Ulempe reklamer
-  search_engine_id: 7f59fba70b9fff468
-
-algolia: # Ulempe størrelse
-  application_id: 32VPRNT313 # YOUR_APPLICATION_ID
-  index_name: prod_motionsplan # YOUR_INDEX_NAME
-  search_only_api_key: c272af06e349e9b66c24657163065fce # YOUR_SEARCH_ONLY_API_KEY
-  powered_by: true # true (default), false
-  nodes_to_index: 'p'
-  files_to_exclude:
-    - index.html
-    - _pages/anatomy/anatomi.md
-    - _posts/2012-07-31-naturfitness.md
-    - _posts/2020-08-03-citater.md
-    - _posts/2020-08-03-citater-fitness-bodybuilding.md
-    - _posts/2021-01-03-citater-om-at-kaempe.md
-    - _posts/2021-01-03-citater-om-yoga-mindfulness.md
-    - _pages/activities-archive.md
-    - _pages/blog-archive.md
-    - _pages/category-activity-archive.md
-    - _pages/category-anatomy-archive.md
-    - _pages/category-archive.md
-    - _pages/category-programs-archive.md
-    - _pages/tag-activity-archive.md
-    - _pages/tag-anatomy-archive.md
-    - _pages/tag-archive.md
-    - _pages/tag-programs-archive.md
-    - _exercises/*
-    - _presentations/*
-    - _methods/*
-    - _trainingprograms/*
-
-# Analytics
+# Analytics (styres via GTM i _includes/head/custom.html)
 analytics:
-  provider               : false # "google-gtag" # false # false (default), "google", "google-universal", "custom"
-  google:
-    tracking_id          : "UA-3551451-2"
+  provider: false
 
-
+# Footer (webslides-ikoner bruges af _layouts/webslides.html til _presentations/)
 footer:
   links:
     - label: "Artikler"
@@ -163,12 +106,11 @@ footer:
       webslides: "fa-info-circle"
       url: "/om/"
 
-# Site Author
+# Site Author & Redaktionel profil
 author:
   name: "Motionsplan"
   home: "/om/"
   bio: "Motionsplan leverer evidensbaseret viden om træning, test og sundhed. Alt indhold er kvalitetssikret af Lars Olesen (Cand.Scient. Idræt & Sundhed) og hviler på et fundament af anerkendt forskning og over 25 års undervisningserfaring. Vi arbejder målrettet på at omsætte komplekse videnskabelige studier til konkrete værktøjer og praktiske råd, der hjælper dig med at optimere din træning og nå dine mål på et sikkert grundlag."
-#  bio: "Evidensbaseret viden om træning, test og sundhed. Alt indhold er baseret på anerkendt forskning, praktisk erfaring og ekspertviden. Alle vores skribenter gør sig umage for at give dig opdateret viden og de bedste værktøjer til at optimere din træning og nå dine mål."
   avatar: "/android-chrome-192x192.png"
   links:
     - label: "Om Motionsplan"
@@ -182,83 +124,84 @@ author:
       url: "https://www.facebook.com/motionsplan/"
     - label: "Pinterest"
       icon: "fab fa-fw fa-pinterest"
-      webslides: "fa-pinterest"
       url: "https://www.pinterest.dk/motionsplan/"
     - label: "Instagram"
       icon: "fab fa-fw fa-instagram"
-      webslides: "fa-instagram"
       url: "https://www.instagram.com/motionsplan/"
     - label: "Støt sitet"
       icon: "fas fa-fw fa-mug-hot"
       url: "https://www.buymeacoffee.com/lsolesen"
 
+author_card: true
+editorial_policy_url: "/om/redaktionelle-proces/"
+default_tool_category: "HealthAndFitnessApplication"
 
 # Reading Files
 include:
-  - .htaccess
   - .nojekyll
-  - _redirects
   - _pages
+
 exclude:
   - "*.sublime-project"
   - "*.sublime-workspace"
+  - "*:Zone.Identifier"
   - .asset-cache
   - .bundle
+  - .git
+  - .htaccess
   - .jekyll-assets-cache
-  - .sass-cache
   - .jekyll-cache
-  - assets/js/plugins
-  - assets/js/_main.js
-  - assets/js/vendor
+  - .sass-cache
+  - .svn
   - Capfile
   - CHANGELOG
-  - config
   - Gemfile
   - Gemfile.lock
   - Gruntfile.js
-  - gulpfile.js
   - LICENSE
-  - log
-  - node_modules
-  - package.json
-  - package-lock.json
-  - Rakefile
   - README
   - README.md
   - Rakefile
-  - npm-debug.log
+  - assets/js/_main.js
+  - assets/js/plugins
+  - assets/js/vendor
+  - audit.json
+  - broken_links.txt
+  - build
   - composer.json
   - composer.lock
   - composer.phar
-  - tmp
-  - docs # ignore Minimal Mistakes /docs
-  - test # ignore Minimal Mistakes /test
-  - vendor
-  - src
-  - build
+  - config
+  - docs
+  - gulpfile.js
+  - interne_links_oversigt.csv
+  - log
   - node_modules
-  - .git
-  - .svn
+  - npm-debug.log
+  - package-lock.json
+  - package.json
+  - pagefind.yml
+  - redirects.csv
+  - src
+  - test
+  - tmp
+  - vendor
+
 keep_files:
   - assets/images
   - assets/pdf
+
 encoding: "utf-8"
 markdown_ext: "markdown,mkdown,mkdn,mkd,md"
 
-
-# Build settings
+# Build & Conversion
 github: [metadata]
-
-
-# Conversion
 markdown: kramdown
 highlighter: rouge
 lsi: false
 excerpt_separator: "\n\n"
 incremental: false
 
-
-# Markdown Processing
 kramdown:
   input: GFM
   hard_wrap: false
@@ -270,77 +213,36 @@ kramdown:
   enable_coderay: false
   math_engine: mathjax
 
-
 # Sass/SCSS
 sass:
   sass_dir: _sass
-  style: compressed # http://sass-lang.com/documentation/file.SASS_REFERENCE.html#output_style
+  style: compressed
   quiet_deps: true
   silence_deprecations:
     - import
+
+# Minimum antal synlige ord før en side indekseres og kommer i sitemap.xml
+min_index_words: 150
+
 # Outputting
 permalink: /:categories/:title/
-paginate: 500 # amount of posts to show
+paginate: 500
 paginate_path: /page/:num/
-timezone: # http://en.wikipedia.org/wiki/List_of_tz_database_time_zones
-
 
 # Plugins
 plugins:
   - jekyll-paginate
-  - jekyll-gist
   - jekyll-feed
-  - jemoji
   - jekyll-redirect-from
   - jekyll-include-cache
-#  - jekyll-gzip
-  - jekyll-brotli
-
-
-# mimic GitHub Pages with --safe
-whitelist:
-  - jekyll-paginate
-  - jekyll-gist
-  - jekyll-feed
-  - jemoji
-
 
 # Archives
-#  Type
-#  - GitHub Pages compatible archive pages built with Liquid ~> type: liquid (default)
-#  - Jekyll Archives plugin archive pages ~> type: jekyll-archives
-#  Path (examples)
-#  - Archive page should exist at path when using Liquid method or you can
-#    expect broken links (especially with breadcrumbs enabled)
-#  - <base_path>/tags/my-awesome-tag/index.html ~> path: /tags/
-#  - <base_path/categories/my-awesome-category/index.html ~> path: /categories/
-#  - <base_path/my-awesome-category/index.html ~> path: /
 category_archive:
   type: liquid
   path: /categories/
 tag_archive:
   type: liquid
   path: /tags/
-# https://github.com/jekyll/jekyll-archives
-# jekyll-archives:
-#   enabled:
-#     - categories
-#     - tags
-#   layouts:
-#     category: archive-taxonomy
-#     tag: archive-taxonomy
-#   permalinks:
-#     category: /categories/:name/
-#     tag: /tags/:name/
-
-
-# HTML Compression
-# - http://jch.penibelst.de/
-compress_html:
-  clippings: all
-  ignore:
-    envs: development
-
 
 # Collections
 collections:
@@ -353,9 +255,6 @@ collections:
   programs:
     output: true
     permalink: /program/:path/
-#  pages:
-#    output: true
-#    permalink: /:path/
   presentations:
     output: true
     permalink: /p/:path/
@@ -370,9 +269,10 @@ defaults:
     values:
       sitemap: false
   - scope:
-      path: "/admin/"
+      path: "admin"
     values:
       sitemap: false
+      search: false
   # _posts
   - scope:
       path: ""
@@ -384,7 +284,7 @@ defaults:
       breadcrumbs: true
       author_profile: false
       read_time: true
-      comments: true
+      comments: false
       share: false
       related: true
       toc: true
@@ -406,7 +306,7 @@ defaults:
         overlay_filter: 0.3
       author_profile: false
       read_time: false
-      comments: true
+      comments: false
       share: false
       related: false
       author: lsolesen
@@ -423,7 +323,7 @@ defaults:
       layout: single
       author_profile: false
       read_time: true
-      comments: true
+      comments: false
       share: false
       related: false
       author: lsolesen
@@ -438,7 +338,7 @@ defaults:
       breadcrumbs: false
       author_profile: true
       read_time: false
-      comments: true
+      comments: false
       share: false
       related: false
       author: lsolesen
@@ -453,7 +353,7 @@ defaults:
       breadcrumbs: true
       author_profile: false
       read_time: false
-      comments: true
+      comments: false
       share: false
       related: false
       toc: true
@@ -475,7 +375,7 @@ defaults:
       breadcrumbs: false
       layout: single
       author_profile: true
-      comments: true
+      comments: false
       share: false
       related: true
       search: true
@@ -490,15 +390,7 @@ defaults:
       sitemap: false
       search: false
 
-
-author_card: true
-editorial_policy_url: "/om/redaktionelle-proces/"
-default_tool_category: "HealthAndFitnessApplication"
-
-comments:
-  provider: false # uden anførselstegn!
-
-# Midlertidig jQuery-bro KUN til din gamle assets/js/bundle.js
+# Midlertidig jQuery-bro KUN til de sidste legacy-beregnere i assets/js/bundle.js
 after_footer_scripts:
   - https://cdn.jsdelivr.net/npm/jquery@3.7.1/dist/jquery.min.js
   - /assets/js/bundle.js

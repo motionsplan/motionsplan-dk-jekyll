@@ -26,7 +26,7 @@ meta:
   max: submaksimal
   direct: direkte test
 last_modified_at: '2026-08-03T23:30:00Z'
-toc: 'true'
+toc: true
 faq:
 - question: Hvad er normal hvilepuls for kvinder?
   answer: En gennemsnitlig hvilepuls for kvinder ligger på omkring 68-75 slag/min i store befolkningstudier. Kvinder i god form vil typisk have en hvilepuls på 50-65 slag/min.

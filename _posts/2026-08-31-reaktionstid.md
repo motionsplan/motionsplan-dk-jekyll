@@ -48,7 +48,7 @@ tools:
     anchor: "#widget"
     category_schema: "HealthAndFitnessApplication"
 last_modified_at: '2026-08-31T23:00:00Z'
-toc: 'true'
+toc: true
 ---
 
 Hvor hurtigt reagerer dit nervesystem, når der opstår en uventet hændelse? Vores **visuelle reaktionstid-test** måler den tid (i millisekunder), det tager fra dine øjne opfatter et farveskift, til hjernen sender et motorisk signal ned i tommelfingeren.

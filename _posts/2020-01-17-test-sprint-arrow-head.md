@@ -15,7 +15,7 @@ tags:
 - løb
 - sprinttest
 last_modified_at: '2025-11-19T23:14:14Z'
-toc: 'true'
+toc: true
 meta:
   name: Arrowhead test
   measures: sprint og retningsskift

@@ -16,7 +16,7 @@ tags:
 - træningsplanlægning
 - guide
 last_modified_at: '2020-06-11T08:14:14Z'
-toc: 'true'
+toc: true
 ---
 
 Supersæt hedder _superset_ på engelsk. Grundlæggende er supersæt, når du kombinerer to øvelser i din træning med hinanden. Du kan kombinere øvelserne i et superset på mange måder.

@@ -15,7 +15,7 @@ tags:
 - fysik
 - biomekanik
 last_modified_at: '2021-11-19T08:14:14Z'
-toc: 'true'
+toc: true
 meta:
   name: Udregn hoppehøjde fra afsætshastighed
   equipment: hoppemåtte

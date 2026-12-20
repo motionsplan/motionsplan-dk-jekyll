@@ -17,7 +17,7 @@ tags:
 - kondition
 - cykeltest
 last_modified_at: '2026-07-20T08:14:14Z'
-toc: 'true'
+toc: true
 meta:
   name: Trappetest på cykel
   measures: kondital

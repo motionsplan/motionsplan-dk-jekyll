@@ -16,7 +16,7 @@ tags:
   - muskelmasse
   - styrketræning
 last_modified_at: '2026-08-29T21:00:00Z'
-toc: 'true'
+toc: true
 tools:
   - id: "tool-ffmi-beregner"
     title: "FFMI Beregner (Fat-Free Mass Index)"

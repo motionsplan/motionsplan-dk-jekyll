@@ -3,7 +3,7 @@ layout: single
 permalink: /presoevelser/
 title: 'Presøvelser: Effektive styrketræningsøvelser til at træne pres 🏋️‍♂️'
 seo_title: 'Presøvelser: Effektive øvelser til at træne pres'
-author_profile: 'true'
+author_profile: true
 classes: wide
 header:
   overlay_image: /assets/images/unsplash/photo-1571689230986-c2dcb5f4c5f7.jpg
@@ -13,7 +13,7 @@ header:
 excerpt: Vi har samlet en række effektive presøvelser til din træning. Hvad enten du vil styrke bryst, skuldre eller triceps, finder du her øvelser med vægtstang, håndvægte og kropsvægt.
 categories:
   - Træningsøvelser
-breadcrumbs: 'true'
+breadcrumbs: true
 sidebar:
   nav: exercises
 ---

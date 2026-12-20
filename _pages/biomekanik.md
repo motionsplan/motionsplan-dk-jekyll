@@ -5,14 +5,14 @@ seo_title: Biomekanik i idræt og sport | Optimer din præstation
 excerpt: Lær, hvordan biomekanik påvirker idræt og sport. Forstå bevægelse, kraftoverførsel og optimer din præstation med
   videnskabelige principper.
 permalink: /biomekanik/
-author_profile: 'true'
+author_profile: true
 last_modified_at: 2026-07-29T17:21:31.000Z
-toc: 'true'
+toc: true
 header:
   overlay_image: /assets/images/unsplash/photo-1473091540282-9b846e7965e3.jpg
   credit: https://images.unsplash.com/photo-1473091540282-9b846e7965e3
   caption: 'Biomekanik i idræt: Forstå bevægelse og præstation'
-breadcrumbs: 'true'
+breadcrumbs: true
 classes: wide
 feature_row_biomekanik:
 - image_path: /assets/images/blog/biomekanik-squat.jpg

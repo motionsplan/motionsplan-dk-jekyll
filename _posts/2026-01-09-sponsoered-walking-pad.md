@@ -16,7 +16,7 @@ tags:
   - restitution
   - udstyr
 last_modified_at: '2026-10-09T08:00:00Z'
-toc: 'true'
+toc: true
 ---
 
 De fleste træningsprogrammer fokuserer indgående på de strukturerede sessioner: Løbeturen, de tunge løft i centret eller de hårde intervaller. Men fysiologisk set har det, der sker i de resterende 23 timer af døgnet, en massiv indflydelse på dine samlede resultater, din restitution og din generelle sundhed.

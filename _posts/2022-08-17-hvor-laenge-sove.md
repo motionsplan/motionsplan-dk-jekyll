@@ -15,7 +15,7 @@ categories:
 tags:
   - søvn
 last_modified_at: '2026-08-01T10:00:00Z'
-toc: 'true'
+toc: true
 faq:
 - question: Hvor meget søvn skal man have?
   answer: 'Voksne skal i gennemsnit have 7–9 timers søvn hver nat (gennemsnitligt 7,5 timer). Søvnbehovet er dog individuelt og ændrer sig gennem livet afhængigt af alder.'

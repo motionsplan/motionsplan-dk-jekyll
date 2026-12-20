@@ -60,7 +60,7 @@ tags:
 - testberegner
 - populær
 last_modified_at: '2026-08-04T08:00:00Z'
-toc: 'true'
+toc: true
 feature_row:
 - image_path: /assets/images/fitnessequipmentireland.ie/Copy-of-Copy-of-Untitled-700-x-700-px-13-ef49429f.png
   credit: https://www.fitnessequipmentireland.ie/wp-content/uploads/2020/06/Copy-of-Copy-of-Untitled-700-x-700-px-13.png

@@ -20,11 +20,11 @@ tags:
 - anatomi
 - mave
 last_modified_at: '2026-03-29T18:15:00Z'
-toc: 'true'
+toc: true
 author: lsolesen
 sidebar:
   nav: muscles
-breadcrumbs: 'true'
+breadcrumbs: true
 ---
 
 Jeg har samlet en liste over musklerne i din mave her. Det er afgørende at forstå mavemusklernes anatomi, hvis du ønsker en stærk core, en sund ryg og en velmarkeret midtersektion.

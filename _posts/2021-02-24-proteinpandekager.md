@@ -15,7 +15,7 @@ category:
 tags:
 - opskrift
 last_modified_at: '2026-11-15T12:00:00Z'
-toc: 'true'
+toc: true
 recipes:
   - title: 1. Proteinpandekager uden banan med hytteost (uden proteinpulver)
     description: Lækre, mættende og proteinrige pandekager, hvor det meste af proteinet kommer fra hytteost. Hytteosten giver en fantastisk cremet og luftig konsistens uden osteklumper, hvis du blot blender den helt glat.

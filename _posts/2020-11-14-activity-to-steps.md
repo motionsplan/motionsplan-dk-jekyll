@@ -34,7 +34,7 @@ tools:
     anchor: "#tael-skridt-omregner-fra-motion-og-sport-til-skridt"
     category_schema: "HealthAndFitnessApplication"
 last_modified_at: '2026-11-15T14:30:00Z'
-toc: 'true'
+toc: true
 faq:
   - question: Hvordan omregnes cykling til skridt?
     answer: "Cykling i moderat motionstempo (ca. 16–19 km/t) svarer til omkring 150 skridt pr. minut (9.000 skridt i timen). Alt efter tempo og intensitet spænder omregningen fra ca. 100–114 skridt/minut ved rolig hverdagscykling til op mod 343 skridt/minut ved hård landevejscykling."

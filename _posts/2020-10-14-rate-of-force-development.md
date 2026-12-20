@@ -18,7 +18,7 @@ tags:
 - fysiologi
 - eksplosivitet
 last_modified_at: '2026-08-01T10:00:00Z'
-toc: 'true'
+toc: true
 faq:
 - question: Hvad er Rate of Force Development (RFD)?
   answer: 'Rate of force development (RFD) er den hastighed, en kraft udvikles med. Inden for styrketræning er RFD et udtryk for din eksplosivitet – altså hvor hurtigt du kan generere maksimal kraft (måles i Newton pr. sekund).'

@@ -22,9 +22,9 @@ tags:
   - featured
   - antropometri
   - beregner
-popular: 'true'
+popular: true
 last_modified_at: '2026-07-24T00:00:00Z'
-toc: 'true'
+toc: true
 faq:
   - question: Hvad er et normalt taljemål for mænd og kvinder?
     answer: For kvinder anbefales et taljemål under 80 cm (forøget risiko ved > 88 cm). For mænd anbefales et taljemål under 94 cm (forøget risiko ved > 102 cm).

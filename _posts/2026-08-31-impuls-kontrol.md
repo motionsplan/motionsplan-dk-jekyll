@@ -48,7 +48,7 @@ tools:
     anchor: "#widget"
     category_schema: "HealthAndFitnessApplication"
 last_modified_at: '2026-08-31T23:14:14Z'
-toc: 'true'
+toc: true
 ---
 
 Hvor hurtigt kan dit nervesystem ombestemme sig og bremse en kropslig handling, der allerede er sat i gang? Vores **Go / No-Go impulskontrol-test** måler din *kognitive inhibering* – evnen til at lade være med at hoppe på finter, tilfældige forstyrrelser eller impulser under tidspres.

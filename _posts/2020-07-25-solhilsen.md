@@ -17,7 +17,7 @@ tags:
 categories:
   - Yoga
 last_modified_at: '2026-07-26T12:00:00Z'
-toc: 'true'
+toc: true
 faq:
   - question: Hvad er forskellen på Solhilsen A og B?
     answer: Solhilsen A er den mest grundlæggende sekvens, bestående af 9 bevægelser. Solhilsen B er mere avanceret, indeholder 17 bevægelser og tilføjer blandt andet Stolen (Utkatasana) og Kriger 1 (Virabhadrasana I).

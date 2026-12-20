@@ -12,10 +12,10 @@ seo_title: 'Armøvelser: 10+ effektive øvelser til biceps og triceps'
 excerpt: Vi har samlet de bedste og mest effektive armøvelser på én side. Find øvelser til biceps, triceps og underarme med håndvægte, stang, kabel og kropsvægt.
 categories:
 - Træningsøvelser
-breadcrumbs: 'true'
+breadcrumbs: true
 sidebar:
   nav: exercises
-toc: 'true'
+toc: true
 ---
 
 **📋 En del af vores overordnede træningsportal**  

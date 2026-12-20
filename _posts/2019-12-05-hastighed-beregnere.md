@@ -50,7 +50,7 @@ tools:
     anchor: "#calculator"
     category_schema: "HealthAndFitnessApplication"
 last_modified_at: '2026-11-15T14:40:00Z'
-toc: 'true'
+toc: true
 feature_row:
 - image_path: /assets/images/freebies/hastighed-og-pace.png
   title: Skema med hastighed og pace

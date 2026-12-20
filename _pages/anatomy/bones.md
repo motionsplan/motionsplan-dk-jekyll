@@ -16,10 +16,10 @@ header:
   credit: https://images.unsplash.com/photo-1530210124550-912dc1381cb8
   overlay_image: /assets/images/unsplash/photo-1530210124550-912dc1381cb8.jpg
   caption: Skelettet, knogler og knogletyper 🦴
-toc: 'true'
+toc: true
 sidebar:
   nav: anatomi
-breadcrumbs: 'true'
+breadcrumbs: true
 last_modified_at: '2022-05-19T08:14:14.000Z'
 faq:
 - question: Hvor mange knogler er der i kroppen?

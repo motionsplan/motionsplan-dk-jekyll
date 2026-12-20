@@ -21,7 +21,7 @@ tags:
 - moc
 - træning
 last_modified_at: '2026-08-31T08:14:14Z'
-toc: 'true'
+toc: true
 feature_row:
 - image_path: /assets/images/denintelligentekrop.dk/relaxator-aandedraetstraener-1-50d69ef3.jpg
   credit: https://www.denintelligentekrop.dk/media/catalog/product/cache/1/image/560x/9df78eab33525d08d6e5fb8d27136e95/r/e/relaxator-aandedraetstraener-1.jpg

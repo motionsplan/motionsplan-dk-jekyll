@@ -1,12 +1,12 @@
 ---
 layout: single
-toc: 'true'
+toc: true
 permalink: /tests/loeb/
 excerpt: Få overblik over løbetests til at måle din form og fremgang. Find den rette test til dit niveau og optimer din træning med præcise målinger.
 description: Udforsk vores omfattende samling af løbetests designet til at vurdere din kondition og spore dine træningsfremskridt. Find den rette test for dit niveau og dine mål.
 title: Løbetests - for alle niveauer
 seo_title: Løbetests - din guide til test af træning i løb
-author_profile: 'true'
+author_profile: true
 categories:
 - Løb
 header:
@@ -20,7 +20,7 @@ header:
     url: /tests/loeb/#oversigt
   - label: <i class='fas fa-tools'></i> Se løbeberegnere
     url: "/loebesiden/#beregnere"
-breadcrumbs: 'true'
+breadcrumbs: true
 classes: wide
 feature_row_cooper_test:
 - image_path: /assets/images/unsplash/photo-1496163668521-39614a16b23f.jpg

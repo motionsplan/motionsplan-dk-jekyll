@@ -17,7 +17,7 @@ tags:
   - restitution
   - kondition
 last_modified_at: '2026-07-25T18:00:00Z'
-toc: 'true'
+toc: true
 faq:
   - question: Hvad er en god restitutionspuls efter 1 minut?
     answer: Et pulsfald på 12-20 slag i minuttet efter 1 minut betragtes som normalt. Falder pulsen med over 25-30 slag i det første minut, er du i særdeles god form.

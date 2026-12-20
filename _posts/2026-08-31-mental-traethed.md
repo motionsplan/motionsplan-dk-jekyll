@@ -48,7 +48,7 @@ tools:
     anchor: "#widget"
     category_schema: "HealthAndFitnessApplication"
 last_modified_at: '2026-08-31T23:00:00Z'
-toc: 'true'
+toc: true
 ---
 
 Har du nogensinde følt dig fuldstændig fysisk tung og udmattet til træning, selvom du har siddet stille på en stol på kontoret eller i skolen hele dagen? Forklaringen ligger i **mental træthed (kognitiv udmattelse)**.

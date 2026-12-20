@@ -16,7 +16,7 @@ tags:
 - energisystemer
 - aerob træning
 last_modified_at: '2026-08-04T23:14:14Z'
-toc: 'true'
+toc: true
 faq:
 - question: Hvad er aerob træning?
   answer: Aerob træning er konditionstræning ved lav til moderat intensitet, hvor kroppen forbrænder fedt og kulhydrater ved hjælp af ilt. Det forbedrer kredsløbet, hjertets pumpekapacitet og musklernes evne til at optage ilt.

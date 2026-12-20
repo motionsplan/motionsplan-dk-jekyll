@@ -48,7 +48,7 @@ tools:
     anchor: "#widget"
     category_schema: "HealthAndFitnessApplication"
 last_modified_at: '2026-08-31T23:55:00Z'
-toc: 'true'
+toc: true
 ---
 
 Når du skal gribe en bold i et tætpakket felt, fange en aflevering under pres eller køre igennem et felt af cykelryttere, bombarderes dit synscenter med hundredvis af forstyrrende informationer i sekundet.

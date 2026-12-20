@@ -37,7 +37,7 @@ tools:
     anchor: "#calculator"
     category_schema: "HealthAndFitnessApplication"
 last_modified_at: '2021-04-29T17:14:14Z'
-toc: 'true'
+toc: true
 feature_row:
 - image_path: https://imgcdn.saxo.com/_9781782551096/0x500
   alt: Secret of Running - Maximum Performance Gains Through Effective Power Metering and Training

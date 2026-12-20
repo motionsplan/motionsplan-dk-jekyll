@@ -2,7 +2,7 @@
 last_modified_at: '2019-03-06T23:14:14.000Z'
 excerpt: Texas Method er et styrketræningsprogram til letøvede og øvede, som er gjort populært af Glenn Pendlay og Mark Rippetoe.
   Programmet er målrettet folk, der har løftet før.
-toc: 'true'
+toc: true
 permalink: /texas-method/
 title: 'Texas Method: Styrketræningsprogram til letøvede og øvede'
 header:

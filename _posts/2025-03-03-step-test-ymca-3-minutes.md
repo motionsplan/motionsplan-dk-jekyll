@@ -58,8 +58,8 @@ tags:
 - steptest
 - testberegner
 last_modified_at: '2025-03-03T23:14:14Z'
-toc: 'true'
-breadcrumbs: 'true'
+toc: true
+breadcrumbs: true
 whyiexercise:
 - image_path: /assets/images/whyiexercise.com/x3-minute-step-test-chart-for-women_jpg_pagespeed_ic_ypA8zMp-Fx-f80caf55.webp
   credit: https://www.whyiexercise.com/images/x3-minute-step-test-chart-for-women.jpg.pagespeed.ic.ypA8zMp-Fx.webp

@@ -23,7 +23,7 @@ tags:
 - begynder
 - guide
 last_modified_at: '2023-01-23T08:14:14Z'
-toc: 'true'
+toc: true
 feature_row_fiv_triangle:
 - image_path: /assets/images/blog/FIV_triangle.png
   alt: Intensitet, volumen, frekvens

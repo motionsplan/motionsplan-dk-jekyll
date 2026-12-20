@@ -56,8 +56,8 @@ tags:
 - indirekte test
 - steptest
 last_modified_at: '2026-07-27T10:00:00Z'
-toc: 'true'
-breadcrumbs: 'true'
+toc: true
+breadcrumbs: true
 ---
 
 Harvard Step Test er en af de mest kendte og ældste fysiologiske steptests i verden. Testen blev udviklet under 2. verdenskrig til at vurdere unge mænds fysiske form og kardiovaskulære udholdenhed.

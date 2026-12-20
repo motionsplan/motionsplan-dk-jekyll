@@ -17,11 +17,11 @@ tags:
 - anatomi
 - hofte
 last_modified_at: '2026-03-29T17:20:00Z'
-toc: 'true'
+toc: true
 author: lsolesen
 sidebar:
   nav: muscles
-breadcrumbs: 'true'
+breadcrumbs: true
 ---
 
 Jeg har samlet en liste over muskler i din hofte her. Det er vigtigt at vide, hvordan dine hoftemuskler virker, hvis du gerne vil have en stærk og stabil underkrop samt undgå smerter i lænd og knæ.

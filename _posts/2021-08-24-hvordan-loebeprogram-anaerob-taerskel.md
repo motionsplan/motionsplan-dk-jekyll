@@ -18,7 +18,7 @@ categories:
 tags:
 - løb
 last_modified_at: '2025-03-16T08:14:14Z'
-toc: 'true'
+toc: true
 gallery:
 - image_path: /assets/images/loebeprogram/uge-begynder.png
 - image_path: /assets/images/loebeprogram/uge-moderat.png

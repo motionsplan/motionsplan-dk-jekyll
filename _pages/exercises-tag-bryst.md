@@ -3,7 +3,7 @@ layout: single
 permalink: /brystoevelser/
 title: 'Øvelser til brystet: Effektive styrketræningsøvelser til brystet 🏋️‍♂️'
 seo_title: 'Brystøvelser: Effektive øvelser til træning af bryst'
-author_profile: 'true'
+author_profile: true
 classes: wide
 header:
   overlay_image: /assets/images/unsplash/photo-1534368959876-26bf04f2c947.jpg
@@ -13,7 +13,7 @@ header:
 excerpt: Vi har samlet en række brystøvelser, som du kan bruge til din brysttræning. Når du vil træne dit bryst, kan du vælge mellem mange effektive øvelser.
 categories:
   - Træningsøvelser
-breadcrumbs: 'true'
+breadcrumbs: true
 sidebar:
   nav: exercises
 ---

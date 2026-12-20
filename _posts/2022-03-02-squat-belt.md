@@ -18,7 +18,7 @@ tags:
 - udstyr
 - guide
 last_modified_at: '2022-11-24T23:14:14Z'
-toc: 'true'
+toc: true
 feature_row_powerlifting:
 - image_path: /assets/images/billig-fitness.dk/bodybuilding-dreikampfguertel_LRG_480x_crop_center-2c1a9746.jpg
   credit: https://www.billig-fitness.dk/cdn/shop/products/bodybuilding-dreikampfguertel_LRG_480x_crop_center.jpg?v=1672430976

@@ -12,7 +12,7 @@ categories:
 tags:
 - søvn
 last_modified_at: '2022-01-20T08:14:14Z'
-toc: 'true'
+toc: true
 ---
 
 Der er uendeligt mange grunde til at sove godt. Hvis du gerne vil fokusere mere på din søvn, så kan søvntracking med en søvndagbog, et smartwatch eller et aktivitetsur, en ring eller en app på telefonen måske være en motiverende faktor.

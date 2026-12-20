@@ -19,7 +19,7 @@ tags:
 - løb
 - guide
 last_modified_at: '2025-02-06T23:14:14Z'
-toc: 'true'
+toc: true
 garmin_setup:
 - image_path: /assets/images/blog/garmin-setup-zones-1.jpg
 - image_path: /assets/images/blog/garmin-setup-zones-2.jpg

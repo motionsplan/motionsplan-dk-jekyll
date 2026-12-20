@@ -18,7 +18,7 @@ header:
   teaser: /assets/images/unsplash/photo-1506077709666-1932cac9ad51.jpg
   credit: https://images.unsplash.com/photo-1506077709666-1932cac9ad51
   caption: Montreal University Track Test – Guide til Aerob Fitnessmåling
-author_profile: 'true'
+author_profile: true
 author: lsolesen
 feature_row_about_tests:
 - image_path: /assets/images/unsplash/photo-1501820434261-5bb046afcf6b.jpg
@@ -47,8 +47,8 @@ feature_row_train_fitness:
   btn_label: Læs om konditionstræning
   btn_class: btn--info
 last_modified_at: '2025-02-18T22:21:26Z'
-breadcrumbs: 'true'
-toc: 'true'
+breadcrumbs: true
+toc: true
 meta:
   name: Montreal University Track Test
   measures: kondital

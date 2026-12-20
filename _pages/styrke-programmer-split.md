@@ -7,14 +7,14 @@ excerpt: Få overblik over splitprogrammer til styrketræning – fra 2-split ti
   der passer til din træning og erfaring.
 description: Få overblik over splitprogrammer til styrketræning – fra 2-split til 6-split. Vi hjælper dig med at vælge et
   program, der passer til din træning og erfaring.
-comments: 'false'
-toc: 'true'
+comments: false
+toc: true
 categories:
 - Styrketræning
 - Styrketræningsprogrammer
 tags:
 - styrketræning
-breadcrumbs: 'true'
+breadcrumbs: true
 classes: wide
 header:
   overlay_image: /assets/images/unsplash/photo-1690731069562-6c6fbcd47353.jpg

@@ -14,7 +14,7 @@ tags:
 - styrketræning
 - skulder
 last_modified_at: '2020-12-03T23:14:14Z'
-toc: 'true'
+toc: true
 ---
 
 Når du planlægger din skuldertræning, så er det godt at tænke lidt over skulderens opbygning. For at styrke dine skuldre, skal du træne skulderen med flere øvelser. Det kan betale sig at tage højde for rotatormanchetten, når du vælger de mest effektive skulderøvelser.

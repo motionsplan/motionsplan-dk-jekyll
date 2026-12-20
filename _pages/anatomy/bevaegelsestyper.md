@@ -13,11 +13,11 @@ categories:
 - Anatomi
 tags:
 - anatomi
-toc: 'true'
+toc: true
 sidebar:
   nav: anatomi
 last_modified_at: '2021-12-24T08:14:14Z'
-breadcrumbs: 'true'
+breadcrumbs: true
 ---
 
 Her kigger vi på de forskellige bevægelsestyper og bevægelsesplaner i anatomien. Kroppen har mange frihedsgrader, men her får du et anatomisk sprog til at beskrive kroppens bevægelser.

@@ -21,11 +21,11 @@ tags:
 - anatomi
 - skulder
 last_modified_at: '2026-03-29T17:15:00Z'
-toc: 'true'
+toc: true
 author: lsolesen
 sidebar:
   nav: muscles
-breadcrumbs: 'true'
+breadcrumbs: true
 ---
 
 Jeg har samlet en liste over muskler i din skulder her. Det er afgørende at forstå skulderens anatomi, hvis du vil have stærke, brede og sunde skuldre uden skader.

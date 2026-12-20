@@ -22,7 +22,7 @@ tags:
 - hypertrofi
 - faq
 last_modified_at: '2026-08-30T08:00:00Z'
-toc: 'true'
+toc: true
 faq:
 - question: Hvor meget muskelmasse kan man tage på på en uge?
   answer: Begyndere kan forvente at opbygge omkring 100–250 gram ren muskelmasse om ugen under optimale betingelser. Trænede løftere opbygger typisk 50–100 gram pr. uge.

@@ -13,7 +13,7 @@ tags:
 - træning
 - motionside
 last_modified_at: '2021-06-27T10:14:14Z'
-toc: 'true'
+toc: true
 ---
 
 I ferier så plejer jeg altid at lave mikrotræning. På den måde kan jeg spare tid, og jeg kan få træningen til at passe ind på alle tider af dagen.

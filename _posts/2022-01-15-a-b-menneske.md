@@ -16,7 +16,7 @@ categories:
 tags:
   - søvn
 last_modified_at: '2022-08-15T08:14:14Z'
-toc: 'true'
+toc: true
 gallery:
   - image_path: /assets/images/k9-drupal-images.k.dk/graf2-bc893f91.jpg
     credit: https://k9-drupal-images.k.dk/k9-drupal-images.k.dk/styles/body_inline/s3/2015/09-24/graf2.jpg?itok=0ghw9hUV

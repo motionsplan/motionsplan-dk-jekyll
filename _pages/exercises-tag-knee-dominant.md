@@ -8,12 +8,12 @@ header:
   caption: 'Forlårsøvelser: De mest effektive knædominante øvelser til forlåret'
 title: 'Forlårsøvelser: Effektive knædominante øvelser til din bentræning 🏋️‍♂️'
 seo_title: 'Forlårsøvelser & Knædominante øvelser: Træn dine forlår'
-author_profile: 'true'
+author_profile: true
 classes: wide
 excerpt: Komplet guide til forlårsøvelser og knædominante øvelser. Lær hvordan du træner quadriceps med squat, lunges og isolationsøvelser til benene.
 categories:
 - Træningsøvelser
-breadcrumbs: 'true'
+breadcrumbs: true
 sidebar:
   nav: exercises
 exercises:

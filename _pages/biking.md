@@ -3,7 +3,7 @@ layout: single
 permalink: /cykling/
 title: 'Cykling: Alt om cykeltræning og cykeltests'
 seo_title: Cykling – Alt om træning og optimering på cyklen
-author_profile: 'true'
+author_profile: true
 excerpt: Guide til cykling og træning. Her på siden kan du finde nyttig viden om motionscykling og cykeltests.
 description: Få den nyeste viden om cykeltræning, kondition og cykeltests. Læs om effektive træningsmetoder, udstyr og gode
   råd til at forbedre din præstation.
@@ -16,13 +16,13 @@ header:
   actions:
   - label: <i class='fas fa-download'></i> Hvad er min hastighed?
     url: /hastighed/
-toc: 'true'
+toc: true
 classes: wide
 categories:
 - Træning
 tags:
 - træningsformer
-breadcrumbs: 'true'
+breadcrumbs: true
 feature_row_heat_training:
 - image_path: /assets/images/unsplash/photo-1546778316-dfda79f1c84e.jpg
   credit: https://images.unsplash.com/photo-1546778316-dfda79f1c84e

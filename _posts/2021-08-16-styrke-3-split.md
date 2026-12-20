@@ -13,7 +13,7 @@ categories:
 tags:
 - træningsprogram
 last_modified_at: '2021-08-16T10:14:14Z'
-toc: 'true'
+toc: true
 ---
 
 Her er et eksempel på et 3-split program, som du kan bruge, hvis dit mål er at få muskelvækst og du gerne vil træne 6 gange om ugen.

@@ -14,7 +14,7 @@ categories:
 tags:
 - trailløb
 last_modified_at: '2022-01-20T08:14:14Z'
-toc: 'true'
+toc: true
 ---
 
 I trailløb søger du en løbeoplevelse i naturen, hvor du følger de mindre stier. I trailløb er der mulighed for at improvisere i terrænet og følge de naturlige udfordringer. Her kigger vi på, hvordan du kommer i gang.

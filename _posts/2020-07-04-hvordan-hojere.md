@@ -18,7 +18,7 @@ tags:
 - antropometri
 - kropskomposition
 last_modified_at: '2026-08-01T10:00:00Z'
-toc: 'true'
+toc: true
 faq:
 - question: Hvordan bliver man højere?
   answer: 'Din højde er op mod 80% genetisk bestemt. I opvæksten kan du optimere din sluthøjde ved at få nok næringsrig kost (protein, calcium, D-vitamin), tilstrækkelig dyb søvn (hvor væksthormon frigives) og regelmæssig motion.'

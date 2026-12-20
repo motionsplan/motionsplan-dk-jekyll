@@ -57,8 +57,8 @@ tags:
 - indirekte test
 - steptest
 last_modified_at: '2026-07-27T10:00:00Z'
-toc: 'true'
-breadcrumbs: 'true'
+toc: true
+breadcrumbs: true
 ---
 
 Chester Step Test (CST) er en af de mest udbredte og anerkendte submaksimale steptests i Europa. Testen blev oprindeligt udviklet af professor Kevin Sykes ved University of Chester og bruges i dag hyppigt inden for arbejdsmedicin, sundhedstjek samt hos redningstjenester som brandvæsen og politi.

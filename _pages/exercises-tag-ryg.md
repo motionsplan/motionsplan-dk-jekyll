@@ -8,12 +8,12 @@ header:
   credit: https://images.unsplash.com/photo-1584863231364-2edc166de576
   teaser: /assets/images/unsplash/photo-1584863231364-2edc166de576.jpg
   caption: 'Rygøvelser: De mest effektive styrkeøvelser til ryggen'
-author_profile: 'true'
+author_profile: true
 excerpt: Rygøvelser bør være en vigtig del af din træning. Her har vi samlet de bedste rygøvelser til din rygtræning og ryg styrketræning – både til fitness og hjemmetræning.
-toc: 'true'
+toc: true
 categories:
 - Træningsøvelser
-breadcrumbs: 'true'
+breadcrumbs: true
 sidebar:
   nav: exercises
 ---

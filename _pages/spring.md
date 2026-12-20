@@ -23,7 +23,7 @@ tags:
   - eksplosivitet
   - springstyrke
 last_modified_at: '2026-08-16T20:19:00Z'
-toc: 'true'
+toc: true
 ---
 
 Springtræning og udvikling af springstyrke handler om at optimere din underkrops evne til at generere maksimal kraft på kortest mulig tid. Det er ikke kun for elitetsatleter i basketball, volleyball, længdespring og fodbold – enhver, der ønsker bedre eksplosivitet, hurtighed og reaktionsevne, har gavn af målrettet springtræning.

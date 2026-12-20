@@ -19,7 +19,7 @@ tags:
 - musik
 - meditation
 last_modified_at: '2023-01-01T08:12:14Z'
-toc: 'true'
+toc: true
 ---
 
 Er du på udkig efter noget god musik til yoga, meditation og mindfulness? Her får du forslag til, hvordan du bedst vælger noget musik.

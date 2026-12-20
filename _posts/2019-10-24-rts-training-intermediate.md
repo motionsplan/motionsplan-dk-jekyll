@@ -18,7 +18,7 @@ tags:
 - styrketræning
 - erfaren
 last_modified_at: '2019-10-24T23:14:14Z'
-toc: 'true'
+toc: true
 meta:
   name: RTS Intermediate Template
   author: Mike Tuscherer

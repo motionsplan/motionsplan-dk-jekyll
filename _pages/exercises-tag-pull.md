@@ -8,12 +8,12 @@ header:
   credit: https://images.unsplash.com/photo-1584863231364-2edc166de576
   teaser: /assets/images/unsplash/photo-1584863231364-2edc166de576.jpg
   caption: 'Trækøvelser: De mest effektive styrkeøvelser til at træne træk 🏋️‍♂️'
-author_profile: 'true'
+author_profile: true
 excerpt: Trækøvelser bør være en vigtig del af din træning. Her har vi samlet de bedste trækøvelser til styrketræning af overkrop, ryg og arme – både med og uden udstyr.
-toc: 'true'
+toc: true
 categories:
 - Træningsøvelser
-breadcrumbs: 'true'
+breadcrumbs: true
 sidebar:
   nav: exercises
 ---

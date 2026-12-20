@@ -13,7 +13,7 @@ categories:
 tags:
 - træningsprogram
 last_modified_at: '2021-08-16T10:14:14Z'
-toc: 'true'
+toc: true
 ---
 
 Men når du træner fire gange om ugen, så kan det altså være en overvejelse værd at bruge et splitprogram. Her beskriver jeg et 2-split-program til styrketræning, som er baseret på push/pull eller træk/pres. Det er en meget typisk måde at gøre det på.

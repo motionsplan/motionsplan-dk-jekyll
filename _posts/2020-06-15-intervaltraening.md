@@ -19,10 +19,10 @@ tags:
 - anaerob træning
 - aerob træning
 - featured
-popular: 'true'
+popular: true
 last_modified_at: '2026-07-14 15:03:00'
-toc: 'true'
-breadcrumb: 'true'
+toc: true
+breadcrumbs: true
 faq:
 - question: Kan begyndere lave intervaltræning?
   answer: Ja, men det er vigtigt at starte roligt. Begyndere kan starte med kortere intervaller med lavere intensitet og længere

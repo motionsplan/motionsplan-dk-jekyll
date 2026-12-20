@@ -2,7 +2,7 @@
 title: BMI-beregner for børn, unge og teenagere
 seo_title: 'BMI Beregner for Børn & Unge (2–19 år) – WHO & IOTF Skema'
 description: Beregn BMI for børn, unge og teenagere (2–19 år) ud fra alder og køn. Se WHO's vækstkurver, grænseværdier og hvorfor TMI ofte er mere præcist.
-toc: 'true'
+toc: true
 permalink: /bmi-beregner-boern-unge-teenagere/
 excerpt: Hvordan kan du bruge BMI-skalaer for børn, unge og teenagere? Body Mass Index (BMI) kan bruges til at udregne idealvægt,
   men hvordan hænger BMI og tabeller sammen for børn, unge og teenagere.
@@ -51,7 +51,7 @@ tools:
     execution: ["Sofatest"]
     anchor: "#calculator"
     category_schema: "HealthAndFitnessApplication"
-popular: 'true'
+popular: true
 last_modified_at: '2026-07-13T10:14:14Z'
 faq:
 - question: Hvad er normal BMI for børn?

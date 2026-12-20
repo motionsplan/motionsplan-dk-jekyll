@@ -14,7 +14,7 @@ tags:
 - kost & ernæring
 - populær
 last_modified_at: '2026-08-01T10:00:00Z'
-toc: 'true'
+toc: true
 faq:
 - question: Hvad er Y-tallerkenmodellen?
   answer: 'Y-tallerkenmodellen er Fødevarestyrelsens anbefaling til en sund kost i hverdagen. Tallerkenen opdeles i 2/5 kulhydrater (brød, kartofler, pasta), 2/5 grøntsager og 1/5 proteinkilde (kød, fisk, æg eller bælgfrugter).'

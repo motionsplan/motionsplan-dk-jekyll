@@ -21,7 +21,7 @@ tags:
   - normer
   - moc
 last_modified_at: '2026-08-29T21:00:00Z'
-toc: 'true'
+toc: true
 tools:
   - id: "tool-ultimativt-fedtprocent-dashboard"
     title: "Fedtprocent Dashboard"

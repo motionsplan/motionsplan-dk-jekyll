@@ -18,11 +18,11 @@ header:
   teaser: /assets/images/unsplash/photo-1506077709666-1932cac9ad51.jpg
   credit: https://images.unsplash.com/photo-1506077709666-1932cac9ad51
   caption: Conconi-testen – Ikke-invasiv bestemmelse af den anaerobe tærskel
-author_profile: 'true'
+author_profile: true
 author: lsolesen
 last_modified_at: '2026-03-30T10:00:00Z'
-breadcrumbs: 'true'
-toc: 'true'
+breadcrumbs: true
+toc: true
 meta:
   name: Conconi-testen
   measures: anaerob tærskel (HRdp)

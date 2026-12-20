@@ -63,7 +63,7 @@ tools:
     anchor: "#calculator"
     category_schema: "HealthAndFitnessApplication"
 last_modified_at: '2026-07-24T07:14:14Z'
-toc: 'true'
+toc: true
 templates:
   - id: "rm_beregner_sheet"
     title: "RM-beregner i Google Sheets"

@@ -80,7 +80,7 @@ tools:
     category_schema: "HealthAndFitnessApplication"
 
 last_modified_at: '2026-08-10T10:00:00Z'
-toc: 'true'
+toc: true
 faq:
   - question: Hvilken målebåndstest skal jeg vælge?
     answer: US Navy-metoden er oplagt, hvis du ønsker en simpel måling baseret på kropsstammens omkreds i forhold til din højde. McArdle & Katch-metoden er velegnet, hvis du vil benytte alders- og kønsspecifikke målesteder på både torso og lemmer.

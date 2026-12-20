@@ -17,7 +17,7 @@ tags:
 - protein
 - kosttilskud
 last_modified_at: '2026-08-20T12:00:00Z'
-toc: 'true'
+toc: true
 classes: wide
 faq:
   - question: Hvad er den absolut billigste proteinkilde?

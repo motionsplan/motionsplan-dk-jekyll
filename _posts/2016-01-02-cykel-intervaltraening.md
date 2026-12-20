@@ -21,7 +21,7 @@ tags:
 - anaerob træning
 - intervaltræning
 last_modified_at: '2022-04-24T10:14:14Z'
-toc: 'true'
+toc: true
 ---
 
 Intervaltræning er en af de mest effektive måder at forbedre din cykelpræstation på, især når du ønsker at optimere din træning på kort tid. 

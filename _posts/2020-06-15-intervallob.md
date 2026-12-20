@@ -22,10 +22,10 @@ tags:
 - aerob træning
 - featured
 - løb
-popular: 'true'
+popular: true
 last_modified_at: '2026-07-14 15:35:00'
-toc: 'true'
-breadcrumb: 'true'
+toc: true
+breadcrumbs: true
 faq:
   - question: Hvordan vælger jeg den rigtige intervaltræningsmetode?
     answer: Valget afhænger af dine mål. Hvis du vil forbedre din sprint, kan korte, eksplosive intervaller være bedst. Hvis du træner til et maraton, er længere tærskelintervaller mere relevante.

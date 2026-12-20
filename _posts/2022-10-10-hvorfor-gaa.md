@@ -11,9 +11,9 @@ header:
   teaser: /assets/images/unsplash/photo-1580058572462-98e2c0e0e2f0.jpg
   credit: https://images.unsplash.com/photo-1580058572462-98e2c0e0e2f0
   caption: Gang - fordele ved at gå
-author_profile: 'true'
+author_profile: true
 author: lsolesen
-toc: 'true'
+toc: true
 feature_row_gaatur:
 - image_path: /assets/images/unsplash/photo-1573997138674-20b6c4bb17ad.jpg
   credit: https://images.unsplash.com/photo-1573997138674-20b6c4bb17ad
@@ -52,7 +52,7 @@ categories:
 - Gang
 tag:
 - gang
-breadcrumbs: 'true'
+breadcrumbs: true
 ---
 
 Der er vel ingen nemmere og billigere motionsform end gang? Har kigger vi på alle de gode grunde, der er til at gå.

@@ -10,14 +10,14 @@ header:
   caption: 'Benøvelser: De mest effektive styrketræningsøvelser til bentræningen'
 title: 'Benøvelser: De mest effektive styrketræningsøvelser til bentræningen 🏋'
 seo_title: 'Benøvelser: Effektive øvelser til bentræning 🏋'
-author_profile: 'true'
+author_profile: true
 classes: wide
 excerpt: Bentræning kan foregå på virkelig mange forskellige og effektive måder. Vi har samlet et hav af benøvelser, som du
   kan bruge i din styrketræning af benene. Bentræning er både for dig, der gerne vil blive mere eksplosiv og dig der vil have
   større og stærkere ben.
 categories:
 - Træningsøvelser
-breadcrumbs: 'true'
+breadcrumbs: true
 sidebar:
   nav: exercises
 exercises:

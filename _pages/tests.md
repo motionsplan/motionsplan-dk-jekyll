@@ -1,6 +1,6 @@
 ---
 layout: single
-toc: 'true'
+toc: true
 permalink: /tests/
 redirect_from:
   - /fitness/
@@ -8,7 +8,7 @@ title: "Tests & Måleværktøjer: Find den rette test"
 seo_title: "Fysiske Tests & Sundhedstests – Komplet Testkatalog"
 excerpt: "Komplet katalog over fysiske og psykologiske tests. Find den rette test til kondition, løb, cykling, styrke, balance og mentalt helbred."
 description: "Find fysiske og psykologiske tests i vores komplette katalog over fitnesstests. Vælg mellem konditionstests, løbetests, cykeltests, styrketests og vurderingsværktøjer."
-author_profile: 'true'
+author_profile: true
 header:
   overlay_image: /assets/images/unsplash/photo-1706029831332-67734fbf73d9.jpg
   credit: https://images.unsplash.com/photo-1706029831332-67734fbf73d9
@@ -24,7 +24,7 @@ header:
     url: /vaerktoejer/
   - label: <i class='fas fa-brain'></i> Psykologiske tests
     url: /psykologiske-tests/
-breadcrumbs: 'true'
+breadcrumbs: true
 feature_row_mental_tests:
 - image_path: /assets/images/unsplash/photo-1546016366-bf061374d54e.jpg
   credit: https://images.unsplash.com/photo-1546016366-bf061374d54e

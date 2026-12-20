@@ -17,7 +17,7 @@ tags:
   - psykologi
   - psykologisk test
 last_modified_at: '2026-08-11T18:15:00Z'
-toc: 'true'
+toc: true
 faq:
   - question: Hvad er forskellen på forstyrret spisning og en egentlig spiseforstyrrelse?
     answer: Forstyrret spisning dækker over uhensigtsmæssige tankemønstre og restriktiv adfærd omkring mad, vægt og krop, som påvirker livskvaliteten. En egentlig spiseforstyrrelse (fx anoreksi, bulimi eller tvangsspisning/BED) er en diagnose stillet af en læge eller psykiater.

@@ -51,7 +51,7 @@ tools:
     anchor: "#hvordan-udregner-jeg-dsi-1"
     category_schema: "HealthAndFitnessApplication"
 last_modified_at: '2021-11-19T08:14:14Z'
-toc: 'true'
+toc: true
 gallery:
 - image_path: /assets/images/blog/dsi-cmj.png
   alt: Dynamic Strength Index CMJ

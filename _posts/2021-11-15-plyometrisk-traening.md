@@ -16,7 +16,7 @@ tags:
 - eksplosivitet
 - springtræning
 last_modified_at: '2021-11-19T08:14:14Z'
-toc: 'true'
+toc: true
 ---
 
 Plyometrisk træning er en måde at træne _stretch shortening cycle (SSC)_. Det kræver en fornuftig progression at træne plyometriske øvelser. Her er fire enkle trin til, hvordan du kan komme i gang med at træne plyometri.

@@ -58,8 +58,8 @@ tags:
 - indirekte test
 - steptest
 last_modified_at: '2025-03-03T23:14:14Z'
-toc: 'true'
-breadcrumbs: 'true'
+toc: true
+breadcrumbs: true
 ---
 
 YMCA’s modified 3-minutters steptest ligner den originale [YMCA steptest](/ymca-3-minutters-steptest/). I tre minutter træder du op og ned af en boks, og efterfølgende tager du din puls. Forskellen er, at du i denne version udregner højden på boksen ud fra din egen kropshøjde, hvilket gør testen mere retfærdig uanset din kropsbygning.

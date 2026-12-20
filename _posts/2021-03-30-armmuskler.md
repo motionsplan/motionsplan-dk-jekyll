@@ -17,11 +17,11 @@ tags:
 - muskler
 - anatomi
 last_modified_at: '2025-01-28T23:14:14Z'
-toc: 'true'
+toc: true
 author: lsolesen
 sidebar:
   nav: muscles
-breadcrumbs: 'true'
+breadcrumbs: true
 ---
 
 Jeg har samlet en liste over muskler i dine arme her. Det er godt at vide, hvordan dine armmuskler virker, hvis du gerne vil træne musklerne i armene.

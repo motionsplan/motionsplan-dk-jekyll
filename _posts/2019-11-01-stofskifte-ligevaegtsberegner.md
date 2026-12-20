@@ -51,9 +51,9 @@ tools:
     measures: ["Vægtændring", "Vægttab", "Kalorieunderskud", "Kalorieoverskud"]  # 🎯 Output-værdier fra vægtændringsmodulet
     anchor: "#beregn-din-potentielle-vaegtaendring-over-tid"
     category_schema: "HealthAndFitnessApplication"
-popular: 'true'
+popular: true
 last_modified_at: '2026-07-24T00:00:00Z'
-toc: 'true'
+toc: true
 keywords:
   - ligevægtsindtag
   - beregn ligevægtsindtag

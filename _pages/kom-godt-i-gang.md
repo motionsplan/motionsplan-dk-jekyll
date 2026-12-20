@@ -12,15 +12,15 @@ header:
   credit: https://images.unsplash.com/photo-1556739624-20e0d6705520
   teaser: /assets/images/unsplash/photo-1556739624-20e0d6705520.jpg
   caption: Kom godt i gang med træningen
-author_profile: 'true'
+author_profile: true
 author: lsolesen
-toc: 'true'
+toc: true
 categories:
 - Træning
 tag:
 - træning
 - begynder
-breadcrumbs: 'true'
+breadcrumbs: true
 feature_row_strength:
 - image_path: /assets/images/reponestrength.com/outerglow_hardware-1-370441b7.png
   credit: https://www.reponestrength.com/hubfs/outerglow_hardware-1.png

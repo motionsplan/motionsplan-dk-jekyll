@@ -16,9 +16,9 @@ tags:
 - styrketræning
 - cykling
 last_modified_at: '2022-01-20T08:14:14Z'
-toc: 'true'
+toc: true
 author: nikolai.jauk
-author_profile: 'true'
+author_profile: true
 ---
 
 Vil du gerne forbedre din cykling? Så er en god og målrettet styrketræning måske det, du har brug for. Det kan dog være svært at finde den perfekte styrketræning til cykling.

@@ -1,6 +1,6 @@
 ---
 last_modified_at: '2022-09-14T09:14:14.000Z'
-toc: 'true'
+toc: true
 author: jakob.nielsson
 title: 6 trin til at lave dit et træningsprogram til styrketræning
 seo_title: 6 trin til at lave dit eget træningsprogram til styrketræning

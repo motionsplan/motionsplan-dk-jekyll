@@ -11,9 +11,9 @@ header:
   teaser: /assets/images/unsplash/photo-1580058572462-98e2c0e0e2f0.jpg
   credit: https://images.unsplash.com/photo-1580058572462-98e2c0e0e2f0
   caption: Gang - fordele ved at gå
-author_profile: 'true'
+author_profile: true
 author: lsolesen
-toc: 'true'
+toc: true
 feature_row_why_walk:
 - image_path: /assets/images/unsplash/photo-1566917306266-652261b1ae5c.jpg
   credit: https://images.unsplash.com/photo-1566917306266-652261b1ae5c
@@ -60,7 +60,7 @@ categories:
 - Træning
 tag:
 - træningsformer
-breadcrumbs: 'true'
+breadcrumbs: true
 classes: wide
 ---
 

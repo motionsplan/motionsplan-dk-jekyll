@@ -5,15 +5,15 @@ seo_title: 'Styrketræningsprogrammer – Find et gratis styrkeprogram'
 permalink: /styrketraeningsprogrammer/
 excerpt: "Find et gratis styrketræningsprogram, der passer til dit niveau. Komplet oversigt over fullbody, 2-split, 3-split og avancerede styrkeprogrammer."
 description: "Få en komplet oversigt over gratis styrketræningsprogrammer. Vælg mellem helkropsprogrammer og splitprogrammer skræddersyet til dit niveau."
-comments: 'false'
+comments: false
 last_modified_at: '2026-08-02T10:14:14Z'
-toc: 'true'
+toc: true
 categories:
 - Styrketræning
 tags:
 - styrketræning
 - træningsprogrammer
-breadcrumbs: 'true'
+breadcrumbs: true
 classes: wide
 header:
   overlay_image: /assets/images/unsplash/photo-1574680178050-55c6a6a96e0a.jpg

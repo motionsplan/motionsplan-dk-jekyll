@@ -57,7 +57,7 @@ tools:
     anchor: "#calculator"
     category_schema: "HealthAndFitnessApplication"
 last_modified_at: '2026-07-21T08:14:14.000Z'
-toc: 'true'
+toc: true
 redirect_from:
   - /udregn-fp/
 language: da

@@ -18,7 +18,7 @@ tags:
   - psykologisk test
   - populær
 last_modified_at: '2026-08-11T18:00:00Z'
-toc: 'true'
+toc: true
 faq:
   - question: Hvad hedder træningsafhængighed på engelsk?
     answer: På engelsk er de mest anvendte betegnelser for træningsafhængighed 'exercise addiction' og 'exercise dependence'.

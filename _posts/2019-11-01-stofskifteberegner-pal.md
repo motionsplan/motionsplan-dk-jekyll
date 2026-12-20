@@ -48,7 +48,7 @@ tools:
     measures: ["PAL", "Fysisk aktivitetsniveau"]   # 🎯 Output parameter
     category_schema: "HealthAndFitnessApplication"
 last_modified_at: '2026-07-27T23:14:14Z'
-toc: 'true'
+toc: true
 templates:
   - id: "aktivitetsregistrering_skema"
     title: "Skema til registrering af aktivitet"

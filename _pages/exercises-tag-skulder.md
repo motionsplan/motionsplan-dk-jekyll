@@ -3,8 +3,8 @@ layout: single
 permalink: /skulderoevelser/
 title: 'Skulderøvelser: De mest effektive træningsøvelser til skulderen 🏋️‍♂️'
 seo_title: 'Skulder øvelser: 10+ effektive træningsøvelser til skulderen'
-author_profile: 'true'
-toc: 'true'
+author_profile: true
+toc: true
 header:
   overlay_image: /assets/images/unsplash/photo-1541534741688-6078c6bfb5c5.jpg
   credit: https://images.unsplash.com/photo-1541534741688-6078c6bfb5c5
@@ -13,7 +13,7 @@ header:
 excerpt: Skuldertræning kan bestå af forskellige skulder øvelser. Vi har samlet de bedste styrketræningsøvelser og skulder-øvelser til træning af din skulder.
 categories:
 - Træningsøvelser
-breadcrumbs: 'true'
+breadcrumbs: true
 sidebar:
   nav: exercises
 faq:

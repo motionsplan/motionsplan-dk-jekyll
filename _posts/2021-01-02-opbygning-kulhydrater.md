@@ -14,7 +14,7 @@ tags:
 - kost & ernæring
 - makronæringsstof
 last_modified_at: '2021-01-02T10:14:14Z'
-toc: 'true'
+toc: true
 ---
 
 Kulhydrater er den primære energikilde i maden. Jeg kigger her på opbygningen af kulhydrat. Det er nemlig interessant at vide, hvordan kulhydrater er opbygget for at forstå, hvordan kulhydrater indgår i kosten - og hvordan det nedbrydes, spaltes og forbrændes i kroppen.

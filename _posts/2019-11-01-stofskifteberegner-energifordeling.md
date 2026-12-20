@@ -33,7 +33,7 @@ tools:
     anchor: "#calculator"
     category_schema: "HealthAndFitnessApplication"
 last_modified_at: '2025-02-27T23:14:14Z'
-toc: 'true'
+toc: true
 ---
 
 Det kan være afgørende for præstationsevnen at indtage energi i rigtige mængder når man dyrker regelmæssigt sport som løb. Løb er en af de mest energikrævende motionsformer, der findes, og for at holde sig i energibalance, kan det overraske mange, hvor meget man egentlig skal spise.

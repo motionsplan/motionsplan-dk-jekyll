@@ -17,7 +17,7 @@ tags:
 - styrketræning
 - spreadsheet
 last_modified_at: '2020-10-13T23:14:14Z'
-toc: 'true'
+toc: true
 templates:
   - id: "strukturel_balance_sheet"
     title: "Strukturel Balance"

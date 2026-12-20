@@ -16,7 +16,7 @@ tags:
 - kost & ernæring
 - guide
 last_modified_at: '2026-08-01T10:00:00Z'
-toc: 'true'
+toc: true
 faq:
 - question: Hvordan laver man sin egen hjemmelavede energidrik?
   answer: 'En helt enkel hjemmelavet energidrik består af 1 liter vand, 25-30 g sukker, 2 g salt og lidt citronsaft for smag. Skal den optimeres til cykling eller udholdenhedssport, kan du bruge maltodextrin og druesukker.'

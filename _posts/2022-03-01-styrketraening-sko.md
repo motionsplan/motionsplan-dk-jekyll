@@ -16,7 +16,7 @@ tags:
 - styrketræning
 - styrkeløft
 last_modified_at: '2025-02-19T23:14:14Z'
-toc: 'true'
+toc: true
 feature_row_crossfit:
 - url: https://go.intersport.dk/t/t?a=1731781657&as=1892865368&t=2&tk=1&url=https://intersport.dk/search?q=reebook+nano+x
   image_path: /assets/images/products/reebok-nano-x.jpg

@@ -12,7 +12,7 @@ header:
   credit: https://images.unsplash.com/photo-1644492097455-d5f39f458fcd
   teaser: /assets/images/unsplash/photo-1644492097455-d5f39f458fcd.jpg
   caption: Skader og forebyggelse i træningen
-author_profile: 'true'
+author_profile: true
 author: lsolesen
 feature_row_feature:
 - image_path: /assets/images/unsplash/photo-1428790067070-0ebf4418d9d8.jpg
@@ -48,8 +48,8 @@ feature_row_okklusion:
   url: /introduktion-okklusionstraening/
   btn_label: Læs mere om okklusionstræning
   btn_class: btn--info
-toc: 'true'
-breadcrumbs: 'true'
+toc: true
+breadcrumbs: true
 classes: wide
 ---
 

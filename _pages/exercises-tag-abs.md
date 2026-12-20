@@ -4,8 +4,8 @@ permalink: /maveoevelser/
 title: 'Maveøvelser: De mest effektive øvelser til mavetræning 🏋️‍♂️'
 seo_title: 'Mavetræning: 10+ mest effektive maveøvelser til styrketræning'
 excerpt: Vi har samlet alle de effektive maveøvelser her. Uanset om målet med din mavetræning er at få en stærk core, markeret sixpack eller en flad mave, så er øvelserne perfekte, effektive og udfordrende.
-author_profile: 'true'
-toc: 'true'
+author_profile: true
+toc: true
 header:
   overlay_image: /assets/images/unsplash/photo-1583454156935-ba06aef90b3f.jpg
   credit: https://images.unsplash.com/photo-1583454156935-ba06aef90b3f
@@ -13,7 +13,7 @@ header:
   caption: 'Maveøvelser: De mest effektive øvelser til maven'
 categories:
 - Træningsøvelser
-breadcrumbs: 'true'
+breadcrumbs: true
 sidebar:
   nav: exercises
 faq:

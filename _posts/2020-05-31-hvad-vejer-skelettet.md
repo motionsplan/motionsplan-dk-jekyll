@@ -17,7 +17,7 @@ tags:
 - anatomi
 - faq
 last_modified_at: '2026-08-01T10:00:00Z'
-toc: 'true'
+toc: true
 faq:
 - question: Hvor mange knogler har et menneske?
   answer: 'Menneskekroppen har som voksen i alt 206 knogler. Knoglerne er bundet sammen til skelettet via [led og forskellige ledtyper](/led/). Alle mennesker har flere forskellige [knogletyper](/knogler/).

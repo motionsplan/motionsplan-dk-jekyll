@@ -1,6 +1,6 @@
 ---
 last_modified_at: '2021-01-28T23:14:14.000Z'
-toc: 'true'
+toc: true
 author: lsolesen
 title: En god morgenrutine kan hjælpe dig med mere overskud
 permalink: /morgenrutine-giver-overskud/

@@ -1,6 +1,6 @@
 ---
 last_modified_at: '2022-09-07T02:18:02+01:00'
-toc: 'true'
+toc: true
 author: jesper.emil.jakobsgaard
 title: Aktiv eller passiv pause ved HIIT - hvad er optimalt?
 permalink: /hiit-aktiv-eller-passiv-pause/

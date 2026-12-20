@@ -33,7 +33,7 @@ tools:
     measures: ["Kalorieforbrænding", "Energiforbrug", "Kalorier", "MET"]  # 🎯 Output-parametre fra modulet
     anchor: "#beregner-til-at-sammenligne-kalorier-ved-lob-og-gang"
     category_schema: "HealthAndFitnessApplication"
-toc: 'true'
+toc: true
 last_modified_at: '2022-05-10T08:14:14Z'
 faq:
 - question: Hvor mange kalorier forbrænder man ved at gå?
@@ -45,7 +45,7 @@ faq:
 - question: Forbrænder man mest ved at gå eller løbe?
   answer: Du forbrænder mere ved at løbe. Det er der slet ikke nogen tvivl om. Til gengæld kan du formentlig gå noget længere,
     end du kan løbe.
-breadcrumbs: 'true'
+breadcrumbs: true
 ---
 
 Det er umuligt at finde et godt svar på, om man forbrænder flere kalorier eller kilojoule ved at løbe end ved at gå, så jeg besluttede mig for at kigge på kalorieforbrændingen ved gang og løb for at give et definitivt svar.

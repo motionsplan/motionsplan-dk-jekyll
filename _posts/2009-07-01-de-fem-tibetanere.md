@@ -13,7 +13,7 @@ header:
   teaser: /assets/images/unsplash/photo-1599901860904-17e6ed7083a0.jpg
   credit: https://images.unsplash.com/photo-1599901860904-17e6ed7083a0
   caption: 'De fem tibetanere: 5 tibetanske yogaøvelser og riter'
-popular: 'true'
+popular: true
 tags:
   - yoga
   - træning
@@ -61,7 +61,7 @@ faq:
     answer: Mange søger på "de 7 tibetanere" eller "de syv tibetanere øvelser", men det klassiske program består af 5 øvelser (samt den valgfri 6. rite). Forvekslingen opstår ofte, fordi øvelserne i traditionen knyttes til kroppens 7 chakraer.
   - question: Findes der videnskabelig forskning om de fem tibetanere?
     answer: Der findes ikke kliniske lodtrækningsforsøg på programmet som isoleret helhed, men der er solid evidens for de fire fysiologiske mekanismer i øvelserne – Hatha yoga for rygsundhed og smidighed, vestibulær balancetræning (Rite 1), dynamisk kernestyrke (Rite 2, 4 og 5) samt langsom vejrtrækning for stressreduktion.
-toc_sticky: 'true'
+toc_sticky: true
 workout:
   - name: "Rite 1: Hvirvleren (Drej rundt)"
     key: 670

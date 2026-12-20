@@ -28,7 +28,7 @@ feature_row_about_tests:
   title: Om kondition og tests
   excerpt: Kommer jeg i bedre form og kondition? Der findes mange måder at teste og udregne dit kondital og iltoptagelse med
     vores beregnere. Kig i tabellen for at finde nøjagtig den test, du helst vil lave.
-author_profile: 'true'
+author_profile: true
 feature_row_kondital:
 - image_path: /assets/images/unsplash/photo-1616877217977-fe8d019afd76.jpg
   credit: https://images.unsplash.com/photo-1616877217977-fe8d019afd76
@@ -50,8 +50,8 @@ feature_row_train_fitness:
   btn_label: Læs om konditionstræning
   btn_class: btn--info
 last_modified_at: '2025-02-18T22:21:26Z'
-breadcrumbs: 'true'
-toc: 'true'
+breadcrumbs: true
+toc: true
 faq:
   - question: Hvad er en konditionstest?
     answer: En konditionstest er en test, der vurderer din aerobe kapacitet, altså hvor effektivt din krop kan optage og bruge ilt under fysisk aktivitet.

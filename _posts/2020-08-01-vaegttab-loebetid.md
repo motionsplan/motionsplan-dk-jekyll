@@ -19,7 +19,7 @@ tags:
 - vægttab
 - løb
 last_modified_at: '2026-08-20T12:00:00Z'
-breadcrumbs: 'true'
+breadcrumbs: true
 classes: wide
 mathjax: true
 tools:

@@ -21,7 +21,7 @@ tags:
 - guide
 - træningslære
 last_modified_at: '2025-02-23T08:14:14Z'
-toc: 'true'
+toc: true
 ---
 
 Hvad skal der til for at blive stærkere og få resultater af sin styrketræning? Træningslære giver dig de grundlæggende principper, som styrer, hvordan kroppen reagerer på belastning. Forstå [vigtige træningsbegreber](/traeningsprincipper/) som progressiv overbelastning, specificitet og restitution, så du kan strukturere din træning optimalt.

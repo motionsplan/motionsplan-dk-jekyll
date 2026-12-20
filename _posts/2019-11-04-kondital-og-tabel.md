@@ -20,7 +20,7 @@ header:
   teaser: /assets/images/unsplash/photo-1571008887538-b36bb32f4571.jpg
   caption: Kondital tabel og beregning - Hvad er et godt kondital for mænd, kvinder og børn?
 last_modified_at: '2026-09-04T16:50:00+02:00'
-toc: 'true'
+toc: true
 categories:
 - Kondition
 tags:
@@ -30,7 +30,7 @@ tags:
 - beregner
 - featured
 - populær
-popular: 'true'
+popular: true
 feature_row:
 - image_path: https://books.google.dk/books/content?id=BC9SiAsUPqsC&printsec=frontcover&img=1&zoom=1&edge=curl&imgtk=AFLRE70NFS4lEU6whWCqlyrgOGErL5OJe7YUn-qJQJ5_NuL_euKqiLC3Uf1qDPx-lSIhDDhVIpgexBiz5cdAiKXbtccrKfOlel8OTdj9EgWhSXwkff-qWaHaQt5WU1MvzRP65Jcjll3V
   alt: kondital textbook of work physiology

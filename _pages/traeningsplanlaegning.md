@@ -14,12 +14,12 @@ header:
   credit: https://images.unsplash.com/photo-1526403223670-2aa44aaface2
   teaser: /assets/images/unsplash/photo-1526403223670-2aa44aaface2.jpg
   caption: Styrketræning
-author_profile: 'true'
+author_profile: true
 author: lsolesen
-toc: 'true'
+toc: true
 categories:
 - Træning
-breadcrumbs: 'true'
+breadcrumbs: true
 feature_row_strength:
 - image_path: /assets/images/reponestrength.com/outerglow_hardware-1-370441b7.png
   credit: https://www.reponestrength.com/hubfs/outerglow_hardware-1.png

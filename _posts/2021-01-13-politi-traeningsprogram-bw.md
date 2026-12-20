@@ -24,7 +24,7 @@ tags:
 - styrketræning
 - populær
 last_modified_at: '2025-01-02T10:14:14Z'
-toc: 'true'
+toc: true
 author: jakob.nielsson
 programs:
   - id: "politi-traeningsprogram-uden-udstyr"

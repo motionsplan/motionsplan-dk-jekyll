@@ -16,7 +16,7 @@ categories:
 tags:
 - løb
 last_modified_at: '2026-08-03T18:30:00Z'
-toc: 'true'
+toc: true
 tools:
   - id: "tool-ruteopmaaler-kort"
     title: "Interaktiv Ruteopmåler til Løberuter"

@@ -20,7 +20,7 @@ tags:
 - løb
 - cykling
 last_modified_at: '2026-07-24T00:00:00Z'
-toc: 'true'
+toc: true
 templates:
   - id: "hastighed_pace_skema_doc"
     title: "Skema med hastighed og pace"

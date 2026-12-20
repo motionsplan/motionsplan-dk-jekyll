@@ -20,11 +20,11 @@ tags:
 - anatomi
 - ryg
 last_modified_at: '2026-03-29T18:25:00Z'
-toc: 'true'
+toc: true
 author: lsolesen
 sidebar:
   nav: muscles
-breadcrumbs: 'true'
+breadcrumbs: true
 ---
 
 Jeg har samlet en liste over musklerne i din ryg her. Det er afgørende at forstå ryggens komplekse anatomi, hvis du ønsker en stærk holdning, en bred ryg og en krop, der kan modstå hverdagens belastninger.

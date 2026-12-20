@@ -50,7 +50,7 @@ tools:
     anchor: "#calculator"
     category_schema: "HealthAndFitnessApplication"
 last_modified_at: '2025-02-19T08:14:14Z'
-toc: 'true'
+toc: true
 templates:
   - id: "incremental_drop_jump_rsi_sheet"
     title: "Incremental Drop Jump Test"

@@ -18,10 +18,10 @@ categories:
 - Anatomi
 tags:
 - anatomi
-toc: 'true'
+toc: true
 sidebar:
   nav: anatomi
-breadcrumbs: 'true'
+breadcrumbs: true
 last_modified_at: '2026-03-19T08:14:14.000Z'
 faq:
 - question: Hvad er skeletmuskler?

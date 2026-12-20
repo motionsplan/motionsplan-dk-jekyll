@@ -14,7 +14,7 @@ tags:
 - fysik
 - biomekanik
 last_modified_at: '2026-08-06T22:00:00Z'
-toc: 'true'
+toc: true
 ---
 
 Det **stående længdespring** (også kendt som *[broad jump](/broadjump/)*) bliver ofte brugt i idræt og athletic testing som en direkte indikator for den eksplosive muskelkraft i benene. Fordelen ved det horisontale hop er, at det kræver minimalt udstyr og er hurtigt at måle.

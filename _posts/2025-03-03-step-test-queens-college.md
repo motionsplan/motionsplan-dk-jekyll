@@ -58,8 +58,8 @@ tags:
 - indirekte test
 - steptest
 last_modified_at: '2025-03-03T23:14:14Z'
-toc: 'true'
-breadcrumbs: 'true'
+toc: true
+breadcrumbs: true
 ---
 
 Queens College Step Test (også kendt som McArdle Step Test eller QCST) er en simpel, standardiseret og effektiv metode til at vurdere din kardiovaskulære kondition. Ved at gennemføre en 3-minutters step-rutine og måle din puls efterfølgende kan du estimere dit kondital (VO₂max).

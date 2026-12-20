@@ -20,7 +20,7 @@ tags:
   - kondition
   - kredsløb
 last_modified_at: '2026-07-28T10:14:14Z'
-toc: 'true'
+toc: true
 feature_row:
   - image_path: /assets/images/borg-skala-724x1024.jpg
     url: /assets/pdf/borg-skala-a4-format.pdf

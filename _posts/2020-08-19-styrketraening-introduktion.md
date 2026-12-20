@@ -17,7 +17,7 @@ tags:
 - begynder
 - guide
 last_modified_at: '2025-03-17T08:14:14Z'
-toc: 'true'
+toc: true
 ---
 
 Styrketræning er en effektiv træningsform, der kan forbedre din styrke, muskelmasse, sundhed og præstationsevne – uanset om du er nybegynder eller styrketrænet et stykke tid. Ved at træne med vægte eller egen kropsvægt kan du opnå en stærkere og mere velfungerende krop.

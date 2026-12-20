@@ -15,7 +15,7 @@ categories:
 tags:
 - træningsøvelser
 last_modified_at: '2021-04-16T10:14:14Z'
-toc: 'true'
+toc: true
 sidebar:
   nav: exercises
 ---

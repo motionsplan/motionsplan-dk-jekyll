@@ -13,7 +13,7 @@ categories:
 tags:
 - træningsprogram
 last_modified_at: '2021-08-16T10:14:14Z'
-toc: 'true'
+toc: true
 ---
 
 Dette 2-split program til styrketræning er baseret på upper/lower. Jeg skriver her lidt om forskellen mellem forskellige 2-split-programmer, og hvordan du kan tilpasse det til dine behov og målsætninger.

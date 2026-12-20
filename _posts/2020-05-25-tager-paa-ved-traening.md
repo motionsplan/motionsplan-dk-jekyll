@@ -18,7 +18,7 @@ tags:
 - vægt
 - faq
 last_modified_at: '2020-05-28T08:14:14Z'
-toc: 'true'
+toc: true
 faq:
 - question: Hvorfor tager jeg på, når jeg træner og spiser sundt?
   answer: I dette indlæg får du mange gode grunde til, at du kan komme til at tage på, selvom du føler at du træner hårdt

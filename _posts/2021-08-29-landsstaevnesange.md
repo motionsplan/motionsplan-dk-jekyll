@@ -15,7 +15,7 @@ categories:
 tags:
 - musik
 last_modified_at: '2026-08-01T10:00:00Z'
-toc: 'true'
+toc: true
 faq:
 - question: Hvad er den nyeste landsstævnesang?
   answer: 'Den nyeste landsstævnesang til DGI Landsstævne 2022 i Svendborg hedder "Mildere end før" og er skrevet af Vicki og Emil Gemmer Schultz samt Lars Schultz.'

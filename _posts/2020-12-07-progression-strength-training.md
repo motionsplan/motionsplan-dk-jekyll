@@ -16,7 +16,7 @@ tags:
 - programlægning
 - liste
 last_modified_at: '2022-03-22T23:14:14Z'
-toc: 'true'
+toc: true
 ---
 
 Hvis du planlægger din styrketræning, så kan du hele tiden udvikle dig. Det gør du ved at indlægge progression i din træning og tænke på over, hvordan du laver progressivt overload. Her kigger vi på forskellige progressionsmodeller.

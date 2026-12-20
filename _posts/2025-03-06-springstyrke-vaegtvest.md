@@ -13,11 +13,11 @@ tags:
 header:
   teaser: https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnCaSQ2S8utHULNgdfqeyX3vW-R2Y6GzG_uA&s
   caption: Øg springkraften med vægtvest – Effektiv plyometrisk træning
-author_profile: 'true'
+author_profile: true
 author: lsolesen
 last_modified_at: '2025-02-18T22:21:26Z'
-breadcrumbs: 'true'
-toc: 'true'
+breadcrumbs: true
+toc: true
 faq:
   - question: Er det sikkert at bruge vægtveste i plyometrisk træning?
     answer: Ja, det kan være sikkert at bruge vægtveste, men det er vigtigt at sikre, at vægten er passende for dit niveau. Begynd ikke med for stor belastning, og sørg for at øge vægten gradvist for at undgå skader.

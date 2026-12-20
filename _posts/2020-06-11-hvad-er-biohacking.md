@@ -16,7 +16,7 @@ categories:
 tags:
   - biohacking
 last_modified_at: '2021-04-03T08:14:14Z'
-toc: 'true'
+toc: true
 ---
 
 Jeg har et stykke tid været interesseret i biohacking. En biohacker måler fx biomarkører i forhold til søvn og restitution og bruger det til at planlægge sin træning. Derfor fik jeg lyst til at dykke ned i, hvad biohacking er?

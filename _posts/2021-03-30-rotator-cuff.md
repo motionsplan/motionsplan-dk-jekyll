@@ -17,11 +17,11 @@ tags:
 - anatomi
 - skulder
 last_modified_at: '2026-03-29T20:15:00Z'
-toc: 'true'
+toc: true
 author: lsolesen
 sidebar:
   nav: muscles
-breadcrumbs: 'true'
+breadcrumbs: true
 ---
 
 Jeg har samlet en oversigt over musklerne i rotator cuffen her. Selvom de er små og ligger gemt under den store deltamuskel, er de de vigtigste muskler for at holde din skulder sund og stabil.

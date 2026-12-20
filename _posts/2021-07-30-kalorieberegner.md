@@ -17,7 +17,7 @@ tags:
 - energi
 - kost & ernæring
 last_modified_at: '2022-05-11T10:14:14Z'
-toc: 'true'
+toc: true
 faq:
 - question: Hvad er kalorier?
   answer: Kalorier er en måde at opgøre energi på. Jeg har skrevet mere uddybende om [kalorier](/hvad-er-kalorier/).

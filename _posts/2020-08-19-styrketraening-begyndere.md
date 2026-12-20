@@ -19,7 +19,7 @@ tags:
 - begynder
 - guide
 last_modified_at: '2025-03-16T08:14:14Z'
-toc: 'true'
+toc: true
 faq:
 - question: Hvor ofte skal jeg styrketræne som begynder?
   answer: Som begynder anbefales det at styrketræne 2-3 gange om ugen for at give musklerne tid til at restituere og tilpasse

@@ -1,14 +1,11 @@
 {% if jekyll.environment == 'production' %}
-{% comment %}
-<script async src="https://www.googleoptimize.com/optimize.js?id=OPT-T4ZK4CX"></script>
-{% endcomment %}
 <!-- Google Tag Manager -->
 <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
   new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
   j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
   })(window,document,'script','dataLayer','GTM-W7MDB7C');</script>
-  <!-- End Google Tag Manager -->
+<!-- End Google Tag Manager -->
 {% endif %}
 
 {% include motionsplan/adsense.html %}
@@ -16,26 +13,25 @@
 
 <meta name="facebook-domain-verification" content="d4r75i83rydhrm07zl4uyloeeulq4m" />
 
-{% comment %} Bestem om siden skal have noindex {% endcomment %}
+{% comment %} Bestem om siden skal have noindex (synkroniseret med sitemap.xml) {% endcomment %}
+{% assign min_words = site.min_index_words | default: 150 %}
 {% assign robots_tag = nil %}
+{% assign is_special = false %}
+{% if page.url == '/' or page.layout == 'splash' or page.layout == 'posts' or page.layout == 'calculator' or page.layout == 'frontpage' %}
+  {% assign is_special = true %}
+{% endif %}
 
-{% comment %} 1. Manuel overstyring via Front Matter (fx "noindex" eller specialregler) {% endcomment %}
 {% if page.robots %}
   {% assign robots_tag = page.robots %}
-
-{% comment %} 2. Eksplicit skjult fra sitemap {% endcomment %}
-{% elsif page.sitemap == false %}
+{% elsif page.has_full_article == false or page.sitemap == false or page.sitemap == 'false' %}
   {% assign robots_tag = "noindex, follow" %}
-
-{% comment %} 3. Tjek ordantal på alt undtagen beregnere og forsiden {% endcomment %}
-{% elsif page.layout != 'calculator' and page.layout != 'frontpage' and page.url != '/' %}
-  {% assign word_count = page.content | number_of_words %}
-  {% if word_count < 100 %}
+{% elsif is_special == false %}
+  {% assign word_count = page.content | default: "" | strip_html | number_of_words %}
+  {% if word_count < min_words %}
     {% assign robots_tag = "noindex, follow" %}
   {% endif %}
 {% endif %}
 
-{% comment %} Udskriv KUN et tag, hvis der er en noindex-regel {% endcomment %}
 {% if robots_tag %}
   <meta name="robots" content="{{ robots_tag }}">
 {% endif %}
@@ -59,13 +55,9 @@
   sender('b7b3f25e1d2425')
 </script>
 
-{% comment %}Redirect guard for methods{% endcomment %}
+{% comment %} Redirect guard for methods uden fuld artikel (noindex sættes allerede ovenfor) {% endcomment %}
 {% if page.has_full_article == false %}
-  <!-- 1. Fortæl Google at siden IKKE skal indekseres (Ingen thin content straf) -->
-  <meta name="robots" content="noindex, follow">
-  <link rel="canonical" href="/traeningsmetoder/" />
-
-  <!-- 2. Send almindelige besøgende direkte over til Hub-siden -->
+  <link rel="canonical" href="{{ '/traeningsmetoder/' | absolute_url }}" />
   <meta http-equiv="refresh" content="0;url=/traeningsmetoder/">
   <script>
     window.location.replace("/traeningsmetoder/");

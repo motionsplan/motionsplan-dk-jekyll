@@ -18,7 +18,7 @@ header:
 categories:
 - Kropskomposition
 - Fedtprocent
-breadcrumbs: 'true'
+breadcrumbs: true
 tags:
 - måling
 - test
@@ -47,7 +47,7 @@ tests:
     setting: ["Fitnesscenter", "Klinik", "Hjemmetest"]
     target_group: ["Unge", "Voksne", "Ældre", "Mænd", "Kvinder"]
 last_modified_at: '2025-02-06T23:14:14Z'
-toc: 'true'
+toc: true
 feature_row:
 - image_path: /assets/images/shop93647.sfstatic.io/tanita_dc_360_p_avec_colonne_analyseur_de_masse_co_w774_h774_fill-a4f59501.jpg
   credit: https://shop93647.sfstatic.io/upload_dir/shop/_thumbs/tanita_dc_360_p_avec_colonne_analyseur_de_masse_co.w774.h774.fill.jpg

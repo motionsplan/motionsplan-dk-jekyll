@@ -21,7 +21,7 @@ tags:
 - hypertrofi
 - erfaren
 last_modified_at: '2023-03-06T23:14:14Z'
-toc: 'true'
+toc: true
 meta:
   name: German Volume Training 10x10 (GVT)
   author: Charles Poliquin

@@ -5,8 +5,8 @@ excerpt: Som fitnessinstruktør skal du vide noget om fysiologi, anatomi, bevæg
 permalink: /fitnessinstruktoer/
 redirect_from:
 - /fitnessinstruktor/
-author_profile: 'true'
-toc: 'true'
+author_profile: true
+toc: true
 header:
   overlay_image: /assets/images/wp.vih.dk/vih_62A4833_web-1-2048x1366-41e53d29.jpg
   credit: https://wp.vih.dk/wp-content/uploads/2024/04/vih_62A4833_web-1-2048x1366.jpg
@@ -49,7 +49,7 @@ feature_row_anatomi:
   url: /muskler/
   btn_label: Prøv den
   btn_class: btn--danger
-breadcrumbs: 'true'
+breadcrumbs: true
 classes: wide
 feature_row_biomekanik:
 - image_path: /assets/images/blog/biomekanik-squat.jpg

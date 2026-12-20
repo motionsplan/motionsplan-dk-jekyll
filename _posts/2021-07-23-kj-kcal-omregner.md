@@ -41,7 +41,7 @@ tools:
     measures: "energi, kJ, kcal"
     category: "HealthAndFitnessApplication"
 last_modified_at: '2026-07-25T18:00:00Z'
-toc: 'true'
+toc: true
 faq:
   - question: Hvor mange Joule (J) er der i en kalorie (cal)?
     answer: Der går nøjagtigt 4,184 Joule på 1 kalorie.
