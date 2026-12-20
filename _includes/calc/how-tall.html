@@ -4,10 +4,10 @@
 <div class="mp-calc-card vbt-premium-card" id="mp-tall-calculator-card" data-calculator="{{ data_id }}">
   
   <!-- HEADER -->
-  <div class="mp-calc-header vbt-header-spacing" style="border-bottom: 2px solid #e2e8f0; padding-bottom: 1rem; margin-bottom: 1.25rem; display: flex; justify-content: space-between; align-items: center;">
+  <div class="mp-calc-header vbt-header-spacing" style="border-bottom: 2px solid var(--mc-border, #e2e8f0); padding-bottom: 1rem; margin-bottom: 1.25rem; display: flex; justify-content: space-between; align-items: center;">
     <div>
-      <h3 class="mp-calc-title" style="margin: 0; font-size: 1.35rem; font-weight: 800; color: #0f172a;">{{ calc_title }}</h3>
-      <p style="margin: 4px 0 0 0; font-size: 0.85rem; color: #64748b;">Beregn voksensluthøjde ud fra genetik og vækstkurve</p>
+      <h3 class="mp-calc-title" style="margin: 0; font-size: 1.35rem; font-weight: 800; color: var(--mc-heading, #0f172a);">{{ calc_title }}</h3>
+      <p style="margin: 4px 0 0 0; font-size: 0.85rem; color: var(--mc-text-muted, #64748b);">Beregn voksensluthøjde ud fra genetik og vækstkurve</p>
     </div>
     <img src="/assets/images/logo-40x40.png" alt="Motionsplan.dk" style="width: 38px; height: 38px; object-fit: contain; border-radius: 6px;">
   </div>
@@ -16,28 +16,28 @@
     
     <!-- 1. VÆLG BEREGNINGSMETODE (2 STORE STORE KNAPPER) -->
     <div class="mp-form-group" style="margin-bottom: 1.25rem;">
-      <label class="vbt-premium-label" style="font-size: 0.85rem; font-weight: 800; color: #334155; display: block; margin-bottom: 8px;">
+      <label class="vbt-premium-label" style="font-size: 0.85rem; font-weight: 800; color: var(--mc-text, #334155); display: block; margin-bottom: 8px;">
         ⚙️ Vælg beregningsmetode
       </label>
 
       <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 10px;">
         
         <!-- KNAP 1: SIMPEL (MÅLHØJDE) -->
-        <div class="js-tall-method-card active" data-method="simple" style="background: #ffffff; border: 2px solid #2563eb; border-radius: 14px; padding: 12px 14px; cursor: pointer; transition: all 0.2s ease; box-shadow: 0 4px 12px rgba(37, 99, 235, 0.1);">
+        <div class="js-tall-method-card active" data-method="simple" style="background: var(--mc-surface-elevated, #ffffff); border: 2px solid var(--mp-primary); border-radius: 14px; padding: 12px 14px; cursor: pointer; transition: all 0.2s ease; box-shadow: 0 4px 12px rgba(37, 99, 235, 0.1);">
           <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 4px;">
-            <span style="font-weight: 800; font-size: 0.95rem; color: #1e3a8a;">⚡ Simpel (Målhøjde)</span>
-            <span class="js-tall-badge-simple" style="background: #dcfce7; color: #15803d; font-size: 0.68rem; font-weight: 800; padding: 2px 8px; border-radius: 10px;">Aktiv</span>
+            <span style="font-weight: 800; font-size: 0.95rem; color: var(--mp-primary-strong);">⚡ Simpel (Målhøjde)</span>
+            <span class="js-tall-badge-simple" style="background: var(--mp-success-soft); color: var(--mp-success-text); font-size: 0.68rem; font-weight: 800; padding: 2px 8px; border-radius: 10px;">Aktiv</span>
           </div>
-          <p style="margin: 0; font-size: 0.78rem; color: #64748b; line-height: 1.35;">Hurtigt genetisk skøn ud fra kun forældrenes højde (±6–8 cm usikkerhed).</p>
+          <p style="margin: 0; font-size: 0.78rem; color: var(--mc-text-muted, #64748b); line-height: 1.35;">Hurtigt genetisk skøn ud fra kun forældrenes højde (±6–8 cm usikkerhed).</p>
         </div>
 
         <!-- KNAP 2: PRÆCIS (KHAMIS-ROCHE) -->
-        <div class="js-tall-method-card" data-method="precise" style="background: #f8fafc; border: 2px solid #e2e8f0; border-radius: 14px; padding: 12px 14px; cursor: pointer; transition: all 0.2s ease;">
+        <div class="js-tall-method-card" data-method="precise" style="background: var(--mc-surface, #f8fafc); border: 2px solid var(--mc-border, #e2e8f0); border-radius: 14px; padding: 12px 14px; cursor: pointer; transition: all 0.2s ease;">
           <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 4px;">
-            <span style="font-weight: 800; font-size: 0.95rem; color: #334155;">🎯 Præcis (Khamis-Roche)</span>
-            <span class="js-tall-badge-precise" style="display:none; background: #dcfce7; color: #15803d; font-size: 0.68rem; font-weight: 800; padding: 2px 8px; border-radius: 10px;">Aktiv</span>
+            <span style="font-weight: 800; font-size: 0.95rem; color: var(--mc-text, #334155);">🎯 Præcis (Khamis-Roche)</span>
+            <span class="js-tall-badge-precise" style="display: none; background: var(--mp-success-soft); color: var(--mp-success-text); font-size: 0.68rem; font-weight: 800; padding: 2px 8px; border-radius: 10px;">Aktiv</span>
           </div>
-          <p style="margin: 0; font-size: 0.78rem; color: #64748b; line-height: 1.35;">Inkluderer barnets nuværende alder, højde og vægt (±2 cm usikkerhed).</p>
+          <p style="margin: 0; font-size: 0.78rem; color: var(--mc-text-muted, #64748b); line-height: 1.35;">Inkluderer barnets nuværende alder, højde og vægt (±2 cm usikkerhed).</p>
         </div>
 
       </div>
@@ -45,50 +45,50 @@
 
     <!-- 2. KØNSVÆLGER -->
     <div class="mp-form-group mp-full-width" style="margin-bottom: 1.25rem;">
-      <label class="vbt-premium-label" style="font-size: 0.8rem; font-weight: 700; color: #475569; display: block; margin-bottom: 6px;">👫 Barnets biologiske køn</label>
-      <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 8px; background: #f1f5f9; padding: 4px; border-radius: 12px; border: 1px solid #e2e8f0;">
+      <label class="vbt-premium-label" style="font-size: 0.8rem; font-weight: 700; color: var(--mc-text-muted, #64748b); display: block; margin-bottom: 6px;">👫 Barnets biologiske køn</label>
+      <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 8px; background: var(--mc-surface-muted, #f1f5f9); padding: 4px; border-radius: 12px; border: 1px solid var(--mc-border, #e2e8f0);">
         <input type="radio" id="mp-tall-male" name="mp-tall-gender" value="male" class="js-tall-gender-radio" checked style="display:none;">
-        <label for="mp-tall-male" class="js-tall-gender-lbl" data-value="male" style="padding: 10px; text-align: center; border-radius: 10px; cursor: pointer; font-weight: 800; font-size: 0.9rem; color: #ffffff; background: #2563eb; box-shadow: 0 2px 4px rgba(37,99,235,0.2); transition: all 0.15s ease;">
+        <label for="mp-tall-male" class="js-tall-gender-lbl" data-value="male" style="padding: 10px; text-align: center; border-radius: 10px; cursor: pointer; font-weight: 800; font-size: 0.9rem; color: #ffffff; background: var(--mp-primary); box-shadow: 0 2px 4px rgba(37,99,235,0.2); transition: all 0.15s ease;">
           👨 Dreng
         </label>
         
         <input type="radio" id="mp-tall-female" name="mp-tall-gender" value="female" class="js-tall-gender-radio" style="display:none;">
-        <label for="mp-tall-female" class="js-tall-gender-lbl" data-value="female" style="padding: 10px; text-align: center; border-radius: 10px; cursor: pointer; font-weight: 800; font-size: 0.9rem; color: #475569; transition: all 0.15s ease;">
+        <label for="mp-tall-female" class="js-tall-gender-lbl" data-value="female" style="padding: 10px; text-align: center; border-radius: 10px; cursor: pointer; font-weight: 800; font-size: 0.9rem; color: var(--mc-text-muted, #64748b); transition: all 0.15s ease;">
           👩 Pige
         </label>
       </div>
     </div>
 
     <!-- 3. FORÆLDRENES HØJDE -->
-    <div style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 14px; padding: 14px; margin-bottom: 1.25rem;">
-      <span style="font-size: 0.85rem; font-weight: 800; color: #0f172a; display: block; margin-bottom: 10px;">🧬 Forældrenes Højde</span>
+    <div style="background: var(--mc-surface, #f8fafc); border: 1px solid var(--mc-border, #e2e8f0); border-radius: 14px; padding: 14px; margin-bottom: 1.25rem;">
+      <span style="font-size: 0.85rem; font-weight: 800; color: var(--mc-heading, #0f172a); display: block; margin-bottom: 10px;">🧬 Forældrenes Højde</span>
       <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 10px;">
         <div>
-          <label for="mp-tall-father" style="font-size: 0.78rem; font-weight: 700; color: #475569; display: block; margin-bottom: 4px;">👨 Fars højde (cm)</label>
-          <input type="number" id="mp-tall-father" class="js-tall-input" data-field="father" placeholder="fx 182" value="182" style="width:100%; padding: 9px; border: 1px solid #cbd5e1; border-radius: 8px; font-weight: 700; text-align: center; box-sizing: border-box;">
+          <label for="mp-tall-father" style="font-size: 0.78rem; font-weight: 700; color: var(--mc-text-muted, #64748b); display: block; margin-bottom: 4px;">👨 Fars højde (cm)</label>
+          <input type="number" id="mp-tall-father" class="js-tall-input" data-field="father" placeholder="fx 182" value="182" style="width: 100%; padding: 9px; border: 1px solid var(--mc-border-strong, #cbd5e1); border-radius: 8px; font-weight: 700; text-align: center; box-sizing: border-box;">
         </div>
         <div>
-          <label for="mp-tall-mother" style="font-size: 0.78rem; font-weight: 700; color: #475569; display: block; margin-bottom: 4px;">👩 Mors højde (cm)</label>
-          <input type="number" id="mp-tall-mother" class="js-tall-input" data-field="mother" placeholder="fx 168" value="168" style="width:100%; padding: 9px; border: 1px solid #cbd5e1; border-radius: 8px; font-weight: 700; text-align: center; box-sizing: border-box;">
+          <label for="mp-tall-mother" style="font-size: 0.78rem; font-weight: 700; color: var(--mc-text-muted, #64748b); display: block; margin-bottom: 4px;">👩 Mors højde (cm)</label>
+          <input type="number" id="mp-tall-mother" class="js-tall-input" data-field="mother" placeholder="fx 168" value="168" style="width: 100%; padding: 9px; border: 1px solid var(--mc-border-strong, #cbd5e1); border-radius: 8px; font-weight: 700; text-align: center; box-sizing: border-box;">
         </div>
       </div>
     </div>
 
     <!-- 4. BARNETS EGENE DATA (VISES KUN VED KHAMIS-ROCHE) -->
-    <div class="js-tall-precise-inputs" style="display: none; background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 14px; padding: 14px; margin-bottom: 1.25rem;">
-      <span style="font-size: 0.85rem; font-weight: 800; color: #1e3a8a; display: block; margin-bottom: 10px;">📈 Barnets Aktuelle Vækstmål (4–17 år)</span>
+    <div class="js-tall-precise-inputs" style="display: none; background: var(--mp-primary-soft); border: 1px solid var(--mp-primary-border); border-radius: 14px; padding: 14px; margin-bottom: 1.25rem;">
+      <span style="font-size: 0.85rem; font-weight: 800; color: var(--mp-primary-strong); display: block; margin-bottom: 10px;">📈 Barnets Aktuelle Vækstmål (4–17 år)</span>
       <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(110px, 1fr)); gap: 10px;">
         <div>
-          <label for="mp-tall-age" style="font-size: 0.78rem; font-weight: 700; color: #1e40af; display: block; margin-bottom: 4px;">🎂 Alder (år)</label>
-          <input type="number" step="0.5" id="mp-tall-age" class="js-tall-input" data-field="childAge" placeholder="fx 10.0" value="10" min="4" max="17.5" style="width:100%; padding: 9px; border: 1px solid #93c5fd; border-radius: 8px; font-weight: 700; text-align: center; box-sizing: border-box; background: #ffffff;">
+          <label for="mp-tall-age" style="font-size: 0.78rem; font-weight: 700; color: var(--mp-primary-text); display: block; margin-bottom: 4px;">🎂 Alder (år)</label>
+          <input type="number" step="0.5" id="mp-tall-age" class="js-tall-input" data-field="childAge" placeholder="fx 10.0" value="10" min="4" max="17.5" style="width: 100%; padding: 9px; border: 1px solid var(--mp-primary-border); border-radius: 8px; font-weight: 700; text-align: center; box-sizing: border-box; background: var(--mc-surface-elevated, #ffffff);">
         </div>
         <div>
-          <label for="mp-tall-height" style="font-size: 0.78rem; font-weight: 700; color: #1e40af; display: block; margin-bottom: 4px;">📏 Højde (cm)</label>
-          <input type="number" step="0.5" id="mp-tall-height" class="js-tall-input" data-field="childHeight" placeholder="fx 140" value="140" style="width:100%; padding: 9px; border: 1px solid #93c5fd; border-radius: 8px; font-weight: 700; text-align: center; box-sizing: border-box; background: #ffffff;">
+          <label for="mp-tall-height" style="font-size: 0.78rem; font-weight: 700; color: var(--mp-primary-text); display: block; margin-bottom: 4px;">📏 Højde (cm)</label>
+          <input type="number" step="0.5" id="mp-tall-height" class="js-tall-input" data-field="childHeight" placeholder="fx 140" value="140" style="width: 100%; padding: 9px; border: 1px solid var(--mp-primary-border); border-radius: 8px; font-weight: 700; text-align: center; box-sizing: border-box; background: var(--mc-surface-elevated, #ffffff);">
         </div>
         <div>
-          <label for="mp-tall-weight" style="font-size: 0.78rem; font-weight: 700; color: #1e40af; display: block; margin-bottom: 4px;">⚖️ Vægt (kg)</label>
-          <input type="number" step="0.5" id="mp-tall-weight" class="js-tall-input" data-field="childWeight" placeholder="fx 35" value="35" style="width:100%; padding: 9px; border: 1px solid #93c5fd; border-radius: 8px; font-weight: 700; text-align: center; box-sizing: border-box; background: #ffffff;">
+          <label for="mp-tall-weight" style="font-size: 0.78rem; font-weight: 700; color: var(--mp-primary-text); display: block; margin-bottom: 4px;">⚖️ Vægt (kg)</label>
+          <input type="number" step="0.5" id="mp-tall-weight" class="js-tall-input" data-field="childWeight" placeholder="fx 35" value="35" style="width: 100%; padding: 9px; border: 1px solid var(--mp-primary-border); border-radius: 8px; font-weight: 700; text-align: center; box-sizing: border-box; background: var(--mc-surface-elevated, #ffffff);">
         </div>
       </div>
     </div>
@@ -98,7 +98,7 @@
       <div style="display: grid; grid-template-columns: 1.3fr 1fr; gap: 12px;">
         
         <!-- HERO RESULTAT (VENSTRE) -->
-        <div style="background: linear-gradient(135deg, #1e3a8a 0%, #2563eb 100%); border-radius: 20px; padding: 20px; color: #ffffff; text-align: center; display: flex; flex-direction: column; justify-content: center; align-items: center; box-shadow: 0 8px 20px rgba(37,99,235,0.18);">
+        <div style="background: linear-gradient(135deg, #1e3a8a 0%, var(--mp-primary) 100%); border-radius: 20px; padding: 20px; color: #ffffff; text-align: center; display: flex; flex-direction: column; justify-content: center; align-items: center; box-shadow: 0 8px 20px rgba(37,99,235,0.18);">
           <span style="font-size: 0.72rem; font-weight: 800; letter-spacing: 0.8px; opacity: 0.9; text-transform: uppercase;">ESTIMERET VOKSENSLUTHØJDE</span>
           <div style="display: flex; align-items: baseline; justify-content: center; margin: 6px 0;">
             <span class="js-tall-res-final" style="font-size: 3.6rem; font-weight: 900; line-height: 1;">181.5</span>
@@ -114,14 +114,14 @@
 
         <!-- SEKUNDÆRE BOKSE (HØJRE) -->
         <div style="display: flex; flex-direction: column; gap: 8px;">
-          <div style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 14px; padding: 12px 14px; flex: 1; display: flex; flex-direction: column; justify-content: center;">
-            <span style="font-size: 0.72rem; font-weight: 700; color: #64748b;">Midtforældrehøjde</span>
-            <span style="font-size: 1.25rem; font-weight: 900; color: #0f172a;"><span class="js-tall-res-midparent">175.0</span> <small style="font-size: 0.82rem; color: #64748b;">cm</small></span>
+          <div style="background: var(--mc-surface, #f8fafc); border: 1px solid var(--mc-border, #e2e8f0); border-radius: 14px; padding: 12px 14px; flex: 1; display: flex; flex-direction: column; justify-content: center;">
+            <span style="font-size: 0.72rem; font-weight: 700; color: var(--mc-text-muted, #64748b);">Midtforældrehøjde</span>
+            <span style="font-size: 1.25rem; font-weight: 900; color: var(--mc-heading, #0f172a);"><span class="js-tall-res-midparent">175.0</span> <small style="font-size: 0.82rem; color: var(--mc-text-muted, #64748b);">cm</small></span>
           </div>
 
-          <div style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 14px; padding: 12px 14px; flex: 1; display: flex; flex-direction: column; justify-content: center;">
-            <span class="js-tall-res-box2-label" style="font-size: 0.72rem; font-weight: 700; color: #64748b;">Kønsjusteret Mål</span>
-            <span style="font-size: 1.25rem; font-weight: 900; color: #0f172a;"><span class="js-tall-res-box2-val">181.5</span> <small class="js-tall-res-box2-unit" style="font-size: 0.82rem; color: #64748b;">cm</small></span>
+          <div style="background: var(--mc-surface, #f8fafc); border: 1px solid var(--mc-border, #e2e8f0); border-radius: 14px; padding: 12px 14px; flex: 1; display: flex; flex-direction: column; justify-content: center;">
+            <span class="js-tall-res-box2-label" style="font-size: 0.72rem; font-weight: 700; color: var(--mc-text-muted, #64748b);">Kønsjusteret Mål</span>
+            <span style="font-size: 1.25rem; font-weight: 900; color: var(--mc-heading, #0f172a);"><span class="js-tall-res-box2-val">181.5</span> <small class="js-tall-res-box2-unit" style="font-size: 0.82rem; color: var(--mc-text-muted, #64748b);">cm</small></span>
           </div>
         </div>
 
@@ -130,15 +130,15 @@
 
     <!-- ACTIONS -->
     <div id="sf-actions" class="mp-action-group" style="display: flex; gap: 10px; margin-top: 1rem;" data-html2canvas-ignore="true">
-      <button type="button" class="mp-btn-action-wide js-download-btn" style="flex: 1; background: #2563eb; color: #fff; border: none; padding: 12px; border-radius: 12px; font-weight: 700; cursor: pointer;">
+      <button type="button" class="mp-btn-action-wide js-download-btn" style="flex: 1; background: var(--mp-primary); color: #fff; border: none; padding: 12px; border-radius: 12px; font-weight: 700; cursor: pointer;">
         📸 Tag et billede / Gem resultat
       </button>
-      <button type="button" class="mp-btn-action-reset js-reset-btn" title="Ryd alle indtastninger" style="background: #f1f5f9; border: 1px solid #cbd5e1; padding: 0 16px; border-radius: 12px; cursor: pointer; font-size: 1.1rem;">
+      <button type="button" class="mp-btn-action-reset js-reset-btn" title="Ryd alle indtastninger" style="background: var(--mc-surface-muted, #f1f5f9); border: 1px solid var(--mc-border-strong, #cbd5e1); padding: 0 16px; border-radius: 12px; cursor: pointer; font-size: 1.1rem;">
         🗑️
       </button>
     </div>
 
-    <div style="text-align: center; margin-top: 1rem; font-size: 0.75rem; color: #94a3b8; font-weight: 600;">
+    <div style="text-align: center; margin-top: 1rem; font-size: 0.75rem; color: var(--mc-text-muted, #64748b); font-weight: 600;">
       &copy; motionsplan.dk
     </div>
 

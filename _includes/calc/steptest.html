@@ -3,82 +3,16 @@
 {% assign preset_test = include.test | default: "auto" %}
 
 
-<style>
-  .mp-calc-card { position: relative !important; }
-  .mp-st-input { 
-    height: 42px !important; 
-    border-radius: 8px !important; 
-    text-align: center !important; 
-    font-weight: 800 !important; 
-    box-sizing: border-box !important; 
-    padding: 0 6px !important; 
-    border: 1.5px solid #cbd5e1 !important; 
-    background: #ffffff !important; 
-    margin: 0 !important; 
-    width: 100% !important;
-  }
-
-  .mp-st-flex-container {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.85rem;
-    align-items: flex-end;
-  }
-
-  .mp-st-field {
-    flex: 1 1 110px;
-    min-width: 0;
-  }
-
-  .mp-st-gender-field {
-    flex: 1.5 1 150px;
-    min-width: 150px;
-  }
-
-  .mp-st-auto-badge { background: #eff6ff; border: 1.5px solid #bfdbfe; border-radius: 12px; padding: 0.75rem 1rem; display: flex; flex-direction: column; gap: 0.25rem; }
-  .mp-st-badge-header { display: flex; justify-content: space-between; align-items: center; width: 100%; gap: 0.5rem; }
-  .mp-st-badge-title-group { display: flex; align-items: center; gap: 0.4rem; flex-wrap: wrap; }
-  .mp-st-badge-title { font-size: 0.85rem; font-weight: 800; color: #0f172a; }
-  .mp-st-rec-tag { font-size: 0.65rem; font-weight: 800; color: #1e40af; background: #dbeafe; padding: 2px 6px; border-radius: 5px; }
-
-  .mp-st-btn-gear { background: #ffffff !important; border: 1px solid #93c5fd !important; color: #2563eb !important; font-size: 1rem !important; width: 34px !important; height: 34px !important; border-radius: 8px !important; cursor: pointer !important; display: flex !important; align-items: center !important; justify-content: center !important; transition: all 0.15s ease !important; padding: 0 !important; }
-  .mp-st-btn-gear:hover { background: #2563eb !important; color: #ffffff !important; border-color: #2563eb !important; }
-
-  .mp-st-picker-list { display: flex; flex-direction: column; gap: 0.5rem; }
-  .mp-st-picker-card { background: #ffffff; border: 2px solid #e2e8f0; border-radius: 10px; padding: 0.75rem 0.9rem; cursor: pointer; transition: all 0.15s ease; text-align: left; }
-  .mp-st-picker-card:hover:not(.is-selected) { border-color: #93c5fd; background: #f8fafc; }
-  .mp-st-picker-card.is-selected { border-color: #2563eb; background: #eff6ff; box-shadow: 0 4px 12px rgba(37, 99, 235, 0.12); }
-  .mp-st-check-icon { width: 20px; height: 20px; border-radius: 50%; background: #e2e8f0; color: #94a3b8; font-size: 0.7rem; font-weight: 900; display: flex; align-items: center; justify-content: center; }
-  .mp-st-picker-card.is-selected .mp-st-check-icon { background: #2563eb; color: #ffffff; }
-
-  .mp-badge-btn-hero {
-    margin-top: 0.85rem; border: none; cursor: pointer; display: inline-flex; align-items: center; justify-content: center;
-    gap: 0.35rem; font-size: 0.8rem; font-weight: 800; padding: 0.35rem 0.75rem; border-radius: 6px; background: #e2e8f0; color: #64748b; transition: all 0.15s ease; align-self: center;
-  }
-  .mp-badge-btn-hero:hover { transform: translateY(-1px); box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
-  
-  .mp-st-info-badge-inline {
-    display: inline-block;
-    background: #f1f5f9;
-    border: 1px solid #cbd5e1;
-    color: #334155;
-    font-size: 0.725rem;
-    font-weight: 700;
-    padding: 2px 8px;
-    border-radius: 6px;
-    margin-top: 0.35rem;
-  }
-</style>
 
 <div class="mp-calc-card vbt-premium-card" data-calculator="steptest" data-ui-module="steptest-ui" data-preset-test="{{ preset_test }}" style="max-width: 680px; margin: 0 auto; position: relative;">
 
   <!-- Header -->
-  <div class="mp-calc-header" style="border-bottom: 2px solid #e2e8f0; padding-bottom: 0.85rem; margin-bottom: 1.15rem; display: flex; justify-content: space-between; align-items: flex-start;">
+  <div class="mp-calc-header" style="border-bottom: 2px solid var(--mc-border, #e2e8f0); padding-bottom: 0.85rem; margin-bottom: 1.15rem; display: flex; justify-content: space-between; align-items: flex-start;">
     <div>
-      <div class="mp-calc-title js-st-main-title" style="margin: 0 0 4px 0; font-size: 1.15rem; font-weight: 800; color: #0f172a;">
+      <div class="mp-calc-title js-st-main-title" style="margin: 0 0 4px 0; font-size: 1.15rem; font-weight: 800; color: var(--mc-heading, #0f172a);">
         🪜 {{ title_text }}
       </div>
-      <div class="js-st-main-desc" style="margin: 0; font-size: 0.825rem; color: #64748b; font-weight: 500;">
+      <div class="js-st-main-desc" style="margin: 0; font-size: 0.825rem; color: var(--mc-text-muted, #64748b); font-weight: 500;">
         {{ desc_text }}
       </div>
     </div>
@@ -89,7 +23,7 @@
 
   <!-- 1. FORMEL / TEST VÆLGER -->
   <div class="js-st-formula-section" style="margin-bottom: 1.25rem;">
-    <div style="font-size: 0.775rem; font-weight: 800; color: #334155; display: block; margin-bottom: 0.5rem;">
+    <div style="font-size: 0.775rem; font-weight: 800; color: var(--mc-text, #334155); display: block; margin-bottom: 0.5rem;">
       1. Vælg beregningsformel / test
     </div>
 
@@ -101,26 +35,26 @@
   </div>
 
   <!-- 2. STAMDATA -->
-  <div style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 14px; padding: 1.15rem; margin-bottom: 1rem;">
-    <div style="font-size: 0.825rem; font-weight: 800; color: #0f172a; margin: 0 0 0.85rem 0;">
+  <div style="background: var(--mc-surface, #f8fafc); border: 1px solid var(--mc-border, #e2e8f0); border-radius: 14px; padding: 1.15rem; margin-bottom: 1rem;">
+    <div style="font-size: 0.825rem; font-weight: 800; color: var(--mc-heading, #0f172a); margin: 0 0 0.85rem 0;">
       2. Stamdata (Gemmes automatisk)
     </div>
 
     <div class="mp-st-flex-container">
       <!-- Alder -->
       <div class="mp-st-field">
-        <label style="font-size: 0.75rem; font-weight: 800; color: #0f172a; display: block; margin-bottom: 0.35rem;">
-          Alder <span style="font-weight: 600; color: #64748b; font-size: 0.7rem;">(år)</span>
+        <label style="font-size: 0.75rem; font-weight: 800; color: var(--mc-heading, #0f172a); display: block; margin-bottom: 0.35rem;">
+          Alder <span style="font-weight: 600; color: var(--mc-text-muted, #64748b); font-size: 0.7rem;">(år)</span>
         </label>
         <input type="number" name="st_age" class="mp-st-input js-st-anthro-input" min="15" max="90" placeholder="40" value="40">
       </div>
 
       <!-- Køn Toggle -->
       <div class="mp-st-field mp-st-gender-field">
-        <label style="font-size: 0.75rem; font-weight: 800; color: #0f172a; display: block; margin-bottom: 0.35rem;">
+        <label style="font-size: 0.75rem; font-weight: 800; color: var(--mc-heading, #0f172a); display: block; margin-bottom: 0.35rem;">
           Køn
         </label>
-        <div style="height: 42px; display: flex; background: #ffffff; border-radius: 8px; padding: 2px; border: 1.5px solid #cbd5e1; box-sizing: border-box; width: 100%;">
+        <div style="height: 42px; display: flex; background: var(--mc-surface-elevated, #ffffff); border-radius: 8px; padding: 2px; border: 1.5px solid var(--mc-border-strong, #cbd5e1); box-sizing: border-box; width: 100%;">
           <label style="flex: 1; margin: 0; position: relative; cursor: pointer;">
             <input type="radio" name="st_gender" value="male" class="js-st-anthro-input" checked style="display:none;">
             <div class="js-st-label-male" style="height: 100%; display: flex; align-items: center; justify-content: center; font-size: 0.825rem; font-weight: 800; border-radius: 6px; transition: all 0.15s ease;">Mand</div>
@@ -134,16 +68,16 @@
 
       <!-- Højde -->
       <div class="mp-st-field js-st-height-wrapper">
-        <label style="font-size: 0.75rem; font-weight: 800; color: #0f172a; display: block; margin-bottom: 0.35rem;">
-          Højde <span style="font-weight: 600; color: #64748b; font-size: 0.7rem;">(cm)</span>
+        <label style="font-size: 0.75rem; font-weight: 800; color: var(--mc-heading, #0f172a); display: block; margin-bottom: 0.35rem;">
+          Højde <span style="font-weight: 600; color: var(--mc-text-muted, #64748b); font-size: 0.7rem;">(cm)</span>
         </label>
         <input type="number" name="st_height" class="mp-st-input js-st-anthro-input" min="120" max="220" placeholder="180" value="180">
       </div>
 
       <!-- Vægt -->
       <div class="mp-st-field js-st-weight-wrapper">
-        <label style="font-size: 0.75rem; font-weight: 800; color: #0f172a; display: block; margin-bottom: 0.35rem;">
-          Vægt <span style="font-weight: 600; color: #64748b; font-size: 0.7rem;">(kg)</span>
+        <label style="font-size: 0.75rem; font-weight: 800; color: var(--mc-heading, #0f172a); display: block; margin-bottom: 0.35rem;">
+          Vægt <span style="font-weight: 600; color: var(--mc-text-muted, #64748b); font-size: 0.7rem;">(kg)</span>
         </label>
         <input type="number" name="st_weight" class="mp-st-input js-st-anthro-input" min="30" max="200" placeholder="80" value="80">
       </div>
@@ -151,8 +85,8 @@
   </div>
 
   <!-- 3. TESTSPECIFIKKE DATAPUNKTER -->
-  <div class="js-st-test-row" style="background: #ffffff; border: 1.5px solid #2563eb; border-radius: 14px; padding: 1.15rem; margin-bottom: 1.25rem; box-shadow: 0 4px 12px rgba(37,99,235,0.05);">
-    <div style="font-size: 0.825rem; font-weight: 800; color: #1e40af; margin: 0 0 0.85rem 0; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.5rem;">
+  <div class="js-st-test-row" style="background: var(--mc-surface-elevated, #ffffff); border: 1.5px solid var(--mp-primary); border-radius: 14px; padding: 1.15rem; margin-bottom: 1.25rem; box-shadow: 0 4px 12px rgba(37,99,235,0.05);">
+    <div style="font-size: 0.825rem; font-weight: 800; color: var(--mp-primary-text); margin: 0 0 0.85rem 0; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.5rem;">
       <span>3. Testens Måledata (<span class="js-st-test-name-tag">Valgt test</span>)</span>
       <span class="js-st-stop-hr-badge mp-st-info-badge-inline" style="display: none;"></span>
     </div>
@@ -161,69 +95,69 @@
       
       <!-- Standard Testpuls -->
       <div class="mp-st-field js-st-hr-wrapper">
-        <label style="font-size: 0.75rem; font-weight: 800; color: #0f172a; display: block; margin-bottom: 0.35rem;">
-          Testpuls / Slutpuls <span class="js-st-hr-unit" style="font-weight: 600; color: #64748b; font-size: 0.7rem;">(slag/min)</span>
+        <label style="font-size: 0.75rem; font-weight: 800; color: var(--mc-heading, #0f172a); display: block; margin-bottom: 0.35rem;">
+          Testpuls / Slutpuls <span class="js-st-hr-unit" style="font-weight: 600; color: var(--mc-text-muted, #64748b); font-size: 0.7rem;">(slag/min)</span>
         </label>
         <input type="number" name="st_hr" class="mp-st-input js-st-test-input" min="40" max="220" placeholder="120">
       </div>
 
       <!-- Maxpuls (Chester) -->
       <div class="mp-st-field js-st-max-hr-wrapper" style="display: none;">
-        <label style="font-size: 0.75rem; font-weight: 800; color: #0f172a; display: block; margin-bottom: 0.35rem;">
-          Maxpuls <span style="font-weight: 600; color: #64748b; font-size: 0.7rem;">(bpm - redigerbar)</span>
+        <label style="font-size: 0.75rem; font-weight: 800; color: var(--mc-heading, #0f172a); display: block; margin-bottom: 0.35rem;">
+          Maxpuls <span style="font-weight: 600; color: var(--mc-text-muted, #64748b); font-size: 0.7rem;">(bpm - redigerbar)</span>
         </label>
         <input type="number" name="st_max_hr" class="mp-st-input js-st-test-input" min="100" max="230" placeholder="180">
       </div>
 
       <!-- Stephøjde / Bokshøjde -->
       <div class="mp-st-field js-st-step-height-wrapper" style="display: none;">
-        <label style="font-size: 0.75rem; font-weight: 800; color: #0f172a; display: block; margin-bottom: 0.35rem;">
-          Bokshøjde <span style="font-weight: 600; color: #64748b; font-size: 0.7rem;">(cm)</span>
+        <label style="font-size: 0.75rem; font-weight: 800; color: var(--mc-heading, #0f172a); display: block; margin-bottom: 0.35rem;">
+          Bokshøjde <span style="font-weight: 600; color: var(--mc-text-muted, #64748b); font-size: 0.7rem;">(cm)</span>
         </label>
         <input type="number" name="st_step_height" class="mp-st-input js-st-test-input" min="10" max="60" step="0.5" placeholder="25" value="25">
       </div>
 
       <!-- Testvarighed / Gennemført tid -->
       <div class="mp-st-field js-st-duration-wrapper" style="display: none;">
-        <label style="font-size: 0.75rem; font-weight: 800; color: #0f172a; display: block; margin-bottom: 0.35rem;">
-          Gennemført tid <span style="font-weight: 600; color: #64748b; font-size: 0.7rem;">(sekunder)</span>
+        <label style="font-size: 0.75rem; font-weight: 800; color: var(--mc-heading, #0f172a); display: block; margin-bottom: 0.35rem;">
+          Gennemført tid <span style="font-weight: 600; color: var(--mc-text-muted, #64748b); font-size: 0.7rem;">(sekunder)</span>
         </label>
         <input type="number" name="st_duration" class="mp-st-input js-st-test-input" min="10" max="600" placeholder="300" value="300">
       </div>
 
       <!-- Harvard Pulsmålinger -->
       <div class="mp-st-field js-st-harvard-p1" style="display: none;">
-        <label style="font-size: 0.75rem; font-weight: 800; color: #0f172a; display: block; margin-bottom: 0.35rem;">
-          P₁ (1-1.5 min) <span style="font-weight: 600; color: #64748b; font-size: 0.7rem;">(30s tælling)</span>
+        <label style="font-size: 0.75rem; font-weight: 800; color: var(--mc-heading, #0f172a); display: block; margin-bottom: 0.35rem;">
+          P₁ (1-1.5 min) <span style="font-weight: 600; color: var(--mc-text-muted, #64748b); font-size: 0.7rem;">(30s tælling)</span>
         </label>
         <input type="number" name="st_p1" class="mp-st-input js-st-test-input" min="10" max="120" placeholder="45">
       </div>
 
       <div class="mp-st-field js-st-harvard-p2" style="display: none;">
-        <label style="font-size: 0.75rem; font-weight: 800; color: #0f172a; display: block; margin-bottom: 0.35rem;">
-          P₂ (2-2.5 min) <span style="font-weight: 600; color: #64748b; font-size: 0.7rem;">(valgfri)</span>
+        <label style="font-size: 0.75rem; font-weight: 800; color: var(--mc-heading, #0f172a); display: block; margin-bottom: 0.35rem;">
+          P₂ (2-2.5 min) <span style="font-weight: 600; color: var(--mc-text-muted, #64748b); font-size: 0.7rem;">(valgfri)</span>
         </label>
         <input type="number" name="st_p2" class="mp-st-input js-st-test-input" min="10" max="120" placeholder="38">
       </div>
 
       <div class="mp-st-field js-st-harvard-p3" style="display: none;">
-        <label style="font-size: 0.75rem; font-weight: 800; color: #0f172a; display: block; margin-bottom: 0.35rem;">
-          P₃ (3-3.5 min) <span style="font-weight: 600; color: #64748b; font-size: 0.7rem;">(valgfri)</span>
+        <label style="font-size: 0.75rem; font-weight: 800; color: var(--mc-heading, #0f172a); display: block; margin-bottom: 0.35rem;">
+          P₃ (3-3.5 min) <span style="font-weight: 600; color: var(--mc-text-muted, #64748b); font-size: 0.7rem;">(valgfri)</span>
         </label>
         <input type="number" name="st_p3" class="mp-st-input js-st-test-input" min="10" max="120" placeholder="32">
       </div>
 
       <!-- CHESTER TABEL-INPUT -->
       <div class="js-st-chester-levels-wrapper" style="display: none; width: 100%; margin-top: 0.85rem;">
-        <div style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 12px; padding: 0.85rem 1rem;">
+        <div style="background: var(--mc-surface, #f8fafc); border: 1px solid var(--mc-border, #e2e8f0); border-radius: 12px; padding: 0.85rem 1rem;">
           <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.65rem; flex-wrap: wrap; gap: 0.5rem;">
-            <strong style="font-size: 0.8rem; color: #0f172a;">Målte pulsværdier v. hvert 2-minutters level (min. 2 niveauer)</strong>
-            <span style="font-size: 0.7rem; color: #64748b;">Stop testen når 80% HRmax nås</span>
+            <strong style="font-size: 0.8rem; color: var(--mc-heading, #0f172a);">Målte pulsværdier v. hvert 2-minutters level (min. 2 niveauer)</strong>
+            <span style="font-size: 0.7rem; color: var(--mc-text-muted, #64748b);">Stop testen når 80% HRmax nås</span>
           </div>
 
           <table style="width: 100%; border-collapse: collapse; font-size: 0.8rem; text-align: left;">
             <thead>
-              <tr style="border-bottom: 1.5px solid #cbd5e1; color: #475569; font-weight: 800;">
+              <tr style="border-bottom: 1.5px solid var(--mc-border-strong, #cbd5e1); color: var(--mc-text-muted, #64748b); font-weight: 800;">
                 <th style="padding: 6px;">Niveau</th>
                 <th style="padding: 6px;">Tid</th>
                 <th style="padding: 6px;">Kadence</th>
@@ -231,42 +165,42 @@
               </tr>
             </thead>
             <tbody>
-              <tr style="border-bottom: 1px solid #f1f5f9;">
-                <td style="padding: 6px; font-weight: 700; color: #1e293b;">Niveau 1</td>
-                <td style="padding: 6px; color: #64748b;">2 min</td>
-                <td style="padding: 6px; color: #64748b;">15 step/min</td>
+              <tr style="border-bottom: 1px solid var(--mc-border, #e2e8f0);">
+                <td style="padding: 6px; font-weight: 700; color: var(--mc-heading, #0f172a);">Niveau 1</td>
+                <td style="padding: 6px; color: var(--mc-text-muted, #64748b);">2 min</td>
+                <td style="padding: 6px; color: var(--mc-text-muted, #64748b);">15 step/min</td>
                 <td style="padding: 4px 6px; text-align: right;">
                   <input type="number" name="st_chester_l1" class="mp-st-input js-st-test-input" min="40" max="220" placeholder="fx 95" style="width: 110px !important; display: inline-block;">
                 </td>
               </tr>
-              <tr style="border-bottom: 1px solid #f1f5f9;">
-                <td style="padding: 6px; font-weight: 700; color: #1e293b;">Niveau 2</td>
-                <td style="padding: 6px; color: #64748b;">4 min</td>
-                <td style="padding: 6px; color: #64748b;">20 step/min</td>
+              <tr style="border-bottom: 1px solid var(--mc-border, #e2e8f0);">
+                <td style="padding: 6px; font-weight: 700; color: var(--mc-heading, #0f172a);">Niveau 2</td>
+                <td style="padding: 6px; color: var(--mc-text-muted, #64748b);">4 min</td>
+                <td style="padding: 6px; color: var(--mc-text-muted, #64748b);">20 step/min</td>
                 <td style="padding: 4px 6px; text-align: right;">
                   <input type="number" name="st_chester_l2" class="mp-st-input js-st-test-input" min="40" max="220" placeholder="fx 112" style="width: 110px !important; display: inline-block;">
                 </td>
               </tr>
-              <tr style="border-bottom: 1px solid #f1f5f9;">
-                <td style="padding: 6px; font-weight: 700; color: #1e293b;">Niveau 3</td>
-                <td style="padding: 6px; color: #64748b;">6 min</td>
-                <td style="padding: 6px; color: #64748b;">25 step/min</td>
+              <tr style="border-bottom: 1px solid var(--mc-border, #e2e8f0);">
+                <td style="padding: 6px; font-weight: 700; color: var(--mc-heading, #0f172a);">Niveau 3</td>
+                <td style="padding: 6px; color: var(--mc-text-muted, #64748b);">6 min</td>
+                <td style="padding: 6px; color: var(--mc-text-muted, #64748b);">25 step/min</td>
                 <td style="padding: 4px 6px; text-align: right;">
                   <input type="number" name="st_chester_l3" class="mp-st-input js-st-test-input" min="40" max="220" placeholder="fx 128" style="width: 110px !important; display: inline-block;">
                 </td>
               </tr>
-              <tr style="border-bottom: 1px solid #f1f5f9;">
-                <td style="padding: 6px; font-weight: 700; color: #1e293b;">Niveau 4</td>
-                <td style="padding: 6px; color: #64748b;">8 min</td>
-                <td style="padding: 6px; color: #64748b;">30 step/min</td>
+              <tr style="border-bottom: 1px solid var(--mc-border, #e2e8f0);">
+                <td style="padding: 6px; font-weight: 700; color: var(--mc-heading, #0f172a);">Niveau 4</td>
+                <td style="padding: 6px; color: var(--mc-text-muted, #64748b);">8 min</td>
+                <td style="padding: 6px; color: var(--mc-text-muted, #64748b);">30 step/min</td>
                 <td style="padding: 4px 6px; text-align: right;">
                   <input type="number" name="st_chester_l4" class="mp-st-input js-st-test-input" min="40" max="220" placeholder="valgfri" style="width: 110px !important; display: inline-block;">
                 </td>
               </tr>
               <tr>
-                <td style="padding: 6px; font-weight: 700; color: #1e293b;">Niveau 5</td>
-                <td style="padding: 6px; color: #64748b;">10 min</td>
-                <td style="padding: 6px; color: #64748b;">35 step/min</td>
+                <td style="padding: 6px; font-weight: 700; color: var(--mc-heading, #0f172a);">Niveau 5</td>
+                <td style="padding: 6px; color: var(--mc-text-muted, #64748b);">10 min</td>
+                <td style="padding: 6px; color: var(--mc-text-muted, #64748b);">35 step/min</td>
                 <td style="padding: 4px 6px; text-align: right;">
                   <input type="number" name="st_chester_l5" class="mp-st-input js-st-test-input" min="40" max="220" placeholder="valgfri" style="width: 110px !important; display: inline-block;">
                 </td>
@@ -286,12 +220,12 @@
       <!-- Venstre Hero-kort -->
       <div class="mp-results-left">
         <div class="mp-result-box mp-result-box-primary mp-hero-fullheight" style="flex-direction: column; align-items: stretch; justify-content: center; padding: 1.25rem; text-align: center;">
-          <div style="text-transform: uppercase; letter-spacing: 0.05em; font-size: 0.8rem; margin-bottom: 0.25rem; color: #1e40af; font-weight: 700;">
+          <div style="text-transform: uppercase; letter-spacing: 0.05em; font-size: 0.8rem; margin-bottom: 0.25rem; color: var(--mp-primary-text); font-weight: 700;">
             Estimeret Kondital
           </div>
           
-          <div class="js-st-fitness" style="font-size: 3.8rem; font-weight: 900; color: #1e3a8a; line-height: 1; margin: 0.25rem 0;">-</div>
-          <div style="font-size: 0.95rem; font-weight: 800; color: #3b82f6;">ml/kg/min</div>
+          <div class="js-st-fitness" style="font-size: 3.8rem; font-weight: 900; color: var(--mp-primary-strong); line-height: 1; margin: 0.25rem 0;">-</div>
+          <div style="font-size: 0.95rem; font-weight: 800; color: var(--mp-primary-text);">ml/kg/min</div>
 
           <div class="mp-fitness-continuum" style="margin-top: 0.85rem;">
             <div class="mp-continuum-bar-wrapper">
@@ -300,11 +234,11 @@
                 <div class="mp-segment" style="background: #f97316;"></div>
                 <div class="mp-segment" style="background: #eab308;"></div>
                 <div class="mp-segment" style="background: #22c55e;"></div>
-                <div class="mp-segment" style="background: #3b82f6;"></div>
+                <div class="mp-segment" style="background: var(--mp-primary);"></div>
               </div>
               <div class="js-st-continuum-marker mp-continuum-marker" style="display: none;"></div>
             </div>
-            <div class="mp-continuum-labels" style="display: flex; justify-content: space-between; font-size: 0.65rem; color: #64748b; font-weight: 700; margin-top: 4px; text-transform: uppercase;">
+            <div class="mp-continuum-labels" style="display: flex; justify-content: space-between; font-size: 0.65rem; color: var(--mc-text-muted, #64748b); font-weight: 700; margin-top: 4px; text-transform: uppercase;">
               <span>Lav</span>
               <span>Høj</span>
             </div>
@@ -322,19 +256,19 @@
         
         <div class="mp-result-box-split js-st-harvard-box" style="padding: 0.85rem 1rem; align-items: center; justify-content: space-between; gap: 0.5rem; display: none;">
           <div class="mp-box-left" style="min-width: 0;">
-            <div style="font-weight: 800; font-size: 0.825rem; color: #475569; line-height: 1.2;">Fitness Index<br><span style="font-size: 0.675rem; color: #94a3b8; font-weight: 600;">(Harvard score)</span></div>
+            <div style="font-weight: 800; font-size: 0.825rem; color: var(--mc-text-muted, #64748b); line-height: 1.2;">Fitness Index<br><span style="font-size: 0.675rem; color: var(--mc-text-muted, #64748b); font-weight: 600;">(Harvard score)</span></div>
           </div>
           <div class="mp-box-right" style="text-align: right; flex-shrink: 0;">
-            <div class="js-st-fitness-index" style="font-weight: 900; font-size: 1.35rem; color: #0f172a;">-</div>
+            <div class="js-st-fitness-index" style="font-weight: 900; font-size: 1.35rem; color: var(--mc-heading, #0f172a);">-</div>
           </div>
         </div>
 
-        <div class="mp-result-box-split" style="padding: 0.85rem 1rem; align-items: flex-start; flex-direction: column; justify-content: center; background: #f8fafc; gap: 0.25rem;">
+        <div class="mp-result-box-split" style="padding: 0.85rem 1rem; align-items: flex-start; flex-direction: column; justify-content: center; background: var(--mc-surface, #f8fafc); gap: 0.25rem;">
           <div style="display: flex; align-items: center; gap: 0.35rem; width: 100%;">
             <span style="font-size: 0.85rem;">ℹ️</span>
-            <strong style="font-weight: 800; font-size: 0.8rem; color: #334155;" class="js-st-info-title">Valgt Steptest</strong>
+            <strong style="font-weight: 800; font-size: 0.8rem; color: var(--mc-text, #334155);" class="js-st-info-title">Valgt Steptest</strong>
           </div>
-          <div style="font-size: 0.725rem; color: #64748b; line-height: 1.35;" class="js-st-info-desc">
+          <div style="font-size: 0.725rem; color: var(--mc-text-muted, #64748b); line-height: 1.35;" class="js-st-info-desc">
             Indtast dine måledata for at se dit kondital.
           </div>
         </div>
@@ -343,14 +277,14 @@
     </div>
 
     <!-- POPUP OVERLAY FOR NORM-TABEL -->
-    <div class="js-st-popup" style="display: none; position: absolute !important; top: 0; bottom: 0; left: 0; right: 0; background: #ffffff; z-index: 30; padding: 1rem 1.25rem; box-sizing: border-box; border-radius: 10px; border: 1px solid #cbd5e1; flex-direction: column; align-items: stretch; justify-content: flex-start; overflow-y: auto; box-shadow: 0 10px 25px -5px rgba(0,0,0,0.15);">
-      <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.6rem; border-bottom: 1.5px solid #e2e8f0; padding-bottom: 0.4rem; flex-shrink: 0;">
-        <div style="margin: 0; color: #0f172a; font-size: 0.95rem; font-weight: 800;">Kondital for din alder</div>
-        <button type="button" class="js-st-popup-close" style="background: none; border: none; font-size: 1.6rem; line-height: 1; cursor: pointer; color: #64748b; padding: 0;">&times;</button>
+    <div class="js-st-popup" style="display: none; position: absolute !important; top: 0; bottom: 0; left: 0; right: 0; background: var(--mc-surface-elevated, #ffffff); z-index: 30; padding: 1rem 1.25rem; box-sizing: border-box; border-radius: 10px; border: 1px solid var(--mc-border-strong, #cbd5e1); flex-direction: column; align-items: stretch; justify-content: flex-start; overflow-y: auto; box-shadow: 0 10px 25px -5px rgba(0,0,0,0.15);">
+      <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.6rem; border-bottom: 1.5px solid var(--mc-border, #e2e8f0); padding-bottom: 0.4rem; flex-shrink: 0;">
+        <div style="margin: 0; color: var(--mc-heading, #0f172a); font-size: 0.95rem; font-weight: 800;">Kondital for din alder</div>
+        <button type="button" class="js-st-popup-close" style="background: none; border: none; font-size: 1.6rem; line-height: 1; cursor: pointer; color: var(--mc-text-muted, #64748b); padding: 0;">&times;</button>
       </div>
 
       <div style="flex: 1; overflow-y: auto;">
-        <table style="width: 100%; display: table; text-align: left; border-collapse: collapse; background: #ffffff;">
+        <table style="width: 100%; display: table; text-align: left; border-collapse: collapse; background: var(--mc-surface-elevated, #ffffff);">
           <tbody class="js-st-table-body"></tbody>
         </table>
       </div>

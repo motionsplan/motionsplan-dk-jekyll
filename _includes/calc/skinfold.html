@@ -3,7 +3,7 @@
 
 <div class="mp-calc-card vbt-premium-card" data-calculator="{{ data_id }}" data-ui-module="skinfold-ui">
   <!-- Header -->
-  <div class="mp-calc-header vbt-header-spacing" style="border-bottom: 2px solid #e2e8f0; padding-bottom: 1rem; margin-bottom: 1.5rem;">
+  <div class="mp-calc-header vbt-header-spacing" style="border-bottom: 2px solid var(--mc-border, #e2e8f0); padding-bottom: 1rem; margin-bottom: 1.5rem;">
     <h3 class="mp-calc-title" style="margin: 0;">{{ calc_title }}</h3>
 
     <div style="display: flex; align-items: center; gap: 12px;">
@@ -47,7 +47,7 @@
       </div>
     </div>
     <!-- Alders-advarsel (Skjult som standard) -->
-    <div class="js-age-warning" style="display: none; margin-bottom: 1.5rem; padding: 0.75rem 1rem; background-color: #fffbeb; border: 1px solid #fde68a; border-radius: 8px; color: #92400e; font-size: 0.875rem; line-height: 1.4;">
+    <div class="js-age-warning" style="display: none; margin-bottom: 1.5rem; padding: 0.75rem 1rem; background-color: var(--mp-warning-soft); border: 1px solid var(--mp-warning-border); border-radius: 8px; color: var(--mp-warning-text); font-size: 0.875rem; line-height: 1.4;">
       <strong>⚠️ Bemærk:</strong> <span class="js-age-warning-text"></span>
     </div>
 
@@ -72,7 +72,7 @@
             <div class="mp-hero-label">ESTIMERET FEDTPROCENT</div>
             <div class="mp-hero-value"><span data-result="fat-pct">0.0</span><small> %</small></div>
             <!-- NY: Standardafvigelse / SEE -->
-            <div class="js-sd-text" style="font-size: 0.72rem; font-weight: 600; color: #64748b; margin-top: 0.25rem;">
+            <div class="js-sd-text" style="font-size: 0.72rem; font-weight: 600; color: var(--mc-text-muted, #64748b); margin-top: 0.25rem;">
             -
             </div>
           </div>
@@ -108,7 +108,7 @@
       </button>
     </div>
 
-    <div style="text-align: center; margin-top: 1.5rem; font-size: 0.75rem; color: #94a3b8; font-weight: 600; letter-spacing: 0.5px;">
+    <div style="text-align: center; margin-top: 1.5rem; font-size: 0.75rem; color: var(--mc-text-muted, #64748b); font-weight: 600; letter-spacing: 0.5px;">
         &copy; motionsplan.dk
       </div>
 

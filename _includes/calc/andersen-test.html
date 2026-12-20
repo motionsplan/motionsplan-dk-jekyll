@@ -1,65 +1,10 @@
-
-<style>
-  .mp-calc-card { position: relative !important; }
-  .mp-at-input { height: 42px !important; border-radius: 8px !important; text-align: center !important; font-weight: 800 !important; box-sizing: border-box !important; padding: 0 6px !important; border: 1.5px solid #cbd5e1 !important; background: #ffffff !important; margin: 0 !important; }
-
-  /* EEN LINJE FORM GRID */
-  .mp-at-inline-grid {
-    display: flex;
-    gap: 0.5rem;
-    margin-bottom: 1.25rem;
-    align-items: flex-start;
-    flex-wrap: nowrap;
-  }
-
-  /* FORMEL BADGE STYLES */
-  .mp-at-auto-badge { background: #eff6ff; border: 1.5px solid #bfdbfe; border-radius: 12px; padding: 0.75rem 1rem; display: flex; flex-direction: column; gap: 0.25rem; }
-  .mp-at-badge-header { display: flex; justify-content: space-between; align-items: center; width: 100%; gap: 0.5rem; }
-  .mp-at-badge-title-group { display: flex; align-items: center; gap: 0.4rem; flex-wrap: wrap; }
-  .mp-at-badge-title { font-size: 0.85rem; font-weight: 800; color: #0f172a; }
-  .mp-at-rec-tag { font-size: 0.65rem; font-weight: 800; color: #1e40af; background: #dbeafe; padding: 2px 6px; border-radius: 5px; }
-
-  .mp-at-btn-gear { background: #ffffff !important; border: 1px solid #93c5fd !important; color: #2563eb !important; font-size: 1rem !important; width: 34px !important; height: 34px !important; border-radius: 8px !important; cursor: pointer !important; display: flex !important; align-items: center !important; justify-content: center !important; transition: all 0.15s ease !important; padding: 0 !important; }
-  .mp-at-btn-gear:hover { background: #2563eb !important; color: #ffffff !important; border-color: #2563eb !important; }
-
-  .mp-at-picker-list { display: flex; flex-direction: column; gap: 0.5rem; }
-  .mp-at-picker-card { background: #ffffff; border: 2px solid #e2e8f0; border-radius: 10px; padding: 0.75rem 0.9rem; cursor: pointer; transition: all 0.15s ease; text-align: left; }
-  .mp-at-picker-card:hover:not(.is-selected) { border-color: #93c5fd; background: #f8fafc; }
-  .mp-at-picker-card.is-selected { border-color: #2563eb; background: #eff6ff; box-shadow: 0 4px 12px rgba(37, 99, 235, 0.12); }
-  .mp-at-check-icon { width: 20px; height: 20px; border-radius: 50%; background: #e2e8f0; color: #94a3b8; font-size: 0.7rem; font-weight: 900; display: flex; align-items: center; justify-content: center; }
-  .mp-at-picker-card.is-selected .mp-at-check-icon { background: #2563eb; color: #ffffff; }
-
-  /* BADGE KNAP I HERO */
-  .mp-badge-btn-hero {
-    margin-top: 0.85rem;
-    border: none;
-    cursor: pointer;
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    gap: 0.35rem;
-    font-size: 0.8rem;
-    font-weight: 800;
-    padding: 0.35rem 0.75rem;
-    border-radius: 6px;
-    background: #e2e8f0;
-    color: #64748b;
-    transition: all 0.15s ease;
-    align-self: center;
-  }
-  .mp-badge-btn-hero:hover {
-    transform: translateY(-1px);
-    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
-  }
-</style>
-
 <div class="mp-calc-card vbt-premium-card" data-calculator="andersen-test" data-ui-module="andersen-test-ui" style="max-width: 680px; margin: 0 auto; position: relative;">
 
   <!-- Header -->
-  <div class="mp-calc-header" style="border-bottom: 2px solid #e2e8f0; padding-bottom: 0.85rem; margin-bottom: 1.15rem; display: flex; justify-content: space-between; align-items: flex-start;">
+  <div class="mp-calc-header" style="border-bottom: 2px solid var(--mc-border, #e2e8f0); padding-bottom: 0.85rem; margin-bottom: 1.15rem; display: flex; justify-content: space-between; align-items: flex-start;">
     <div>
       <h3 class="mp-calc-title" style="margin: 0 0 4px 0;">🏃‍♂️ Andersen-test</h3>
-      <p style="margin: 0; font-size: 0.825rem; color: #64748b; font-weight: 500;">
+      <p style="margin: 0; font-size: 0.825rem; color: var(--mc-text-muted, #64748b); font-weight: 500;">
         Estimer dit kondital ved at løbe 15 sekunders intervaller / 15 sekunders pause i 10 minutter.
       </p>
     </div>
@@ -72,29 +17,29 @@
   <div class="mp-at-inline-grid">
     <!-- Distance -->
     <div style="flex: 1.1; min-width: 0;">
-      <label style="font-size: 0.775rem; font-weight: 800; color: #0f172a; display: block; margin-bottom: 0.35rem; white-space: nowrap;">Distance <span style="font-weight: 600; color: #64748b;">(meter)</span></label>
+      <label style="font-size: 0.775rem; font-weight: 800; color: var(--mc-heading, #0f172a); display: block; margin-bottom: 0.35rem; white-space: nowrap;">Distance <span style="font-weight: 600; color: var(--mc-text-muted, #64748b);">(meter)</span></label>
       <input type="number" name="at_distance" class="mp-at-input js-at-input" min="300" max="3000" step="5" placeholder="1150" value="1150" style="width:100%;">
     </div>
 
     <!-- Alder -->
     <div style="flex: 0.8; min-width: 0;">
-      <label style="font-size: 0.775rem; font-weight: 800; color: #0f172a; display: block; margin-bottom: 0.35rem; white-space: nowrap;">Alder <span style="font-weight: 600; color: #64748b;">(år)</span></label>
+      <label style="font-size: 0.775rem; font-weight: 800; color: var(--mc-heading, #0f172a); display: block; margin-bottom: 0.35rem; white-space: nowrap;">Alder <span style="font-weight: 600; color: var(--mc-text-muted, #64748b);">(år)</span></label>
       <input type="number" name="at_age" class="mp-at-input js-at-input" min="6" max="90" placeholder="12" value="12" style="width:100%;">
     </div>
 
     <!-- Valgfri Vægt -->
     <div style="flex: 1.1; min-width: 0;">
-      <label style="font-size: 0.775rem; font-weight: 800; color: #0f172a; display: block; margin-bottom: 0.35rem; white-space: nowrap;">Valgfri vægt <span style="font-weight: 600; color: #64748b;">(kg)</span></label>
+      <label style="font-size: 0.775rem; font-weight: 800; color: var(--mc-heading, #0f172a); display: block; margin-bottom: 0.35rem; white-space: nowrap;">Valgfri vægt <span style="font-weight: 600; color: var(--mc-text-muted, #64748b);">(kg)</span></label>
       <input type="number" name="at_weight" class="mp-at-input js-at-input" min="15" max="200" step="0.1" placeholder="45" style="width:100%;">
-      <div class="js-at-weight-helper" style="font-size: 0.625rem; color: #94a3b8; font-weight: 600; margin-top: 4px; text-align: center; white-space: nowrap;">
+      <div class="js-at-weight-helper" style="font-size: 0.625rem; color: var(--mc-text-muted, #64748b); font-weight: 600; margin-top: 4px; text-align: center; white-space: nowrap;">
         Valgfri (kræves kun v. Aadland)
       </div>
     </div>
 
     <!-- Køn Toggle med dynamiske labels -->
     <div style="flex: 1.2; min-width: 0;">
-      <label style="font-size: 0.775rem; font-weight: 800; color: #0f172a; display: block; margin-bottom: 0.35rem; white-space: nowrap;">Køn</label>
-      <div style="height: 42px; display: flex; background: #f1f5f9; border-radius: 8px; padding: 2px; border: 1.5px solid #cbd5e1; box-sizing: border-box;">
+      <label style="font-size: 0.775rem; font-weight: 800; color: var(--mc-heading, #0f172a); display: block; margin-bottom: 0.35rem; white-space: nowrap;">Køn</label>
+      <div style="height: 42px; display: flex; background: var(--mc-surface-muted, #f1f5f9); border-radius: 8px; padding: 2px; border: 1.5px solid var(--mc-border-strong, #cbd5e1); box-sizing: border-box;">
         <label style="flex: 1; margin: 0; position: relative; cursor: pointer;">
           <input type="radio" name="at_gender" value="male" class="js-at-input" checked style="display:none;">
           <div class="js-at-label-male" style="height: 100%; display: flex; align-items: center; justify-content: center; font-size: 0.825rem; font-weight: 800; border-radius: 6px; transition: all 0.15s ease;">Dreng</div>
@@ -109,7 +54,7 @@
 
   <!-- 2. FORMEL VÆLGER SEKTION -->
   <div style="margin-bottom: 1.25rem;">
-    <label style="font-size: 0.775rem; font-weight: 800; color: #334155; display: block; margin-bottom: 0.5rem;">
+    <label style="font-size: 0.775rem; font-weight: 800; color: var(--mc-text, #334155); display: block; margin-bottom: 0.5rem;">
       2. Vælg beregningsformel
     </label>
 
@@ -133,14 +78,14 @@
       <!-- Venstre: Kondital, Slider & Badge/Tabel-knap -->
       <div class="mp-results-left">
         <div class="mp-result-box mp-result-box-primary mp-hero-fullheight" style="flex-direction: column; align-items: stretch; justify-content: center; padding: 1.25rem; text-align: center;">
-          <div style="text-transform: uppercase; letter-spacing: 0.05em; font-size: 0.8rem; margin-bottom: 0.25rem; color: #1e40af; font-weight: 700;">
+          <div style="text-transform: uppercase; letter-spacing: 0.05em; font-size: 0.8rem; margin-bottom: 0.25rem; color: var(--mp-primary-text); font-weight: 700;">
             Estimeret Kondital
           </div>
           
-          <div class="js-at-fitness" style="font-size: 3.8rem; font-weight: 900; color: #1e3a8a; line-height: 1; margin: 0.25rem 0;">-</div>
-          <div style="font-size: 0.95rem; font-weight: 800; color: #3b82f6;">ml/kg/min</div>
+          <div class="js-at-fitness" style="font-size: 3.8rem; font-weight: 900; color: var(--mp-primary-strong); line-height: 1; margin: 0.25rem 0;">-</div>
+          <div style="font-size: 0.95rem; font-weight: 800; color: var(--mp-primary-text);">ml/kg/min</div>
           
-          <div class="js-at-sd-text" style="font-size: 0.7rem; font-weight: 600; color: #64748b; margin-top: 0.2rem;">
+          <div class="js-at-sd-text" style="font-size: 0.7rem; font-weight: 600; color: var(--mc-text-muted, #64748b); margin-top: 0.2rem;">
             ± 4.2 ml/kg/min
           </div>
 
@@ -152,11 +97,11 @@
                 <div class="mp-segment" style="background: #f97316;"></div>
                 <div class="mp-segment" style="background: #eab308;"></div>
                 <div class="mp-segment" style="background: #22c55e;"></div>
-                <div class="mp-segment" style="background: #3b82f6;"></div>
+                <div class="mp-segment" style="background: var(--mp-primary);"></div>
               </div>
               <div class="js-at-continuum-marker mp-continuum-marker" style="display: none;"></div>
             </div>
-            <div class="mp-continuum-labels" style="display: flex; justify-content: space-between; font-size: 0.65rem; color: #64748b; font-weight: 700; margin-top: 4px; text-transform: uppercase;">
+            <div class="mp-continuum-labels" style="display: flex; justify-content: space-between; font-size: 0.65rem; color: var(--mc-text-muted, #64748b); font-weight: 700; margin-top: 4px; text-transform: uppercase;">
               <span>Lav</span>
               <span>Høj</span>
             </div>
@@ -176,21 +121,21 @@
         <!-- Boks 1: Iltoptagelse -->
         <div class="mp-result-box-split" style="padding: 0.85rem 1rem; align-items: center; justify-content: space-between; gap: 0.5rem;">
           <div class="mp-box-left" style="min-width: 0;">
-            <div style="font-weight: 800; font-size: 0.825rem; color: #475569; line-height: 1.2;">Maksimal<br>iltoptagelse</div>
+            <div style="font-weight: 800; font-size: 0.825rem; color: var(--mc-text-muted, #64748b); line-height: 1.2;">Maksimal<br>iltoptagelse</div>
           </div>
           <div class="mp-box-right" style="text-align: right; line-height: 1; flex-shrink: 0;">
-            <div class="js-at-vo2max" style="font-weight: 900; font-size: 1.4rem; color: #0f172a;">-</div>
-            <div style="font-size: 0.65rem; color: #64748b; font-weight: 700; margin-top: 2px;">L/min</div>
+            <div class="js-at-vo2max" style="font-weight: 900; font-size: 1.4rem; color: var(--mc-heading, #0f172a);">-</div>
+            <div style="font-size: 0.65rem; color: var(--mc-text-muted, #64748b); font-weight: 700; margin-top: 2px;">L/min</div>
           </div>
         </div>
 
         <!-- Boks 2: Anvendt Formel Info -->
-        <div class="mp-result-box-split" style="padding: 0.85rem 1rem; align-items: flex-start; flex-direction: column; justify-content: center; background: #f8fafc; gap: 0.25rem;">
+        <div class="mp-result-box-split" style="padding: 0.85rem 1rem; align-items: flex-start; flex-direction: column; justify-content: center; background: var(--mc-surface, #f8fafc); gap: 0.25rem;">
           <div style="display: flex; align-items: center; gap: 0.35rem; width: 100%;">
             <span style="font-size: 0.85rem;" class="js-at-info-icon">ℹ️</span>
-            <strong style="font-weight: 800; font-size: 0.8rem; color: #334155;" class="js-at-formula-title">Anvendt formel</strong>
+            <strong style="font-weight: 800; font-size: 0.8rem; color: var(--mc-text, #334155);" class="js-at-formula-title">Anvendt formel</strong>
           </div>
-          <div style="font-size: 0.725rem; color: #64748b; line-height: 1.35;" class="js-at-formula-desc">
+          <div style="font-size: 0.725rem; color: var(--mc-text-muted, #64748b); line-height: 1.35;" class="js-at-formula-desc">
             Indtast distance for at beregne.
           </div>
         </div>
@@ -199,14 +144,14 @@
     </div>
 
     <!-- POPUP OVERLAY FOR NORM-TABEL -->
-    <div class="js-at-popup" style="display: none; position: absolute !important; top: 0; bottom: 0; left: 0; right: 0; background: #ffffff; z-index: 30; padding: 1rem 1.25rem; box-sizing: border-box; border-radius: 10px; border: 1px solid #cbd5e1; flex-direction: column; align-items: stretch; justify-content: flex-start; overflow-y: auto; box-shadow: 0 10px 25px -5px rgba(0,0,0,0.15);">
-      <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.6rem; border-bottom: 1.5px solid #e2e8f0; padding-bottom: 0.4rem; flex-shrink: 0;">
-        <h4 style="margin: 0; color: #0f172a; font-size: 0.95rem; font-weight: 800;">Kondital for din alder</h4>
-        <button type="button" class="js-at-popup-close" style="background: none; border: none; font-size: 1.6rem; line-height: 1; cursor: pointer; color: #64748b; padding: 0;">&times;</button>
+    <div class="js-at-popup" style="display: none; position: absolute !important; top: 0; bottom: 0; left: 0; right: 0; background: var(--mc-surface-elevated, #ffffff); z-index: 30; padding: 1rem 1.25rem; box-sizing: border-box; border-radius: 10px; border: 1px solid var(--mc-border-strong, #cbd5e1); flex-direction: column; align-items: stretch; justify-content: flex-start; overflow-y: auto; box-shadow: 0 10px 25px -5px rgba(0,0,0,0.15);">
+      <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.6rem; border-bottom: 1.5px solid var(--mc-border, #e2e8f0); padding-bottom: 0.4rem; flex-shrink: 0;">
+        <h4 style="margin: 0; color: var(--mc-heading, #0f172a); font-size: 0.95rem; font-weight: 800;">Kondital for din alder</h4>
+        <button type="button" class="js-at-popup-close" style="background: none; border: none; font-size: 1.6rem; line-height: 1; cursor: pointer; color: var(--mc-text-muted, #64748b); padding: 0;">&times;</button>
       </div>
 
       <div style="flex: 1; overflow-y: auto;">
-        <table style="width: 100%; display: table; text-align: left; border-collapse: collapse; background: #ffffff;">
+        <table style="width: 100%; display: table; text-align: left; border-collapse: collapse; background: var(--mc-surface-elevated, #ffffff);">
           <tbody class="js-at-table-body">
             <!-- Udfyldes dynamisk i JS -->
           </tbody>

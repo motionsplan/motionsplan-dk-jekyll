@@ -1,15 +1,14 @@
-
-<div class="mp-calc-card" data-calculator="kondital-master" style="max-width: 720px; margin: 0 auto; position: relative; background: #ffffff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 1.25rem; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05);">
+<div class="mp-calc-card" data-calculator="kondital-master" style="max-width: 720px; margin: 0 auto; position: relative; background: var(--mc-surface-elevated, #ffffff); border: 1px solid var(--mc-border, #e2e8f0); border-radius: 12px; padding: 1.25rem; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05);">
 
   <!-- Header -->
   <div class="mp-calc-header" style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.35rem;">
-    <div class="mp-calc-title" style="margin: 0; font-size: 1.25rem; font-weight: 800; color: #0f172a;">Kondital Beregner: Sofatests</div>
+    <div class="mp-calc-title" style="margin: 0; font-size: 1.25rem; font-weight: 800; color: var(--mc-heading, #0f172a);">Kondital Beregner: Sofatests</div>
     <div data-html2canvas-ignore="true">
       <img src="/assets/images/logo-40x40.png" alt="Motionsplan.dk" style="width: 32px; height: 32px; object-fit: contain; border-radius: 6px;">
     </div>
   </div>
   
-  <p class="mp-calc-description" style="margin-top: 0.25rem; margin-bottom: 0.75rem; font-size: 0.85rem; color: #64748b; line-height: 1.4;">
+  <p class="mp-calc-description" style="margin-top: 0.25rem; margin-bottom: 0.75rem; font-size: 0.85rem; color: var(--mc-text-muted, #64748b); line-height: 1.4;">
     Beregn dit kondital (VO₂max) ud fra en løbetur eller sofatests.
   </p>
 
@@ -17,71 +16,71 @@
   <div class="js-kt-mode-selector" data-html2canvas-ignore="true" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 0.6rem; margin-bottom: 1.25rem;">
     
     <!-- Kort 1: Løbetur (Tokmakidis) -->
-    <button type="button" class="js-kt-mode-btn mp-card-btn is-active" data-mode="tokmakidis" style="position: relative; padding: 0.85rem 0.75rem; border: 2px solid #2563eb; border-radius: 10px; background: #eff6ff; text-align: left; cursor: pointer; transition: all 0.2s ease; min-height: 86px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: space-between;">
+    <button type="button" class="js-kt-mode-btn mp-card-btn is-active" data-mode="tokmakidis" style="position: relative; padding: 0.85rem 0.75rem; border: 2px solid var(--mp-primary); border-radius: 10px; background: var(--mp-primary-soft); text-align: left; cursor: pointer; transition: all 0.2s ease; min-height: 86px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: space-between;">
       <div>
-        <div style="font-weight: 800; font-size: 0.9rem; color: #0f172a; margin-bottom: 2px;">🏃 Løbetur (Tid & km)</div>
-        <div style="font-size: 0.72rem; color: #64748b; line-height: 1.3; margin-bottom: 4px;">All-out løbetur på flad rute.</div>
-        <div style="font-size: 0.73rem; color: #2563eb; font-weight: 700; padding-right: 48px;">Tokmakidis et al (1987)</div>
+        <div style="font-weight: 800; font-size: 0.9rem; color: var(--mc-heading, #0f172a); margin-bottom: 2px;">🏃 Løbetur (Tid & km)</div>
+        <div style="font-size: 0.72rem; color: var(--mc-text-muted, #64748b); line-height: 1.3; margin-bottom: 4px;">All-out løbetur på flad rute.</div>
+        <div style="font-size: 0.73rem; color: var(--mp-primary-text); font-weight: 700; padding-right: 48px;">Tokmakidis et al (1987)</div>
       </div>
-      <div class="js-kt-card-badge" data-badge="tokmakidis" style="position: absolute; bottom: 8px; right: 8px; font-size: 0.75rem; font-weight: 900; padding: 3px 8px; border-radius: 6px; background: #cbd5e1; color: #475569; transition: all 0.2s ease;">-</div>
+      <div class="js-kt-card-badge" data-badge="tokmakidis" style="position: absolute; bottom: 8px; right: 8px; font-size: 0.75rem; font-weight: 900; padding: 3px 8px; border-radius: 6px; background: #cbd5e1; color: var(--mc-text-muted, #64748b); transition: all 0.2s ease;">-</div>
     </button>
 
     <!-- Kort 2: Hvilepuls & maxpuls (Uth) -->
-    <button type="button" class="js-kt-mode-btn mp-card-btn" data-mode="uth" style="position: relative; padding: 0.85rem 0.75rem; border: 2px solid #e2e8f0; border-radius: 10px; background: #ffffff; text-align: left; cursor: pointer; transition: all 0.2s ease; min-height: 86px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: space-between;">
+    <button type="button" class="js-kt-mode-btn mp-card-btn" data-mode="uth" style="position: relative; padding: 0.85rem 0.75rem; border: 2px solid var(--mc-border, #e2e8f0); border-radius: 10px; background: var(--mc-surface-elevated, #ffffff); text-align: left; cursor: pointer; transition: all 0.2s ease; min-height: 86px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: space-between;">
       <div>
-        <div style="font-weight: 800; font-size: 0.9rem; color: #0f172a; margin-bottom: 2px;">💓 Hvilepuls & maxpuls</div>
-        <div style="font-size: 0.72rem; color: #64748b; line-height: 1.3; margin-bottom: 4px;">Kræver både hvilepuls & maxpuls.</div>
-        <div style="font-size: 0.73rem; color: #2563eb; font-weight: 700; padding-right: 48px;">Uth et al (2004)</div>
+        <div style="font-weight: 800; font-size: 0.9rem; color: var(--mc-heading, #0f172a); margin-bottom: 2px;">💓 Hvilepuls & maxpuls</div>
+        <div style="font-size: 0.72rem; color: var(--mc-text-muted, #64748b); line-height: 1.3; margin-bottom: 4px;">Kræver både hvilepuls & maxpuls.</div>
+        <div style="font-size: 0.73rem; color: var(--mp-primary-text); font-weight: 700; padding-right: 48px;">Uth et al (2004)</div>
       </div>
-      <div class="js-kt-card-badge" data-badge="uth" style="position: absolute; bottom: 8px; right: 8px; font-size: 0.75rem; font-weight: 900; padding: 3px 8px; border-radius: 6px; background: #cbd5e1; color: #475569; transition: all 0.2s ease;">-</div>
+      <div class="js-kt-card-badge" data-badge="uth" style="position: absolute; bottom: 8px; right: 8px; font-size: 0.75rem; font-weight: 900; padding: 3px 8px; border-radius: 6px; background: #cbd5e1; color: var(--mc-text-muted, #64748b); transition: all 0.2s ease;">-</div>
     </button>
 
     <!-- Kort 3: Taljemål & hvilepuls (Nes / HUNT) -->
-    <button type="button" class="js-kt-mode-btn mp-card-btn" data-mode="nes" style="position: relative; padding: 0.85rem 0.75rem; border: 2px solid #e2e8f0; border-radius: 10px; background: #ffffff; text-align: left; cursor: pointer; transition: all 0.2s ease; min-height: 86px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: space-between;">
+    <button type="button" class="js-kt-mode-btn mp-card-btn" data-mode="nes" style="position: relative; padding: 0.85rem 0.75rem; border: 2px solid var(--mc-border, #e2e8f0); border-radius: 10px; background: var(--mc-surface-elevated, #ffffff); text-align: left; cursor: pointer; transition: all 0.2s ease; min-height: 86px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: space-between;">
       <div>
-        <div style="font-weight: 800; font-size: 0.9rem; color: #0f172a; margin-bottom: 2px;">📏 Taljemål & hvilepuls</div>
-        <div style="font-size: 0.72rem; color: #64748b; line-height: 1.3; margin-bottom: 4px;">Kræver taljemål & hvilepuls.</div>
-        <div style="font-size: 0.73rem; color: #2563eb; font-weight: 700; padding-right: 48px;">Nes et al (2011)</div>
+        <div style="font-weight: 800; font-size: 0.9rem; color: var(--mc-heading, #0f172a); margin-bottom: 2px;">📏 Taljemål & hvilepuls</div>
+        <div style="font-size: 0.72rem; color: var(--mc-text-muted, #64748b); line-height: 1.3; margin-bottom: 4px;">Kræver taljemål & hvilepuls.</div>
+        <div style="font-size: 0.73rem; color: var(--mp-primary-text); font-weight: 700; padding-right: 48px;">Nes et al (2011)</div>
       </div>
-      <div class="js-kt-card-badge" data-badge="nes" style="position: absolute; bottom: 8px; right: 8px; font-size: 0.75rem; font-weight: 900; padding: 3px 8px; border-radius: 6px; background: #cbd5e1; color: #475569; transition: all 0.2s ease;">-</div>
+      <div class="js-kt-card-badge" data-badge="nes" style="position: absolute; bottom: 8px; right: 8px; font-size: 0.75rem; font-weight: 900; padding: 3px 8px; border-radius: 6px; background: #cbd5e1; color: var(--mc-text-muted, #64748b); transition: all 0.2s ease;">-</div>
     </button>
 
     <!-- Kort 4: Aktivitet & kropsmål (Jackson / NASA) -->
-    <button type="button" class="js-kt-mode-btn mp-card-btn" data-mode="jackson" style="position: relative; padding: 0.85rem 0.75rem; border: 2px solid #e2e8f0; border-radius: 10px; background: #ffffff; text-align: left; cursor: pointer; transition: all 0.2s ease; min-height: 86px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: space-between;">
+    <button type="button" class="js-kt-mode-btn mp-card-btn" data-mode="jackson" style="position: relative; padding: 0.85rem 0.75rem; border: 2px solid var(--mc-border, #e2e8f0); border-radius: 10px; background: var(--mc-surface-elevated, #ffffff); text-align: left; cursor: pointer; transition: all 0.2s ease; min-height: 86px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: space-between;">
       <div>
-        <div style="font-weight: 800; font-size: 0.9rem; color: #0f172a; margin-bottom: 2px;">🛋️ Aktivitet & kropsmål</div>
-        <div style="font-size: 0.72rem; color: #64748b; line-height: 1.3; margin-bottom: 4px;">Hurtig! Ingen pulsdata krævet.</div>
-        <div style="font-size: 0.73rem; color: #2563eb; font-weight: 700; padding-right: 48px;">Jackson et al (1990)</div>
+        <div style="font-weight: 800; font-size: 0.9rem; color: var(--mc-heading, #0f172a); margin-bottom: 2px;">🛋️ Aktivitet & kropsmål</div>
+        <div style="font-size: 0.72rem; color: var(--mc-text-muted, #64748b); line-height: 1.3; margin-bottom: 4px;">Hurtig! Ingen pulsdata krævet.</div>
+        <div style="font-size: 0.73rem; color: var(--mp-primary-text); font-weight: 700; padding-right: 48px;">Jackson et al (1990)</div>
       </div>
-      <div class="js-kt-card-badge" data-badge="jackson" style="position: absolute; bottom: 8px; right: 8px; font-size: 0.75rem; font-weight: 900; padding: 3px 8px; border-radius: 6px; background: #cbd5e1; color: #475569; transition: all 0.2s ease;">-</div>
+      <div class="js-kt-card-badge" data-badge="jackson" style="position: absolute; bottom: 8px; right: 8px; font-size: 0.75rem; font-weight: 900; padding: 3px 8px; border-radius: 6px; background: #cbd5e1; color: var(--mc-text-muted, #64748b); transition: all 0.2s ease;">-</div>
     </button>
 
   </div>
 
-  <hr style="border: none; border-top: 1px solid #e2e8f0; margin: 0 0 1.25rem 0;">
+  <hr style="border: none; border-top: 1px solid var(--mc-border, #e2e8f0); margin: 0 0 1.25rem 0;">
 
   <!-- 1. Fælles Demografi -->
   <div style="display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1.25rem; align-items: flex-start;">
     <div class="mp-form-group" style="flex: 0 0 85px;">
-      <label style="font-size: 0.8rem; font-weight: 700; display: block; margin-bottom: 0.2rem;">Alder <span style="font-size: 0.7rem; color: #64748b; font-weight: normal;">(år)</span></label>
-      <input type="number" name="kt_age" class="mp-form-control js-kt-input" min="10" max="100" placeholder="40" value="40" style="width: 100%; padding: 0.4rem; text-align: center; border: 1px solid #cbd5e1; border-radius: 6px; box-sizing: border-box;">
+      <label style="font-size: 0.8rem; font-weight: 700; display: block; margin-bottom: 0.2rem;">Alder <span style="font-size: 0.7rem; color: var(--mc-text-muted, #64748b); font-weight: normal;">(år)</span></label>
+      <input type="number" name="kt_age" class="mp-form-control js-kt-input" min="10" max="100" placeholder="40" value="40" style="width: 100%; padding: 0.4rem; text-align: center; border: 1px solid var(--mc-border-strong, #cbd5e1); border-radius: 6px; box-sizing: border-box;">
     </div>
     
     <div class="mp-form-group" style="flex: 0 0 85px;">
-      <label style="font-size: 0.8rem; font-weight: 700; display: block; margin-bottom: 0.2rem;">Vægt <span style="font-size: 0.7rem; color: #64748b; font-weight: normal;">(kg)</span></label>
-      <input type="number" name="kt_weight" class="mp-form-control js-kt-input" min="30" max="200" placeholder="80" value="80" style="width: 100%; padding: 0.4rem; text-align: center; border: 1px solid #cbd5e1; border-radius: 6px; box-sizing: border-box;">
+      <label style="font-size: 0.8rem; font-weight: 700; display: block; margin-bottom: 0.2rem;">Vægt <span style="font-size: 0.7rem; color: var(--mc-text-muted, #64748b); font-weight: normal;">(kg)</span></label>
+      <input type="number" name="kt_weight" class="mp-form-control js-kt-input" min="30" max="200" placeholder="80" value="80" style="width: 100%; padding: 0.4rem; text-align: center; border: 1px solid var(--mc-border-strong, #cbd5e1); border-radius: 6px; box-sizing: border-box;">
     </div>
     
     <div class="mp-form-group" style="flex: 1; min-width: 140px;">
       <label style="font-size: 0.8rem; font-weight: 700; display: block; margin-bottom: 0.2rem;">Køn</label>
-      <div class="mp-toggle-group" style="display: flex; height: 38px; border: 1px solid #cbd5e1; border-radius: 6px; overflow: hidden;">
+      <div class="mp-toggle-group" style="display: flex; height: 38px; border: 1px solid var(--mc-border-strong, #cbd5e1); border-radius: 6px; overflow: hidden;">
         <label style="flex: 1; margin: 0; position: relative; cursor: pointer;">
           <input type="radio" name="kt_gender" value="male" class="js-kt-input" checked style="position: absolute; opacity: 0;">
-          <div class="mp-toggle-btn js-kt-gender-btn" data-gender="male" style="height: 100%; display: flex; align-items: center; justify-content: center; font-size: 0.85rem; font-weight: 700; background: #2563eb; color: #ffffff;">Mand</div>
+          <div class="mp-toggle-btn js-kt-gender-btn" data-gender="male" style="height: 100%; display: flex; align-items: center; justify-content: center; font-size: 0.85rem; font-weight: 700; background: var(--mp-primary); color: #ffffff;">Mand</div>
         </label>
         <label style="flex: 1; margin: 0; position: relative; cursor: pointer;">
           <input type="radio" name="kt_gender" value="female" class="js-kt-input" style="position: absolute; opacity: 0;">
-          <div class="mp-toggle-btn js-kt-gender-btn" data-gender="female" style="height: 100%; display: flex; align-items: center; justify-content: center; font-size: 0.85rem; font-weight: 700; background: #f8fafc; color: #475569;">Kvinde</div>
+          <div class="mp-toggle-btn js-kt-gender-btn" data-gender="female" style="height: 100%; display: flex; align-items: center; justify-content: center; font-size: 0.85rem; font-weight: 700; background: var(--mc-surface, #f8fafc); color: var(--mc-text-muted, #64748b);">Kvinde</div>
         </label>
       </div>
     </div>
@@ -93,15 +92,15 @@
   <div class="js-kt-section" data-section="tokmakidis" style="margin-bottom: 1.25rem;">
     <div style="display: flex; flex-wrap: wrap; gap: 0.75rem; align-items: flex-start;">
       <div class="mp-form-group" style="flex: 1; min-width: 130px;">
-        <label style="font-size: 0.8rem; font-weight: 700; display: block; margin-bottom: 0.2rem;">Distance <span style="font-size: 0.7rem; color: #64748b; font-weight: normal;">(km)</span></label>
-        <input type="number" name="kt_tok_dist" class="mp-form-control js-kt-input" step="0.01" min="1.5" max="42.2" placeholder="fx 5.0" style="width: 100%; padding: 0.4rem; text-align: center; border: 1px solid #cbd5e1; border-radius: 6px; box-sizing: border-box;">
+        <label style="font-size: 0.8rem; font-weight: 700; display: block; margin-bottom: 0.2rem;">Distance <span style="font-size: 0.7rem; color: var(--mc-text-muted, #64748b); font-weight: normal;">(km)</span></label>
+        <input type="number" name="kt_tok_dist" class="mp-form-control js-kt-input" step="0.01" min="1.5" max="42.2" placeholder="fx 5.0" style="width: 100%; padding: 0.4rem; text-align: center; border: 1px solid var(--mc-border-strong, #cbd5e1); border-radius: 6px; box-sizing: border-box;">
       </div>
       <div class="mp-form-group" style="flex: 1.2; min-width: 160px;">
-        <label style="font-size: 0.8rem; font-weight: 700; display: block; margin-bottom: 0.2rem;">Løbetid <span style="font-size: 0.7rem; color: #64748b; font-weight: normal;">(min & sek)</span></label>
+        <label style="font-size: 0.8rem; font-weight: 700; display: block; margin-bottom: 0.2rem;">Løbetid <span style="font-size: 0.7rem; color: var(--mc-text-muted, #64748b); font-weight: normal;">(min & sek)</span></label>
         <div style="display: flex; gap: 0.35rem; height: 38px;">
-          <input type="number" name="kt_tok_min" class="mp-form-control js-kt-input" min="3" max="300" placeholder="Min" style="flex: 1; padding: 0.4rem; text-align: center; border: 1px solid #cbd5e1; border-radius: 6px; box-sizing: border-box;">
-          <span style="display: flex; align-items: center; font-weight: 800; color: #64748b;">:</span>
-          <input type="number" name="kt_tok_sec" class="mp-form-control js-kt-input" min="0" max="59" placeholder="Sek" style="flex: 1; padding: 0.4rem; text-align: center; border: 1px solid #cbd5e1; border-radius: 6px; box-sizing: border-box;">
+          <input type="number" name="kt_tok_min" class="mp-form-control js-kt-input" min="3" max="300" placeholder="Min" style="flex: 1; padding: 0.4rem; text-align: center; border: 1px solid var(--mc-border-strong, #cbd5e1); border-radius: 6px; box-sizing: border-box;">
+          <span style="display: flex; align-items: center; font-weight: 800; color: var(--mc-text-muted, #64748b);">:</span>
+          <input type="number" name="kt_tok_sec" class="mp-form-control js-kt-input" min="0" max="59" placeholder="Sek" style="flex: 1; padding: 0.4rem; text-align: center; border: 1px solid var(--mc-border-strong, #cbd5e1); border-radius: 6px; box-sizing: border-box;">
         </div>
       </div>
     </div>
@@ -111,14 +110,14 @@
   <div class="js-kt-section" data-section="uth" style="display: none; margin-bottom: 1.25rem;">
     <div style="display: flex; flex-wrap: wrap; gap: 0.75rem; align-items: flex-start;">
       <div class="mp-form-group" style="flex: 1; min-width: 140px;">
-        <label style="font-size: 0.8rem; font-weight: 700; display: block; margin-bottom: 0.2rem;">Hvilepuls <span style="font-size: 0.7rem; color: #64748b; font-weight: normal;">(slag/min)</span></label>
-        <input type="number" name="kt_resthr" class="mp-form-control js-kt-input" min="30" max="120" placeholder="fx 60" style="width: 100%; padding: 0.4rem; text-align: center; border: 1px solid #cbd5e1; border-radius: 6px; box-sizing: border-box;">
+        <label style="font-size: 0.8rem; font-weight: 700; display: block; margin-bottom: 0.2rem;">Hvilepuls <span style="font-size: 0.7rem; color: var(--mc-text-muted, #64748b); font-weight: normal;">(slag/min)</span></label>
+        <input type="number" name="kt_resthr" class="mp-form-control js-kt-input" min="30" max="120" placeholder="fx 60" style="width: 100%; padding: 0.4rem; text-align: center; border: 1px solid var(--mc-border-strong, #cbd5e1); border-radius: 6px; box-sizing: border-box;">
       </div>
       <div class="mp-form-group" style="flex: 1.2; min-width: 160px; position: relative;">
-        <label style="font-size: 0.8rem; font-weight: 700; display: block; margin-bottom: 0.2rem;">Maxpuls <span style="font-size: 0.7rem; color: #64748b; font-weight: normal;">(slag/min)</span></label>
+        <label style="font-size: 0.8rem; font-weight: 700; display: block; margin-bottom: 0.2rem;">Maxpuls <span style="font-size: 0.7rem; color: var(--mc-text-muted, #64748b); font-weight: normal;">(slag/min)</span></label>
         <div style="display: flex; gap: 0.35rem; height: 38px;">
-          <input type="number" name="kt_maxhr" class="mp-form-control js-kt-input" min="130" max="220" placeholder="fx 185" style="flex: 1; min-width: 0; padding: 0.4rem; text-align: center; border: 1px solid #cbd5e1; border-radius: 6px; box-sizing: border-box;">
-          <button type="button" class="js-kt-estimate-btn" style="flex: 0 0 42px; width: 42px; padding: 0; font-size: 1.1rem; background: #f1f5f9; color: #475569; border: 1.5px solid #cbd5e1; border-radius: 8px; display: flex; align-items: center; justify-content: center; cursor: pointer;" title="Estimer maxpuls ud fra alder">🪄</button>
+          <input type="number" name="kt_maxhr" class="mp-form-control js-kt-input" min="130" max="220" placeholder="fx 185" style="flex: 1; min-width: 0; padding: 0.4rem; text-align: center; border: 1px solid var(--mc-border-strong, #cbd5e1); border-radius: 6px; box-sizing: border-box;">
+          <button type="button" class="js-kt-estimate-btn" style="flex: 0 0 42px; width: 42px; padding: 0; font-size: 1.1rem; background: var(--mc-surface-muted, #f1f5f9); color: var(--mc-text-muted, #64748b); border: 1.5px solid var(--mc-border-strong, #cbd5e1); border-radius: 8px; display: flex; align-items: center; justify-content: center; cursor: pointer;" title="Estimer maxpuls ud fra alder">🪄</button>
         </div>
         <div class="js-kt-maxhr-helper" style="position: absolute; bottom: -18px; right: 0; font-size: 0.65rem; color: #16a34a; font-weight: 600; display: none; white-space: nowrap;">✓ Tanaka (2001)</div>
       </div>
@@ -129,22 +128,22 @@
   <div class="js-kt-section" data-section="nes" style="display: none; margin-bottom: 1.25rem;">
     <div style="display: flex; flex-wrap: wrap; gap: 0.75rem; margin-bottom: 1rem;">
       <div class="mp-form-group" style="flex: 1; min-width: 130px;">
-        <label style="font-size: 0.8rem; font-weight: 700; display: block; margin-bottom: 0.2rem;">Taljemål <span style="font-size: 0.7rem; color: #64748b; font-weight: normal;">(cm)</span></label>
-        <input type="number" name="kt_waist" class="mp-form-control js-kt-input" placeholder="fx 85" style="width: 100%; padding: 0.4rem; text-align: center; border: 1px solid #cbd5e1; border-radius: 6px; box-sizing: border-box;">
+        <label style="font-size: 0.8rem; font-weight: 700; display: block; margin-bottom: 0.2rem;">Taljemål <span style="font-size: 0.7rem; color: var(--mc-text-muted, #64748b); font-weight: normal;">(cm)</span></label>
+        <input type="number" name="kt_waist" class="mp-form-control js-kt-input" placeholder="fx 85" style="width: 100%; padding: 0.4rem; text-align: center; border: 1px solid var(--mc-border-strong, #cbd5e1); border-radius: 6px; box-sizing: border-box;">
       </div>
       <div class="mp-form-group" style="flex: 1; min-width: 130px;">
-        <label style="font-size: 0.8rem; font-weight: 700; display: block; margin-bottom: 0.2rem;">Hvilepuls <span style="font-size: 0.7rem; color: #64748b; font-weight: normal;">(slag/min)</span></label>
-        <input type="number" name="kt_nes_resthr" class="mp-form-control js-kt-input" placeholder="fx 60" style="width: 100%; padding: 0.4rem; text-align: center; border: 1px solid #cbd5e1; border-radius: 6px; box-sizing: border-box;">
+        <label style="font-size: 0.8rem; font-weight: 700; display: block; margin-bottom: 0.2rem;">Hvilepuls <span style="font-size: 0.7rem; color: var(--mc-text-muted, #64748b); font-weight: normal;">(slag/min)</span></label>
+        <input type="number" name="kt_nes_resthr" class="mp-form-control js-kt-input" placeholder="fx 60" style="width: 100%; padding: 0.4rem; text-align: center; border: 1px solid var(--mc-border-strong, #cbd5e1); border-radius: 6px; box-sizing: border-box;">
       </div>
     </div>
     
     <div class="mp-form-group">
-      <label style="font-size: 0.8rem; font-weight: 700; margin-bottom: 0.4rem; display: block;">Aktivitetsniveau <span style="font-size: 0.7rem; color: #64748b; font-weight: normal;">(seneste 6 måneder)</span></label>
+      <label style="font-size: 0.8rem; font-weight: 700; margin-bottom: 0.4rem; display: block;">Aktivitetsniveau <span style="font-size: 0.7rem; color: var(--mc-text-muted, #64748b); font-weight: normal;">(seneste 6 måneder)</span></label>
       <div class="js-kt-pill-group" data-name="kt_nes_pa" style="display: flex; flex-direction: column; gap: 0.4rem;">
-        <button type="button" class="js-kt-pill mp-pill-btn" data-value="1" style="padding: 0.6rem 0.75rem; font-size: 0.8rem; border: 1.5px solid #cbd5e1; border-radius: 6px; background: #ffffff; cursor: pointer; text-align: left;">Inaktiv (Sjældent eller aldrig motion)</button>
-        <button type="button" class="js-kt-pill mp-pill-btn" data-value="2" style="padding: 0.6rem 0.75rem; font-size: 0.8rem; border: 1.5px solid #cbd5e1; border-radius: 6px; background: #ffffff; cursor: pointer; text-align: left;">Middel (1-2 gange rolig motion om ugen)</button>
-        <button type="button" class="js-kt-pill mp-pill-btn is-active" data-value="3" style="padding: 0.6rem 0.75rem; font-size: 0.8rem; border: 2px solid #2563eb; border-radius: 6px; background: #eff6ff; color: #1e40af; font-weight: 700; cursor: pointer; text-align: left;">Aktiv (Hård motion 2-3 gange om ugen / forpustet)</button>
-        <button type="button" class="js-kt-pill mp-pill-btn" data-value="4" style="padding: 0.6rem 0.75rem; font-size: 0.8rem; border: 1.5px solid #cbd5e1; border-radius: 6px; background: #ffffff; cursor: pointer; text-align: left;">Meget aktiv (Intensiv træning 4+ gange om ugen)</button>
+        <button type="button" class="js-kt-pill mp-pill-btn" data-value="1" style="padding: 0.6rem 0.75rem; font-size: 0.8rem; border: 1.5px solid var(--mc-border-strong, #cbd5e1); border-radius: 6px; background: var(--mc-surface-elevated, #ffffff); cursor: pointer; text-align: left;">Inaktiv (Sjældent eller aldrig motion)</button>
+        <button type="button" class="js-kt-pill mp-pill-btn" data-value="2" style="padding: 0.6rem 0.75rem; font-size: 0.8rem; border: 1.5px solid var(--mc-border-strong, #cbd5e1); border-radius: 6px; background: var(--mc-surface-elevated, #ffffff); cursor: pointer; text-align: left;">Middel (1-2 gange rolig motion om ugen)</button>
+        <button type="button" class="js-kt-pill mp-pill-btn is-active" data-value="3" style="padding: 0.6rem 0.75rem; font-size: 0.8rem; border: 2px solid var(--mp-primary); border-radius: 6px; background: var(--mp-primary-soft); color: var(--mp-primary-text); font-weight: 700; cursor: pointer; text-align: left;">Aktiv (Hård motion 2-3 gange om ugen / forpustet)</button>
+        <button type="button" class="js-kt-pill mp-pill-btn" data-value="4" style="padding: 0.6rem 0.75rem; font-size: 0.8rem; border: 1.5px solid var(--mc-border-strong, #cbd5e1); border-radius: 6px; background: var(--mc-surface-elevated, #ffffff); cursor: pointer; text-align: left;">Meget aktiv (Intensiv træning 4+ gange om ugen)</button>
       </div>
     </div>
   </div>
@@ -153,22 +152,22 @@
   <div class="js-kt-section" data-section="jackson" style="display: none; margin-bottom: 1.25rem;">
     <div style="display: flex; flex-wrap: wrap; gap: 0.75rem; margin-bottom: 1rem;">
       <div class="mp-form-group" style="flex: 1; min-width: 130px;">
-        <label style="font-size: 0.8rem; font-weight: 700; display: block; margin-bottom: 0.2rem;">Højde <span style="font-size: 0.7rem; color: #64748b; font-weight: normal;">(cm)</span></label>
-        <input type="number" name="kt_height" class="mp-form-control js-kt-input" placeholder="fx 180" style="width: 100%; padding: 0.4rem; text-align: center; border: 1px solid #cbd5e1; border-radius: 6px; box-sizing: border-box;">
+        <label style="font-size: 0.8rem; font-weight: 700; display: block; margin-bottom: 0.2rem;">Højde <span style="font-size: 0.7rem; color: var(--mc-text-muted, #64748b); font-weight: normal;">(cm)</span></label>
+        <input type="number" name="kt_height" class="mp-form-control js-kt-input" placeholder="fx 180" style="width: 100%; padding: 0.4rem; text-align: center; border: 1px solid var(--mc-border-strong, #cbd5e1); border-radius: 6px; box-sizing: border-box;">
       </div>
     </div>
 
     <div class="mp-form-group">
       <label style="font-size: 0.8rem; font-weight: 700; margin-bottom: 0.4rem; display: block;">Aktivitetsniveau (NASA PAR)</label>
       <div class="js-kt-pill-group" data-name="kt_jackson_par" style="display: flex; flex-direction: column; gap: 0.4rem;">
-        <button type="button" class="js-kt-pill mp-pill-btn" data-value="0" style="padding: 0.55rem 0.75rem; font-size: 0.78rem; border: 1.5px solid #cbd5e1; border-radius: 6px; background: #ffffff; cursor: pointer; text-align: left;">0: Undgår motion / tager altid elevatoren</button>
-        <button type="button" class="js-kt-pill mp-pill-btn" data-value="1" style="padding: 0.55rem 0.75rem; font-size: 0.78rem; border: 1.5px solid #cbd5e1; border-radius: 6px; background: #ffffff; cursor: pointer; text-align: left;">1: Går ture eller tager trappen jævnligt</button>
-        <button type="button" class="js-kt-pill mp-pill-btn" data-value="2" style="padding: 0.55rem 0.75rem; font-size: 0.78rem; border: 1.5px solid #cbd5e1; border-radius: 6px; background: #ffffff; cursor: pointer; text-align: left;">2: Motionerer 10-60 min. om ugen (moderat)</button>
-        <button type="button" class="js-kt-pill mp-pill-btn" data-value="3" style="padding: 0.55rem 0.75rem; font-size: 0.78rem; border: 1.5px solid #cbd5e1; border-radius: 6px; background: #ffffff; cursor: pointer; text-align: left;">3: Motionerer over 1 time om ugen (moderat)</button>
-        <button type="button" class="js-kt-pill mp-pill-btn is-active" data-value="4" style="padding: 0.55rem 0.75rem; font-size: 0.78rem; border: 2px solid #2563eb; border-radius: 6px; background: #eff6ff; color: #1e40af; font-weight: 700; cursor: pointer; text-align: left;">4: Løber under 1.5 km/uge eller under 30 min. hård træning</button>
-        <button type="button" class="js-kt-pill mp-pill-btn" data-value="5" style="padding: 0.55rem 0.75rem; font-size: 0.78rem; border: 1.5px solid #cbd5e1; border-radius: 6px; background: #ffffff; cursor: pointer; text-align: left;">5: Løber 1.5 - 8 km/uge eller 30-60 min. hård træning</button>
-        <button type="button" class="js-kt-pill mp-pill-btn" data-value="6" style="padding: 0.55rem 0.75rem; font-size: 0.78rem; border: 1.5px solid #cbd5e1; border-radius: 6px; background: #ffffff; cursor: pointer; text-align: left;">6: Løber 8 - 16 km/uge eller 1-3 timer hård træning</button>
-        <button type="button" class="js-kt-pill mp-pill-btn" data-value="7" style="padding: 0.55rem 0.75rem; font-size: 0.78rem; border: 1.5px solid #cbd5e1; border-radius: 6px; background: #ffffff; cursor: pointer; text-align: left;">7: Løber over 16 km/uge eller over 3 timer hård træning</button>
+        <button type="button" class="js-kt-pill mp-pill-btn" data-value="0" style="padding: 0.55rem 0.75rem; font-size: 0.78rem; border: 1.5px solid var(--mc-border-strong, #cbd5e1); border-radius: 6px; background: var(--mc-surface-elevated, #ffffff); cursor: pointer; text-align: left;">0: Undgår motion / tager altid elevatoren</button>
+        <button type="button" class="js-kt-pill mp-pill-btn" data-value="1" style="padding: 0.55rem 0.75rem; font-size: 0.78rem; border: 1.5px solid var(--mc-border-strong, #cbd5e1); border-radius: 6px; background: var(--mc-surface-elevated, #ffffff); cursor: pointer; text-align: left;">1: Går ture eller tager trappen jævnligt</button>
+        <button type="button" class="js-kt-pill mp-pill-btn" data-value="2" style="padding: 0.55rem 0.75rem; font-size: 0.78rem; border: 1.5px solid var(--mc-border-strong, #cbd5e1); border-radius: 6px; background: var(--mc-surface-elevated, #ffffff); cursor: pointer; text-align: left;">2: Motionerer 10-60 min. om ugen (moderat)</button>
+        <button type="button" class="js-kt-pill mp-pill-btn" data-value="3" style="padding: 0.55rem 0.75rem; font-size: 0.78rem; border: 1.5px solid var(--mc-border-strong, #cbd5e1); border-radius: 6px; background: var(--mc-surface-elevated, #ffffff); cursor: pointer; text-align: left;">3: Motionerer over 1 time om ugen (moderat)</button>
+        <button type="button" class="js-kt-pill mp-pill-btn is-active" data-value="4" style="padding: 0.55rem 0.75rem; font-size: 0.78rem; border: 2px solid var(--mp-primary); border-radius: 6px; background: var(--mp-primary-soft); color: var(--mp-primary-text); font-weight: 700; cursor: pointer; text-align: left;">4: Løber under 1.5 km/uge eller under 30 min. hård træning</button>
+        <button type="button" class="js-kt-pill mp-pill-btn" data-value="5" style="padding: 0.55rem 0.75rem; font-size: 0.78rem; border: 1.5px solid var(--mc-border-strong, #cbd5e1); border-radius: 6px; background: var(--mc-surface-elevated, #ffffff); cursor: pointer; text-align: left;">5: Løber 1.5 - 8 km/uge eller 30-60 min. hård træning</button>
+        <button type="button" class="js-kt-pill mp-pill-btn" data-value="6" style="padding: 0.55rem 0.75rem; font-size: 0.78rem; border: 1.5px solid var(--mc-border-strong, #cbd5e1); border-radius: 6px; background: var(--mc-surface-elevated, #ffffff); cursor: pointer; text-align: left;">6: Løber 8 - 16 km/uge eller 1-3 timer hård træning</button>
+        <button type="button" class="js-kt-pill mp-pill-btn" data-value="7" style="padding: 0.55rem 0.75rem; font-size: 0.78rem; border: 1.5px solid var(--mc-border-strong, #cbd5e1); border-radius: 6px; background: var(--mc-surface-elevated, #ffffff); cursor: pointer; text-align: left;">7: Løber over 16 km/uge eller over 3 timer hård træning</button>
       </div>
     </div>
   </div>
@@ -179,31 +178,31 @@
       
       <!-- Venstre Hero-Boks -->
       <div style="flex: 1.2; min-width: 220px; display: flex; flex-direction: column;">
-        <div style="display: flex; flex-direction: column; align-items: center; justify-content: space-between; padding: 0.85rem 1rem; text-align: center; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 10px; flex: 1; box-sizing: border-box;">
-          <div style="text-transform: uppercase; letter-spacing: 0.05em; font-size: 0.75rem; color: #1e40af; font-weight: 700; line-height: 1.1;">
+        <div style="display: flex; flex-direction: column; align-items: center; justify-content: space-between; padding: 0.85rem 1rem; text-align: center; background: var(--mc-surface, #f8fafc); border: 1px solid var(--mc-border-strong, #cbd5e1); border-radius: 10px; flex: 1; box-sizing: border-box;">
+          <div style="text-transform: uppercase; letter-spacing: 0.05em; font-size: 0.75rem; color: var(--mp-primary-text); font-weight: 700; line-height: 1.1;">
             Beregnet Kondital
           </div>
           
-          <div class="js-kt-fitness" style="font-size: 3.2rem; font-weight: 900; color: #1e3a8a; line-height: 1; margin: 0.15rem 0;">-</div>
-          <div style="font-size: 0.9rem; font-weight: 800; color: #3b82f6; line-height: 1;">ml/kg/min</div>
+          <div class="js-kt-fitness" style="font-size: 3.2rem; font-weight: 900; color: var(--mp-primary-strong); line-height: 1; margin: 0.15rem 0;">-</div>
+          <div style="font-size: 0.9rem; font-weight: 800; color: var(--mp-primary-text); line-height: 1;">ml/kg/min</div>
           
-          <div class="js-kt-sd-text" style="font-size: 0.7rem; font-weight: 600; color: #64748b; margin-top: 0.15rem; margin-bottom: 0.15rem;">
+          <div class="js-kt-sd-text" style="font-size: 0.7rem; font-weight: 600; color: var(--mc-text-muted, #64748b); margin-top: 0.15rem; margin-bottom: 0.15rem;">
             ± 4.9 ml/kg/min
           </div>
           
           <!-- Slider -->
           <div style="width: 100%; margin-top: 0.4rem; margin-bottom: 0.6rem;">
-            <div style="position: relative; height: 8px; border-radius: 4px; overflow: hidden; background: #e2e8f0;">
+            <div style="position: relative; height: 8px; border-radius: 4px; overflow: hidden; background: var(--mc-border, #e2e8f0);">
               <div style="display: flex; height: 100%; width: 100%;">
                 <div style="flex: 1; background: #ef4444;"></div>
                 <div style="flex: 1; background: #f97316;"></div>
                 <div style="flex: 1; background: #eab308;"></div>
                 <div style="flex: 1; background: #22c55e;"></div>
-                <div style="flex: 1; background: #2563eb;"></div>
+                <div style="flex: 1; background: var(--mp-primary);"></div>
               </div>
               <div class="js-kt-continuum-marker" style="position: absolute; top: 0; bottom: 0; width: 4px; background: #0f172a; display: none; transform: translateX(-50%);"></div>
             </div>
-            <div style="display: flex; justify-content: space-between; font-size: 0.65rem; color: #64748b; font-weight: 700; margin-top: 3px; text-transform: uppercase;">
+            <div style="display: flex; justify-content: space-between; font-size: 0.65rem; color: var(--mc-text-muted, #64748b); font-weight: 700; margin-top: 3px; text-transform: uppercase;">
               <span>Lav</span>
               <span>Høj</span>
             </div>
@@ -211,7 +210,7 @@
 
           <!-- KLIKBAR BADGE MED 📊 IKON -->
           <div style="margin-top: 0.2rem;">
-            <button type="button" class="js-kt-eval-badge js-kt-table-btn" style="font-size: 0.82rem; font-weight: 800; padding: 0.4rem 0.85rem; border-radius: 20px; background: #e2e8f0; color: #64748b; border: none; cursor: pointer; display: inline-flex; align-items: center; gap: 0.35rem; transition: transform 0.15s ease;">
+            <button type="button" class="js-kt-eval-badge js-kt-table-btn" style="font-size: 0.82rem; font-weight: 800; padding: 0.4rem 0.85rem; border-radius: 20px; background: var(--mc-border, #e2e8f0); color: var(--mc-text-muted, #64748b); border: none; cursor: pointer; display: inline-flex; align-items: center; gap: 0.35rem; transition: transform 0.15s ease;">
               <span class="js-kt-eval-text">Mangler data</span>
               <span style="font-size: 0.95rem; line-height: 1;">📊</span>
             </button>
@@ -223,24 +222,24 @@
       <div style="flex: 1; min-width: 180px; display: flex; flex-direction: column; gap: 0.5rem;">
         
         <!-- Iltoptagelse -->
-        <div style="flex: 1; padding: 0.75rem 1rem; border: 1px solid #e2e8f0; border-radius: 10px; background: #ffffff; display: flex; justify-content: space-between; align-items: center; box-sizing: border-box;">
+        <div style="flex: 1; padding: 0.75rem 1rem; border: 1px solid var(--mc-border, #e2e8f0); border-radius: 10px; background: var(--mc-surface-elevated, #ffffff); display: flex; justify-content: space-between; align-items: center; box-sizing: border-box;">
           <div>
-            <div style="font-weight: 800; font-size: 0.85rem; color: #475569; line-height: 1.2;">Maksimal<br>iltoptagelse</div>
+            <div style="font-weight: 800; font-size: 0.85rem; color: var(--mc-text-muted, #64748b); line-height: 1.2;">Maksimal<br>iltoptagelse</div>
           </div>
           <div style="text-align: right; line-height: 1;">
-            <div class="js-kt-vo2max" style="font-weight: 900; font-size: 1.4rem; color: #0f172a;">-</div>
-            <div style="font-size: 0.65rem; color: #64748b; font-weight: 700; margin-top: 2px;">L/min</div>
+            <div class="js-kt-vo2max" style="font-weight: 900; font-size: 1.4rem; color: var(--mc-heading, #0f172a);">-</div>
+            <div style="font-size: 0.65rem; color: var(--mc-text-muted, #64748b); font-weight: 700; margin-top: 2px;">L/min</div>
           </div>
         </div>
 
         <!-- Fysiologisk Fitnessalder -->
-        <div style="flex: 1; padding: 0.75rem 1rem; border: 1px solid #bfdbfe; border-radius: 10px; background: #eff6ff; display: flex; justify-content: space-between; align-items: center; box-sizing: border-box;">
+        <div style="flex: 1; padding: 0.75rem 1rem; border: 1px solid var(--mp-primary-border); border-radius: 10px; background: var(--mp-primary-soft); display: flex; justify-content: space-between; align-items: center; box-sizing: border-box;">
           <div>
-            <div style="font-weight: 800; font-size: 0.85rem; color: #1e40af; line-height: 1.2;">Fysiologisk<br>Fitnessalder</div>
+            <div style="font-weight: 800; font-size: 0.85rem; color: var(--mp-primary-text); line-height: 1.2;">Fysiologisk<br>Fitnessalder</div>
           </div>
           <div style="text-align: right; line-height: 1;">
-            <div class="js-kt-fitness-age" style="font-weight: 900; font-size: 1.5rem; color: #1e3a8a;">--</div>
-            <div style="font-size: 0.65rem; color: #3b82f6; font-weight: 700; margin-top: 2px;">år</div>
+            <div class="js-kt-fitness-age" style="font-weight: 900; font-size: 1.5rem; color: var(--mp-primary-strong);">--</div>
+            <div style="font-size: 0.65rem; color: var(--mp-primary-text); font-weight: 700; margin-top: 2px;">år</div>
           </div>
         </div>
 
@@ -248,14 +247,14 @@
     </div>
 
     <!-- Popup-tabel -->
-    <div class="js-kt-popup" style="display: none; position: absolute !important; top: 0; bottom: 0; left: 0; right: 0; background: #ffffff; z-index: 30; padding: 1rem 1.25rem; box-sizing: border-box; border-radius: 10px; border: 1px solid #cbd5e1; flex-direction: column; align-items: stretch; justify-content: flex-start; overflow-y: auto; box-shadow: 0 10px 25px -5px rgba(0,0,0,0.15);">
-      <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.6rem; border-bottom: 1.5px solid #e2e8f0; padding-bottom: 0.4rem; flex-shrink: 0;">
-        <div style="margin: 0; color: #0f172a; font-size: 0.95rem; font-weight: 800;">Kondital for din alder</div>
-        <button type="button" class="js-kt-popup-close" style="background: none; border: none; font-size: 1.6rem; line-height: 1; cursor: pointer; color: #64748b; padding: 0;">&times;</button>
+    <div class="js-kt-popup" style="display: none; position: absolute !important; top: 0; bottom: 0; left: 0; right: 0; background: var(--mc-surface-elevated, #ffffff); z-index: 30; padding: 1rem 1.25rem; box-sizing: border-box; border-radius: 10px; border: 1px solid var(--mc-border-strong, #cbd5e1); flex-direction: column; align-items: stretch; justify-content: flex-start; overflow-y: auto; box-shadow: 0 10px 25px -5px rgba(0,0,0,0.15);">
+      <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.6rem; border-bottom: 1.5px solid var(--mc-border, #e2e8f0); padding-bottom: 0.4rem; flex-shrink: 0;">
+        <div style="margin: 0; color: var(--mc-heading, #0f172a); font-size: 0.95rem; font-weight: 800;">Kondital for din alder</div>
+        <button type="button" class="js-kt-popup-close" style="background: none; border: none; font-size: 1.6rem; line-height: 1; cursor: pointer; color: var(--mc-text-muted, #64748b); padding: 0;">&times;</button>
       </div>
 
       <div style="flex: 1; overflow-y: auto;">
-        <table style="width: 100%; border-collapse: collapse; background: #ffffff; font-size: 0.8rem;">
+        <table style="width: 100%; border-collapse: collapse; background: var(--mc-surface-elevated, #ffffff); font-size: 0.8rem;">
           <tbody class="js-kt-table-body">
             <!-- Udfyldes af JS -->
           </tbody>
@@ -265,18 +264,18 @@
   </div>
 
   <!-- Forklaringsboks i bunden -->
-  <div class="js-kt-mode-info" style="background: #f8fafc; border-left: 3px solid #2563eb; padding: 0.6rem 0.85rem; border-radius: 0 6px 6px 0; margin-bottom: 1rem; font-size: 0.78rem; color: #334155; line-height: 1.45;">
+  <div class="js-kt-mode-info" style="background: var(--mc-surface, #f8fafc); border-left: 3px solid var(--mp-primary); padding: 0.6rem 0.85rem; border-radius: 0 6px 6px 0; margin-bottom: 1rem; font-size: 0.78rem; color: var(--mc-text, #334155); line-height: 1.45;">
     <!-- Indsættes dynamisk af JS -->
   </div>
 
   <!-- Action knapper med Gem-knap -->
   <div style="display: flex; gap: 0.5rem; margin-bottom: 1rem;" data-html2canvas-ignore="true">
-    <button type="button" class="js-save-btn" style="flex: 1.5; padding: 0.6rem; border: none; border-radius: 6px; background: #2563eb; color: #ffffff; font-weight: 700; font-size: 0.85rem; cursor: pointer;" disabled>💾 Gem resultat</button>
-    <button type="button" class="js-download-btn" style="flex: 1; padding: 0.6rem; border: 1px solid #cbd5e1; border-radius: 6px; background: #ffffff; color: #334155; font-weight: 700; font-size: 0.85rem; cursor: pointer;">📸 Tag billede</button>
-    <button type="button" class="js-reset-btn" style="width: 42px; padding: 0; border: 1px solid #cbd5e1; border-radius: 6px; background: #f8fafc; font-size: 1rem; cursor: pointer;" title="Ryd felter">🗑️</button>
+    <button type="button" class="js-save-btn" style="flex: 1.5; padding: 0.6rem; border: none; border-radius: 6px; background: var(--mp-primary); color: #ffffff; font-weight: 700; font-size: 0.85rem; cursor: pointer;" disabled>💾 Gem resultat</button>
+    <button type="button" class="js-download-btn" style="flex: 1; padding: 0.6rem; border: 1px solid var(--mc-border-strong, #cbd5e1); border-radius: 6px; background: var(--mc-surface-elevated, #ffffff); color: var(--mc-text, #334155); font-weight: 700; font-size: 0.85rem; cursor: pointer;">📸 Tag billede</button>
+    <button type="button" class="js-reset-btn" style="width: 42px; padding: 0; border: 1px solid var(--mc-border-strong, #cbd5e1); border-radius: 6px; background: var(--mc-surface, #f8fafc); font-size: 1rem; cursor: pointer;" title="Ryd felter">🗑️</button>
   </div>
   
-  <div style="text-align: center; font-size: 0.7rem; color: #94a3b8; font-weight: 600;">&copy; motionsplan.dk</div>
+  <div style="text-align: center; font-size: 0.7rem; color: var(--mc-text-muted, #64748b); font-weight: 600;">&copy; motionsplan.dk</div>
 
 </div>
 <script type="module">
