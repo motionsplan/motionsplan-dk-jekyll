@@ -1,13 +1,13 @@
 <!-- MINITOOL: DAGENS SØVNTJEK (motionsplan.dk) -->
-<div class="sleep-mini-card" style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 16px; padding: 20px; box-shadow: 0 4px 14px rgba(0,0,0,0.03); font-family: system-ui, -apple-system, sans-serif;">
+<div class="sleep-mini-card" style="background: var(--mc-surface-elevated, #ffffff); border: 1px solid var(--mc-border, #e2e8f0); border-radius: 16px; padding: 20px; box-shadow: 0 4px 14px rgba(0,0,0,0.03); font-family: system-ui, -apple-system, sans-serif;">
   
   <!-- HEADER -->
   <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; flex-wrap: wrap; gap: 8px;">
     <div>
-      <strong style="margin: 0; font-size: 1.15rem; color: #0f172a; font-weight: 700;">🌙 Dagens Søvntjek</strong>
-      <p style="margin: 2px 0 0 0; font-size: 0.85rem; color: #64748b;">Hurtig status på nattens restitution</p>
+      <strong style="margin: 0; font-size: 1.15rem; color: var(--mc-heading, #0f172a); font-weight: 700;">🌙 Dagens Søvntjek</strong>
+      <p style="margin: 2px 0 0 0; font-size: 0.85rem; color: var(--mc-text-muted, #64748b);">Hurtig status på nattens restitution</p>
     </div>
-    <a href="/soevndagbog/#calculator" id="sleep-redirect-btn" style="text-decoration: none; font-size: 0.8rem; font-weight: 600; color: #2563eb; background: #eff6ff; padding: 6px 12px; border-radius: 20px; transition: all 0.2s;">
+    <a href="/soevndagbog/#calculator" id="sleep-redirect-btn" style="text-decoration: none; font-size: 0.8rem; font-weight: 600; color: #2563eb; background: var(--mp-primary-soft); padding: 6px 12px; border-radius: 20px; transition: all 0.2s;">
       Fuld søvndagbog →
     </a>
   </div>
@@ -15,11 +15,11 @@
   <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; align-items: center;">
     
     <!-- INPUTS (SLIDERS) -->
-    <div style="display: flex; flex-direction: column; gap: 14px; background: #f8fafc; padding: 14px; border-radius: 12px; border: 1px solid #f1f5f9;">
+    <div style="display: flex; flex-direction: column; gap: 14px; background: var(--mc-surface, #f8fafc); padding: 14px; border-radius: 12px; border: 1px solid var(--mc-border, #e2e8f0);">
       
       <!-- Søvnlængde -->
       <div>
-        <div style="display: flex; justify-content: space-between; font-size: 0.85rem; font-weight: 600; margin-bottom: 6px; color: #334155;">
+        <div style="display: flex; justify-content: space-between; font-size: 0.85rem; font-weight: 600; margin-bottom: 6px; color: var(--mc-text, #334155);">
           <span>⏱️ Søvnvarighed:</span>
           <span id="sleep-hours-val" style="color: #2563eb;">7.5 timer</span>
         </div>
@@ -28,7 +28,7 @@
 
       <!-- Søvnkvalitet -->
       <div>
-        <div style="display: flex; justify-content: space-between; font-size: 0.85rem; font-weight: 600; margin-bottom: 6px; color: #334155;">
+        <div style="display: flex; justify-content: space-between; font-size: 0.85rem; font-weight: 600; margin-bottom: 6px; color: var(--mc-text, #334155);">
           <span>😴 Oplevet kvalitet:</span>
           <span id="sleep-qual-val" style="color: #2563eb;">4 / 5 (God)</span>
         </div>

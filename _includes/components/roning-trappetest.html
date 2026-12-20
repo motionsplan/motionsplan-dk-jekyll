@@ -366,7 +366,7 @@ document.addEventListener('DOMContentLoaded', function() {
       const bgClass = isCurrent ? 'active-step' : '';
       const p = wattsToPace(w);
 
-      return `<td class="${bgClass}">${w}W<br><span style="font-size:0.625rem; color:#64748b; font-weight:600;">${p}</span></td>`;
+      return `<td class="${bgClass}">${w}W<br><span style="font-size:0.625rem; color: var(--mc-text-muted, #64748b); font-weight:600;">${p}</span></td>`;
     }).join('');
   }
 

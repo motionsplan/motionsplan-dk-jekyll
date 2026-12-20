@@ -1661,13 +1661,13 @@
 .periph-widget-container .periph-timer-badge, .periph-widget-container .periph-score-badge {
   position: absolute;
   top: 12px;
-  background: color-mix(in oklch, var(--mc-surface-elevated, var(--mc-surface-elevated, #ffffff)) 92%, transparent);
+  background: color-mix(in oklch, var(--mc-surface-elevated, #ffffff) 92%, transparent);
   color: rgba(255, 255, 255, 0.8);
   padding: 4px 10px;
   border-radius: 20px;
   font-size: 0.8rem;
   font-weight: 700;
-  font-mono: monospace;
+  font-family: monospace;
   pointer-events: none;
   z-index: 5;
 }
@@ -1907,13 +1907,13 @@
   position: absolute;
   top: 12px;
   right: 12px;
-  background: color-mix(in oklch, var(--mc-surface-elevated, var(--mc-surface-elevated, #ffffff)) 92%, transparent);
+  background: color-mix(in oklch, var(--mc-surface-elevated, #ffffff) 92%, transparent);
   color: rgba(255, 255, 255, 0.7);
   padding: 4px 10px;
   border-radius: 20px;
   font-size: 0.8rem;
   font-weight: 700;
-  font-mono: monospace;
+  font-family: monospace;
   letter-spacing: 0.05em;
   pointer-events: none;
 }
@@ -2093,13 +2093,13 @@
   position: absolute;
   top: 12px;
   right: 12px;
-  background: color-mix(in oklch, var(--mc-surface-elevated, var(--mc-surface-elevated, #ffffff)) 92%, transparent);
+  background: color-mix(in oklch, var(--mc-surface-elevated, #ffffff) 92%, transparent);
   color: rgba(255, 255, 255, 0.7);
   padding: 4px 10px;
   border-radius: 20px;
   font-size: 0.8rem;
   font-weight: 700;
-  font-mono: monospace;
+  font-family: monospace;
   letter-spacing: 0.05em;
   pointer-events: none;
   z-index: 5;
@@ -2221,7 +2221,7 @@
   border-radius: 6px;
   font-size: 0.75rem;
   font-weight: 700;
-  font-mono: monospace;
+  font-family: monospace;
 }
 
 .aim-widget-container .aim-target {

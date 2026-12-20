@@ -462,7 +462,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
       textEl.innerHTML = `<strong>Udtalt mønster (${totalFreq} point i hyppighed):</strong> Automatiske negative tanker fylder en stor del af din hverdag. Du har desuden en stærk overbevisning (${totalBelieve} point) om tankernes sandhed.`;
       actionEl.innerHTML = `
-        <div style="background:#fee2e2; border: 1px solid #fca5a5; padding: 10px; border-radius: 6px; font-size: 0.82rem; color: #991b1b;">
+        <div style="background: var(--mp-danger-soft); border: 1px solid var(--mp-danger-border); padding: 10px; border-radius: 6px; font-size: 0.82rem; color: var(--mp-danger-text);">
           <strong>Anbefaling:</strong> Da et vedvarende højt niveau af selvkritiske tanker kan disponere for nedtrykthed, anbefales det at drøfte dit velbefindende med din læge eller en terapeut.
         </div>`;
     } else if (ratio >= 0.38) {
@@ -471,7 +471,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
       textEl.innerHTML = `<strong>Mærkbar selvkritik (${totalFreq} point i hyppighed):</strong> Du oplever en moderat mængde af automatiske negative tanker, som indimellem kan svække dit humør.`;
       actionEl.innerHTML = `
-        <div style="background:#fef9c3; border: 1px solid #fde047; padding: 10px; border-radius: 6px; font-size: 0.82rem; color: #854d0e;">
+        <div style="background: var(--mp-warning-soft); border: 1px solid var(--mp-warning-border); padding: 10px; border-radius: 6px; font-size: 0.82rem; color: var(--mp-warning-text);">
           <strong>Anbefaling:</strong> Du kan med fordel arbejde med kognitive omstruktureringsøvelser (fx på Mindhelper.dk) for at udfordre tankemønstrene.
         </div>`;
     } else {
@@ -479,7 +479,7 @@ document.addEventListener('DOMContentLoaded', function () {
       statusBadge.textContent = "Lav grad af negative tanker";
 
       textEl.innerHTML = `<strong>God balance (${totalFreq} point i hyppighed):</strong> Du oplever kun i meget begrænset omfang automatiske negative tanker og har et sundt syn på dig selv.`;
-      actionEl.innerHTML = `<p style="font-size:0.82rem; color:#64748b;"><strong>Anbefaling:</strong> Fortsæt dine sunde og støttende tankegange i hverdagen.</p>`;
+      actionEl.innerHTML = `<p style="font-size:0.82rem; color: var(--mc-text-muted, #64748b);"><strong>Anbefaling:</strong> Fortsæt dine sunde og støttende tankegange i hverdagen.</p>`;
     }
   }
 

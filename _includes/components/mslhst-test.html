@@ -486,12 +486,12 @@ document.addEventListener("DOMContentLoaded", function() {
       const tr = document.createElement("tr");
       const lSum = lErrs.length;
       const rSum = rErrs.length;
-      let statusHtml = '<span style="color:#2b8a3e; font-weight:800;">✅ Perfekt</span>';
+      let statusHtml = '<span style="color: var(--mp-success-text); font-weight:800;">✅ Perfekt</span>';
 
       if (lSum !== rSum) {
         statusHtml = `<span style="color:#e03131; font-weight:800;">⚠️ Diff: ${Math.abs(lSum - rSum)}</span>`;
       } else if (lSum > 0) {
-        statusHtml = `<span style="color:#495057; font-weight:700;">${lSum} fejl begge</span>`;
+        statusHtml = `<span style="color: var(--mc-text, #334155); font-weight:700;">${lSum} fejl begge</span>`;
       }
 
       tr.innerHTML = `

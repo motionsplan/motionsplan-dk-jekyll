@@ -1,18 +1,18 @@
 <!-- _includes/calc/rsi.html -->
 
 
-<div class="mp-calc-card vbt-premium-card" data-calculator="rsi" data-ui-module="rsi-ui" style="max-width: 680px; margin: 0 auto; position: relative;">
+<div class="mp-calc-card vbt-premium-card" data-calculator="rsi" data-ui-module="rsi-ui">
 
   <!-- Header -->
-  <div class="mp-calc-header" style="border-bottom: 2px solid var(--mc-border, #e2e8f0); padding-bottom: 0.75rem; margin-bottom: 1rem; display: flex; justify-content: space-between; align-items: flex-start;">
+  <div class="mp-calc-header mp-calc-header--divided">
     <div>
-      <h3 class="mp-calc-title" style="margin: 0 0 2px 0;">⚡ RSI & Reaktiv Styrke Beregner</h3>
-      <p style="margin: 0; font-size: 0.825rem; color: var(--mc-text-muted, #64748b); font-weight: 500;">
+      <h3 class="mp-calc-title">⚡ RSI & Reaktiv Styrke Beregner</h3>
+      <p class="mp-calc-subtitle">
         Beregn Reactive Strength Index (RSI), $\text{RSI}_{\text{mod}}$ og find den optimale kassehøjde.
       </p>
     </div>
     <div data-html2canvas-ignore="true">
-      <img src="/assets/images/logo-40x40.png" alt="Motionsplan.dk" style="width: 34px; height: 36px; object-fit: contain; border-radius: 6px;">
+      <img class="mp-calc-logo" src="/assets/images/logo-40x40.png" alt="Motionsplan.dk" style="width: 34px;">
     </div>
   </div>
 
@@ -54,28 +54,28 @@
     <div class="mp-rsi-flex-grid">
       <div class="mp-rsi-field js-field-jh">
         <label style="font-size: 0.725rem; font-weight: 800; color: var(--mc-heading, #0f172a); display: block; margin-bottom: 0.25rem;">
-          Hoppehøjde <span style="font-weight: 600; color: var(--mc-text-muted, #64748b); font-size: 0.675rem;">(cm)</span>
+          Hoppehøjde <span>(cm)</span>
         </label>
         <input type="number" name="rsi_jh" class="mp-rsi-input js-rsi-input" min="5" max="120" placeholder="40" value="40">
       </div>
 
       <div class="mp-rsi-field js-field-ft" style="display: none;">
         <label style="font-size: 0.725rem; font-weight: 800; color: var(--mc-heading, #0f172a); display: block; margin-bottom: 0.25rem;">
-          Svævetid <span style="font-weight: 600; color: var(--mc-text-muted, #64748b); font-size: 0.675rem;">(ms)</span>
+          Svævetid <span>(ms)</span>
         </label>
         <input type="number" name="rsi_ft" class="mp-rsi-input js-rsi-input" min="100" max="1000" placeholder="570" value="570">
       </div>
 
       <div class="mp-rsi-field js-field-ct">
         <label style="font-size: 0.725rem; font-weight: 800; color: var(--mc-heading, #0f172a); display: block; margin-bottom: 0.25rem;">
-          Kontakttid <span style="font-weight: 600; color: var(--mc-text-muted, #64748b); font-size: 0.675rem;">(ms)</span>
+          Kontakttid <span>(ms)</span>
         </label>
         <input type="number" name="rsi_ct" class="mp-rsi-input js-rsi-input" min="50" max="600" placeholder="200" value="200">
       </div>
 
       <div class="mp-rsi-field js-field-contr" style="display: none;">
         <label style="font-size: 0.725rem; font-weight: 800; color: var(--mc-heading, #0f172a); display: block; margin-bottom: 0.25rem;">
-          Kontraktionstid <span style="font-weight: 600; color: var(--mc-text-muted, #64748b); font-size: 0.675rem;">(ms)</span>
+          Kontraktionstid <span>(ms)</span>
         </label>
         <input type="number" name="rsi_contr" class="mp-rsi-input js-rsi-input" min="200" max="1500" placeholder="700" value="700">
       </div>
@@ -155,11 +155,11 @@
     <div class="mp-fitness-continuum" style="margin-top: 0.65rem; margin-bottom: 0.5rem;">
       <div class="mp-continuum-bar-wrapper">
         <div class="mp-continuum-bar" style="height: 6px;">
-          <div class="mp-segment" style="background: #ef4444;"></div>
-          <div class="mp-segment" style="background: #f97316;"></div>
-          <div class="mp-segment" style="background: #eab308;"></div>
-          <div class="mp-segment" style="background: #22c55e;"></div>
-          <div class="mp-segment" style="background: var(--mp-primary);"></div>
+          <div class="mp-segment"></div>
+          <div class="mp-segment"></div>
+          <div class="mp-segment"></div>
+          <div class="mp-segment"></div>
+          <div class="mp-segment"></div>
         </div>
         <div class="js-rsi-continuum-marker mp-continuum-marker" style="display: none;"></div>
       </div>

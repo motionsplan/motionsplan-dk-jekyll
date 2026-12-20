@@ -4,12 +4,12 @@
 
 
 
-<div class="mp-calc-card vbt-premium-card" data-calculator="steptest" data-ui-module="steptest-ui" data-preset-test="{{ preset_test }}" style="max-width: 680px; margin: 0 auto; position: relative;">
+<div class="mp-calc-card vbt-premium-card" data-calculator="steptest" data-ui-module="steptest-ui" data-preset-test="{{ preset_test }}">
 
   <!-- Header -->
-  <div class="mp-calc-header" style="border-bottom: 2px solid var(--mc-border, #e2e8f0); padding-bottom: 0.85rem; margin-bottom: 1.15rem; display: flex; justify-content: space-between; align-items: flex-start;">
+  <div class="mp-calc-header mp-calc-header--divided">
     <div>
-      <div class="mp-calc-title js-st-main-title" style="margin: 0 0 4px 0; font-size: 1.15rem; font-weight: 800; color: var(--mc-heading, #0f172a);">
+      <div class="mp-calc-title js-st-main-title" style="font-size: 1.15rem;">
         🪜 {{ title_text }}
       </div>
       <div class="js-st-main-desc" style="margin: 0; font-size: 0.825rem; color: var(--mc-text-muted, #64748b); font-weight: 500;">
@@ -17,7 +17,7 @@
       </div>
     </div>
     <div data-html2canvas-ignore="true">
-      <img src="/assets/images/logo-40x40.png" alt="Motionsplan.dk" style="width: 36px; height: 36px; object-fit: contain; border-radius: 6px;">
+      <img class="mp-calc-logo" src="/assets/images/logo-40x40.png" alt="Motionsplan.dk">
     </div>
   </div>
 
@@ -44,7 +44,7 @@
       <!-- Alder -->
       <div class="mp-st-field">
         <label style="font-size: 0.75rem; font-weight: 800; color: var(--mc-heading, #0f172a); display: block; margin-bottom: 0.35rem;">
-          Alder <span style="font-weight: 600; color: var(--mc-text-muted, #64748b); font-size: 0.7rem;">(år)</span>
+          Alder <span>(år)</span>
         </label>
         <input type="number" name="st_age" class="mp-st-input js-st-anthro-input" min="15" max="90" placeholder="40" value="40">
       </div>
@@ -55,11 +55,11 @@
           Køn
         </label>
         <div style="height: 42px; display: flex; background: var(--mc-surface-elevated, #ffffff); border-radius: 8px; padding: 2px; border: 1.5px solid var(--mc-border-strong, #cbd5e1); box-sizing: border-box; width: 100%;">
-          <label style="flex: 1; margin: 0; position: relative; cursor: pointer;">
+          <label>
             <input type="radio" name="st_gender" value="male" class="js-st-anthro-input" checked style="display:none;">
             <div class="js-st-label-male" style="height: 100%; display: flex; align-items: center; justify-content: center; font-size: 0.825rem; font-weight: 800; border-radius: 6px; transition: all 0.15s ease;">Mand</div>
           </label>
-          <label style="flex: 1; margin: 0; position: relative; cursor: pointer;">
+          <label>
             <input type="radio" name="st_gender" value="female" class="js-st-anthro-input" style="display:none;">
             <div class="js-st-label-female" style="height: 100%; display: flex; align-items: center; justify-content: center; font-size: 0.825rem; font-weight: 800; border-radius: 6px; transition: all 0.15s ease;">Kvinde</div>
           </label>
@@ -69,7 +69,7 @@
       <!-- Højde -->
       <div class="mp-st-field js-st-height-wrapper">
         <label style="font-size: 0.75rem; font-weight: 800; color: var(--mc-heading, #0f172a); display: block; margin-bottom: 0.35rem;">
-          Højde <span style="font-weight: 600; color: var(--mc-text-muted, #64748b); font-size: 0.7rem;">(cm)</span>
+          Højde <span>(cm)</span>
         </label>
         <input type="number" name="st_height" class="mp-st-input js-st-anthro-input" min="120" max="220" placeholder="180" value="180">
       </div>
@@ -77,7 +77,7 @@
       <!-- Vægt -->
       <div class="mp-st-field js-st-weight-wrapper">
         <label style="font-size: 0.75rem; font-weight: 800; color: var(--mc-heading, #0f172a); display: block; margin-bottom: 0.35rem;">
-          Vægt <span style="font-weight: 600; color: var(--mc-text-muted, #64748b); font-size: 0.7rem;">(kg)</span>
+          Vægt <span>(kg)</span>
         </label>
         <input type="number" name="st_weight" class="mp-st-input js-st-anthro-input" min="30" max="200" placeholder="80" value="80">
       </div>
@@ -104,7 +104,7 @@
       <!-- Maxpuls (Chester) -->
       <div class="mp-st-field js-st-max-hr-wrapper" style="display: none;">
         <label style="font-size: 0.75rem; font-weight: 800; color: var(--mc-heading, #0f172a); display: block; margin-bottom: 0.35rem;">
-          Maxpuls <span style="font-weight: 600; color: var(--mc-text-muted, #64748b); font-size: 0.7rem;">(bpm - redigerbar)</span>
+          Maxpuls <span>(bpm - redigerbar)</span>
         </label>
         <input type="number" name="st_max_hr" class="mp-st-input js-st-test-input" min="100" max="230" placeholder="180">
       </div>
@@ -112,7 +112,7 @@
       <!-- Stephøjde / Bokshøjde -->
       <div class="mp-st-field js-st-step-height-wrapper" style="display: none;">
         <label style="font-size: 0.75rem; font-weight: 800; color: var(--mc-heading, #0f172a); display: block; margin-bottom: 0.35rem;">
-          Bokshøjde <span style="font-weight: 600; color: var(--mc-text-muted, #64748b); font-size: 0.7rem;">(cm)</span>
+          Bokshøjde <span>(cm)</span>
         </label>
         <input type="number" name="st_step_height" class="mp-st-input js-st-test-input" min="10" max="60" step="0.5" placeholder="25" value="25">
       </div>
@@ -120,7 +120,7 @@
       <!-- Testvarighed / Gennemført tid -->
       <div class="mp-st-field js-st-duration-wrapper" style="display: none;">
         <label style="font-size: 0.75rem; font-weight: 800; color: var(--mc-heading, #0f172a); display: block; margin-bottom: 0.35rem;">
-          Gennemført tid <span style="font-weight: 600; color: var(--mc-text-muted, #64748b); font-size: 0.7rem;">(sekunder)</span>
+          Gennemført tid <span>(sekunder)</span>
         </label>
         <input type="number" name="st_duration" class="mp-st-input js-st-test-input" min="10" max="600" placeholder="300" value="300">
       </div>
@@ -128,21 +128,21 @@
       <!-- Harvard Pulsmålinger -->
       <div class="mp-st-field js-st-harvard-p1" style="display: none;">
         <label style="font-size: 0.75rem; font-weight: 800; color: var(--mc-heading, #0f172a); display: block; margin-bottom: 0.35rem;">
-          P₁ (1-1.5 min) <span style="font-weight: 600; color: var(--mc-text-muted, #64748b); font-size: 0.7rem;">(30s tælling)</span>
+          P₁ (1-1.5 min) <span>(30s tælling)</span>
         </label>
         <input type="number" name="st_p1" class="mp-st-input js-st-test-input" min="10" max="120" placeholder="45">
       </div>
 
       <div class="mp-st-field js-st-harvard-p2" style="display: none;">
         <label style="font-size: 0.75rem; font-weight: 800; color: var(--mc-heading, #0f172a); display: block; margin-bottom: 0.35rem;">
-          P₂ (2-2.5 min) <span style="font-weight: 600; color: var(--mc-text-muted, #64748b); font-size: 0.7rem;">(valgfri)</span>
+          P₂ (2-2.5 min) <span>(valgfri)</span>
         </label>
         <input type="number" name="st_p2" class="mp-st-input js-st-test-input" min="10" max="120" placeholder="38">
       </div>
 
       <div class="mp-st-field js-st-harvard-p3" style="display: none;">
         <label style="font-size: 0.75rem; font-weight: 800; color: var(--mc-heading, #0f172a); display: block; margin-bottom: 0.35rem;">
-          P₃ (3-3.5 min) <span style="font-weight: 600; color: var(--mc-text-muted, #64748b); font-size: 0.7rem;">(valgfri)</span>
+          P₃ (3-3.5 min) <span>(valgfri)</span>
         </label>
         <input type="number" name="st_p3" class="mp-st-input js-st-test-input" min="10" max="120" placeholder="32">
       </div>
@@ -220,7 +220,7 @@
       <!-- Venstre Hero-kort -->
       <div class="mp-results-left">
         <div class="mp-result-box mp-result-box-primary mp-hero-fullheight" style="flex-direction: column; align-items: stretch; justify-content: center; padding: 1.25rem; text-align: center;">
-          <div style="text-transform: uppercase; letter-spacing: 0.05em; font-size: 0.8rem; margin-bottom: 0.25rem; color: var(--mp-primary-text); font-weight: 700;">
+          <div class="mp-calc-step-title mp-calc-step-title--primary">
             Estimeret Kondital
           </div>
           
@@ -230,11 +230,11 @@
           <div class="mp-fitness-continuum" style="margin-top: 0.85rem;">
             <div class="mp-continuum-bar-wrapper">
               <div class="mp-continuum-bar">
-                <div class="mp-segment" style="background: #ef4444;"></div>
-                <div class="mp-segment" style="background: #f97316;"></div>
-                <div class="mp-segment" style="background: #eab308;"></div>
-                <div class="mp-segment" style="background: #22c55e;"></div>
-                <div class="mp-segment" style="background: var(--mp-primary);"></div>
+                <div class="mp-segment"></div>
+                <div class="mp-segment"></div>
+                <div class="mp-segment"></div>
+                <div class="mp-segment"></div>
+                <div class="mp-segment"></div>
               </div>
               <div class="js-st-continuum-marker mp-continuum-marker" style="display: none;"></div>
             </div>
@@ -255,10 +255,10 @@
       <div class="mp-results-boxes">
         
         <div class="mp-result-box-split js-st-harvard-box" style="padding: 0.85rem 1rem; align-items: center; justify-content: space-between; gap: 0.5rem; display: none;">
-          <div class="mp-box-left" style="min-width: 0;">
-            <div style="font-weight: 800; font-size: 0.825rem; color: var(--mc-text-muted, #64748b); line-height: 1.2;">Fitness Index<br><span style="font-size: 0.675rem; color: var(--mc-text-muted, #64748b); font-weight: 600;">(Harvard score)</span></div>
+          <div class="mp-box-left">
+            <div style="font-weight: 800; font-size: 0.825rem; color: var(--mc-text-muted, #64748b); line-height: 1.2;">Fitness Index<br><span>(Harvard score)</span></div>
           </div>
-          <div class="mp-box-right" style="text-align: right; flex-shrink: 0;">
+          <div class="mp-box-right">
             <div class="js-st-fitness-index" style="font-weight: 900; font-size: 1.35rem; color: var(--mc-heading, #0f172a);">-</div>
           </div>
         </div>

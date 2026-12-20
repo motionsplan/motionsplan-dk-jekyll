@@ -19,7 +19,7 @@
         <div id="b-opv" class="politi-badge">DNF</div>
       </div>
       <div class="politi-card-body">
-        <button type="button" id="btn-opv-toggle" onclick="toggleOpv()" style="width: 100%; padding: 6px; background: #0f172a; border: 1px solid #475569; color: var(--mc-text-muted, #64748b); border-radius: 5px; font-weight: bold; font-size: 0.82em; cursor: pointer;">
+        <button class="mp-u-w-full mp-u-p-15 mp-u-text-muted mp-u-font-bold mp-u-pointer" type="button" id="btn-opv-toggle" onclick="toggleOpv()" style="background: #0f172a; border: 1px solid #475569; border-radius: 5px; font-size: 0.82em;">
           Ej gennemført
         </button>
       </div>
@@ -83,7 +83,7 @@
       </div>
       <div class="politi-card-body">
         <input type="number" id="i-run-m" placeholder="Min" min="7" max="25" style="width: 50%;" oninput="runCalc()">
-        <span style="color: var(--mc-text-muted, #64748b);">:</span>
+        <span class="mp-u-text-muted">:</span>
         <input type="number" id="i-run-s" placeholder="Sek" min="0" max="59" style="width: 50%;" oninput="runCalc()">
       </div>
       <div id="s-run" class="politi-card-sub">-</div>
@@ -94,8 +94,8 @@
   <!-- BUNDBAR MED TOTAL SNIT -->
   <div id="total-bar" class="politi-total-bar">
     <div class="politi-total-info">
-      <strong id="tot-title" style="color: #fff; font-size: 0.95em;">Udfyld prøverne ovenfor</strong>
-      <div id="tot-sub" style="font-size: 0.85em; color: var(--mc-text-muted, #64748b);">Alle 6 prøver skal gennemføres for samlet karakter.</div>
+      <strong class="mp-u-text-white" id="tot-title" style="font-size: 0.95em;">Udfyld prøverne ovenfor</strong>
+      <div class="mp-u-text-muted" id="tot-sub" style="font-size: 0.85em;">Alle 6 prøver skal gennemføres for samlet karakter.</div>
     </div>
     <div class="politi-total-badge">
       <div id="tot-val" class="politi-total-num">DNF</div>

@@ -240,7 +240,7 @@ document.addEventListener('DOMContentLoaded', function () {
       badgeEl.textContent = "God Trivsel & Overskud";
 
       textEl.innerHTML = `<strong>Godt resultat!</strong> Din score på <strong>${totalScore} point</strong> indikerer god mental trivsel og et fornuftigt overskud i hverdagen. Du ligger ikke så langt fra befolkningens gennemsnit (ca. 68 point).`;
-      actionEl.innerHTML = `<p style="font-size:0.9rem; color:#64748b;">💡 <em>Tip: Brug testen hver 14. dag til at holde øje med, at dit overskud forbliver højt – særligt under hårde træningsperioder.</em></p>`;
+      actionEl.innerHTML = `<p style="font-size:0.9rem; color: var(--mc-text-muted, #64748b);">💡 <em>Tip: Brug testen hver 14. dag til at holde øje med, at dit overskud forbliver højt – særligt under hårde træningsperioder.</em></p>`;
     } else if (totalScore >= 36) {
       scoreCircle.style.borderColor = "#eab308";
       scoreCircle.style.background = "#fefce8";
@@ -250,10 +250,10 @@ document.addEventListener('DOMContentLoaded', function () {
 
       textEl.innerHTML = `<strong>Nedsat overskud:</strong> Din score på <strong>${totalScore} point</strong> ligger under befolkningens gennemsnit. Det kan være et tegn på hverdagsstress, manglende restitution eller forbigående nedtrykthed.`;
       actionEl.innerHTML = `
-        <div style="background:#fef9c3; border: 1px solid #fde047; padding: 14px; border-radius: 8px; font-size: 0.9rem;">
+        <div style="background: var(--mp-warning-soft); border: 1px solid var(--mp-warning-border); padding: 14px; border-radius: 8px; font-size: 0.9rem;">
           <strong>Anbefalet næste skridt:</strong><br>
           • Overvej at skrue lidt ned for træningsbelastning eller arbejdspres.<br>
-          • Følg op med vores <a href="/stress-test/" style="color:#854d0e; font-weight:bold;">Anerkendte Stresstest (PSS-10)</a>.
+          • Følg op med vores <a href="/stress-test/" style="color: var(--mp-warning-text); font-weight:bold;">Anerkendte Stresstest (PSS-10)</a>.
         </div>`;
     } else {
       scoreCircle.style.borderColor = "#ef4444";
@@ -264,8 +264,8 @@ document.addEventListener('DOMContentLoaded', function () {
 
       textEl.innerHTML = `<strong>Opmærksomhed påkrævet:</strong> Din score på <strong>${totalScore} point</strong> indikerer udtalt mangel på overskud. En score under 36 point kan være et tegn på alvorlig langvarig stress eller risiko for depression.`;
       actionEl.innerHTML = `
-        <div style="background:#fee2e2; border: 1px solid #fca5a5; padding: 14px; border-radius: 8px; font-size: 0.9rem; color: #991b1b;">
-          <strong>Anbefaling:</strong> Du bør drøfte dit velbefindende med din egen læge. Du kan også med fordel gennemføre vores <a href="/phq-9-depression-test/" style="color:#991b1b; font-weight:bold; text-decoration:underline;">PHQ-9 Depressionstest</a> for en dybere screening.
+        <div style="background: var(--mp-danger-soft); border: 1px solid var(--mp-danger-border); padding: 14px; border-radius: 8px; font-size: 0.9rem; color: var(--mp-danger-text);">
+          <strong>Anbefaling:</strong> Du bør drøfte dit velbefindende med din egen læge. Du kan også med fordel gennemføre vores <a href="/phq-9-depression-test/" style="color: var(--mp-danger-text); font-weight:bold; text-decoration:underline;">PHQ-9 Depressionstest</a> for en dybere screening.
         </div>`;
     }
   }

@@ -1,4 +1,4 @@
-<input type="text" id="methodSearchInput" onkeyup="filterMethodTable()" placeholder="🔍 Søg efter metode eller nøgleord (fx Aerob, Anaerob, Hypertrofi, Styrke, HIIT)..." style="width: 100%; padding: 12px; font-size: 16px; border: 1px solid #ccc; border-radius: 4px; margin-bottom: 15px;">
+<input type="text" id="methodSearchInput" onkeyup="filterMethodTable()" placeholder="🔍 Søg efter metode eller nøgleord (fx Aerob, Anaerob, Hypertrofi, Styrke, HIIT)..." style="width: 100%; padding: 12px; font-size: 16px; border: 1px solid var(--mc-border-strong, #cbd5e1); border-radius: 4px; margin-bottom: 15px;">
 
 <table id="methodsTable" class="tablesorter" style="width: 100%; border-collapse: collapse;">
   <thead>
@@ -17,7 +17,7 @@
     </tr>
     <tr>
       <td style="padding: 10px; font-weight: bold;"><a href="/anaerob-traening/">Anaerob træning</a></td>
-      <td style="padding: 10px;"><span class="badge" style="background-color: #f8d7da; padding: 4px 8px; border-radius: 4px; font-size: 0.85em;">Kondition / Anaerob</span></td>
+      <td style="padding: 10px;"><span class="badge" style="background-color: var(--mp-danger-soft); padding: 4px 8px; border-radius: 4px; font-size: 0.85em;">Kondition / Anaerob</span></td>
       <td style="padding: 10px; font-size: 0.9em;">Træningsmetoder til forbedring af sprintkapacitet, eksplosivitet og mælkesyretolerance.</td>
     </tr>
 
@@ -49,7 +49,7 @@
           {% if target_url %}
             <span class="badge" style="background-color: #d4edda; color: #155724; padding: 2px 6px; border-radius: 4px; font-size: 0.75em; margin-left: 4px;">Fuld guide</span>
           {% else %}
-            <span class="badge" style="background-color: #f8f9fa; color: #6c757d; border: 1px solid #dee2e6; padding: 2px 6px; border-radius: 4px; font-size: 0.75em; margin-left: 4px;">Opslagskort</span>
+            <span class="badge" style="background-color: var(--mc-surface, #f8fafc); color: var(--mc-text-muted, #64748b); border: 1px solid var(--mc-border, #e2e8f0); padding: 2px 6px; border-radius: 4px; font-size: 0.75em; margin-left: 4px;">Opslagskort</span>
           {% endif %}
         </td>
         <td style="padding: 10px; font-size: 0.9em;">
@@ -70,12 +70,12 @@
     </tr>
     <tr>
       <td style="padding: 10px; font-weight: bold;"><a href="/artikel/sprint-8-intervaltraening-der-virker/">Sprint 8</a></td>
-      <td style="padding: 10px;"><span class="badge" style="background-color: #f8d7da; padding: 4px 8px; border-radius: 4px; font-size: 0.85em;">Kondition / Anaerob</span></td>
+      <td style="padding: 10px;"><span class="badge" style="background-color: var(--mp-danger-soft); padding: 4px 8px; border-radius: 4px; font-size: 0.85em;">Kondition / Anaerob</span></td>
       <td style="padding: 10px; font-size: 0.9em;">8 x 30 sekunders all-out sprint intervaller med 90 sekunders pause.</td>
     </tr>
     <tr>
       <td style="padding: 10px; font-weight: bold;"><a href="/artikel/tabata-traening-intervaller/">Tabata-intervaller</a></td>
-      <td style="padding: 10px;"><span class="badge" style="background-color: #f8d7da; padding: 4px 8px; border-radius: 4px; font-size: 0.85em;">Kondition / Anaerob</span></td>
+      <td style="padding: 10px;"><span class="badge" style="background-color: var(--mp-danger-soft); padding: 4px 8px; border-radius: 4px; font-size: 0.85em;">Kondition / Anaerob</span></td>
       <td style="padding: 10px; font-size: 0.9em;">Ultra-intensivt 4-minutters intervalpas med 20 sekunders arbejde og 10 sekunders pause.</td>
     </tr>
   </tbody>

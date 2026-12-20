@@ -10,7 +10,7 @@
       <button class="modal-close-btn" type="button" aria-label="Luk modal">✖</button>
     </div>
     <div class="modal-body">
-      <p style="font-size: 0.85rem; line-height: 1.5; color: var(--mc-text, #334155);">
+      <p class="mp-u-text-sm mp-u-leading-normal mp-u-text-body">
         <strong>SÅDAN UDFØRES TESTEN:</strong><br>
         1. Indtast rytterens <strong>Kropsvægt</strong>, <strong>Antal Sprints</strong> (fx 6), <strong>Arbejdstid</strong> (fx 6s) og <strong>Pausetid</strong> (fx 30s).<br>
         2. Tryk på <strong>Start Test</strong>. Modulet tæller 5... 4... 3... 2... 1... KØR! ned.<br>
@@ -174,7 +174,7 @@
         </tr>
       </thead>
       <tbody class="history-tbody" id="history-tbody">
-        <tr class="empty-row"><td colspan="5" style="color: var(--mc-text-muted, #64748b);">Ingen gemte test endnu</td></tr>
+        <tr class="empty-row"><td class="mp-u-text-muted" colspan="5">Ingen gemte test endnu</td></tr>
       </tbody>
     </table>
   </div>
@@ -285,7 +285,7 @@ document.addEventListener("DOMContentLoaded", function() {
       tr.id = `row-sprint-${i}`;
       tr.innerHTML = `
         <td><strong>Sprint ${i}</strong></td>
-        <td><span class="badge-status" id="status-sprint-${i}" style="color:#868e96;">Ej startet</span></td>
+        <td><span class="badge-status" id="status-sprint-${i}" style="color: #868e96;">Ej startet</span></td>
         <td>
           <input type="number" class="watt-input" id="watt-input-${i}" data-index="${i-1}" placeholder="0" min="0" max="3000"> W
         </td>
@@ -612,8 +612,8 @@ document.addEventListener("DOMContentLoaded", function() {
         <td>${item.date}</td>
         <td><strong>${item.peak}</strong></td>
         <td>${item.avg}</td>
-        <td><span style="color:#e03131;">${item.fi}</span></td>
-        <td><span style="color:#d9480f;">${item.sdec}</span></td>
+        <td><span style="color: #e03131;">${item.fi}</span></td>
+        <td><span style="color: #d9480f;">${item.sdec}</span></td>
       `;
       historyTbody.appendChild(tr);
     });

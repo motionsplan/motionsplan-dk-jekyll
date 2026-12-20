@@ -1,10 +1,10 @@
-<div class="zacho-graph-scanner" style="background: #ffffff; border: 1px solid #e0e0e0; padding: 20px; border-radius: 12px; font-family: system-ui, sans-serif; max-width: 680px; margin: 30px auto; box-shadow: 0 4px 12px rgba(0,0,0,0.06);">
+<div class="zacho-graph-scanner" style="background: var(--mc-surface-elevated, #ffffff); border: 1px solid var(--mc-border, #e2e8f0); padding: 20px; border-radius: 12px; font-family: system-ui, sans-serif; max-width: 680px; margin: 30px auto; box-shadow: 0 4px 12px rgba(0,0,0,0.06);">
   
   <h3 style="margin-top: 0; text-align: center; color: #222;">Interaktiv Graf-Scanner: Forstå Zachos Figurer</h3>
-  <p style="text-align: center; font-size: 0.88em; color: #666; margin-bottom: 20px;">Træk i slideren og se, hvordan den lodrette scanner-linje rammer alle 4 grafer præcist.</p>
+  <p style="text-align: center; font-size: 0.88em; color: var(--mc-text-muted, #64748b); margin-bottom: 20px;">Træk i slideren og se, hvordan den lodrette scanner-linje rammer alle 4 grafer præcist.</p>
 
   <!-- Slider -->
-  <div style="margin-bottom: 25px; background: #f8f9fa; padding: 15px; border-radius: 8px;">
+  <div style="margin-bottom: 25px; background: var(--mc-surface, #f8fafc); padding: 15px; border-radius: 8px;">
     <label for="scannerSlider" style="display: flex; justify-content: space-between; font-weight: bold; margin-bottom: 8px;">
       <span>Intensitet (% af VO₂-max):</span>
       <span style="color: #d9534f; font-size: 1.1em;"><span id="scannerVal">60</span>%</span>
@@ -16,7 +16,7 @@
   <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 15px;">
     
     <!-- Graf 1: Relativ fedt % -->
-    <div style="background: #fafafa; border: 1px solid #eee; padding: 10px; border-radius: 6px; position: relative;">
+    <div style="background: var(--mc-surface, #f8fafc); border: 1px solid var(--mc-border, #e2e8f0); padding: 10px; border-radius: 6px; position: relative;">
       <div style="font-size: 0.78em; font-weight: bold; color: #cc0000; margin-bottom: 4px;">Fig 1: Relativ fedtforbrænding (%)</div>
       <svg id="svg1" viewBox="0 0 200 100" style="width: 100%; height: auto; overflow: visible;">
         <line x1="20" y1="10" x2="20" y2="90" stroke="#333" stroke-width="1.5" />
@@ -29,7 +29,7 @@
     </div>
 
     <!-- Graf 2: Samlet energi pr. min -->
-    <div style="background: #fafafa; border: 1px solid #eee; padding: 10px; border-radius: 6px; position: relative;">
+    <div style="background: var(--mc-surface, #f8fafc); border: 1px solid var(--mc-border, #e2e8f0); padding: 10px; border-radius: 6px; position: relative;">
       <div style="font-size: 0.78em; font-weight: bold; color: #cc0000; margin-bottom: 4px;">Fig 2: Samlet forbrænding (kcal/min)</div>
       <svg id="svg2" viewBox="0 0 200 100" style="width: 100%; height: auto; overflow: visible;">
         <line x1="20" y1="10" x2="20" y2="90" stroke="#333" stroke-width="1.5" />
@@ -41,7 +41,7 @@
     </div>
 
     <!-- Graf 3: Produktet (Samlet fedt g/min) -->
-    <div style="background: #fafafa; border: 1px solid #eee; padding: 10px; border-radius: 6px; position: relative;">
+    <div style="background: var(--mc-surface, #f8fafc); border: 1px solid var(--mc-border, #e2e8f0); padding: 10px; border-radius: 6px; position: relative;">
       <div style="font-size: 0.78em; font-weight: bold; color: #cc0000; margin-bottom: 4px;">Fig 3: Fedt forbrændt i alt (g/min)</div>
       <svg id="svg3" viewBox="0 0 200 100" style="width: 100%; height: auto; overflow: visible;">
         <line x1="20" y1="10" x2="20" y2="90" stroke="#333" stroke-width="1.5" />
@@ -54,7 +54,7 @@
     </div>
 
     <!-- Graf 4: Zachos Grønne Linie -->
-    <div style="background: #fafafa; border: 1px solid #eee; padding: 10px; border-radius: 6px; position: relative;">
+    <div style="background: var(--mc-surface, #f8fafc); border: 1px solid var(--mc-border, #e2e8f0); padding: 10px; border-radius: 6px; position: relative;">
       <div style="font-size: 0.78em; font-weight: bold; color: #2e7d32; margin-bottom: 4px;">Zachos Grønne Linje: Effekt v. fast tid</div>
       <svg id="svg4" viewBox="0 0 200 100" style="width: 100%; height: auto; overflow: visible;">
         <line x1="20" y1="10" x2="20" y2="90" stroke="#333" stroke-width="1.5" />
@@ -68,7 +68,7 @@
   </div>
 
   <!-- Dynamisk forklaring -->
-  <div style="margin-top: 15px; padding: 12px; background: #eef7ff; border-radius: 6px; font-size: 0.85em; color: #155724; border: 1px solid #c3e6cb;">
+  <div style="margin-top: 15px; padding: 12px; background: var(--mp-primary-soft); border-radius: 6px; font-size: 0.85em; color: #155724; border: 1px solid #c3e6cb;">
     <strong>Hvad viser graferne lige nu?</strong> <span id="scannerExplain">Flyt slideren for at se forklaringen.</span>
   </div>
 </div>

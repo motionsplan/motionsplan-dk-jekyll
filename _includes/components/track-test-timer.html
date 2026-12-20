@@ -626,7 +626,7 @@ document.addEventListener("DOMContentLoaded", function() {
     card.innerHTML = `
       <div class="runner-card-header">
         <span class="runner-number-badge">#${r.id}</span>
-        ${isActive ? `<input type="text" class="runner-alias-input" data-id="${r.id}" value="${r.alias}">` : `<span class="runner-alias-input" style="border:none;">${r.alias}</span>`}
+        ${isActive ? `<input type="text" class="runner-alias-input" data-id="${r.id}" value="${r.alias}">` : `<span class="runner-alias-input" style="border: none;">${r.alias}</span>`}
       </div>
       ${(mode === 'distance' && targetVal === 2400 && isActive) ? `<button class="gender-toggle-btn" data-id="${r.id}" title="Skift køn M/K">${genderSymbol}</button>` : ''}
       <div class="runner-stats-body" data-id="${r.id}">
@@ -980,7 +980,7 @@ document.addEventListener("DOMContentLoaded", function() {
     } else {
       logs.forEach((log, index) => {
         const tr = document.createElement("tr");
-        tr.innerHTML = `<td>${log.date}</td><td><span class="log-view-link" data-index="${index}">${log.testLabel}</span></td><td>${log.finishedCount}</td><td><span style="color:#2b8a3e;">${log.topResult}</span></td>`;
+        tr.innerHTML = `<td>${log.date}</td><td><span class="log-view-link" data-index="${index}">${log.testLabel}</span></td><td>${log.finishedCount}</td><td><span style="color: var(--mp-success-text);">${log.topResult}</span></td>`;
         historyTbody.appendChild(tr);
       });
       widget.querySelectorAll(".log-view-link").forEach(l => l.addEventListener("click", function() { openHistoryView(parseInt(this.dataset.index)); }));

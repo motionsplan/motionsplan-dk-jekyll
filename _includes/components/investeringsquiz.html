@@ -110,7 +110,7 @@ Brug:
       
       <div style="display:flex; justify-content: space-between; width:100%; margin-top:1rem;">
         <button type="button" onclick="MPInvest.closeQuiz()" style="background: none; border: none; color: var(--mc-text-muted, #64748b); font-weight: 700; cursor: pointer;">Afbryd</button>
-        <button type="button" id="btn-inv-resume" onclick="MPInvest.resumeSavedGame()" style="display:none; background:none; border:none; color:#059669; font-weight:700; cursor:pointer;">▶ Genoptag gemt spil</button>
+        <button type="button" id="btn-inv-resume" onclick="MPInvest.resumeSavedGame()" style="display:none; background:none; border: none; color:#059669; font-weight:700; cursor:pointer;">▶ Genoptag gemt spil</button>
       </div>
     </div>
   </div>
@@ -599,7 +599,7 @@ window.MPInvest = window.MPInvest || (function() {
           <span class="mp-inv-team-balance">${team.balance.toLocaleString('da-DK')} kr.</span>
         </div>
 
-        <div class="mp-inv-input-group" style="${gameState.step === 'BET' ? 'display:flex;' : 'display:none;'}">
+        <div class="mp-inv-input-group" style="${gameState.step === 'BET' ? 'display:flex; ' : 'display:none; '}">
           <div class="mp-inv-limit-label">
             <span>Maks:</span>
             <span>${maxAllowed.toLocaleString('da-DK')} kr.</span>
@@ -614,11 +614,11 @@ window.MPInvest = window.MPInvest || (function() {
           </div>
         </div>
 
-        <div class="mp-inv-locked-bet-badge" style="${gameState.step !== 'BET' ? 'display:block;' : 'display:none;'}">
+        <div class="mp-inv-locked-bet-badge" style="${gameState.step !== 'BET' ? 'display:block; ' : 'display:none; '}">
           Investering: ${(team.currentBet || 0).toLocaleString('da-DK')} kr.
         </div>
 
-        <div class="mp-inv-scoring-row" style="${gameState.step === 'SCORE' ? 'display:flex;' : 'display:none;'}">
+        <div class="mp-inv-scoring-row" style="${gameState.step === 'SCORE' ? 'display:flex; ' : 'display:none; '}">
           <span class="mp-inv-scoring-label">Rigtige svar:</span>
           <div class="mp-inv-scoring-buttons">
             <button type="button" class="mp-btn-score-choice ${team.correctCount === 0 ? 'is-chosen' : ''}" onclick="MPInvest.setTeamCorrect(${tIdx}, 0)">0</button>

@@ -4,12 +4,12 @@
 <div class="mp-calc-card vbt-premium-card" id="{{ data_id }}" data-calculator="{{ data_id }}" data-ui-module="somatotype-dashboard" style="box-sizing: border-box; clear: both;">
   
   <!-- HEADER -->
-  <div class="mp-calc-header vbt-header-spacing" style="border-bottom: 2px solid var(--mc-border, #e2e8f0); padding-bottom: 1rem; margin-bottom: 1.5rem; display: flex; justify-content: space-between; align-items: center;">
+  <div class="mp-calc-header vbt-header-spacing mp-calc-header--divided">
     <div>
-      <h3 class="mp-calc-title" style="margin: 0; font-size: 1.3rem; font-weight: 800; color: var(--mc-heading, #0f172a);">{{ calc_title }}</h3>
+      <h3 class="mp-calc-title" style="font-size: 1.3rem;">{{ calc_title }}</h3>
       <p style="margin: 4px 0 0 0; font-size: 0.85rem; color: var(--mc-text-muted, #64748b);">Find din kropstype (Endomorph, Mesomorph, Ectomorph) og sammenlign med eliten</p>
     </div>
-    <img src="/assets/images/logo-40x40.png" alt="Motionsplan.dk" style="width: 36px; height: 36px; object-fit: contain; border-radius: 6px;">
+    <img class="mp-calc-logo" src="/assets/images/logo-40x40.png" alt="Motionsplan.dk">
   </div>
 
   <div class="mp-somatotype-container" style="display: flex; flex-direction: column; gap: 1.25rem;">
@@ -134,7 +134,7 @@
         <div style="background: var(--mp-danger-soft); border: 1px solid var(--mp-danger-border); border-radius: 12px; padding: 10px; text-align: center;">
           <span style="font-size: 0.7rem; font-weight: 800; color: var(--mp-danger-text); display: block;">ENDOMORPH</span>
           <span class="js-soma-endo-val" style="font-size: 1.8rem; font-weight: 900; color: var(--mp-danger-text);">2.5</span>
-          <span style="font-size: 0.65rem; color: #7f1d1d; display: block;">Relativ fedtmasse</span>
+          <span style="font-size: 0.65rem; color: var(--mp-danger-text); display: block;">Relativ fedtmasse</span>
         </div>
 
         <div style="background: var(--mp-primary-soft); border: 1px solid var(--mp-primary-border); border-radius: 12px; padding: 10px; text-align: center;">
@@ -146,7 +146,7 @@
         <div style="background: var(--mp-success-soft); border: 1px solid var(--mp-success-border); border-radius: 12px; padding: 10px; text-align: center;">
           <span style="font-size: 0.7rem; font-weight: 800; color: var(--mp-success-text); display: block;">ECTOMORPH</span>
           <span class="js-soma-ecto-val" style="font-size: 1.8rem; font-weight: 900; color: #16a34a;">3.2</span>
-          <span style="font-size: 0.65rem; color: #14532d; display: block;">Relativ slankhed</span>
+          <span style="font-size: 0.65rem; color: var(--mp-success-text); display: block;">Relativ slankhed</span>
         </div>
 
       </div>

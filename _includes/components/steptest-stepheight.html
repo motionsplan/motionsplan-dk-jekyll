@@ -12,13 +12,13 @@
       <div class="mp-sh-desc">{{ desc_text }}</div>
     </div>
     <div data-html2canvas-ignore="true">
-      <img src="/assets/images/logo-40x40.png" alt="Motionsplan.dk" style="width: 36px; height: 36px; object-fit: contain; border-radius: 6px;">
+      <img class="mp-u-w-36 mp-u-h-36 mp-u-obj-contain mp-u-rounded" src="/assets/images/logo-40x40.png" alt="Motionsplan.dk">
     </div>
   </div>
 
   <!-- 1. Vælg Test -->
-  <div class="js-sh-test-select-wrapper" style="margin-bottom: 1rem;">
-    <label style="font-size: 0.75rem; font-weight: 800; color: var(--mc-heading, #0f172a); display: block; margin-bottom: 0.35rem;">
+  <div class="js-sh-test-select-wrapper mp-u-mb-4">
+    <label class="mp-u-text-xs mp-u-font-extrabold mp-u-text-heading mp-u-block mp-u-mb-15">
       Vælg Steptest Protokol
     </label>
     <select class="mp-sh-select js-sh-test-select">
@@ -33,48 +33,48 @@
   </div>
 
   <!-- 2. Dynamiske Betingelser & Stamdata -->
-  <div style="background: var(--mc-surface, #f8fafc); border: 1px solid var(--mc-border, #e2e8f0); border-radius: 12px; padding: 1rem;">
-    <div style="font-size: 0.8rem; font-weight: 800; color: var(--mc-text, #334155); margin-bottom: 0.75rem;">
+  <div class="mp-u-bg-surface mp-u-border mp-u-rounded-xl mp-u-p-4">
+    <div class="mp-u-text-sm-xs mp-u-font-extrabold mp-u-text-body mp-u-mb-3">
       Indtast dine oplysninger
     </div>
 
     <div class="mp-sh-flex-container">
       <!-- Køn -->
       <div class="mp-sh-field mp-sh-gender-field js-sh-gender-wrapper">
-        <label style="font-size: 0.75rem; font-weight: 800; color: var(--mc-heading, #0f172a); display: block; margin-bottom: 0.35rem;">
+        <label class="mp-u-text-xs mp-u-font-extrabold mp-u-text-heading mp-u-block mp-u-mb-15">
           Køn
         </label>
-        <div style="height: 42px; display: flex; background: var(--mc-surface-elevated, #ffffff); border-radius: 8px; padding: 2px; border: 1.5px solid var(--mc-border-strong, #cbd5e1); box-sizing: border-box; width: 100%;">
-          <label style="flex: 1; margin: 0; position: relative; cursor: pointer;">
-            <input type="radio" name="sh_gender" value="male" class="js-sh-input" checked style="display:none;">
-            <div class="js-sh-label-male" style="height: 100%; display: flex; align-items: center; justify-content: center; font-size: 0.825rem; font-weight: 800; border-radius: 6px; transition: all 0.15s ease;">Mand</div>
+        <div class="mp-u-flex mp-u-bg-elevated mp-u-rounded-md mp-u-border-strong-md mp-u-box-border mp-u-w-full" style="height: 42px; padding: 2px;">
+          <label class="mp-u-flex-1 mp-u-m-0 mp-u-relative mp-u-pointer">
+            <input type="radio" name="sh_gender" value="male" class="js-sh-input" checked style="display: none;">
+            <div class="js-sh-label-male mp-u-h-full mp-u-flex mp-u-items-center mp-u-justify-center mp-u-text-sm mp-u-font-extrabold mp-u-rounded mp-u-trans-fast">Mand</div>
           </label>
-          <label style="flex: 1; margin: 0; position: relative; cursor: pointer;">
-            <input type="radio" name="sh_gender" value="female" class="js-sh-input" style="display:none;">
-            <div class="js-sh-label-female" style="height: 100%; display: flex; align-items: center; justify-content: center; font-size: 0.825rem; font-weight: 800; border-radius: 6px; transition: all 0.15s ease;">Kvinde</div>
+          <label class="mp-u-flex-1 mp-u-m-0 mp-u-relative mp-u-pointer">
+            <input type="radio" name="sh_gender" value="female" class="js-sh-input" style="display: none;">
+            <div class="js-sh-label-female mp-u-h-full mp-u-flex mp-u-items-center mp-u-justify-center mp-u-text-sm mp-u-font-extrabold mp-u-rounded mp-u-trans-fast">Kvinde</div>
           </label>
         </div>
       </div>
 
       <!-- Kropshøjde -->
       <div class="mp-sh-field js-sh-height-wrapper">
-        <label style="font-size: 0.75rem; font-weight: 800; color: var(--mc-heading, #0f172a); display: block; margin-bottom: 0.35rem;">
-          Kropshøjde <span style="font-weight: 600; color: var(--mc-text-muted, #64748b); font-size: 0.7rem;">(cm)</span>
+        <label class="mp-u-text-xs mp-u-font-extrabold mp-u-text-heading mp-u-block mp-u-mb-15">
+          Kropshøjde <span class="mp-u-font-semibold mp-u-text-muted mp-u-text-xs-sm">(cm)</span>
         </label>
         <input type="number" name="sh_height" class="mp-sh-input js-sh-input" min="120" max="220" placeholder="180" value="180">
       </div>
 
       <!-- Alder -->
       <div class="mp-sh-field js-sh-age-wrapper">
-        <label style="font-size: 0.75rem; font-weight: 800; color: var(--mc-heading, #0f172a); display: block; margin-bottom: 0.35rem;">
-          Alder <span style="font-weight: 600; color: var(--mc-text-muted, #64748b); font-size: 0.7rem;">(år)</span>
+        <label class="mp-u-text-xs mp-u-font-extrabold mp-u-text-heading mp-u-block mp-u-mb-15">
+          Alder <span class="mp-u-font-semibold mp-u-text-muted mp-u-text-xs-sm">(år)</span>
         </label>
         <input type="number" name="sh_age" class="mp-sh-input js-sh-input" min="15" max="90" placeholder="40" value="40">
       </div>
 
       <!-- Aktivitetsniveau / Træningstilstand -->
       <div class="mp-sh-field js-sh-fitness-wrapper" style="flex: 1.5 1 180px; display: none;">
-        <label style="font-size: 0.75rem; font-weight: 800; color: var(--mc-heading, #0f172a); display: block; margin-bottom: 0.35rem;">
+        <label class="mp-u-text-xs mp-u-font-extrabold mp-u-text-heading mp-u-block mp-u-mb-15">
           Aktivitetsniveau / Tilstand
         </label>
         <select name="sh_fitness" class="mp-sh-select js-sh-input">
@@ -89,7 +89,7 @@
 
   <!-- 3. Resultat Boks -->
   <div class="mp-sh-result-box">
-    <div style="text-transform: uppercase; letter-spacing: 0.05em; font-size: 0.75rem; color: #93c5fd; font-weight: 800;">
+    <div class="mp-u-uppercase mp-u-tracking-wide mp-u-text-xs mp-u-font-extrabold" style="color: #93c5fd;">
       Anbefalet Stephøjde
     </div>
     <div class="mp-sh-result-val js-sh-result-val">35 cm</div>

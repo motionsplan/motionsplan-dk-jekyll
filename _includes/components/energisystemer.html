@@ -50,7 +50,7 @@
   <!-- Interaktiv Graf (Uden titel, kun labels) -->
   <div class="mp-graph-container">
     <div class="mp-graph-title">
-      <div class="mp-legend" style="margin: 0;">
+      <div class="mp-legend mp-u-m-0">
         <span class="mp-legend-item"><span class="mp-dot" style="background: #0284c7;"></span> V̇O₂</span>
         <span class="mp-legend-item"><span class="mp-dot" style="background: #e11d48;"></span> Puls</span>
         <span class="mp-legend-item"><span class="mp-dot" style="background: #d97706;"></span> Laktat</span>
@@ -67,7 +67,7 @@
   <!-- Integreret Interaktiv Slider & Zone Pill -->
   <div class="mp-interactive-slider-box">
     <div class="mp-slider-header">
-      <span>Intensitet: <strong id="mp-intensity-val" style="color: var(--mp-primary-text);">20%</strong> / max sprint</span>
+      <span>Intensitet: <strong class="mp-u-text-primary" id="mp-intensity-val">20%</strong> / max sprint</span>
       <span id="mp-coggan-tag" class="mp-coggan-badge" style="background: #2563eb;">Z2: Udholdenhed</span>
     </div>
     <div class="mp-slider-track-wrapper">
@@ -75,9 +75,9 @@
       <div class="mp-vo2-line-marker" title="V̇O2-max grænse (~35% af max effekt)"></div>
       <input type="range" id="mp-intensity" class="mp-range-input" min="1" max="100" value="20" step="1">
     </div>
-    <div style="display: flex; justify-content: space-between; font-size: 0.7rem; color: var(--mc-text-muted, #64748b); margin-top: 5px;">
+    <div class="mp-u-flex mp-u-justify-between mp-u-text-xs-sm mp-u-text-muted" style="margin-top: 5px;">
       <span>0% (Hvile)</span>
-      <span style="font-weight: 700; color: #ea580c;">| V̇O₂-maks (~35%)</span>
+      <span class="mp-u-font-bold" style="color: #ea580c;">| V̇O₂-maks (~35%)</span>
       <span>100% (Max Sprint)</span>
     </div>
   </div>

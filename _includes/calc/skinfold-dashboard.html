@@ -4,12 +4,12 @@
 <div class="mp-calc-card vbt-premium-card" data-calculator="{{ data_id }}" data-ui-module="skinfold-dashboard">
   
   <!-- HEADER -->
-  <div class="mp-calc-header vbt-header-spacing" style="border-bottom: 2px solid var(--mc-border, #e2e8f0); padding-bottom: 1rem; margin-bottom: 1.5rem; display: flex; justify-content: space-between; align-items: center;">
+  <div class="mp-calc-header vbt-header-spacing mp-calc-header--divided">
     <div>
-      <h3 class="mp-calc-title" style="margin: 0; font-size: 1.3rem; font-weight: 800; color: var(--mc-heading, #0f172a);">{{ calc_title }}</h3>
+      <h3 class="mp-calc-title" style="font-size: 1.3rem;">{{ calc_title }}</h3>
       <p style="margin: 4px 0 0 0; font-size: 0.85rem; color: var(--mc-text-muted, #64748b);">Indtast kropsmål én gang – se resultaterne for alle relevante voksenformler</p>
     </div>
-    <img src="/assets/images/logo-40x40.png" alt="Motionsplan.dk" style="width: 36px; height: 36px; object-fit: contain; border-radius: 6px;">
+    <img class="mp-calc-logo" src="/assets/images/logo-40x40.png" alt="Motionsplan.dk">
   </div>
 
   <div class="mp-skinfold-container">
@@ -17,7 +17,7 @@
     <!-- 1. KØNSVÆLGER -->
     <div class="mp-form-group mp-full-width" style="margin-bottom: 1.25rem;">
       <label class="vbt-premium-label" style="font-weight: 700; display: block; margin-bottom: 6px; color: var(--mc-text, #334155);">👫 Køn</label>
-      <div class="mp-toggle-group mp-toggle-full mp-toggle-tall" style="display: grid; grid-template-columns: 1fr 1fr; gap: 8px; background: var(--mc-surface-muted, #f1f5f9); padding: 4px; border-radius: 12px;">
+      <div class="mp-toggle-group mp-toggle-full mp-toggle-tall" style="display: grid; grid-template-columns: 1fr 1fr; gap: 8px; border-radius: 12px;">
         <input type="radio" id="sf-dash-male-{{ data_id }}" name="sf-dash-gender-{{ data_id }}" value="male" class="js-gender-radio" checked style="display:none;">
         <label for="sf-dash-male-{{ data_id }}" class="mp-toggle-btn-tall js-gender-label" data-value="male" style="padding: 10px; text-align: center; border-radius: 10px; cursor: pointer; font-weight: 700; color: var(--mc-text-muted, #64748b);">
           <span>👨 Mand</span>

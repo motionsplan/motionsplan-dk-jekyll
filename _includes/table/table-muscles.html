@@ -1,4 +1,4 @@
-<input type="text" id="muscleSearch" onkeyup="filterMuscles()" placeholder="Søg på muskel eller funktion (fx 'balle' eller 'rotation')..." style="width: 100%; padding: 12px; margin-bottom: 20px; border: 1px solid #ccc; border-radius: 4px; font-size: 16px;">
+<input type="text" id="muscleSearch" onkeyup="filterMuscles()" placeholder="Søg på muskel eller funktion (fx 'balle' eller 'rotation')..." style="width: 100%; padding: 12px; margin-bottom: 20px; border: 1px solid var(--mc-border-strong, #cbd5e1); border-radius: 4px; font-size: 16px;">
 
 <div style="overflow-x:auto;">
   <table id="musclesTable">
@@ -15,7 +15,7 @@
       
       {% for g in muscles_by_group %}
         {% assign group_name = g.name | remove: '[' | remove: ']' | remove: '"' | capitalize %}
-        <tr class="group-header" style="background: #f9f9f9;">
+        <tr class="group-header" style="background: var(--mc-surface, #f8fafc);">
           <td colspan="3"><strong>{{ group_name }}</strong></td>
         </tr>
         {% for post in g.items %}

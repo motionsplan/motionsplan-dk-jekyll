@@ -394,10 +394,10 @@ document.addEventListener("DOMContentLoaded", function() {
         <td>${item.single}s</td>
         <td>${item.dual !== '-' ? item.dual + 's' : '-'}</td>
         <td style="font-weight:800; color:${parseFloat(item.dtc) > 15 ? '#dc2626' : '#0f172a'};">${item.dtc}</td>
-        <td><span style="display:inline-block; padding:2px 6px; border-radius:4px; font-size:0.7rem; font-weight:800; background-color:${item.color}; color:#fff;">${item.status}</span></td>
+        <td><span style="display:inline-block; padding:2px 6px; border-radius: 4px; font-size:0.7rem; font-weight:800; background-color:${item.color}; color:#fff;">${item.status}</span></td>
         <td style="text-align:right; white-space:nowrap;">
-          <button type="button" class="js-edit-row" data-idx="${idx}" style="background:none; border:none; cursor:pointer; font-size:0.9rem;" title="Redigér">✏️</button>
-          <button type="button" class="js-delete-row" data-idx="${idx}" style="background:none; border:none; cursor:pointer; font-size:0.9rem; opacity:0.6;" title="Slet">🗑️</button>
+          <button type="button" class="js-edit-row" data-idx="${idx}" style="background:none; border: none; cursor:pointer; font-size:0.9rem;" title="Redigér">✏️</button>
+          <button type="button" class="js-delete-row" data-idx="${idx}" style="background:none; border: none; cursor:pointer; font-size:0.9rem; opacity:0.6;" title="Slet">🗑️</button>
         </td>
       </tr>
     `).join('');

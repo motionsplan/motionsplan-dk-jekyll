@@ -1,11 +1,11 @@
-<div class="meq-widget-container" style="background: #f8f9fa; border: 1px solid #e9ecef; border-radius: 8px; padding: 20px; margin: 20px 0; font-family: inherit;">
+<div class="meq-widget-container" style="background: var(--mc-surface, #f8fafc); border: 1px solid var(--mc-border, #e2e8f0); border-radius: 8px; padding: 20px; margin: 20px 0; font-family: inherit;">
   <h3 style="margin-top: 0; color: #2b2b2b;">🌅 Horne-Östberg Test: Er du A- eller B-menneske?</h3>
-  <p style="font-size: 0.9em; color: #555;">Svar på de 5 korte spørgsmål herunder ud fra, hvordan du reelt har det – ikke ud fra hvad din arbejdsgiver eller familie kræver af dig.</p>
+  <p style="font-size: 0.9em; color: var(--mc-text-muted, #64748b);">Svar på de 5 korte spørgsmål herunder ud fra, hvordan du reelt har det – ikke ud fra hvad din arbejdsgiver eller familie kræver af dig.</p>
 
   <form id="meq-form" onsubmit="event.preventDefault(); calculateMEQ();">
     
     <!-- Spørgsmål 1 -->
-    <div style="background: #ffffff; padding: 15px; border-radius: 6px; border: 1px solid #dee2e6; margin-bottom: 15px;">
+    <div style="background: var(--mc-surface-elevated, #ffffff); padding: 15px; border-radius: 6px; border: 1px solid var(--mc-border, #e2e8f0); margin-bottom: 15px;">
       <label style="font-weight: bold; display: block; margin-bottom: 8px;">1. Hvornår ville du helst stå op, hvis du var helt fri til at planlægge din dag?</label>
       <div style="display: flex; flex-direction: column; gap: 6px; font-size: 0.9em;">
         <label><input type="radio" name="q1" value="5" required> 05:00 – 06:30</label>
@@ -17,7 +17,7 @@
     </div>
 
     <!-- Spørgsmål 2 -->
-    <div style="background: #ffffff; padding: 15px; border-radius: 6px; border: 1px solid #dee2e6; margin-bottom: 15px;">
+    <div style="background: var(--mc-surface-elevated, #ffffff); padding: 15px; border-radius: 6px; border: 1px solid var(--mc-border, #e2e8f0); margin-bottom: 15px;">
       <label style="font-weight: bold; display: block; margin-bottom: 8px;">2. Hvornår ville du helst gå i seng, hvis du var helt fri til at planlægge din aften?</label>
       <div style="display: flex; flex-direction: column; gap: 6px; font-size: 0.9em;">
         <label><input type="radio" name="q2" value="5" required> 20:00 – 21:00</label>
@@ -29,7 +29,7 @@
     </div>
 
     <!-- Spørgsmål 3 -->
-    <div style="background: #ffffff; padding: 15px; border-radius: 6px; border: 1px solid #dee2e6; margin-bottom: 15px;">
+    <div style="background: var(--mc-surface-elevated, #ffffff); padding: 15px; border-radius: 6px; border: 1px solid var(--mc-border, #e2e8f0); margin-bottom: 15px;">
       <label style="font-weight: bold; display: block; margin-bottom: 8px;">3. Hvor afhængig er du af et vækkeur for at stå op om morgenen?</label>
       <div style="display: flex; flex-direction: column; gap: 6px; font-size: 0.9em;">
         <label><input type="radio" name="q3" value="4" required> Slet ikke afhængig (vågner af mig selv)</label>
@@ -40,7 +40,7 @@
     </div>
 
     <!-- Spørgsmål 4 -->
-    <div style="background: #ffffff; padding: 15px; border-radius: 6px; border: 1px solid #dee2e6; margin-bottom: 15px;">
+    <div style="background: var(--mc-surface-elevated, #ffffff); padding: 15px; border-radius: 6px; border: 1px solid var(--mc-border, #e2e8f0); margin-bottom: 15px;">
       <label style="font-weight: bold; display: block; margin-bottom: 8px;">4. Hvornår på dagen føler du dig mest frisk og i bedst form?</label>
       <div style="display: flex; flex-direction: column; gap: 6px; font-size: 0.9em;">
         <label><input type="radio" name="q4" value="6" required> Om morgenen (08:00 – 10:00)</label>
@@ -51,7 +51,7 @@
     </div>
 
     <!-- Spørgsmål 5 -->
-    <div style="background: #ffffff; padding: 15px; border-radius: 6px; border: 1px solid #dee2e6; margin-bottom: 15px;">
+    <div style="background: var(--mc-surface-elevated, #ffffff); padding: 15px; border-radius: 6px; border: 1px solid var(--mc-border, #e2e8f0); margin-bottom: 15px;">
       <label style="font-weight: bold; display: block; margin-bottom: 8px;">5. Folk taler om "morgenmennesker" og "aftenmennesker". Hvad anser du dig selv for at være?</label>
       <div style="display: flex; flex-direction: column; gap: 6px; font-size: 0.9em;">
         <label><input type="radio" name="q5" value="6" required> Helt klart et morgenmenneske (A-menneske)</label>
@@ -70,9 +70,9 @@
     <!-- Resultater genereres her -->
   </div>
 
-  <hr style="border: 0; border-top: 1px solid #dee2e6; margin: 20px 0 15px 0;">
+  <hr style="border: 0; border-top: 1px solid var(--mc-border, #e2e8f0); margin: 20px 0 15px 0;">
 
-  <div style="font-size: 0.82em; color: #6c757d; line-height: 1.4;">
+  <div style="font-size: 0.82em; color: var(--mc-text-muted, #64748b); line-height: 1.4;">
     <strong>Kreditering og metode:</strong> Denne quiz er baseret på rMEQ (Reduced Morningness-Eveningness Questionnaire) af Adan & Almirall (1991), udledt fra det originale Horne-Östberg spørgeskema (1976).
   </div>
 </div>
@@ -108,11 +108,11 @@ function calculateMEQ() {
   const resultsDiv = document.getElementById('meq-results');
   resultsDiv.style.display = 'block';
   resultsDiv.innerHTML = `
-    <div style="background: #ffffff; padding: 15px; border-radius: 6px; border: 1px solid ${badgeColor};">
+    <div style="background: var(--mc-surface-elevated, #ffffff); padding: 15px; border-radius: 6px; border: 1px solid ${badgeColor};">
       <h4 style="margin-top: 0; color: ${badgeColor};">Dit resultat:</h4>
       <p style="font-size: 1.1em; margin-bottom: 8px;"><strong>Din kronotype:</strong> <span style="background: ${badgeColor}; color: white; padding: 3px 8px; border-radius: 4px; font-weight: bold;">${category}</span></p>
       <p style="margin-bottom: 8px;"><strong>Samlet score:</strong> ${totalScore} ud af 25 point.</p>
-      <p style="font-size: 0.95em; color: #333; margin-bottom: 0;">${description}</p>
+      <p style="font-size: 0.95em; color: var(--mc-heading, #0f172a); margin-bottom: 0;">${description}</p>
     </div>
   `;
 }

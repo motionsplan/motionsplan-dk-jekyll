@@ -294,7 +294,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
       textEl.innerHTML = `<strong>Tydelig sårbarhed (${cmMean.toFixed(1)} i fejl-frygt):</strong> Du har stærke og ambitiøse standarder, men du hæmmes af en udtalt frygt for at lave fejl og en tilbøjelighed til at tvivle på din egen indsats.`;
       actionEl.innerHTML = `
-        <div style="background:#fee2e2; border: 1px solid #fca5a5; padding: 14px; border-radius: 8px; font-size: 0.9rem; color: #991b1b;">
+        <div style="background: var(--mp-danger-soft); border: 1px solid var(--mp-danger-border); padding: 14px; border-radius: 8px; font-size: 0.9rem; color: var(--mp-danger-text);">
           <strong>Anbefaling:</strong> Pas på udbrændthed og præstationsangst! Arbejd med at adskille dit menneskelige selvværd fra dine sportslige resultater, og fejr små fremskridt undervejs.
         </div>`;
     } else if (psMean >= 3.2 && cmMean < 3.0) {
@@ -302,14 +302,14 @@ document.addEventListener('DOMContentLoaded', function () {
       statusBadge.textContent = "Sund / Funktionel Perfektionist";
 
       textEl.innerHTML = `<strong>Optimal tilgang (${psMean.toFixed(1)} i personlige standarder):</strong> Du har høje mål og stor gejst, men du lader dig ikke knække følelsesmæssigt, hvis du laver fejl undervejs.`;
-      actionEl.innerHTML = `<p style="font-size:0.9rem; color:#64748b;"><strong>Anbefaling:</strong> Du har et sundt præstationsmindset, der giver gode forudsætninger for langvarig fremgang og trivsel.</p>`;
+      actionEl.innerHTML = `<p style="font-size:0.9rem; color: var(--mc-text-muted, #64748b);"><strong>Anbefaling:</strong> Du har et sundt præstationsmindset, der giver gode forudsætninger for langvarig fremgang og trivsel.</p>`;
     } else if (cmMean >= 3.2) {
       statusBadge.className = "mps2-status-badge status-yellow";
       statusBadge.textContent = "Udtalt Frygt for at Fejle";
 
       textEl.innerHTML = `<strong>Mærkbar selvkritik (${cmMean.toFixed(1)} i fejl-frygt):</strong> Selvom dine mål er moderate, oplever du en forstyrrende frygt for ikke at præstere godt nok.`;
       actionEl.innerHTML = `
-        <div style="background:#fef9c3; border: 1px solid #fde047; padding: 14px; border-radius: 8px; font-size: 0.9rem; color: #854d0e;">
+        <div style="background: var(--mp-warning-soft); border: 1px solid var(--mp-warning-border); padding: 14px; border-radius: 8px; font-size: 0.9rem; color: var(--mp-warning-text);">
           <strong>Anbefaling:</strong> Sæt fokus på procesmål (fx teknik og vejrtrækning) frem for at bekymre dig om det endelige resultat eller andres bedømmelse.
         </div>`;
     } else {
@@ -317,7 +317,7 @@ document.addEventListener('DOMContentLoaded', function () {
       statusBadge.textContent = "Afslappet / Lavt Pres";
 
       textEl.innerHTML = `<strong>Ukompliceret tilgang (${psMean.toFixed(1)} PS / ${cmMean.toFixed(1)} CM):</strong> Du dyrker din træning med et lavt indre forventningspres og bevarer roen uanset resultatet.`;
-      actionEl.innerHTML = `<p style="font-size:0.9rem; color:#64748b;"><strong>Anbefaling:</strong> Du har en afslappet og velafbalanceret tilgang til din sport.</p>`;
+      actionEl.innerHTML = `<p style="font-size:0.9rem; color: var(--mc-text-muted, #64748b);"><strong>Anbefaling:</strong> Du har en afslappet og velafbalanceret tilgang til din sport.</p>`;
     }
   }
 

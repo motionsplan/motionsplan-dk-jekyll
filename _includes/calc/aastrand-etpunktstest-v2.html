@@ -10,7 +10,7 @@
         <div class="astrand-modal-content">
             <div class="astrand-flex-between" style="margin-bottom: 12px;">
                 <div style="font-size:1.1rem; font-weight:800;">Åstrands 1-punkts Testprotokol</div>
-                <button id="astrand-modal-close" style="border:none; background:none; font-size:1.2rem; cursor:pointer;">✕</button>
+                <button id="astrand-modal-close" style="border: none; background:none; font-size:1.2rem; cursor:pointer;">✕</button>
             </div>
             <p><strong>Åstrand 1-punkts cykeltest</strong> er en 6-minutters submaksimal test til estimering af iltoptagelse ($\text{VO}_2\max$) og kondital.</p>
             <ul>
@@ -551,11 +551,11 @@ function initAstrandWidget() {
             const isMatch = evaluation && row.name === evaluation.label;
             const bgStyle = isMatch ? 'background-color: #eff6ff;' : '';
             const fontStyle = isMatch ? 'font-weight: 700; color: #0f172a;' : 'color: #334155;';
-            const dot = `<span style="display:inline-block; width:8px; height:8px; border-radius:50%; background-color:${row.color}; margin-right:8px;"></span>`;
+            const dot = `<span style="display:inline-block; width:8px; height:8px; border-radius: 50%; background-color:${row.color}; margin-right:8px;"></span>`;
             
             let badgeHtml = '';
             if (isMatch && currentScoreStr) {
-                badgeHtml = `<span style="display:inline-block; font-size:0.75rem; font-weight:800; background-color:#3b82f6; color:#fff; padding:2px 6px; border-radius:4px; margin-left:8px;">${currentScoreStr}</span>`;
+                badgeHtml = `<span style="display:inline-block; font-size:0.75rem; font-weight:800; background-color:#3b82f6; color:#fff; padding:2px 6px; border-radius: 4px; margin-left:8px;">${currentScoreStr}</span>`;
             }
 
             const tr = document.createElement('tr');

@@ -252,7 +252,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
       textEl.innerHTML = `<strong>Adfærd og biologiske tegn udviser klar energimangel (${totalScore} point):</strong> Din besvarelse viser en uheldig kombination af høje træningsmængder og fysiologiske/hormonelle advarselssignaler.`;
       actionEl.innerHTML = `
-        <div style="background:#fee2e2; border: 1px solid #fca5a5; padding: 16px; border-radius: 8px; font-size: 0.9rem; color: #991b1b;">
+        <div style="background: var(--mp-danger-soft); border: 1px solid var(--mp-danger-border); padding: 16px; border-radius: 8px; font-size: 0.9rem; color: var(--mp-danger-text);">
           <strong>Anbefalet indsats:</strong><br>
           • Skru op for dit mad- og kalorieindtag før og efter træning.<br>
           • Skær ned på den intensive træningsmængde og prioritér restitution.<br>
@@ -267,7 +267,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
       textEl.innerHTML = `<strong>Spæde tegn på energimangel (${totalScore} point):</strong> Du udviser visse spæde ubalancer i din energitilgængelighed, restitution eller fysiologiske signaler.`;
       actionEl.innerHTML = `
-        <div style="background:#fef9c3; border: 1px solid #fde047; padding: 14px; border-radius: 8px; font-size: 0.9rem; color: #854d0e;">
+        <div style="background: var(--mp-warning-soft); border: 1px solid var(--mp-warning-border); padding: 14px; border-radius: 8px; font-size: 0.9rem; color: var(--mp-warning-text);">
           <strong>Anbefalet indsats:</strong> Vær ekstra opmærksom på at tilføre tilstrækkeligt med brændstof før og efter træning. Hold øje med, at din restitution forbliver god.
         </div>`;
     } else {
@@ -278,7 +278,7 @@ document.addEventListener('DOMContentLoaded', function () {
       statusBadge.textContent = "🟢 Grøn Zone: Sund Energibalance";
 
       textEl.innerHTML = `<strong>Fin balance (${totalScore} point):</strong> Din træningsmængde, dit forhold til mad og din fysiologiske restitution fremstår velafbalanceret.`;
-      actionEl.innerHTML = `<p style="font-size:0.9rem; color:#64748b;"><strong>Anbefaling:</strong> Fortsæt dine sunde vaner med at nære og restituere kroppen i forhold til din træningsmængde.</p>`;
+      actionEl.innerHTML = `<p style="font-size:0.9rem; color: var(--mc-text-muted, #64748b);"><strong>Anbefaling:</strong> Fortsæt dine sunde vaner med at nære og restituere kroppen i forhold til din træningsmængde.</p>`;
     }
   }
 

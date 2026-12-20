@@ -1,15 +1,15 @@
-<div class="mp-calc-card vbt-premium-card" data-calculator="runningtest-2400m" data-ui-module="runningtest-2400m-ui" style="max-width: 650px; margin: 0 auto; position: relative;">
+<div class="mp-calc-card vbt-premium-card mp-calc-card--narrow" data-calculator="runningtest-2400m" data-ui-module="runningtest-2400m-ui">
 
   <!-- Header -->
-  <div class="mp-calc-header" style="border-bottom: 2px solid var(--mc-border, #e2e8f0); padding-bottom: 0.85rem; margin-bottom: 1.15rem; display: flex; justify-content: space-between; align-items: flex-start;">
+  <div class="mp-calc-header mp-calc-header--divided">
     <div>
-      <h3 class="mp-calc-title" style="margin: 0 0 4px 0;">🏃‍♀️ 2400 Meter Løbetest</h3>
-      <p style="margin: 0; font-size: 0.825rem; color: var(--mc-text-muted, #64748b); font-weight: 500;">
+      <h3 class="mp-calc-title">🏃‍♀️ 2400 Meter Løbetest</h3>
+      <p class="mp-calc-subtitle">
         Beregn dit kondital ud fra din tid på 2,4 km løb.
       </p>
     </div>
     <div data-html2canvas-ignore="true">
-      <img src="/assets/images/logo-40x40.png" alt="Motionsplan.dk" style="width: 36px; height: 36px; object-fit: contain; border-radius: 6px;">
+      <img class="mp-calc-logo" src="/assets/images/logo-40x40.png" alt="Motionsplan.dk">
     </div>
   </div>
 
@@ -35,14 +35,14 @@
       </div>
       <div>
         <label style="font-size: 0.75rem; font-weight: 800; color: var(--mc-text-muted, #64748b); display: block; margin-bottom: 0.35rem;">Køn</label>
-        <div class="mp-toggle-group" style="height: 42px;">
-          <label style="flex: 1; margin: 0; position: relative;">
+        <div class="mp-toggle-group">
+          <label>
             <input type="radio" name="r24_gender" value="male" class="js-r24-input" checked style="display:none;">
-            <div class="mp-toggle-btn" style="height: 42px; display: flex; align-items: center; justify-content: center; font-size: 0.85rem; font-weight: 800; border-radius: 8px; border: 1.5px solid var(--mc-border-strong, #cbd5e1); cursor: pointer;">Mand</div>
+            <div class="mp-toggle-btn" style="font-weight: 800; border-radius: 8px; border: 1.5px solid var(--mc-border-strong, #cbd5e1); cursor: pointer;">Mand</div>
           </label>
-          <label style="flex: 1; margin: 0; position: relative;">
+          <label>
             <input type="radio" name="r24_gender" value="female" class="js-r24-input" style="display:none;">
-            <div class="mp-toggle-btn" style="height: 42px; display: flex; align-items: center; justify-content: center; font-size: 0.85rem; font-weight: 800; border-radius: 8px; border: 1.5px solid var(--mc-border-strong, #cbd5e1); cursor: pointer;">Kvinde</div>
+            <div class="mp-toggle-btn" style="font-weight: 800; border-radius: 8px; border: 1.5px solid var(--mc-border-strong, #cbd5e1); cursor: pointer;">Kvinde</div>
           </label>
         </div>
       </div>
@@ -73,7 +73,7 @@
       <!-- Venstre: Kondital, Slider & Integreret Badge/Tabel-knap -->
       <div class="mp-results-left">
         <div class="mp-result-box mp-result-box-primary mp-hero-fullheight" style="flex-direction: column; align-items: stretch; justify-content: center; padding: 1.25rem; text-align: center;">
-          <div style="text-transform: uppercase; letter-spacing: 0.05em; font-size: 0.8rem; margin-bottom: 0.25rem; color: var(--mp-primary-text); font-weight: 700;">
+          <div class="mp-calc-step-title mp-calc-step-title--primary">
             Estimeret Kondital
           </div>
           
@@ -84,11 +84,11 @@
           <div class="mp-fitness-continuum" style="margin-top: 1rem;">
             <div class="mp-continuum-bar-wrapper">
               <div class="mp-continuum-bar">
-                <div class="mp-segment" style="background: #ef4444;"></div>
-                <div class="mp-segment" style="background: #f97316;"></div>
-                <div class="mp-segment" style="background: #eab308;"></div>
-                <div class="mp-segment" style="background: #22c55e;"></div>
-                <div class="mp-segment" style="background: var(--mp-primary);"></div>
+                <div class="mp-segment"></div>
+                <div class="mp-segment"></div>
+                <div class="mp-segment"></div>
+                <div class="mp-segment"></div>
+                <div class="mp-segment"></div>
               </div>
               <div class="js-r24-continuum-marker mp-continuum-marker" style="display: none;"></div>
             </div>
@@ -115,7 +115,7 @@
             <span class="js-r24-police-icon" style="font-size: 1.4rem; line-height: 1; flex-shrink: 0;">👮‍♂️</span>
             <div style="font-weight: 800; font-size: 0.8rem; color: var(--mc-text-muted, #64748b); line-height: 1.2;">Politiprøve</div>
           </div>
-          <div class="mp-box-right" style="text-align: right; flex-shrink: 0;">
+          <div class="mp-box-right">
             <div class="js-r24-police-badge" style="display: inline-flex; flex-direction: column; align-items: center; justify-content: center; padding: 0.25rem 0.65rem; border-radius: 8px; background: var(--mc-border, #e2e8f0); color: var(--mc-text-muted, #64748b); min-width: 60px;">
               <span class="js-r24-police-grade" style="font-size: 1.35rem; font-weight: 900; line-height: 1;">-</span>
               <span class="js-r24-police-status" style="font-size: 0.6rem; font-weight: 800; opacity: 0.95; margin-top: 2px;">-</span>
@@ -130,7 +130,7 @@
               Cooper<br>aldersnorm
             </div>
           </div>
-          <div class="mp-box-right" style="text-align: right; flex-shrink: 0;">
+          <div class="mp-box-right">
             <div class="js-r24-cooper-badge" style="font-size: 0.775rem; font-weight: 800; padding: 0.35rem 0.6rem; border-radius: 6px; background: var(--mc-border, #e2e8f0); color: var(--mc-text-muted, #64748b); white-space: nowrap; display: inline-block;">
               -
             </div>
@@ -139,10 +139,10 @@
 
         <!-- BOKS 3: Gennemsnitshastighed -->
         <div class="mp-result-box-split" style="padding: 0.75rem 0.85rem; align-items: center; justify-content: space-between; gap: 0.5rem;">
-          <div class="mp-box-left" style="min-width: 0;">
+          <div class="mp-box-left">
             <div style="font-weight: 800; font-size: 0.8rem; color: var(--mc-text-muted, #64748b); line-height: 1.2;">Gns. hastighed</div>
           </div>
-          <div class="mp-box-right" style="text-align: right; line-height: 1; flex-shrink: 0;">
+          <div class="mp-box-right">
             <div class="js-r24-speed" style="font-weight: 900; font-size: 1.4rem; color: var(--mc-heading, #0f172a);">-</div>
             <div style="font-size: 0.65rem; color: var(--mc-text-muted, #64748b); font-weight: 700; margin-top: 2px;">km/t</div>
           </div>

@@ -11,12 +11,11 @@
 {% endcomment %}
 
 {% if page.templates %}
-  {% comment %} Håndter filtrering hvis 'id' er medsendt {% endcomment %}
   {% if include.id %}
     {% assign filter_ids = include.id | replace: " ", "" | split: "," %}
   {% endif %}
 
-  <div class="mp-templates-wrapper" style="margin: 1.5rem 0;">
+  <div class="mp-templates-wrapper">
     {% for t in page.templates %}
       {% assign show_item = false %}
 
@@ -29,63 +28,50 @@
       {% endif %}
 
       {% if show_item %}
-      
-        {% comment %} Bestem slank standard-knaptekst hvis btn_text ikke er defineret {% endcomment %}
         {% if t.type == 'pdf' %}
           {% assign default_btn = "Hent PDF →" %}
+          {% assign item_variant = "pdf" %}
+        {% elsif t.type == 'sheet' %}
+          {% assign default_btn = "Åbn skabelon →" %}
+          {% assign item_variant = "sheet" %}
+        {% elsif t.type == 'doc' %}
+          {% assign default_btn = "Åbn skabelon →" %}
+          {% assign item_variant = "doc" %}
         {% else %}
           {% assign default_btn = "Åbn skabelon →" %}
+          {% assign item_variant = "pdf" %}
         {% endif %}
         {% assign btn_label = t.btn_text | default: default_btn %}
 
-        <div class="mp-template-card" style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 14px; padding: 18px; margin-bottom: 1.25rem; display: grid; grid-template-columns: 1fr 200px; gap: 16px; align-items: center; box-shadow: 0 4px 12px rgba(0,0,0,0.02);">
-          
-          <!-- TEKST OG KNAP -->
-          <div style="display: flex; flex-direction: column; justify-content: center;">
-            
-            <!-- BADGE -->
-            <div style="margin-bottom: 6px;">
+        <div class="mp-template-card">
+          <div class="mp-template-card__body">
+            <div class="mp-template-card__badge-row">
               {% if t.type == 'sheet' %}
-                <span style="background: #dcfce7; color: #166534; font-size: 0.7rem; font-weight: 800; padding: 3px 8px; border-radius: 6px; text-transform: uppercase;">📊 {{ t.format | default: "Google Sheets / Excel" }}</span>
+                <span class="mp-template-badge mp-template-badge--sheet">📊 {{ t.format | default: "Google Sheets / Excel" }}</span>
               {% elsif t.type == 'doc' %}
-                <span style="background: #dbeafe; color: #1e40af; font-size: 0.7rem; font-weight: 800; padding: 3px 8px; border-radius: 6px; text-transform: uppercase;">📝 {{ t.format | default: "Google Docs" }}</span>
+                <span class="mp-template-badge mp-template-badge--doc">📝 {{ t.format | default: "Google Docs" }}</span>
               {% else %}
-                <span style="background: #fee2e2; color: #991b1b; font-size: 0.7rem; font-weight: 800; padding: 3px 8px; border-radius: 6px; text-transform: uppercase;">📕 {{ t.format | default: "PDF / Print" }}</span>
+                <span class="mp-template-badge mp-template-badge--pdf">📕 {{ t.format | default: "PDF / Print" }}</span>
               {% endif %}
             </div>
 
-            <!-- OVERSKRIFT & BESKRIVELSE -->
-            <h3 style="margin: 0 0 6px 0; font-size: 1.05rem; font-weight: 800; color: #0f172a;">{{ t.title }}</h3>
-            <p style="margin: 0 0 12px 0; font-size: 0.85rem; color: #475569; line-height: 1.45;">{{ t.description }}</p>
+            <h3 class="mp-template-card__title">{{ t.title }}</h3>
+            <p class="mp-template-card__desc">{{ t.description }}</p>
 
-            <!-- DISKRET SOFT KNAP -->
             <div>
-              {% if t.type == 'sheet' %}
-                <a href="{{ t.url }}" target="_blank" rel="noopener nofollow" style="display: inline-flex; align-items: center; gap: 6px; background: #f0fdf4; color: #15803d; border: 1.5px solid #bbf7d0; padding: 6px 12px; border-radius: 8px; font-size: 0.78rem; font-weight: 800; text-decoration: none; transition: all 0.15s ease;">
-                  <span>{{ btn_label }}</span>
-                </a>
-              {% elsif t.type == 'doc' %}
-                <a href="{{ t.url }}" target="_blank" rel="noopener nofollow" style="display: inline-flex; align-items: center; gap: 6px; background: #eff6ff; color: #1d4ed8; border: 1.5px solid #bfdbfe; padding: 6px 12px; border-radius: 8px; font-size: 0.78rem; font-weight: 800; text-decoration: none; transition: all 0.15s ease;">
-                  <span>{{ btn_label }}</span>
-                </a>
-              {% else %}
-                <a href="{{ t.url }}" target="_blank" rel="noopener nofollow" style="display: inline-flex; align-items: center; gap: 6px; background: #fef2f2; color: #b91c1c; border: 1.5px solid #fecaca; padding: 6px 12px; border-radius: 8px; font-size: 0.78rem; font-weight: 800; text-decoration: none; transition: all 0.15s ease;">
-                  <span>{{ btn_label }}</span>
-                </a>
-              {% endif %}
+              <a href="{{ t.url }}" target="_blank" rel="noopener nofollow" class="mp-template-btn mp-template-btn--{{ item_variant }}">
+                <span>{{ btn_label }}</span>
+              </a>
             </div>
-
           </div>
 
-          <!-- PREVIEW BILLEDE -->
-          <div style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 10px; overflow: hidden; display: flex; align-items: center; justify-content: center; height: 135px;">
+          <div class="mp-template-card__preview">
             {% if t.image %}
-              <img src="{{ t.image }}" alt="{{ t.title }}" style="width: 100%; height: 100%; object-fit: cover; object-position: top; display: block;">
+              <img src="{{ t.image }}" alt="{{ t.title }}" loading="lazy">
             {% else %}
-              <span style="font-size: 2.5rem;">📋</span>
+              <span class="mp-template-card__placeholder" aria-hidden="true">📋</span>
             {% endif %}
           </div>
-
         </div>
       {% endif %}
     {% endfor %}

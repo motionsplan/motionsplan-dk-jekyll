@@ -1,33 +1,33 @@
-<div class="chronotype-widget-container" style="background: #f8f9fa; border: 1px solid #e9ecef; border-radius: 8px; padding: 20px; margin: 20px 0; font-family: inherit;">
+<div class="chronotype-widget-container" style="background: var(--mc-surface, #f8fafc); border: 1px solid var(--mc-border, #e2e8f0); border-radius: 8px; padding: 20px; margin: 20px 0; font-family: inherit;">
   <h3 style="margin-top: 0; color: #2b2b2b;">⏱️ Beregner til Døgnrytme & Kronotype (Midt-Søvn)</h3>
-  <p style="font-size: 0.9em; color: #555;">Baseret på fysiologiske formler for midt-søvn og Social Jetlag. Indtast dine typiske sovetider for arbejdsdage og fridage (uden vækkeur):</p>
+  <p style="font-size: 0.9em; color: var(--mc-text-muted, #64748b);">Baseret på fysiologiske formler for midt-søvn og Social Jetlag. Indtast dine typiske sovetider for arbejdsdage og fridage (uden vækkeur):</p>
 
   <form id="chronotype-form" onsubmit="event.preventDefault(); calculateChronotype();">
     <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 15px; margin-bottom: 20px;">
       
       <!-- ARBEJDSDAGE -->
-      <div style="background: #ffffff; padding: 15px; border-radius: 6px; border: 1px solid #dee2e6;">
-        <h4 style="margin-top: 0; margin-bottom: 10px; color: #0056b3;">💼 Arbejdsdage</h4>
+      <div style="background: var(--mc-surface-elevated, #ffffff); padding: 15px; border-radius: 6px; border: 1px solid var(--mc-border, #e2e8f0);">
+        <h4 style="margin-top: 0; margin-bottom: 10px; color: var(--mp-primary-text);">💼 Arbejdsdage</h4>
         <div style="margin-bottom: 10px;">
           <label style="display: block; font-size: 0.85em; font-weight: bold;">Hvornår går du i seng?</label>
-          <input type="time" id="so_w" value="23:30" required style="width: 100%; padding: 6px; border: 1px solid #ccc; border-radius: 4px;">
+          <input type="time" id="so_w" value="23:30" required style="width: 100%; padding: 6px; border: 1px solid var(--mc-border-strong, #cbd5e1); border-radius: 4px;">
         </div>
         <div>
           <label style="display: block; font-size: 0.85em; font-weight: bold;">Hvornår vågner du?</label>
-          <input type="time" id="se_w" value="06:30" required style="width: 100%; padding: 6px; border: 1px solid #ccc; border-radius: 4px;">
+          <input type="time" id="se_w" value="06:30" required style="width: 100%; padding: 6px; border: 1px solid var(--mc-border-strong, #cbd5e1); border-radius: 4px;">
         </div>
       </div>
 
       <!-- FRIDAGE -->
-      <div style="background: #ffffff; padding: 15px; border-radius: 6px; border: 1px solid #dee2e6;">
+      <div style="background: var(--mc-surface-elevated, #ffffff); padding: 15px; border-radius: 6px; border: 1px solid var(--mc-border, #e2e8f0);">
         <h4 style="margin-top: 0; margin-bottom: 10px; color: #28a745;">🛋️ Fridage (uden vækkeur)</h4>
         <div style="margin-bottom: 10px;">
           <label style="display: block; font-size: 0.85em; font-weight: bold;">Hvornår går du i seng?</label>
-          <input type="time" id="so_f" value="00:30" required style="width: 100%; padding: 6px; border: 1px solid #ccc; border-radius: 4px;">
+          <input type="time" id="so_f" value="00:30" required style="width: 100%; padding: 6px; border: 1px solid var(--mc-border-strong, #cbd5e1); border-radius: 4px;">
         </div>
         <div>
           <label style="display: block; font-size: 0.85em; font-weight: bold;">Hvornår vågner du?</label>
-          <input type="time" id="se_f" value="09:00" required style="width: 100%; padding: 6px; border: 1px solid #ccc; border-radius: 4px;">
+          <input type="time" id="se_f" value="09:00" required style="width: 100%; padding: 6px; border: 1px solid var(--mc-border-strong, #cbd5e1); border-radius: 4px;">
         </div>
       </div>
 
@@ -42,10 +42,10 @@
     <!-- Resultater sættes ind her -->
   </div>
 
-  <hr style="border: 0; border-top: 1px solid #dee2e6; margin: 20px 0 15px 0;">
+  <hr style="border: 0; border-top: 1px solid var(--mc-border, #e2e8f0); margin: 20px 0 15px 0;">
 
-  <div style="font-size: 0.82em; color: #6c757d; line-height: 1.4;">
-    <strong>Kreditering og metode:</strong> Dette beregningsværktøj benytter de fysiologiske formler for korrigeret midt-søvn (MSF<sub>sc</sub>) og Social Jetlag udviklet af Prof. Till Roenneberg et al. (Ludwig-Maximilians-Universität München). Ønsker du at deltage i det officielle forskningsprojekt eller udfylde det komplette spørgeskema, henvises til <a href="https://www.thewep.org/documentations/mctq" target="_blank" rel="noopener" style="color: #0056b3;">TheWEP / LMU München</a>.
+  <div style="font-size: 0.82em; color: var(--mc-text-muted, #64748b); line-height: 1.4;">
+    <strong>Kreditering og metode:</strong> Dette beregningsværktøj benytter de fysiologiske formler for korrigeret midt-søvn (MSF<sub>sc</sub>) og Social Jetlag udviklet af Prof. Till Roenneberg et al. (Ludwig-Maximilians-Universität München). Ønsker du at deltage i det officielle forskningsprojekt eller udfylde det komplette spørgeskema, henvises til <a href="https://www.thewep.org/documentations/mctq" target="_blank" rel="noopener" style="color: var(--mp-primary-text);">TheWEP / LMU München</a>.
   </div>
 </div>
 
@@ -116,7 +116,7 @@ function calculateChronotype() {
   const resultsDiv = document.getElementById('chronotype-results');
   resultsDiv.style.display = 'block';
   resultsDiv.innerHTML = `
-    <div style="background: #ffffff; padding: 15px; border-radius: 6px; border: 1px solid #28a745;">
+    <div style="background: var(--mc-surface-elevated, #ffffff); padding: 15px; border-radius: 6px; border: 1px solid #28a745;">
       <h4 style="margin-top: 0; color: #28a745;">Dine beregningsresultater:</h4>
       
       <p style="font-size: 1.1em;"><strong>Din Kronotype:</strong> <span style="background: ${badgeColor}; color: white; padding: 3px 8px; border-radius: 4px; font-weight: bold;">${category}</span></p>

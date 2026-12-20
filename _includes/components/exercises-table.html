@@ -39,7 +39,7 @@
   </div>
 
   <!-- TABEL -->
-  <div style="overflow-x: auto; width: 100%; background: var(--mc-surface-elevated, #ffffff); border-radius: 6px; border: 1px solid #e0e0e0; box-sizing: border-box;">
+  <div style="overflow-x: auto; width: 100%; background: var(--mc-surface-elevated, #ffffff); border-radius: 6px; border: 1px solid var(--mc-border, #e2e8f0); box-sizing: border-box;">
     <table id="exercise-table" style="width: 100% !important; min-width: 100% !important; display: table !important; border-collapse: collapse; margin: 0; font-size: 0.95em; table-layout: fixed;">
       <thead>
         <tr style="background: #f1f1f1; border-bottom: 2px solid var(--mc-border, #e2e8f0); text-align: left;">
@@ -57,7 +57,7 @@
   </div>
 
   <!-- PAGINERING -->
-  <div id="pagination-controls" style="display: flex; justify-content: space-between; align-items: center; margin-top: 1em; padding-top: 0.8em; border-top: 1px solid #e0e0e0;">
+  <div id="pagination-controls" style="display: flex; justify-content: space-between; align-items: center; margin-top: 1em; padding-top: 0.8em; border-top: 1px solid var(--mc-border, #e2e8f0);">
     <button id="btn-prev" class="btn btn--small" style="margin: 0; padding: 6px 14px;" disabled>&laquo; Forrige</button>
     <span id="page-info" style="font-size: 0.9em; font-weight: bold; color: var(--mc-text-muted, #64748b);">Side 1</span>
     <button id="btn-next" class="btn btn--small" style="margin: 0; padding: 6px 14px;">Næste &raquo;</button>
@@ -222,7 +222,7 @@ document.addEventListener('DOMContentLoaded', function() {
     countDisplay.textContent = `Viser ${totalItems} øvelser (${itemsPerPage} pr. side)`;
 
     if (totalItems === 0) {
-      tbody.innerHTML = '<tr><td colspan="5" style="text-align:center; padding: 25px; color: #888;">Ingen øvelser matcher din søgning.</td></tr>';
+      tbody.innerHTML = '<tr><td colspan="5" style="text-align:center; padding: 25px; color: var(--mc-text-muted, #64748b);">Ingen øvelser matcher din søgning.</td></tr>';
       pageInfo.textContent = 'Side 0 af 0';
       btnPrev.disabled = true;
       btnNext.disabled = true;
@@ -251,9 +251,9 @@ document.addEventListener('DOMContentLoaded', function() {
 
       tr.innerHTML = `
         <td style="padding: 6px; vertical-align: middle; text-align: center;">${imgHtml}</td>
-        <td style="padding: 10px 12px; vertical-align: middle;"><strong><a href="${ex.url}" style="text-decoration: none; color: #1d4ed8;">${star}${ex.name}</a></strong></td>
-        <td style="padding: 10px 12px; vertical-align: middle; color: #555;">${muscles}</td>
-        <td style="padding: 10px 12px; vertical-align: middle; color: #555;">${eq}</td>
+        <td style="padding: 10px 12px; vertical-align: middle;"><strong><a href="${ex.url}" style="text-decoration: none; color: var(--mp-primary-text);">${star}${ex.name}</a></strong></td>
+        <td style="padding: 10px 12px; vertical-align: middle; color: var(--mc-text-muted, #64748b);">${muscles}</td>
+        <td style="padding: 10px 12px; vertical-align: middle; color: var(--mc-text-muted, #64748b);">${eq}</td>
         <td style="padding: 6px; vertical-align: middle; text-align: center;">
           <button type="button" class="mp-heart-btn" data-id="${exId}" title="${isFav ? 'Fjern fra favoritter' : 'Gem som favorit'}">${heartIcon}</button>
         </td>
@@ -284,7 +284,7 @@ document.addEventListener('DOMContentLoaded', function() {
     showOnlyFavorites = !showOnlyFavorites;
     this.classList.toggle('active', showOnlyFavorites);
     const count = getFavorites().length;
-    this.innerHTML = `${showOnlyFavorites ? '❤️' : '🤍'} <span id="fav-count" style="font-size: 0.75em; margin-left: 4px; font-weight: bold; color: #666;">(${count})</span>`;
+    this.innerHTML = `${showOnlyFavorites ? '❤️' : '🤍'} <span id="fav-count" style="font-size: 0.75em; margin-left: 4px; font-weight: bold; color: var(--mc-text-muted, #64748b);">(${count})</span>`;
     filterData();
   });
 

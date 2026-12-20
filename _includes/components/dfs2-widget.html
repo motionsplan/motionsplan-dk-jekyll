@@ -1,20 +1,20 @@
 <!-- DFS-2 FLOW-SKALA INTERAKTIVT VÆRKTØJ (Wizard Format - motionsplan.dk) -->
 <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
 
-<div id="dfs2-card" style="max-width: 720px; margin: 0 auto; background: #ffffff; border: 1px solid #e2e8f0; border-radius: 20px; padding: 24px; box-shadow: 0 8px 30px rgba(0,0,0,0.05); font-family: system-ui, -apple-system, sans-serif;">
+<div id="dfs2-card" style="max-width: 720px; margin: 0 auto; background: var(--mc-surface-elevated, #ffffff); border: 1px solid var(--mc-border, #e2e8f0); border-radius: 20px; padding: 24px; box-shadow: 0 8px 30px rgba(0,0,0,0.05); font-family: system-ui, -apple-system, sans-serif;">
   
   <!-- HEADER & PROGRESS BAR -->
-  <div id="dfs2-wizard-header" style="border-bottom: 2px solid #f1f5f9; padding-bottom: 16px; margin-bottom: 24px;">
+  <div id="dfs2-wizard-header" style="border-bottom: 2px solid var(--mc-border, #e2e8f0); padding-bottom: 16px; margin-bottom: 24px;">
     <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; flex-wrap: wrap; gap: 8px;">
       <div>
-        <strong style="margin: 0; font-size: 1.25rem; font-weight: 800; color: #0f172a;">🌊 DFS-2: Flow-skalaen</strong>
-        <span id="dfs2-step-counter" style="font-size: 0.8rem; font-weight: 700; color: #64748b;">Spørgsmål 1 af 9</span>
+        <strong style="margin: 0; font-size: 1.25rem; font-weight: 800; color: var(--mc-heading, #0f172a);">🌊 DFS-2: Flow-skalaen</strong>
+        <span id="dfs2-step-counter" style="font-size: 0.8rem; font-weight: 700; color: var(--mc-text-muted, #64748b);">Spørgsmål 1 af 9</span>
       </div>
-      <span id="dfs2-step-pct" style="background: #ecfdf5; color: #059669; font-size: 0.75rem; font-weight: 800; padding: 6px 12px; border-radius: 20px;">11% færdig</span>
+      <span id="dfs2-step-pct" style="background: var(--mp-success-soft); color: #059669; font-size: 0.75rem; font-weight: 800; padding: 6px 12px; border-radius: 20px;">11% færdig</span>
     </div>
     
     <!-- PROGRESS BAR -->
-    <div style="width: 100%; background: #f1f5f9; height: 8px; border-radius: 4px; overflow: hidden;">
+    <div style="width: 100%; background: var(--mc-surface-muted, #f1f5f9); height: 8px; border-radius: 4px; overflow: hidden;">
       <div id="dfs2-progress-bar" style="width: 11%; background: linear-gradient(90deg, #059669 0%, #10b981 100%); height: 100%; transition: width 0.3s ease;"></div>
     </div>
   </div>
@@ -27,11 +27,11 @@
         <span id="dfs2-q-category" style="font-size: 0.72rem; font-weight: 800; color: #059669; text-transform: uppercase; letter-spacing: 0.5px;">
           Dimension
         </span>
-        <span id="dfs2-q-desc" style="font-size: 0.72rem; color: #64748b; font-weight: 600;">
+        <span id="dfs2-q-desc" style="font-size: 0.72rem; color: var(--mc-text-muted, #64748b); font-weight: 600;">
           Beskrivelse
         </span>
       </div>
-      <strong id="dfs2-q-text" style="margin: 0; font-size: 1.15rem; font-weight: 700; color: #0f172a; line-height: 1.4;">
+      <strong id="dfs2-q-text" style="margin: 0; font-size: 1.15rem; font-weight: 700; color: var(--mc-heading, #0f172a); line-height: 1.4;">
         Spørgsmål indlæses...
       </strong>
     </div>
@@ -42,8 +42,8 @@
     </div>
 
     <!-- NAVIGATION KNAPPER -->
-    <div style="display: flex; justify-content: space-between; align-items: center; border-top: 1px solid #f1f5f9; padding-top: 16px;">
-      <button type="button" id="dfs2-prev-btn" style="background: transparent; border: 1px solid #cbd5e1; color: #64748b; padding: 8px 16px; border-radius: 8px; font-weight: 700; cursor: pointer; display: flex; align-items: center; gap: 6px; visibility: hidden;">
+    <div style="display: flex; justify-content: space-between; align-items: center; border-top: 1px solid var(--mc-border, #e2e8f0); padding-top: 16px;">
+      <button type="button" id="dfs2-prev-btn" style="background: transparent; border: 1px solid var(--mc-border-strong, #cbd5e1); color: var(--mc-text-muted, #64748b); padding: 8px 16px; border-radius: 8px; font-weight: 700; cursor: pointer; display: flex; align-items: center; gap: 6px; visibility: hidden;">
         ← Forrige
       </button>
       <span style="font-size: 0.75rem; color: #94a3b8; font-weight: 600;">Vælg et svar for at gå videre</span>
@@ -54,8 +54,8 @@
   <!-- RESULTAT SEKTION (SKJULT INDTIL GENNEMFØRT) -->
   <div id="dfs2-results" style="display: none;">
     <div style="text-align: center; margin-bottom: 20px;">
-      <span style="background: #dcfce7; color: #15803d; font-size: 0.75rem; font-weight: 800; padding: 6px 14px; border-radius: 20px;">🎉 Test Gennemført!</span>
-      <strong style="color: #0f172a; margin: 10px 0 0 0; font-size: 1.5rem;">Din Flow-Profil</strong>
+      <span style="background: var(--mp-success-soft); color: var(--mp-success-text); font-size: 0.75rem; font-weight: 800; padding: 6px 14px; border-radius: 20px;">🎉 Test Gennemført!</span>
+      <strong style="color: var(--mc-heading, #0f172a); margin: 10px 0 0 0; font-size: 1.5rem;">Din Flow-Profil</strong>
     </div>
 
     <!-- HERO RESULTAT BOKS -->
@@ -77,13 +77,13 @@
       <!-- Delskalaer indsættes her -->
     </div>
 
-    <button type="button" id="dfs2-restart-btn" style="width: 100%; background: #f1f5f9; border: 1px solid #cbd5e1; color: #334155; padding: 12px; border-radius: 10px; font-weight: 700; cursor: pointer;">
+    <button type="button" id="dfs2-restart-btn" style="width: 100%; background: var(--mc-surface-muted, #f1f5f9); border: 1px solid var(--mc-border-strong, #cbd5e1); color: var(--mc-text, #334155); padding: 12px; border-radius: 10px; font-weight: 700; cursor: pointer;">
       🔄 Tag testen igen / Rediger svar
     </button>
   </div>
 
   <!-- KILDEANGIVELSE / FOOTER -->
-  <div style="border-top: 1px solid #f1f5f9; margin-top: 24px; padding-top: 12px; display: flex; justify-content: space-between; align-items: center; font-size: 0.75rem; color: #94a3b8; flex-wrap: wrap; gap: 8px;">
+  <div style="border-top: 1px solid var(--mc-border, #e2e8f0); margin-top: 24px; padding-top: 12px; display: flex; justify-content: space-between; align-items: center; font-size: 0.75rem; color: #94a3b8; flex-wrap: wrap; gap: 8px;">
     <span>📌 <b>Kilde:</b> Jackson & Eklund (2002, 2004). <i>Dispositional Flow Scale-2 (DFS-2)</i>.</span>
     <span>&copy; motionsplan.dk</span>
   </div>
@@ -226,7 +226,7 @@
 
       btn.innerHTML = `
         <span>${opt.label}</span>
-        <span style="width: 20px; height: 20px; border-radius: 50%; border: ${isSelected ? '6px solid #059669' : '2px solid #cbd5e1'}; background: #ffffff;"></span>
+        <span style="width: 20px; height: 20px; border-radius: 50%; border: ${isSelected ? '6px solid #059669' : '2px solid #cbd5e1'}; background: var(--mc-surface-elevated, #ffffff);"></span>
       `;
 
       btn.addEventListener('click', function() {
@@ -294,11 +294,11 @@
       const item = document.createElement('div');
       item.style.cssText = "background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 10px; padding: 12px;";
       item.innerHTML = `
-        <div style="display: flex; justify-content: space-between; font-weight: 700; font-size: 0.8rem; color: #334155; margin-bottom: 6px;">
+        <div style="display: flex; justify-content: space-between; font-weight: 700; font-size: 0.8rem; color: var(--mc-text, #334155); margin-bottom: 6px;">
           <span>${dim.name}</span>
           <span style="color: ${badgeColor}; font-weight: 800;">${val} / 5</span>
         </div>
-        <div style="width: 100%; background: #e2e8f0; height: 6px; border-radius: 3px; overflow: hidden;">
+        <div style="width: 100%; background: var(--mc-border, #e2e8f0); height: 6px; border-radius: 3px; overflow: hidden;">
           <div style="width: ${dimPct}%; background: ${badgeColor}; height: 100%;"></div>
         </div>
       `;

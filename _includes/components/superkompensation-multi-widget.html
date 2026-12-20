@@ -1,18 +1,18 @@
 <!-- Hent Chart.js til grafen -->
 <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
 
-<div class="multi-superkomp-widget" style="background: #ffffff; border: 1px solid #e0e0e0; padding: 24px; border-radius: 12px; font-family: system-ui, -apple-system, sans-serif; max-width: 760px; margin: 30px auto; box-shadow: 0 4px 12px rgba(0,0,0,0.06);">
+<div class="multi-superkomp-widget" style="background: var(--mc-surface-elevated, #ffffff); border: 1px solid var(--mc-border, #e2e8f0); padding: 24px; border-radius: 12px; font-family: system-ui, -apple-system, sans-serif; max-width: 760px; margin: 30px auto; box-shadow: 0 4px 12px rgba(0,0,0,0.06);">
   
   <h3 style="margin-top: 0; color: #111; font-size: 1.35rem; text-align: center;"> Multi-Trænings Simulator: Formudvikling over tid</h3>
-  <p style="text-align: center; font-size: 0.88em; color: #666; margin-bottom: 8px;">
-    <strong>Interaktiv graf:</strong> Klik på grafen for at <em>tilføje pas</em>. Klik på en farvet markør (<span style="color: #28a745; font-weight: bold;">🟢 Let</span>, <span style="color: #0275d8; font-weight: bold;">🔵 Moderat</span>, <span style="color: #d9534f; font-weight: bold;">🔴 Hård</span>) for at <em>slette</em>.
+  <p style="text-align: center; font-size: 0.88em; color: var(--mc-text-muted, #64748b); margin-bottom: 8px;">
+    <strong>Interaktiv graf:</strong> Klik på grafen for at <em>tilføje pas</em>. Klik på en farvet markør (<span style="color: #28a745; font-weight: bold;">🟢 Let</span>, <span style="color: var(--mp-primary-text); font-weight: bold;">🔵 Moderat</span>, <span style="color: #d9534f; font-weight: bold;">🔴 Hård</span>) for at <em>slette</em>.
   </p>
 
   <!-- Preset Knapper -->
   <div style="display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; margin-bottom: 18px;">
-    <button id="btnOptimal" style="background: #ebfbee; border: 1px solid #2b8a3e; color: #2b8a3e; padding: 8px 14px; border-radius: 20px; font-weight: 600; font-size: 0.82em; cursor: pointer;">🎯 Optimal plan (Hård 🔴 - Moderat 🔵 - Let 🟢)</button>
-    <button id="btnTooFast" style="background: #fff5f5; border: 1px solid #c92a2a; color: #c92a2a; padding: 8px 14px; border-radius: 20px; font-weight: 600; font-size: 0.82em; cursor: pointer;">🔥 For tæt træning (Nedbrud)</button>
-    <button id="btnTooSlow" style="background: #fff9db; border: 1px solid #e67700; color: #e67700; padding: 8px 14px; border-radius: 20px; font-weight: 600; font-size: 0.82em; cursor: pointer;">😴 For sjælden træning (Ingen effekt)</button>
+    <button id="btnOptimal" style="background: var(--mp-success-soft); border: 1px solid #2b8a3e; color: var(--mp-success-text); padding: 8px 14px; border-radius: 20px; font-weight: 600; font-size: 0.82em; cursor: pointer;">🎯 Optimal plan (Hård 🔴 - Moderat 🔵 - Let 🟢)</button>
+    <button id="btnTooFast" style="background: var(--mp-danger-soft); border: 1px solid #c92a2a; color: var(--mp-danger-text); padding: 8px 14px; border-radius: 20px; font-weight: 600; font-size: 0.82em; cursor: pointer;">🔥 For tæt træning (Nedbrud)</button>
+    <button id="btnTooSlow" style="background: var(--mp-warning-soft); border: 1px solid #e67700; color: #e67700; padding: 8px 14px; border-radius: 20px; font-weight: 600; font-size: 0.82em; cursor: pointer;">😴 For sjælden træning (Ingen effekt)</button>
   </div>
 
   <!-- Chart Canvas -->
@@ -22,23 +22,23 @@
 
   <!-- Nøgletal Boks -->
   <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 20px; text-align: center;">
-    <div style="background: #f8f9fa; border: 1px solid #e9ecef; padding: 12px; border-radius: 8px;">
-      <div style="font-size: 0.78em; color: #666; font-weight: 600;">Formniveau v. dag 14 (vs baseline)</div>
-      <div id="statTrendPct" style="font-size: 1.35rem; font-weight: bold; color: #2b8a3e; margin-top: 2px;">+3.8%</div>
-      <div id="statTrendStatus" style="font-size: 0.75em; color: #2b8a3e; font-weight: 600;">Stærk fremgang!</div>
+    <div style="background: var(--mc-surface, #f8fafc); border: 1px solid var(--mc-border, #e2e8f0); padding: 12px; border-radius: 8px;">
+      <div style="font-size: 0.78em; color: var(--mc-text-muted, #64748b); font-weight: 600;">Formniveau v. dag 14 (vs baseline)</div>
+      <div id="statTrendPct" style="font-size: 1.35rem; font-weight: bold; color: var(--mp-success-text); margin-top: 2px;">+3.8%</div>
+      <div id="statTrendStatus" style="font-size: 0.75em; color: var(--mp-success-text); font-weight: 600;">Stærk fremgang!</div>
     </div>
     
-    <div style="background: #f8f9fa; border: 1px solid #e9ecef; padding: 12px; border-radius: 8px;">
-      <div style="font-size: 0.78em; color: #666; font-weight: 600;">Planlagte træningspas</div>
+    <div style="background: var(--mc-surface, #f8fafc); border: 1px solid var(--mc-border, #e2e8f0); padding: 12px; border-radius: 8px;">
+      <div style="font-size: 0.78em; color: var(--mc-text-muted, #64748b); font-weight: 600;">Planlagte træningspas</div>
       <div id="statWorkoutCount" style="font-size: 1.35rem; font-weight: bold; color: #343a40; margin-top: 2px;">6 pas</div>
-      <div style="font-size: 0.75em; color: #888;">i alt på 14 dage</div>
+      <div style="font-size: 0.75em; color: var(--mc-text-muted, #64748b);">i alt på 14 dage</div>
     </div>
   </div>
 
   <!-- Interaktiv Træningsoversigt / Redigering -->
-  <div style="background: #f8f9fa; border: 1px solid #e9ecef; padding: 16px; border-radius: 8px; margin-bottom: 15px;">
+  <div style="background: var(--mc-surface, #f8fafc); border: 1px solid var(--mc-border, #e2e8f0); padding: 16px; border-radius: 8px; margin-bottom: 15px;">
     <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px;">
-      <strong style="font-size: 0.9em; color: #333;">Planlagte træningspas i perioden:</strong>
+      <strong style="font-size: 0.9em; color: var(--mc-heading, #0f172a);">Planlagte træningspas i perioden:</strong>
       <button id="btnAddWorkout" style="background: #0275d8; color: #fff; border: none; padding: 5px 12px; border-radius: 4px; font-size: 0.8em; font-weight: 600; cursor: pointer;">+ Tilføj pas</button>
     </div>
 
@@ -48,7 +48,7 @@
   </div>
 
   <!-- Dynamic Guide Text -->
-  <div style="background: #eef7ff; border-left: 4px solid #0275d8; padding: 12px; border-radius: 0 6px 6px 0; font-size: 0.85em; color: #222; line-height: 1.4;">
+  <div style="background: var(--mp-primary-soft); border-left: 4px solid #0275d8; padding: 12px; border-radius: 0 6px 6px 0; font-size: 0.85em; color: #222; line-height: 1.4;">
     <strong>Formanalyse:</strong> <span id="multiRecommendationText">Læser data...</span>
   </div>
 
@@ -391,18 +391,18 @@ document.addEventListener("DOMContentLoaded", function() {
       row.style.cssText = "display: flex; align-items: center; gap: 8px; background: #fff; padding: 6px 10px; border-radius: 4px; border: 1px solid #dee2e6; font-size: 0.82em;";
 
       row.innerHTML = `
-        <span style="font-weight: bold; color: #333;">Pas #${idx + 1}:</span>
+        <span style="font-weight: bold; color: var(--mc-heading, #0f172a);">Pas #${idx + 1}:</span>
         <span>Dag</span>
-        <input type="number" min="0.5" max="13.5" step="0.5" value="${w.day}" data-idx="${idx}" class="input-day" style="width: 50px; padding: 2px 4px; border: 1px solid #ccc; border-radius: 3px;">
+        <input type="number" min="0.5" max="13.5" step="0.5" value="${w.day}" data-idx="${idx}" class="input-day" style="width: 50px; padding: 2px 4px; border: 1px solid var(--mc-border-strong, #cbd5e1); border-radius: 3px;">
         <span>| Belastning:</span>
-        <select data-idx="${idx}" class="select-intensity" style="padding: 2px 4px; border: 1px solid #ccc; border-radius: 3px; font-weight: 600;">
+        <select data-idx="${idx}" class="select-intensity" style="padding: 2px 4px; border: 1px solid var(--mc-border-strong, #cbd5e1); border-radius: 3px; font-weight: 600;">
           <option value="let" ${w.intensity === 'let' ? 'selected' : ''}>Let 🟢</option>
           <option value="moderat" ${w.intensity === 'moderat' ? 'selected' : ''}>Moderat 🔵</option>
           <option value="haard" ${w.intensity === 'haard' ? 'selected' : ''}>Hård 🔴</option>
         </select>
         <span>| Min:</span>
-        <input type="number" min="15" max="180" step="15" value="${w.mins}" data-idx="${idx}" class="input-mins" style="width: 50px; padding: 2px 4px; border: 1px solid #ccc; border-radius: 3px;">
-        <button data-idx="${idx}" class="btn-del" style="margin-left: auto; background: #fff; border: 1px solid #d9534f; color: #d9534f; border-radius: 3px; cursor: pointer; padding: 1px 6px;">✕</button>
+        <input type="number" min="15" max="180" step="15" value="${w.mins}" data-idx="${idx}" class="input-mins" style="width: 50px; padding: 2px 4px; border: 1px solid var(--mc-border-strong, #cbd5e1); border-radius: 3px;">
+        <button data-idx="${idx}" class="btn-del" style="margin-left: auto; background: var(--mc-surface-elevated, #ffffff); border: 1px solid #d9534f; color: #d9534f; border-radius: 3px; cursor: pointer; padding: 1px 6px;">✕</button>
       `;
 
       workoutList.appendChild(row);

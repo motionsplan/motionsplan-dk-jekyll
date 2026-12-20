@@ -1,13 +1,13 @@
-<div class="epworth-widget-container" style="background: #f8f9fa; border: 1px solid #e9ecef; border-radius: 8px; padding: 20px; margin: 20px 0; font-family: inherit;">
+<div class="epworth-widget-container" style="background: var(--mc-surface, #f8fafc); border: 1px solid var(--mc-border, #e2e8f0); border-radius: 8px; padding: 20px; margin: 20px 0; font-family: inherit;">
   <h3 style="margin-top: 0; color: #2b2b2b;">😴 Epworths Søvnighedsskala (ESS Test)</h3>
-  <p style="font-size: 0.9em; color: #555;">Hvor sandsynligt er det, at du ville døse hen eller falde i søvn i følgende situationer? Vurder ud fra din typiske hverdag på det seneste.</p>
+  <p style="font-size: 0.9em; color: var(--mc-text-muted, #64748b);">Hvor sandsynligt er det, at du ville døse hen eller falde i søvn i følgende situationer? Vurder ud fra din typiske hverdag på det seneste.</p>
 
   <form id="epworth-form" onsubmit="event.preventDefault(); calculateEpworth();">
     
     <!-- Spørgsmål 1 -->
-    <div style="background: #ffffff; padding: 12px 15px; border-radius: 6px; border: 1px solid #dee2e6; margin-bottom: 12px;">
+    <div style="background: var(--mc-surface-elevated, #ffffff); padding: 12px 15px; border-radius: 6px; border: 1px solid var(--mc-border, #e2e8f0); margin-bottom: 12px;">
       <label style="font-weight: bold; display: block; margin-bottom: 6px; font-size: 0.9em;">1. Sidder og læser</label>
-      <select name="e1" style="width: 100%; padding: 6px; border-radius: 4px; border: 1px solid #ccc; font-size: 0.9em;" required>
+      <select name="e1" style="width: 100%; padding: 6px; border-radius: 4px; border: 1px solid var(--mc-border-strong, #cbd5e1); font-size: 0.9em;" required>
         <option value="0">0 = Ville aldrig falde i søvn</option>
         <option value="1">1 = Lille risiko for at falde i søvn</option>
         <option value="2">2 = Moderat risiko for at falde i søvn</option>
@@ -16,9 +16,9 @@
     </div>
 
     <!-- Spørgsmål 2 -->
-    <div style="background: #ffffff; padding: 12px 15px; border-radius: 6px; border: 1px solid #dee2e6; margin-bottom: 12px;">
+    <div style="background: var(--mc-surface-elevated, #ffffff); padding: 12px 15px; border-radius: 6px; border: 1px solid var(--mc-border, #e2e8f0); margin-bottom: 12px;">
       <label style="font-weight: bold; display: block; margin-bottom: 6px; font-size: 0.9em;">2. Ser TV</label>
-      <select name="e2" style="width: 100%; padding: 6px; border-radius: 4px; border: 1px solid #ccc; font-size: 0.9em;" required>
+      <select name="e2" style="width: 100%; padding: 6px; border-radius: 4px; border: 1px solid var(--mc-border-strong, #cbd5e1); font-size: 0.9em;" required>
         <option value="0">0 = Ville aldrig falde i søvn</option>
         <option value="1">1 = Lille risiko for at falde i søvn</option>
         <option value="2">2 = Moderat risiko for at falde i søvn</option>
@@ -27,9 +27,9 @@
     </div>
 
     <!-- Spørgsmål 3 -->
-    <div style="background: #ffffff; padding: 12px 15px; border-radius: 6px; border: 1px solid #dee2e6; margin-bottom: 12px;">
+    <div style="background: var(--mc-surface-elevated, #ffffff); padding: 12px 15px; border-radius: 6px; border: 1px solid var(--mc-border, #e2e8f0); margin-bottom: 12px;">
       <label style="font-weight: bold; display: block; margin-bottom: 6px; font-size: 0.9em;">3. Sidder passivt et offentligt sted (fx i teateret eller til et møde)</label>
-      <select name="e3" style="width: 100%; padding: 6px; border-radius: 4px; border: 1px solid #ccc; font-size: 0.9em;" required>
+      <select name="e3" style="width: 100%; padding: 6px; border-radius: 4px; border: 1px solid var(--mc-border-strong, #cbd5e1); font-size: 0.9em;" required>
         <option value="0">0 = Ville aldrig falde i søvn</option>
         <option value="1">1 = Lille risiko for at falde i søvn</option>
         <option value="2">2 = Moderat risiko for at falde i søvn</option>
@@ -38,9 +38,9 @@
     </div>
 
     <!-- Spørgsmål 4 -->
-    <div style="background: #ffffff; padding: 12px 15px; border-radius: 6px; border: 1px solid #dee2e6; margin-bottom: 12px;">
+    <div style="background: var(--mc-surface-elevated, #ffffff); padding: 12px 15px; border-radius: 6px; border: 1px solid var(--mc-border, #e2e8f0); margin-bottom: 12px;">
       <label style="font-weight: bold; display: block; margin-bottom: 6px; font-size: 0.9em;">4. Sidder som passager i en bil i uafbrudt en time</label>
-      <select name="e4" style="width: 100%; padding: 6px; border-radius: 4px; border: 1px solid #ccc; font-size: 0.9em;" required>
+      <select name="e4" style="width: 100%; padding: 6px; border-radius: 4px; border: 1px solid var(--mc-border-strong, #cbd5e1); font-size: 0.9em;" required>
         <option value="0">0 = Ville aldrig falde i søvn</option>
         <option value="1">1 = Lille risiko for at falde i søvn</option>
         <option value="2">2 = Moderat risiko for at falde i søvn</option>
@@ -49,9 +49,9 @@
     </div>
 
     <!-- Spørgsmål 5 -->
-    <div style="background: #ffffff; padding: 12px 15px; border-radius: 6px; border: 1px solid #dee2e6; margin-bottom: 12px;">
+    <div style="background: var(--mc-surface-elevated, #ffffff); padding: 12px 15px; border-radius: 6px; border: 1px solid var(--mc-border, #e2e8f0); margin-bottom: 12px;">
       <label style="font-weight: bold; display: block; margin-bottom: 6px; font-size: 0.9em;">5. Ligger ned og hviler dig om eftermiddagen, når omstændighederne tillader det</label>
-      <select name="e5" style="width: 100%; padding: 6px; border-radius: 4px; border: 1px solid #ccc; font-size: 0.9em;" required>
+      <select name="e5" style="width: 100%; padding: 6px; border-radius: 4px; border: 1px solid var(--mc-border-strong, #cbd5e1); font-size: 0.9em;" required>
         <option value="0">0 = Ville aldrig falde i søvn</option>
         <option value="1">1 = Lille risiko for at falde i søvn</option>
         <option value="2">2 = Moderat risiko for at falde i søvn</option>
@@ -60,9 +60,9 @@
     </div>
 
     <!-- Spørgsmål 6 -->
-    <div style="background: #ffffff; padding: 12px 15px; border-radius: 6px; border: 1px solid #dee2e6; margin-bottom: 12px;">
+    <div style="background: var(--mc-surface-elevated, #ffffff); padding: 12px 15px; border-radius: 6px; border: 1px solid var(--mc-border, #e2e8f0); margin-bottom: 12px;">
       <label style="font-weight: bold; display: block; margin-bottom: 6px; font-size: 0.9em;">6. Sidder og taler med en anden person</label>
-      <select name="e6" style="width: 100%; padding: 6px; border-radius: 4px; border: 1px solid #ccc; font-size: 0.9em;" required>
+      <select name="e6" style="width: 100%; padding: 6px; border-radius: 4px; border: 1px solid var(--mc-border-strong, #cbd5e1); font-size: 0.9em;" required>
         <option value="0">0 = Ville aldrig falde i søvn</option>
         <option value="1">1 = Lille risiko for at falde i søvn</option>
         <option value="2">2 = Moderat risiko for at falde i søvn</option>
@@ -71,9 +71,9 @@
     </div>
 
     <!-- Spørgsmål 7 -->
-    <div style="background: #ffffff; padding: 12px 15px; border-radius: 6px; border: 1px solid #dee2e6; margin-bottom: 12px;">
+    <div style="background: var(--mc-surface-elevated, #ffffff); padding: 12px 15px; border-radius: 6px; border: 1px solid var(--mc-border, #e2e8f0); margin-bottom: 12px;">
       <label style="font-weight: bold; display: block; margin-bottom: 6px; font-size: 0.9em;">7. Sidder stille efter et måltid mad (uden alkohol)</label>
-      <select name="e7" style="width: 100%; padding: 6px; border-radius: 4px; border: 1px solid #ccc; font-size: 0.9em;" required>
+      <select name="e7" style="width: 100%; padding: 6px; border-radius: 4px; border: 1px solid var(--mc-border-strong, #cbd5e1); font-size: 0.9em;" required>
         <option value="0">0 = Ville aldrig falde i søvn</option>
         <option value="1">1 = Lille risiko for at falde i søvn</option>
         <option value="2">2 = Moderat risiko for at falde i søvn</option>
@@ -82,9 +82,9 @@
     </div>
 
     <!-- Spørgsmål 8 -->
-    <div style="background: #ffffff; padding: 12px 15px; border-radius: 6px; border: 1px solid #dee2e6; margin-bottom: 12px;">
+    <div style="background: var(--mc-surface-elevated, #ffffff); padding: 12px 15px; border-radius: 6px; border: 1px solid var(--mc-border, #e2e8f0); margin-bottom: 12px;">
       <label style="font-weight: bold; display: block; margin-bottom: 6px; font-size: 0.9em;">8. I en bil, der holder stille i et par minutter pga. tæt trafik</label>
-      <select name="e8" style="width: 100%; padding: 6px; border-radius: 4px; border: 1px solid #ccc; font-size: 0.9em;" required>
+      <select name="e8" style="width: 100%; padding: 6px; border-radius: 4px; border: 1px solid var(--mc-border-strong, #cbd5e1); font-size: 0.9em;" required>
         <option value="0">0 = Ville aldrig falde i søvn</option>
         <option value="1">1 = Lille risiko for at falde i søvn</option>
         <option value="2">2 = Moderat risiko for at falde i søvn</option>
@@ -101,9 +101,9 @@
     <!-- Resultater genereres her -->
   </div>
 
-  <hr style="border: 0; border-top: 1px solid #dee2e6; margin: 20px 0 15px 0;">
+  <hr style="border: 0; border-top: 1px solid var(--mc-border, #e2e8f0); margin: 20px 0 15px 0;">
 
-  <div style="font-size: 0.82em; color: #6c757d; line-height: 1.4;">
+  <div style="font-size: 0.82em; color: var(--mc-text-muted, #64748b); line-height: 1.4;">
     <strong>Kreditering og metode:</strong> Epworth Sleepiness Scale (ESS) er udviklet af Dr. Murray Johns (1991). Testen er vejledende og erstatter ikke medicinsk udredning hos lægen.
   </div>
 </div>
@@ -138,11 +138,11 @@ function calculateEpworth() {
   const resultsDiv = document.getElementById('epworth-results');
   resultsDiv.style.display = 'block';
   resultsDiv.innerHTML = `
-    <div style="background: #ffffff; padding: 15px; border-radius: 6px; border: 1px solid ${badgeColor};">
+    <div style="background: var(--mc-surface-elevated, #ffffff); padding: 15px; border-radius: 6px; border: 1px solid ${badgeColor};">
       <h4 style="margin-top: 0; color: ${badgeColor};">Dit resultat:</h4>
       <p style="font-size: 1.1em; margin-bottom: 8px;"><strong>Samlet score:</strong> <span style="background: ${badgeColor}; color: white; padding: 3px 8px; border-radius: 4px; font-weight: bold;">${totalScore} ud af 24 point</span></p>
       <p style="margin-bottom: 8px;"><strong>Vurdering:</strong> ${category}</p>
-      <p style="font-size: 0.95em; color: #333; margin-bottom: 0;">${description}</p>
+      <p style="font-size: 0.95em; color: var(--mc-heading, #0f172a); margin-bottom: 0;">${description}</p>
     </div>
   `;
 }

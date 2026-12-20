@@ -358,7 +358,7 @@ document.addEventListener("DOMContentLoaded", function() {
     // Log i tabellen
     logWrapper.style.display = "block";
     const tr = document.createElement("tr");
-    const statusText = diffSecs <= 0 ? `<span style="color:#2b8a3e;font-weight:bold;">-${Math.abs(diffSecs).toFixed(1)}s</span>` : `<span style="color:#c92a2a;font-weight:bold;">+${diffSecs.toFixed(1)}s</span>`;
+    const statusText = diffSecs <= 0 ? `<span style="color: var(--mp-success-text); font-weight:bold;">-${Math.abs(diffSecs).toFixed(1)}s</span>` : `<span style="color: var(--mp-danger-text); font-weight:bold;">+${diffSecs.toFixed(1)}s</span>`;
     tr.innerHTML = `
       <td><strong>${currentLaps}. omgang</strong></td>
       <td>${currentLaps * 400}m</td>

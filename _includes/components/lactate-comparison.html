@@ -742,13 +742,13 @@ function renderTableSection(targetId, results) {
     var r = results[i];
     var tr = document.createElement('tr');
     tr.innerHTML = 
-      '<td style="font-weight: 700; color: #0f172a;">' +
+      '<td style="font-weight: 700; color: var(--mc-heading, #0f172a);">' +
         '<span style="display: inline-block; width: 10px; height: 10px; border-radius: 50%; background-color: ' + r.color + '; margin-right: 8px;"></span>' +
         r.name +
       '</td>' +
-      '<td style="font-family: monospace; font-weight: 700; color: #0f172a;">' + r.x.toFixed(1) + '</td>' +
+      '<td style="font-family: monospace; font-weight: 700; color: var(--mc-heading, #0f172a);">' + r.x.toFixed(1) + '</td>' +
       '<td style="font-family: monospace; font-weight: 600; color: #2563eb;">' + Math.round(r.hr) + ' bpm</td>' +
-      '<td style="font-family: monospace; color: #475569;">' + r.lac.toFixed(2) + ' mmol/L</td>';
+      '<td style="font-family: monospace; color: var(--mc-text-muted, #64748b);">' + r.lac.toFixed(2) + ' mmol/L</td>';
       
     tbody.appendChild(tr);
   }

@@ -10,15 +10,15 @@
       <button class="modal-close-btn" type="button" aria-label="Luk modal">✖</button>
     </div>
     <div class="modal-body">
-      <p style="font-size: 0.85rem; line-height: 1.5; color: var(--mc-text, #334155);">
+      <p class="mp-u-text-sm mp-u-leading-normal mp-u-text-body">
         <strong>SÅDAN UDFØRES DE 3 HOP:</strong><br>
         1. <strong>Squat Jump (SJ):</strong> Start nede i bøjede knæ (90°), hold stillingen i 2 sekunder og hop eksplosivt UDEN modbevægelse nedad. Hænder på hoften.<br>
         2. <strong>Countermovement Jump (CMJ):</strong> Stå strakt, lav et hurtigt dyp/modbevægelse og hop direkte op. Hænder fikseret på hoften.<br>
         3. <strong>Abalakov (ABK):</strong> Samme dyp som CMJ, men med frit, eksplosivt armtræk frem og opad.
       </p>
 
-      <h5 style="font-size: 0.88rem; font-weight: 800; color: var(--mc-heading, #0f172a); margin: 14px 0 6px 0;">Vurderingskriterier</h5>
-      <ul style="font-size: 0.82rem; color: var(--mc-text, #334155); padding-left: 18px; margin: 0;">
+      <h5 class="mp-u-text-sm-lg mp-u-font-extrabold mp-u-text-heading" style="margin: 14px 0 6px 0;">Vurderingskriterier</h5>
+      <ul class="mp-u-text-body mp-u-m-0" style="font-size: 0.82rem; padding-left: 18px;">
         <li><strong>Forspændingseffekt (CMJ vs SJ):</strong> Normalværdi +5% til +15%. Måler evnen til at udnytte elastisk energi i sener/muskler (SSC).</li>
         <li><strong>Armtrækseffekt (ABK vs CMJ):</strong> Normalværdi +10% til +18%. Måler helkropskoordination og impulsoverførsel fra armene.</li>
       </ul>
@@ -179,7 +179,7 @@
       <button type="button" class="btn btn--save-result" id="btn-save-jump-test">💾 Gem i Log & Dashboard</button>
       <button type="button" class="btn btn--screenshot btn-take-screenshot">📸 Tag et billede</button>
     </div>
-    <div class="save-status-msg" id="save-status-msg" style="display:none;"></div>
+    <div class="save-status-msg" id="save-status-msg" style="display: none;"></div>
 
   </div> <!-- SLUT PÅ INTERAKTIV ZONE -->
 
@@ -198,11 +198,11 @@
           <th>ABK (cm)</th>
           <th>Forspænding</th>
           <th>Armtræk</th>
-          <th style="width: 32px;"></th>
+          <th class="mp-u-w-32"></th>
         </tr>
       </thead>
       <tbody class="log-tbody">
-        <tr class="empty-row"><td colspan="7" style="color: var(--mc-text-muted, #64748b);">Ingen gemte test endnu</td></tr>
+        <tr class="empty-row"><td class="mp-u-text-muted" colspan="7">Ingen gemte test endnu</td></tr>
       </tbody>
     </table>
   </div>
@@ -538,8 +538,8 @@ try {
           <td>${item.sj}</td>
           <td>${item.cmj}</td>
           <td><strong>${item.abk}</strong></td>
-          <td><span style="color:#0ca678; font-weight:800;">${item.ssc}</span></td>
-          <td><span style="color:#e03131; font-weight:800;">${item.arm}</span></td>
+          <td><span style="color: #0ca678; font-weight: 800;">${item.ssc}</span></td>
+          <td><span style="color: #e03131; font-weight: 800;">${item.arm}</span></td>
           <td><button type="button" class="btn-delete-row" data-index="${index}" title="Slet denne post">🗑️</button></td>
         `;
         logTbody.appendChild(tr);

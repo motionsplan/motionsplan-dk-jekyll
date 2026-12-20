@@ -74,27 +74,27 @@
       `,
       title: "Måler kun via fødderne",
       basicText: `
-        <div style="font-weight: 600; color: #1e293b; margin-bottom: 0.2rem;">I praksis:</div>
+        <div style="font-weight: 600; color: var(--mc-heading, #1e293b); margin-bottom: 0.2rem;">I praksis:</div>
         <p style="margin: 0 0 1rem 0;">Badevægten sender en svag strøm op gennem det ene ben, over bækkenet og ned gennem det andet.</p>
-        <div style="font-weight: 600; color: #1e293b; margin-bottom: 0.2rem;">Udfordringen:</div>
+        <div style="font-weight: 600; color: var(--mc-heading, #1e293b); margin-bottom: 0.2rem;">Udfordringen:</div>
         <p style="margin: 0;">Overkroppen ignoreres. Maskinen måler udelukkende modstanden i dine ben. Hele din overkrops sammensætning gættes ud fra din alder, dit køn og statistiske gennemsnit.</p>
       `,
       mathSteps: `
         <div style="padding-left: 1rem; border-left: 4px solid #3b82f6;">
-          <div style="color: #1e293b; font-weight: 600; font-size: 1rem; margin-bottom: 0.25rem;">1. Vand (Total Body Water)</div>
-          <p style="margin: 0; font-size: 0.85rem; color: #475569; line-height: 1.5;">Beregnes ud fra modstanden i benene. <strong>Usikkerhed:</strong> Maskinen antager, at din hydrering og kropsbygning er ens i hele kroppen. Har du hævede ben eller en stor overkrop, vil dette estimat blive skævt.</p>
+          <div style="color: var(--mc-heading, #1e293b); font-weight: 600; font-size: 1rem; margin-bottom: 0.25rem;">1. Vand (Total Body Water)</div>
+          <p style="margin: 0; font-size: 0.85rem; color: var(--mc-text-muted, #64748b); line-height: 1.5;">Beregnes ud fra modstanden i benene. <strong>Usikkerhed:</strong> Maskinen antager, at din hydrering og kropsbygning er ens i hele kroppen. Har du hævede ben eller en stor overkrop, vil dette estimat blive skævt.</p>
         </div>
         <div style="padding-left: 1rem; border-left: 4px solid #be123c;">
-          <div style="color: #1e293b; font-weight: 600; font-size: 1rem; margin-bottom: 0.25rem;">2. Protein (Muskelmasse)</div>
-          <p style="margin: 0; font-size: 0.85rem; color: #475569; line-height: 1.5;">Estimeres ud fra vandmængden. Algoritmen antager, at muskelvæv altid indeholder en fast procentdel vand (typisk 73%). <strong>Usikkerhed:</strong> Formlen bruger statistiske antagelser om din overkrop, som ikke nødvendigvis passer på dig.</p>
+          <div style="color: var(--mc-heading, #1e293b); font-weight: 600; font-size: 1rem; margin-bottom: 0.25rem;">2. Protein (Muskelmasse)</div>
+          <p style="margin: 0; font-size: 0.85rem; color: var(--mc-text-muted, #64748b); line-height: 1.5;">Estimeres ud fra vandmængden. Algoritmen antager, at muskelvæv altid indeholder en fast procentdel vand (typisk 73%). <strong>Usikkerhed:</strong> Formlen bruger statistiske antagelser om din overkrop, som ikke nødvendigvis passer på dig.</p>
         </div>
         <div style="padding-left: 1rem; border-left: 4px solid #94a3b8;">
-          <div style="color: #1e293b; font-weight: 600; font-size: 1rem; margin-bottom: 0.25rem;">3. Mineraler (Knogler)</div>
-          <p style="margin: 0; font-size: 0.85rem; color: #475569; line-height: 1.5;">Strøm kan ikke rejse igennem knoglevæv. <strong>Usikkerhed:</strong> Værdien er et rent statistisk gæt baseret på din samlede vægt og den estimerede muskelmasse ovenfor.</p>
+          <div style="color: var(--mc-heading, #1e293b); font-weight: 600; font-size: 1rem; margin-bottom: 0.25rem;">3. Mineraler (Knogler)</div>
+          <p style="margin: 0; font-size: 0.85rem; color: var(--mc-text-muted, #64748b); line-height: 1.5;">Strøm kan ikke rejse igennem knoglevæv. <strong>Usikkerhed:</strong> Værdien er et rent statistisk gæt baseret på din samlede vægt og den estimerede muskelmasse ovenfor.</p>
         </div>
         <div style="padding-left: 1rem; border-left: 4px solid #eab308; background: #fefce8; padding-top: 0.5rem; padding-bottom: 0.5rem; border-radius: 0 8px 8px 0;">
-          <div style="color: #b45309; font-weight: 600; font-size: 1rem; margin-bottom: 0.25rem;">4. Fedt (Restproduktet)</div>
-          <p style="margin: 0; font-size: 0.85rem; color: #713f12; line-height: 1.5;">Til sidst tager badevægten din totale vægt og trækker de estimerede værdier for vand, protein og mineraler fra. <strong>Usikkerhed:</strong> Da fedtet blot er det, der er tilovers i regnestykket, opsamler dette tal alle fejlene fra de forrige trin.</p>
+          <div style="color: var(--mp-warning-text); font-weight: 600; font-size: 1rem; margin-bottom: 0.25rem;">4. Fedt (Restproduktet)</div>
+          <p style="margin: 0; font-size: 0.85rem; color: var(--mp-warning-text); line-height: 1.5;">Til sidst tager badevægten din totale vægt og trækker de estimerede værdier for vand, protein og mineraler fra. <strong>Usikkerhed:</strong> Da fedtet blot er det, der er tilovers i regnestykket, opsamler dette tal alle fejlene fra de forrige trin.</p>
         </div>
       `
     };
@@ -117,27 +117,27 @@
       `,
       title: "Måler 5 segmenter uafhængigt",
       basicText: `
-        <div style="font-weight: 600; color: #1e293b; margin-bottom: 0.2rem;">I praksis:</div>
+        <div style="font-weight: 600; color: var(--mc-heading, #1e293b); margin-bottom: 0.2rem;">I praksis:</div>
         <p style="margin: 0 0 1rem 0;">Maskinen bruger 8 elektroder til at sende strømme på kryds og tværs, så arme, ben og torso måles separat. Den bruger både lave og høje frekvenser.</p>
-        <div style="font-weight: 600; color: #1e293b; margin-bottom: 0.2rem;">Udfordringen:</div>
+        <div style="font-weight: 600; color: var(--mc-heading, #1e293b); margin-bottom: 0.2rem;">Udfordringen:</div>
         <p style="margin: 0;">Selvom den dækker hele kroppen, måler maskinen stadig udelukkende elektrisk modstand – ikke det faktiske væv. Hvis du fx lige har spist, drukket eller trænet, påvirker det ledningsevnen og forvrænger resultatet.</p>
       `,
       mathSteps: `
         <div style="padding-left: 1rem; border-left: 4px solid #3b82f6;">
-          <div style="color: #1e293b; font-weight: 600; font-size: 1rem; margin-bottom: 0.25rem;">1. Vand (Intra- og ekstracellulært)</div>
-          <p style="margin: 0; font-size: 0.85rem; color: #475569; line-height: 1.5;">Dette er maskinens primære måling. Ved hjælp af de forskellige frekvenser estimerer den både vandet indeni og udenfor cellerne i hvert af de 5 segmenter. <strong>Usikkerhed:</strong> Mad i maven eller generel dehydrering kan snyde strømmen til at måle forkert.</p>
+          <div style="color: var(--mc-heading, #1e293b); font-weight: 600; font-size: 1rem; margin-bottom: 0.25rem;">1. Vand (Intra- og ekstracellulært)</div>
+          <p style="margin: 0; font-size: 0.85rem; color: var(--mc-text-muted, #64748b); line-height: 1.5;">Dette er maskinens primære måling. Ved hjælp af de forskellige frekvenser estimerer den både vandet indeni og udenfor cellerne i hvert af de 5 segmenter. <strong>Usikkerhed:</strong> Mad i maven eller generel dehydrering kan snyde strømmen til at måle forkert.</p>
         </div>
         <div style="padding-left: 1rem; border-left: 4px solid #be123c;">
-          <div style="color: #1e293b; font-weight: 600; font-size: 1rem; margin-bottom: 0.25rem;">2. Protein (Muskelmasse)</div>
-          <p style="margin: 0; font-size: 0.85rem; color: #475569; line-height: 1.5;">Muskelmassen beregnes primært ud fra den estimerede mængde vand inde i cellerne. <strong>Usikkerhed:</strong> Algoritmen arbejder stadig ud fra biologiske antagelser om væskefordeling i muskler, som kan afvige fra person til person.</p>
+          <div style="color: var(--mc-heading, #1e293b); font-weight: 600; font-size: 1rem; margin-bottom: 0.25rem;">2. Protein (Muskelmasse)</div>
+          <p style="margin: 0; font-size: 0.85rem; color: var(--mc-text-muted, #64748b); line-height: 1.5;">Muskelmassen beregnes primært ud fra den estimerede mængde vand inde i cellerne. <strong>Usikkerhed:</strong> Algoritmen arbejder stadig ud fra biologiske antagelser om væskefordeling i muskler, som kan afvige fra person til person.</p>
         </div>
         <div style="padding-left: 1rem; border-left: 4px solid #94a3b8;">
-          <div style="color: #1e293b; font-weight: 600; font-size: 1rem; margin-bottom: 0.25rem;">3. Mineraler (Knogler)</div>
-          <p style="margin: 0; font-size: 0.85rem; color: #475569; line-height: 1.5;">Ligesom ved badevægten kan strømmen ikke gå igennem knoglerne. <strong>Usikkerhed:</strong> Knoglemassen beregnes rent algoritmisk ud fra den estimerede muskelmasse (da mere muskelmasse generelt kræver tungere knogler).</p>
+          <div style="color: var(--mc-heading, #1e293b); font-weight: 600; font-size: 1rem; margin-bottom: 0.25rem;">3. Mineraler (Knogler)</div>
+          <p style="margin: 0; font-size: 0.85rem; color: var(--mc-text-muted, #64748b); line-height: 1.5;">Ligesom ved badevægten kan strømmen ikke gå igennem knoglerne. <strong>Usikkerhed:</strong> Knoglemassen beregnes rent algoritmisk ud fra den estimerede muskelmasse (da mere muskelmasse generelt kræver tungere knogler).</p>
         </div>
         <div style="padding-left: 1rem; border-left: 4px solid #eab308; background: #fefce8; padding-top: 0.5rem; padding-bottom: 0.5rem; border-radius: 0 8px 8px 0;">
-          <div style="color: #b45309; font-weight: 600; font-size: 1rem; margin-bottom: 0.25rem;">4. Fedt (Restproduktet)</div>
-          <p style="margin: 0; font-size: 0.85rem; color: #713f12; line-height: 1.5;">Til sidst trækker maskinen vand, estimeret protein og estimerede mineraler fra din kropsvægt. <strong>Usikkerhed:</strong> Selvom udregningen bygger på et meget bedre datagrundlag end badevægten, er fedtprocenten stadig det mest usikre tal, fordi det udgør restproduktet.</p>
+          <div style="color: var(--mp-warning-text); font-weight: 600; font-size: 1rem; margin-bottom: 0.25rem;">4. Fedt (Restproduktet)</div>
+          <p style="margin: 0; font-size: 0.85rem; color: var(--mp-warning-text); line-height: 1.5;">Til sidst trækker maskinen vand, estimeret protein og estimerede mineraler fra din kropsvægt. <strong>Usikkerhed:</strong> Selvom udregningen bygger på et meget bedre datagrundlag end badevægten, er fedtprocenten stadig det mest usikre tal, fordi det udgør restproduktet.</p>
         </div>
       `
     };

@@ -1126,7 +1126,7 @@
 
 .ftt-widget .toggle-btn.active .hand-badge,
 .reaction-test-wrapper .toggle-btn.active .mode-badge {
-  background: color-mix(in oklch, var(--mc-surface-elevated, var(--mc-surface-elevated, #ffffff)) 92%, transparent);
+  background: color-mix(in oklch, var(--mc-surface-elevated, #ffffff) 92%, transparent);
   color: #ffffff;
 }
 
@@ -1299,7 +1299,7 @@
 }
 
 .ftt-widget .asymmetry-box {
-  background: #f0fff4;
+  background: var(--mp-success-soft);
   border: 1px solid var(--mp-success-border);
   border-radius: 10px;
   padding: 10px 14px;
@@ -2690,7 +2690,7 @@
   grid-template-columns: repeat(3, 1fr);
   gap: 10px;
   margin-top: 1rem;
-  background: #f7fafc;
+  background: var(--mc-surface, #f8fafc);
   padding: 1rem;
   border-radius: 12px;
   border: 1px solid var(--mc-border, #e2e8f0);
@@ -2723,12 +2723,12 @@
 }
 
 .reaction-test-wrapper .reaction-summary-box {
-  background: #ebf8ff;
-  border: 1px solid #90cdf4;
+  background: var(--mp-primary-soft);
+  border: 1px solid var(--mp-primary-border);
   border-radius: 10px;
   padding: 10px 14px;
   font-size: 0.85rem;
-  color: #2b6cb0;
+  color: var(--mp-primary-text);
   margin-bottom: 12px;
   line-height: 1.4;
 }
@@ -2782,7 +2782,7 @@
 }
 
 .reaction-test-wrapper .btn--outline:hover {
-  background: #f7fafc;
+  background: var(--mc-surface, #f8fafc);
   color: #2d3748;
   border-color: #a0aec0;
 }

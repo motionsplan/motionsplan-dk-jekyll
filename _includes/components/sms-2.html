@@ -455,22 +455,22 @@ document.addEventListener('DOMContentLoaded', function () {
 
       textEl.innerHTML = `<strong>Høj amotivation (${amoMean.toFixed(1)} point):</strong> Din profil viser, at du i øjeblikket kæmper med at finde mening med din træning. Dette ses ofte ved overtræning eller udbrændthed.`;
       actionEl.innerHTML = `
-        <div style="background:#fee2e2; border: 1px solid #fca5a5; padding: 14px; border-radius: 8px; font-size: 0.9rem; color: #991b1b;">
-          <strong>Anbefaling:</strong> Overvej at tage et par dages pause, eller afprøv vores <a href="/abq-udbraendthed-overtraening/" style="color:#991b1b; font-weight:bold; text-decoration:underline;">ABQ Udbrændthedstest</a> for at undersøge, om kroppen har brug for hvile.
+        <div style="background: var(--mp-danger-soft); border: 1px solid var(--mp-danger-border); padding: 14px; border-radius: 8px; font-size: 0.9rem; color: var(--mp-danger-text);">
+          <strong>Anbefaling:</strong> Overvej at tage et par dages pause, eller afprøv vores <a href="/abq-udbraendthed-overtraening/" style="color: var(--mp-danger-text); font-weight:bold; text-decoration:underline;">ABQ Udbrændthedstest</a> for at undersøge, om kroppen har brug for hvile.
         </div>`;
     } else if (autonomousScore >= controlledScore) {
       statusBadge.className = "sms2-status-badge status-green";
       statusBadge.textContent = "Sund Indre Motivation (Autonom)";
 
       textEl.innerHTML = `<strong>Stærkt personligt fundament (${autonomousScore.toFixed(1)} autonom score):</strong> Du drives primært af glæde, læring og personlig mening med din sport. Dette giver den højeste sandsynlighed for langvarige og bæredygtige vaner.`;
-      actionEl.innerHTML = `<p style="font-size:0.9rem; color:#64748b;"><strong>Anbefaling:</strong> Fortsæt med at fokusere på selve processen, fællesskabet og glæden ved bevægelsen.</p>`;
+      actionEl.innerHTML = `<p style="font-size:0.9rem; color: var(--mc-text-muted, #64748b);"><strong>Anbefaling:</strong> Fortsæt med at fokusere på selve processen, fællesskabet og glæden ved bevægelsen.</p>`;
     } else {
       statusBadge.className = "sms2-status-badge status-yellow";
       statusBadge.textContent = "Mærkbar Ydre / Kontrolleret Motivation";
 
       textEl.innerHTML = `<strong>Mærkbart ydre pres (${controlledScore.toFixed(1)} kontrolleret score):</strong> Din drivkraft afhænger i høj grad af skyldfølelse, kropspres, trofæer eller andres forventninger.`;
       actionEl.innerHTML = `
-        <div style="background:#fef9c3; border: 1px solid #fde047; padding: 14px; border-radius: 8px; font-size: 0.9rem; color: #854d0e;">
+        <div style="background: var(--mp-warning-soft); border: 1px solid var(--mp-warning-border); padding: 14px; border-radius: 8px; font-size: 0.9rem; color: var(--mp-warning-text);">
           <strong>Anbefaling:</strong> Forsøg at skrue ned for "bør/skal"-tankegangen og sammenligningen på sociale medier. Vælg træningsformer, som du reelt holder af at udføre.
         </div>`;
     }

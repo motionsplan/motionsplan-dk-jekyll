@@ -641,7 +641,7 @@
   flex-wrap: wrap;
   gap: 8px;
   margin-bottom: 12px;
-  background: color-mix(in oklch, var(--mc-surface-elevated, var(--mc-surface-elevated, #ffffff)) 92%, transparent);
+  background: color-mix(in oklch, var(--mc-surface-elevated, #ffffff) 92%, transparent);
   padding: 6px 10px;
   border-radius: 8px;
   border: 1px solid var(--mc-border-strong, #cbd5e1);
@@ -1118,7 +1118,7 @@
   background: var(--mc-surface-elevated, #ffffff);
   padding: 0.85rem;
   border-radius: 8px;
-  border: 1px solid #dbeafe;
+  border: 1px solid var(--mp-primary-border);
 }
 
 .mp-absi-res-val {
@@ -1426,7 +1426,7 @@
   left: 0 !important;
   right: 0 !important;
   bottom: 0 !important;
-  background: color-mix(in oklch, var(--mc-surface-muted, var(--mc-surface-muted, #f1f5f9)) 94%, transparent) !important;
+  background: color-mix(in oklch, var(--mc-surface-muted, #f1f5f9) 94%, transparent) !important;
   border: 1px dashed var(--mc-border-strong, #cbd5e1) !important;
   border-radius: 8px !important;
   display: flex;
@@ -1889,7 +1889,7 @@
 
 .mp-fuel-card {
   background: var(--mc-surface-elevated, #ffffff);
-  border: 1px solid #dbeafe;
+  border: 1px solid var(--mp-primary-border);
   border-radius: 10px;
   padding: 0.75rem 0.5rem;
 }
@@ -1914,7 +1914,7 @@
   align-items: center;
   gap: 0.85rem;
   background: var(--mc-surface-elevated, #ffffff);
-  border: 1px solid #dcfce7;
+  border: 1px solid var(--mp-success-border);
   border-radius: 10px;
   padding: 0.75rem 1rem;
   font-size: 0.825rem;
@@ -2545,7 +2545,7 @@ details.mp-details-box summary:hover {
 
 .inol-calculator-wrapper .pas-inol-val {
   font-weight: 700;
-  color: #2d3748;
+  color: var(--mc-heading, #0f172a);
   text-align: center;
   display: block;
 }
@@ -2618,7 +2618,7 @@ details.mp-details-box summary:hover {
 .inol-calculator-wrapper .summary-title {
   font-weight: 700;
   font-size: 0.9rem;
-  color: #2d3748;
+  color: var(--mc-heading, #0f172a);
 }
 
 .inol-calculator-wrapper .summary-days {
@@ -2640,18 +2640,18 @@ details.mp-details-box summary:hover {
 }
 
 .inol-calculator-wrapper .badge-optimal {
-  background-color: #c6f6d5;
-  color: #22543d;
+  background-color: var(--mp-success-soft);
+  color: var(--mp-success-text);
 }
 
 .inol-calculator-wrapper .badge-hard {
-  background-color: #feebc8;
-  color: #7b341e;
+  background-color: var(--mp-warning-soft);
+  color: var(--mp-warning-text);
 }
 
 .inol-calculator-wrapper .badge-extreme {
-  background-color: #fed7d7;
-  color: #742a2a;
+  background-color: var(--mp-danger-soft);
+  color: var(--mp-danger-text);
 }
 
 .inol-calculator-wrapper .inol-guide-accordion {
@@ -2963,7 +2963,7 @@ details.mp-details-box summary:hover {
 }
 
 .mp-met-dropdown-item:hover, .mp-met-dropdown-item.is-selected {
-  background: #f0f9ff;
+  background: var(--mp-primary-soft);
 }
 
 .mp-met-hero-card,
@@ -3646,7 +3646,7 @@ details.mp-details-box summary:hover {
   left: 0;
   right: 0;
   bottom: 0;
-  background: color-mix(in oklch, var(--mc-surface-elevated, var(--mc-surface-elevated, #ffffff)) 92%, transparent);
+  background: color-mix(in oklch, var(--mc-surface-elevated, #ffffff) 92%, transparent);
   backdrop-filter: blur(4px);
   border-radius: 16px;
   padding: 1.15rem 1rem;
@@ -3661,11 +3661,6 @@ details.mp-details-box summary:hover {
   box-sizing: border-box;
 }
 
-.mp-ra-sync-height {
-  height: 48px !important;
-  box-sizing: border-box !important;
-  margin-bottom: 0 !important;
-}
 
 .mp-pace-card {
   background: var(--mc-surface-elevated, #ffffff);
@@ -4124,14 +4119,6 @@ details.mp-details-box summary:hover {
   position: relative;
 }
 
-.mp-skridt-input {
-  height: 42px !important;
-  border-radius: 8px !important;
-  text-align: center !important;
-  font-weight: 800 !important;
-  box-sizing: border-box !important;
-  padding: 0 8px !important;
-}
 
 .mp-hero-grid {
   display: grid;
@@ -4742,7 +4729,7 @@ details.mp-details-box summary:hover {
 }
 
 .mp-substrate-card.fat {
-  background: #ecfdf5;
+  background: var(--mp-success-soft);
 }
 
 .mp-sub-pct-badge {
@@ -4760,7 +4747,7 @@ details.mp-details-box summary:hover {
 
 .mp-sub-pct-badge.fat {
   color: var(--mp-success-text);
-  background: #d1fae5;
+  background: var(--mp-success-soft);
 }
 
 .mp-substrate-bar-wrapper {
@@ -4799,7 +4786,7 @@ details.mp-details-box summary:hover {
 
 .vo2-calculator-box {
   background: var(--mc-surface, #f8fafc);
-  border: 2px solid #e9ecef;
+  border: 2px solid var(--mc-border, #e2e8f0);
   border-radius: 12px;
   padding: 20px;
   margin: 1.5rem 0;
@@ -4947,44 +4934,10 @@ details.mp-details-box summary:hover {
   align-items: start;
 }
 
-.mp-toggle-group {
-  height: 38px !important;
-  border: 1.5px solid var(--mc-border-strong, #cbd5e1) !important;
-  border-radius: 8px !important;
-  background: var(--mc-surface-muted, #f1f5f9) !important;
-  padding: 2px !important;
-  box-sizing: border-box !important;
-  display: flex !important;
-  align-items: center !important;
-  margin: 0 !important;
-}
-
-.mp-toggle-group label {
-  flex: 1;
-  height: 100%;
-  margin: 0;
-  display: flex;
-  position: relative;
-  cursor: pointer;
-}
-
+/* Scoped tweak kun for walkingtest-combined (global .mp-toggle-group styres i components.scss) */
 [data-calculator="walkingtest-combined"] .mp-toggle-btn {
-  width: 100%;
-  height: 100%;
-  display: flex !important;
-  align-items: center !important;
-  justify-content: center !important;
-  border-radius: 6px !important;
-  font-weight: 800 !important;
-  font-size: 0.8rem !important;
-  color: var(--mc-text-muted, #64748b);
-  transition: all 0.15s ease !important;
-}
-
-.mp-toggle-group input[type="radio"]:checked + .mp-toggle-btn {
-  background: var(--mp-primary) !important;
-  color: #ffffff !important;
-  box-shadow: 0 1px 3px rgba(0,0,0,0.1) !important;
+  font-weight: 800;
+  font-size: 0.8rem;
 }
 
 .mp-rw-auto-badge {

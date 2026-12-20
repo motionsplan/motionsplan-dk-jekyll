@@ -1,15 +1,15 @@
-<div class="mp-calc-card vbt-premium-card" data-calculator="sitko-test" data-ui-module="sitko-test-ui" style="max-width: 680px; margin: 0 auto; position: relative;">
+<div class="mp-calc-card vbt-premium-card" data-calculator="sitko-test" data-ui-module="sitko-test-ui">
 
   <!-- Header -->
-  <div class="mp-calc-header" style="border-bottom: 2px solid var(--mc-border, #e2e8f0); padding-bottom: 0.85rem; margin-bottom: 1.15rem; display: flex; justify-content: space-between; align-items: flex-start;">
+  <div class="mp-calc-header mp-calc-header--divided">
     <div>
-      <h3 class="mp-calc-title" style="margin: 0 0 4px 0;">🚴 Sitkos 5-Minutters Cykeltest</h3>
-      <p style="margin: 0; font-size: 0.825rem; color: var(--mc-text-muted, #64748b); font-weight: 500;">
+      <h3 class="mp-calc-title">🚴 Sitkos 5-Minutters Cykeltest</h3>
+      <p class="mp-calc-subtitle">
         Estimer dit kondital (VO₂max) ud fra din maksimale 5-minutters effekt på cyklen.
       </p>
     </div>
     <div data-html2canvas-ignore="true">
-      <img src="/assets/images/logo-40x40.png" alt="Motionsplan.dk" style="width: 36px; height: 36px; object-fit: contain; border-radius: 6px;">
+      <img class="mp-calc-logo" src="/assets/images/logo-40x40.png" alt="Motionsplan.dk">
     </div>
   </div>
 
@@ -21,7 +21,7 @@
       <!-- 5-min Watt -->
       <div class="mp-sk-field">
         <label style="font-size: 0.75rem; font-weight: 800; color: var(--mc-heading, #0f172a); display: block; margin-bottom: 0.35rem;">
-          5-min Watt <span style="font-weight: 600; color: var(--mc-text-muted, #64748b); font-size: 0.7rem;">(W)</span>
+          5-min Watt <span>(W)</span>
         </label>
         <input type="number" name="sk_watt" class="mp-sk-input js-sk-input" min="50" max="800" placeholder="300" value="300">
       </div>
@@ -29,7 +29,7 @@
       <!-- Vægt -->
       <div class="mp-sk-field">
         <label style="font-size: 0.75rem; font-weight: 800; color: var(--mc-heading, #0f172a); display: block; margin-bottom: 0.35rem;">
-          Vægt <span style="font-weight: 600; color: var(--mc-text-muted, #64748b); font-size: 0.7rem;">(kg)</span>
+          Vægt <span>(kg)</span>
         </label>
         <input type="number" name="sk_weight" class="mp-sk-input js-sk-input" min="30" max="200" placeholder="75" value="75">
       </div>
@@ -37,7 +37,7 @@
       <!-- Alder -->
       <div class="mp-sk-field">
         <label style="font-size: 0.75rem; font-weight: 800; color: var(--mc-heading, #0f172a); display: block; margin-bottom: 0.35rem;">
-          Alder <span style="font-weight: 600; color: var(--mc-text-muted, #64748b); font-size: 0.7rem;">(år)</span>
+          Alder <span>(år)</span>
         </label>
         <input type="number" name="sk_age" class="mp-sk-input js-sk-input" min="15" max="90" placeholder="35" value="35">
       </div>
@@ -48,11 +48,11 @@
           Køn
         </label>
         <div style="height: 42px; display: flex; background: var(--mc-surface-elevated, #ffffff); border-radius: 8px; padding: 2px; border: 1.5px solid var(--mc-border-strong, #cbd5e1); box-sizing: border-box; width: 100%;">
-          <label style="flex: 1; margin: 0; position: relative; cursor: pointer;">
+          <label>
             <input type="radio" name="sk_gender" value="male" class="js-sk-input" checked style="display:none;">
             <div class="js-sk-label-male" style="height: 100%; display: flex; align-items: center; justify-content: center; font-size: 0.825rem; font-weight: 800; border-radius: 6px; transition: all 0.15s ease;">Mand</div>
           </label>
-          <label style="flex: 1; margin: 0; position: relative; cursor: pointer;">
+          <label>
             <input type="radio" name="sk_gender" value="female" class="js-sk-input" style="display:none;">
             <div class="js-sk-label-female" style="height: 100%; display: flex; align-items: center; justify-content: center; font-size: 0.825rem; font-weight: 800; border-radius: 6px; transition: all 0.15s ease;">Kvinde</div>
           </label>
@@ -68,7 +68,7 @@
       <!-- Venstre Hero-kort: Kondital & Slider -->
       <div class="mp-results-left">
         <div class="mp-result-box mp-result-box-primary mp-hero-fullheight" style="flex-direction: column; align-items: stretch; justify-content: center; padding: 1.25rem; text-align: center;">
-          <div style="text-transform: uppercase; letter-spacing: 0.05em; font-size: 0.8rem; margin-bottom: 0.25rem; color: var(--mp-primary-text); font-weight: 700;">
+          <div class="mp-calc-step-title mp-calc-step-title--primary">
             Estimeret Kondital
           </div>
           
@@ -78,11 +78,11 @@
           <div class="mp-fitness-continuum" style="margin-top: 0.85rem;">
             <div class="mp-continuum-bar-wrapper">
               <div class="mp-continuum-bar">
-                <div class="mp-segment" style="background: #ef4444;"></div>
-                <div class="mp-segment" style="background: #f97316;"></div>
-                <div class="mp-segment" style="background: #eab308;"></div>
-                <div class="mp-segment" style="background: #22c55e;"></div>
-                <div class="mp-segment" style="background: var(--mp-primary);"></div>
+                <div class="mp-segment"></div>
+                <div class="mp-segment"></div>
+                <div class="mp-segment"></div>
+                <div class="mp-segment"></div>
+                <div class="mp-segment"></div>
               </div>
               <div class="js-sk-continuum-marker mp-continuum-marker" style="display: none;"></div>
             </div>
@@ -104,10 +104,10 @@
         
         <!-- Relativ Effekt -->
         <div class="mp-result-box-split" style="padding: 0.85rem 1rem; align-items: center; justify-content: space-between; gap: 0.5rem;">
-          <div class="mp-box-left" style="min-width: 0;">
-            <div style="font-weight: 800; font-size: 0.825rem; color: var(--mc-text-muted, #64748b); line-height: 1.2;">Relativ effekt<br><span style="font-size: 0.675rem; color: var(--mc-text-muted, #64748b); font-weight: 600;">(5-min max)</span></div>
+          <div class="mp-box-left">
+            <div style="font-weight: 800; font-size: 0.825rem; color: var(--mc-text-muted, #64748b); line-height: 1.2;">Relativ effekt<br><span>(5-min max)</span></div>
           </div>
-          <div class="mp-box-right" style="text-align: right; flex-shrink: 0;">
+          <div class="mp-box-right">
             <div class="js-sk-wperkg" style="font-weight: 900; font-size: 1.35rem; color: var(--mc-heading, #0f172a);">-</div>
             <div style="font-size: 0.65rem; color: var(--mc-text-muted, #64748b); font-weight: 700;">W/kg</div>
           </div>

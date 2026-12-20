@@ -1,18 +1,18 @@
 <!-- Hent Chart.js til grafen -->
 <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
 
-<div class="banister-widget" style="background: #ffffff; border: 1px solid #e0e0e0; padding: 24px; border-radius: 12px; font-family: system-ui, -apple-system, sans-serif; max-width: 760px; margin: 30px auto; box-shadow: 0 4px 12px rgba(0,0,0,0.06);">
+<div class="banister-widget" style="background: var(--mc-surface-elevated, #ffffff); border: 1px solid var(--mc-border, #e2e8f0); padding: 24px; border-radius: 12px; font-family: system-ui, -apple-system, sans-serif; max-width: 760px; margin: 30px auto; box-shadow: 0 4px 12px rgba(0,0,0,0.06);">
   
   <h3 style="margin-top: 0; color: #111; font-size: 1.35rem; text-align: center;"> Banisters Fitness-Fatigue Model (2-Faktor Model)</h3>
-  <p style="text-align: center; font-size: 0.88em; color: #666; margin-bottom: 16px;">
-    Se hvordan træningen opbygger både <span style="color: #0275d8; font-weight: bold;">Fitness 🔵</span> og <span style="color: #d9534f; font-weight: bold;">Fatigue 🔴</span>, og hvordan deres forskel skaber din <span style="color: #2b8a3e; font-weight: bold;">Reelle Form 🟢</span>.
+  <p style="text-align: center; font-size: 0.88em; color: var(--mc-text-muted, #64748b); margin-bottom: 16px;">
+    Se hvordan træningen opbygger både <span style="color: var(--mp-primary-text); font-weight: bold;">Fitness 🔵</span> og <span style="color: #d9534f; font-weight: bold;">Fatigue 🔴</span>, og hvordan deres forskel skaber din <span style="color: var(--mp-success-text); font-weight: bold;">Reelle Form 🟢</span>.
   </p>
 
   <!-- Preset Knapper / Scenarier -->
   <div style="display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; margin-bottom: 18px;">
-    <button id="banOptimal" style="background: #ebfbee; border: 1px solid #2b8a3e; color: #2b8a3e; padding: 7px 12px; border-radius: 20px; font-weight: 600; font-size: 0.8em; cursor: pointer;">🎯 Opbygning + Tapering (Peak)</button>
-    <button id="banOverreach" style="background: #fff5f5; border: 1px solid #c92a2a; color: #c92a2a; padding: 7px 12px; border-radius: 20px; font-weight: 600; font-size: 0.8em; cursor: pointer;">🔥 Akkummuleret Træthed (Hard Block)</button>
-    <button id="banInfrequency" style="background: #fff9db; border: 1px solid #e67700; color: #e67700; padding: 7px 12px; border-radius: 20px; font-weight: 600; font-size: 0.8em; cursor: pointer;">😴 For sjældne pas (Fitness fader)</button>
+    <button id="banOptimal" style="background: var(--mp-success-soft); border: 1px solid #2b8a3e; color: var(--mp-success-text); padding: 7px 12px; border-radius: 20px; font-weight: 600; font-size: 0.8em; cursor: pointer;">🎯 Opbygning + Tapering (Peak)</button>
+    <button id="banOverreach" style="background: var(--mp-danger-soft); border: 1px solid #c92a2a; color: var(--mp-danger-text); padding: 7px 12px; border-radius: 20px; font-weight: 600; font-size: 0.8em; cursor: pointer;">🔥 Akkummuleret Træthed (Hard Block)</button>
+    <button id="banInfrequency" style="background: var(--mp-warning-soft); border: 1px solid #e67700; color: #e67700; padding: 7px 12px; border-radius: 20px; font-weight: 600; font-size: 0.8em; cursor: pointer;">😴 For sjældne pas (Fitness fader)</button>
   </div>
 
   <!-- Chart Canvas -->
@@ -22,22 +22,22 @@
 
   <!-- Forklaring af de 3 kurver -->
   <div style="display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 10px; margin-bottom: 15px; text-align: center; font-size: 0.82em;">
-    <div style="background: #eef7ff; border: 1px solid #bee3f8; padding: 10px; border-radius: 6px;">
-      <div style="color: #0275d8; font-weight: bold; font-size: 0.95em;">🔵 Fitness (Form)</div>
-      <div style="color: #555; margin-top: 3px;">Bygges langsomt op. Fader langsomt ($\tau = 45\text{t}$).</div>
+    <div style="background: var(--mp-primary-soft); border: 1px solid #bee3f8; padding: 10px; border-radius: 6px;">
+      <div style="color: var(--mp-primary-text); font-weight: bold; font-size: 0.95em;">🔵 Fitness (Form)</div>
+      <div style="color: var(--mc-text-muted, #64748b); margin-top: 3px;">Bygges langsomt op. Fader langsomt ($\tau = 45\text{t}$).</div>
     </div>
-    <div style="background: #fff5f5; border: 1px solid #fed7d7; padding: 10px; border-radius: 6px;">
+    <div style="background: var(--mp-danger-soft); border: 1px solid #fed7d7; padding: 10px; border-radius: 6px;">
       <div style="color: #d9534f; font-weight: bold; font-size: 0.95em;">🔴 Fatigue (Træthed)</div>
-      <div style="color: #555; margin-top: 3px;">Stiger akut og voldsomt. Fader hurtigt ($\tau = 15\text{t}$).</div>
+      <div style="color: var(--mc-text-muted, #64748b); margin-top: 3px;">Stiger akut og voldsomt. Fader hurtigt ($\tau = 15\text{t}$).</div>
     </div>
-    <div style="background: #ebfbee; border: 1px solid #c6f6d5; padding: 10px; border-radius: 6px;">
-      <div style="color: #2b8a3e; font-weight: bold; font-size: 0.95em;">🟢 Performance (Reel Form)</div>
-      <div style="color: #555; margin-top: 3px;">Form = Baseline + Fitness - Fatigue.</div>
+    <div style="background: var(--mp-success-soft); border: 1px solid #c6f6d5; padding: 10px; border-radius: 6px;">
+      <div style="color: var(--mp-success-text); font-weight: bold; font-size: 0.95em;">🟢 Performance (Reel Form)</div>
+      <div style="color: var(--mc-text-muted, #64748b); margin-top: 3px;">Form = Baseline + Fitness - Fatigue.</div>
     </div>
   </div>
 
   <!-- Dynamic Guide Text -->
-  <div style="background: #f8f9fa; border-left: 4px solid #0275d8; padding: 12px; border-radius: 0 6px 6px 0; font-size: 0.85em; color: #222; line-height: 1.4;">
+  <div style="background: var(--mc-surface, #f8fafc); border-left: 4px solid #0275d8; padding: 12px; border-radius: 0 6px 6px 0; font-size: 0.85em; color: #222; line-height: 1.4;">
     <strong>Fysiologisk analyse:</strong> <span id="banisterText">Læser data...</span>
   </div>
 

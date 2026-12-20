@@ -5,14 +5,14 @@
 <div class="mp-calc-card vbt-premium-card" data-calculator="{{ data_id }}" data-ui-module="walking-energy-ui">
   
   <!-- Header -->
-  <div class="mp-calc-header vbt-header-spacing" style="border-bottom: 2px solid var(--mc-border, #e2e8f0); padding-bottom: 1rem; margin-bottom: 1.25rem; display: flex; justify-content: space-between; align-items: flex-start;">
+  <div class="mp-calc-header vbt-header-spacing mp-calc-header--divided">
     <div>
-      <h3 class="mp-calc-title" style="margin: 0 0 4px 0;">{{ calc_title }}</h3>
-      <p style="margin: 0; font-size: 0.825rem; color: var(--mc-text-muted, #64748b); font-weight: 500;">
+      <h3 class="mp-calc-title">{{ calc_title }}</h3>
+      <p class="mp-calc-subtitle">
         Beregn dit præcise energiforbrug ved at gå ud fra hastighed, hældning og kropsvægt.
       </p>
     </div>
-    <img src="/assets/images/logo-40x40.png" alt="Motionsplan.dk" style="width: 36px; height: 36px; object-fit: contain; border-radius: 6px; flex-shrink: 0; margin-left: 10px;">
+    <img class="mp-calc-logo" src="/assets/images/logo-40x40.png" alt="Motionsplan.dk" style="margin-left: 10px;">
   </div>
 
   <div class="mp-walk-container" style="width: 100%;">
@@ -33,17 +33,17 @@
       <!-- RÆKKE 2: KROPSVÆGT, HÆLDNING & RYGSÆK (3 KOLONNER) -->
       <div class="mp-walk-grid-trio">
         <div>
-          <label style="font-size: 0.75rem; font-weight: 700; color: var(--mc-text-muted, #64748b); display: block; margin-bottom: 0.25rem;">Kropsvægt <span style="font-weight: 500; color: var(--mc-text-muted, #64748b);">(kg)</span></label>
+          <label style="font-size: 0.75rem; font-weight: 700; color: var(--mc-text-muted, #64748b); display: block; margin-bottom: 0.25rem;">Kropsvægt <span>(kg)</span></label>
           <input type="number" min="30" max="250" class="vbt-input-mega mp-walk-input-field js-walk-input" data-input="weight" placeholder="70">
         </div>
 
         <div>
-          <label style="font-size: 0.75rem; font-weight: 700; color: var(--mc-text-muted, #64748b); display: block; margin-bottom: 0.25rem;">Hældning <span style="font-weight: 500; color: var(--mc-text-muted, #64748b);">(%)</span></label>
+          <label style="font-size: 0.75rem; font-weight: 700; color: var(--mc-text-muted, #64748b); display: block; margin-bottom: 0.25rem;">Hældning <span>(%)</span></label>
           <input type="number" step="0.5" min="0" max="40" class="vbt-input-mega mp-walk-input-field js-walk-input" data-input="grade" placeholder="0">
         </div>
 
         <div class="js-walk-load-wrapper">
-          <label style="font-size: 0.75rem; font-weight: 700; color: var(--mc-text-muted, #64748b); display: block; margin-bottom: 0.25rem;">Rygsæk <span style="font-weight: 500; color: var(--mc-text-muted, #64748b);">(kg)</span></label>
+          <label style="font-size: 0.75rem; font-weight: 700; color: var(--mc-text-muted, #64748b); display: block; margin-bottom: 0.25rem;">Rygsæk <span>(kg)</span></label>
           <input type="number" min="0" max="60" class="vbt-input-mega mp-walk-input-field js-walk-input" data-input="load" placeholder="0">
         </div>
       </div>
@@ -51,12 +51,12 @@
       <!-- RÆKKE 3: HASTIGHED & VARIGHED (2 KOLONNER) -->
       <div class="mp-walk-grid-duo">
         <div>
-          <label style="font-size: 0.75rem; font-weight: 700; color: var(--mc-text-muted, #64748b); display: block; margin-bottom: 0.25rem;">Hastighed <span style="font-weight: 500; color: var(--mc-text-muted, #64748b);">(km/t)</span></label>
+          <label style="font-size: 0.75rem; font-weight: 700; color: var(--mc-text-muted, #64748b); display: block; margin-bottom: 0.25rem;">Hastighed <span>(km/t)</span></label>
           <input type="number" step="0.1" min="1" max="15" class="vbt-input-mega mp-walk-input-field js-walk-input" data-input="speed" placeholder="5.0">
         </div>
 
         <div>
-          <label style="font-size: 0.75rem; font-weight: 700; color: var(--mc-text-muted, #64748b); display: block; margin-bottom: 0.25rem;">Varighed <span style="font-weight: 500; color: var(--mc-text-muted, #64748b);">(min)</span></label>
+          <label style="font-size: 0.75rem; font-weight: 700; color: var(--mc-text-muted, #64748b); display: block; margin-bottom: 0.25rem;">Varighed <span>(min)</span></label>
           <input type="number" min="1" max="600" class="vbt-input-mega mp-walk-input-field js-walk-input" data-input="duration" placeholder="60">
         </div>
       </div>

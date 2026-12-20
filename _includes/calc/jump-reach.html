@@ -1,18 +1,18 @@
 <!-- _includes/calc/jump-reach.html -->
 
 
-<div class="mp-calc-card vbt-premium-card" data-calculator="jump-reach" data-ui-module="jump-reach-ui" style="max-width: 680px; margin: 0 auto; position: relative;">
+<div class="mp-calc-card vbt-premium-card" data-calculator="jump-reach" data-ui-module="jump-reach-ui">
 
   <!-- Header -->
-  <div class="mp-calc-header" style="border-bottom: 2px solid var(--mc-border, #e2e8f0); padding-bottom: 0.75rem; margin-bottom: 1rem; display: flex; justify-content: space-between; align-items: flex-start;">
+  <div class="mp-calc-header mp-calc-header--divided">
     <div>
-      <strong class="mp-calc-title" style="margin: 0 0 2px 0;">🦘 Jump & Reach Dashboard</strong>
-      <p style="margin: 0; font-size: 0.825rem; color: var(--mc-text-muted, #64748b); font-weight: 500;">
+      <strong class="mp-calc-title">🦘 Jump & Reach Dashboard</strong>
+      <p class="mp-calc-subtitle">
         Vælg hop-type, indtast dine mål og gem dine personlige rekorder.
       </p>
     </div>
     <div data-html2canvas-ignore="true">
-      <img src="/assets/images/logo-40x40.png" alt="Motionsplan.dk" style="width: 34px; height: 36px; object-fit: contain; border-radius: 6px;">
+      <img class="mp-calc-logo" src="/assets/images/logo-40x40.png" alt="Motionsplan.dk" style="width: 34px;">
     </div>
   </div>
 
@@ -50,11 +50,11 @@
           Køn
         </label>
         <div style="height: 40px; display: flex; background: var(--mc-surface-elevated, #ffffff); border-radius: 8px; padding: 2px; border: 1.5px solid var(--mc-border-strong, #cbd5e1); box-sizing: border-box; width: 100%;">
-          <label style="flex: 1; margin: 0; position: relative; cursor: pointer;">
+          <label>
             <input type="radio" name="jr_gender" value="male" class="js-jr-input" checked style="display:none;">
             <div class="js-jr-label-male" style="height: 100%; display: flex; align-items: center; justify-content: center; font-size: 0.8rem; font-weight: 800; border-radius: 6px; transition: all 0.15s ease;">Mand</div>
           </label>
-          <label style="flex: 1; margin: 0; position: relative; cursor: pointer;">
+          <label>
             <input type="radio" name="jr_gender" value="female" class="js-jr-input" style="display:none;">
             <div class="js-jr-label-female" style="height: 100%; display: flex; align-items: center; justify-content: center; font-size: 0.8rem; font-weight: 800; border-radius: 6px; transition: all 0.15s ease;">Kvinde</div>
           </label>
@@ -64,7 +64,7 @@
       <!-- Alder -->
       <div class="mp-jr-field" style="max-width: 85px;">
         <label style="font-size: 0.725rem; font-weight: 800; color: var(--mc-heading, #0f172a); display: block; margin-bottom: 0.25rem;">
-          Alder <span style="font-weight: 600; color: var(--mc-text-muted, #64748b); font-size: 0.675rem;">(år)</span>
+          Alder <span>(år)</span>
         </label>
         <input type="number" name="jr_age" class="mp-jr-input js-jr-input" min="10" max="90" placeholder="25" value="25">
       </div>
@@ -72,7 +72,7 @@
       <!-- Kropsvægt -->
       <div class="mp-jr-field">
         <label style="font-size: 0.725rem; font-weight: 800; color: var(--mc-heading, #0f172a); display: block; margin-bottom: 0.25rem;">
-          Kropsvægt <span style="font-weight: 600; color: var(--mc-text-muted, #64748b); font-size: 0.675rem;">(kg)</span>
+          Kropsvægt <span>(kg)</span>
         </label>
         <input type="number" name="jr_weight" class="mp-jr-input js-jr-input" min="30" max="200" placeholder="75" value="75">
       </div>
@@ -80,7 +80,7 @@
       <!-- Kropshøjde (Skjult medmindre Johnson vælges) -->
       <div class="mp-jr-field js-jr-body-height-wrapper" style="display: none;">
         <label style="font-size: 0.725rem; font-weight: 800; color: var(--mc-heading, #0f172a); display: block; margin-bottom: 0.25rem;">
-          Kropshøjde <span style="font-weight: 600; color: var(--mc-text-muted, #64748b); font-size: 0.675rem;">(cm)</span>
+          Kropshøjde <span>(cm)</span>
         </label>
         <input type="number" name="jr_body_height" class="mp-jr-input js-jr-input" min="120" max="230" placeholder="180" value="180">
       </div>
@@ -93,14 +93,14 @@
       <!-- Rækkehøjde Felter -->
       <div class="mp-jr-field js-jr-reach-fields">
         <label style="font-size: 0.725rem; font-weight: 800; color: var(--mc-heading, #0f172a); display: block; margin-bottom: 0.25rem;">
-          Stående rækkehøjde <span style="font-weight: 600; color: var(--mc-text-muted, #64748b); font-size: 0.675rem;">(cm)</span>
+          Stående rækkehøjde <span>(cm)</span>
         </label>
         <input type="number" name="jr_standing_reach" class="mp-jr-input js-jr-input" min="100" max="300" placeholder="220" value="220">
       </div>
 
       <div class="mp-jr-field js-jr-reach-fields">
         <label style="font-size: 0.725rem; font-weight: 800; color: var(--mc-heading, #0f172a); display: block; margin-bottom: 0.25rem;">
-          Hoppe-rækkehøjde <span style="font-weight: 600; color: var(--mc-text-muted, #64748b); font-size: 0.675rem;">(cm)</span>
+          Hoppe-rækkehøjde <span>(cm)</span>
         </label>
         <input type="number" name="jr_jump_reach" class="mp-jr-input js-jr-input" min="100" max="400" placeholder="270" value="270">
       </div>
@@ -108,7 +108,7 @@
       <!-- Direkte Hoppehøjde Felt -->
       <div class="mp-jr-field js-jr-direct-field" style="display: none;">
         <label style="font-size: 0.725rem; font-weight: 800; color: var(--mc-heading, #0f172a); display: block; margin-bottom: 0.25rem;">
-          Hoppehøjde <span style="font-weight: 600; color: var(--mc-text-muted, #64748b); font-size: 0.675rem;">(cm)</span>
+          Hoppehøjde <span>(cm)</span>
         </label>
         <input type="number" name="jr_jump_height_direct" class="mp-jr-input js-jr-input" min="10" max="130" placeholder="50" value="50">
       </div>
@@ -133,11 +133,11 @@
     <div class="mp-fitness-continuum" style="margin-top: 0.25rem; margin-bottom: 0.5rem;">
       <div class="mp-continuum-bar-wrapper">
         <div class="mp-continuum-bar" style="height: 6px;">
-          <div class="mp-segment" style="background: #ef4444;"></div>
-          <div class="mp-segment" style="background: #f97316;"></div>
-          <div class="mp-segment" style="background: #eab308;"></div>
-          <div class="mp-segment" style="background: #22c55e;"></div>
-          <div class="mp-segment" style="background: var(--mp-primary);"></div>
+          <div class="mp-segment"></div>
+          <div class="mp-segment"></div>
+          <div class="mp-segment"></div>
+          <div class="mp-segment"></div>
+          <div class="mp-segment"></div>
         </div>
         <div class="js-jr-continuum-marker mp-continuum-marker" style="display: none;"></div>
       </div>

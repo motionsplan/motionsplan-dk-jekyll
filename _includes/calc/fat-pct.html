@@ -1,51 +1,51 @@
-<div class="mp-calc-card" data-calculator="fat-pct" style="max-width: 700px; margin: 0 auto; position: relative;">
+<div class="mp-calc-card" data-calculator="fat-pct">
 
   <!-- Header -->
   <div class="mp-calc-header" style="margin-bottom: 0.35rem;">
-    <h3 class="mp-calc-title" style="margin-bottom: 0;">🔥 Fedtprocent Beregner</h3>
+    <h3 class="mp-calc-title">🔥 Fedtprocent Beregner</h3>
     <div data-html2canvas-ignore="true">
-      <img src="/assets/images/logo-40x40.png" alt="Motionsplan.dk" style="width: 32px; height: 32px; object-fit: contain; border-radius: 6px;">
+      <img class="mp-calc-logo mp-calc-logo--sm" src="/assets/images/logo-40x40.png" alt="Motionsplan.dk">
     </div>
   </div>
   
-  <p class="mp-calc-description" style="margin-top: 0.25rem; margin-bottom: 1rem; font-size: 0.85rem; color: var(--mc-text-muted, #64748b); line-height: 1.4;">
+  <p class="mp-calc-description">
     Estimer din fedtprocent baseret på antropometriske data og validerede formler.
   </p>
 
-  <hr style="border: none; border-top: 1px solid var(--mc-border, #e2e8f0); margin: 0 0 1.25rem 0;">
+  <hr class="mp-calc-divider">
 
   <!-- 1. Demografi (Række 1) -->
   <div style="display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1rem; align-items: flex-start;">
     
     <!-- Alder -->
     <div class="mp-form-group" style="flex: 0 0 85px;">
-      <label style="font-size: 0.8rem; font-weight: 700;">Alder <span style="font-size: 0.7rem; color: var(--mc-text-muted, #64748b); font-weight: normal;">(år)</span></label>
+      <label>Alder <span>(år)</span></label>
       <input type="number" name="age" class="mp-form-control js-fp-input" min="5" max="110" placeholder="30" style="padding: 0.4rem; text-align: center;">
     </div>
 
     <!-- Højde -->
     <div class="mp-form-group" style="flex: 0 0 85px;">
-      <label style="font-size: 0.8rem; font-weight: 700;">Højde <span style="font-size: 0.7rem; color: var(--mc-text-muted, #64748b); font-weight: normal;">(cm)</span></label>
+      <label>Højde <span>(cm)</span></label>
       <input type="number" name="height" class="mp-form-control js-fp-input" min="80" max="230" placeholder="180" style="padding: 0.4rem; text-align: center;">
     </div>
     
     <!-- Vægt -->
     <div class="mp-form-group" style="flex: 0 0 85px;">
-      <label style="font-size: 0.8rem; font-weight: 700;">Vægt <span style="font-size: 0.7rem; color: var(--mc-text-muted, #64748b); font-weight: normal;">(kg)</span></label>
+      <label>Vægt <span>(kg)</span></label>
       <input type="number" name="weight" class="mp-form-control js-fp-input" min="30" max="250" step="0.1" placeholder="80" style="padding: 0.4rem; text-align: center;">
     </div>
     
     <!-- Køn -->
     <div class="mp-form-group" style="flex: 1; min-width: 130px;">
-      <label style="font-size: 0.8rem; font-weight: 700;">Køn</label>
-      <div class="mp-toggle-group" style="height: 38px;">
-        <label style="flex: 1; margin: 0; position: relative;">
+      <label>Køn</label>
+      <div class="mp-toggle-group">
+        <label>
           <input type="radio" name="gender" value="man" class="js-fp-input" checked>
-          <div class="mp-toggle-btn" style="padding: 0 0.4rem; font-size: 0.85rem;">Mand</div>
+          <div class="mp-toggle-btn">Mand</div>
         </label>
-        <label style="flex: 1; margin: 0; position: relative;">
+        <label>
           <input type="radio" name="gender" value="woman" class="js-fp-input">
-          <div class="mp-toggle-btn" style="padding: 0 0.4rem; font-size: 0.85rem;">Kvinde</div>
+          <div class="mp-toggle-btn">Kvinde</div>
         </label>
       </div>
     </div>
@@ -77,7 +77,7 @@
         <div class="mp-result-box mp-result-box-primary mp-hero-fullheight" style="flex-direction: column; align-items: center; justify-content: center; padding: 1.5rem 1rem; text-align: center;">
           
           <!-- Overskrift -->
-          <div style="text-transform: uppercase; letter-spacing: 0.05em; font-size: 0.8rem; margin-bottom: 0.35rem; color: var(--mp-primary-text); font-weight: 800;">
+          <div class="mp-calc-step-title mp-calc-step-title--primary">
             Fedtprocent
           </div>
           
@@ -105,13 +105,13 @@
         
         <!-- Gennemsnit -->
         <div class="mp-result-box-split" style="padding: 0.65rem 1rem; align-items: center; justify-content: space-between;">
-          <div class="mp-box-left" style="min-width: 0;">
+          <div class="mp-box-left">
             <div style="font-weight: 800; font-size: 0.85rem; color: var(--mc-text-muted, #64748b); line-height: 1.2;">Gennemsnit</div>
             <button type="button" class="js-fp-table-btn mp-btn-text" style="text-align: left; margin-top: 3px; font-size: 0.7rem; color: var(--mp-primary-text); font-weight: 700; background: none; border: none; padding: 0; cursor: pointer;">
               📊 Se tabel
             </button>
           </div>
-          <div class="mp-box-right" style="text-align: right;">
+          <div class="mp-box-right">
             <div style="display: flex; align-items: baseline; justify-content: flex-end; line-height: 1;">
               <span class="mp-box-value js-fp-avg" style="font-size: 1.4rem; font-weight: 900; color: var(--mc-heading, #0f172a);">-</span>
               <span style="font-size: 0.85rem; font-weight: 800; color: var(--mp-primary-text); margin-left: 2px;">%</span>
@@ -128,7 +128,7 @@
           <div class="mp-box-left">
             <div style="font-weight: 800; font-size: 0.85rem; color: var(--mc-text-muted, #64748b); line-height: 1.2;">BMI</div>
           </div>
-          <div class="mp-box-right" style="text-align: right; line-height: 1;">
+          <div class="mp-box-right">
             <div class="mp-box-value js-fp-bmi" style="font-weight: 900; font-size: 1.4rem; color: var(--mc-heading, #0f172a);">-</div>
             <div class="mp-box-unit" style="font-size: 0.65rem; color: var(--mc-text-muted, #64748b); font-weight: 700; margin-top: 2px;">kg/m²</div>
           </div>
@@ -139,7 +139,7 @@
           <div class="mp-box-left">
             <div style="font-weight: 800; font-size: 0.85rem; color: var(--mc-text-muted, #64748b); line-height: 1.2;">Fedtmasse</div>
           </div>
-          <div class="mp-box-right" style="text-align: right; line-height: 1;">
+          <div class="mp-box-right">
             <div class="mp-box-value js-fp-fatmass" style="font-weight: 900; font-size: 1.4rem; color: var(--mc-heading, #0f172a);">-</div>
             <div class="mp-box-unit" style="font-size: 0.65rem; color: var(--mc-text-muted, #64748b); font-weight: 700; margin-top: 2px;">kg</div>
           </div>
@@ -181,6 +181,6 @@
     🗑️
   </button>
 </div>
-  <div style="text-align: center; font-size: 0.7rem; color: var(--mc-text-muted, #64748b); font-weight: 600;">&copy; motionsplan.dk</div>
+  <div class="mp-calc-watermark">&copy; motionsplan.dk</div>
 
 </div>

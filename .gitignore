@@ -19,3 +19,4 @@ build/*
 broken_links.txt
 *:Zone.Identifier
 Zone.Identifier
+*.zip

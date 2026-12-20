@@ -142,7 +142,7 @@
             gradeDisplay.innerText = bestGrade;
             gradeDisplay.style.backgroundColor = 'var(--accent)';
             gradeDisplay.style.color = '#000';
-            recText.innerHTML = `🔥 Dit taktisk klogeste valg:<br><strong>Gå efter ${optimalItem.desc}</strong>.<br><span style="font-size:11px;color:var(--text-muted);font-weight:normal;">Giver karakteren ${bestGrade} med et overskud på +${optimalItem.margin.toFixed(1)} kg på din 1RM.</span>`;
+            recText.innerHTML = `🔥 Dit taktisk klogeste valg:<br><strong>Gå efter ${optimalItem.desc}</strong>.<br><span style="font-size:11px; color:var(--text-muted); font-weight:normal;">Giver karakteren ${bestGrade} med et overskud på +${optimalItem.margin.toFixed(1)} kg på din 1RM.</span>`;
         } else {
             const minReqKg = currentGender === 'male' ? '50' : '30';
             const closest = evaluated[evaluated.length - 1];
@@ -151,7 +151,7 @@
             gradeDisplay.innerText = '-3';
             gradeDisplay.style.backgroundColor = 'var(--danger-border)';
             gradeDisplay.style.color = '#fff';
-            recText.innerHTML = `Du er desværre ikke stærk nok endnu.<br><span style="font-size:11px;color:var(--text-muted);font-weight:normal;">Du mangler ca. <strong>${missing} kg</strong> på din 1RM for laveste krav (8-9 reps × ${minReqKg} kg).</span>`;
+            recText.innerHTML = `Du er desværre ikke stærk nok endnu.<br><span style="font-size:11px; color:var(--text-muted); font-weight:normal;">Du mangler ca. <strong>${missing} kg</strong> på din 1RM for laveste krav (8-9 reps × ${minReqKg} kg).</span>`;
         }
 
         const gradeHierarchy = ['12', '10', '7', '4', '02', '00'];

@@ -4,14 +4,14 @@
 
 <div class="mp-calc-card vbt-premium-card" data-calculator="{{ data_id }}" data-ui-module="activity-step-converter-ui">
   <!-- Header -->
-  <div class="mp-calc-header vbt-header-spacing" style="border-bottom: 2px solid var(--mc-border, #e2e8f0); padding-bottom: 1rem; margin-bottom: 1.25rem; display: flex; justify-content: space-between; align-items: flex-start;">
+  <div class="mp-calc-header vbt-header-spacing mp-calc-header--divided">
     <div>
-      <h3 class="mp-calc-title" style="margin: 0 0 4px 0;">{{ calc_title }}</h3>
-      <p style="margin: 0; font-size: 0.825rem; color: var(--mc-text-muted, #64748b); font-weight: 500;">
+      <h3 class="mp-calc-title">{{ calc_title }}</h3>
+      <p class="mp-calc-subtitle">
         Omregn over 70 forskellige sportsgrene og motionsformer til tilsvarende antal skridt.
       </p>
     </div>
-    <img src="/assets/images/logo-40x40.png" alt="Motionsplan.dk" style="width: 36px; height: 36px; object-fit: contain; border-radius: 6px; flex-shrink: 0; margin-left: 10px;">
+    <img class="mp-calc-logo" src="/assets/images/logo-40x40.png" alt="Motionsplan.dk" style="margin-left: 10px;">
   </div>
 
   <div style="width: 100%;">
@@ -58,7 +58,7 @@
 
     <!-- 2. SKRIDT RESULTAT HERO KORT -->
     <div class="mp-step-hero-card">
-      <div style="font-size: 0.75rem; font-weight: 800; color: var(--mp-primary-text); text-transform: uppercase; letter-spacing: 0.05em;">
+      <div class="mp-calc-step-title mp-calc-step-title--primary">
         Svarer til i alt
       </div>
       <div class="mp-step-hero-val js-res-steps">-</div>

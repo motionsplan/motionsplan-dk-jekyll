@@ -34,7 +34,7 @@
             <div class="mp-dt__card mp-dt__card--{{ opt.color | default: 'neutral' }}" data-link="{{ opt.link }}">
               
               {% if opt.badge %}
-                <span class="mp-dt__badge" style="{% if opt.badge_color %}background-color: {{ opt.badge_color }};{% endif %}">
+                <span class="mp-dt__badge" style="{% if opt.badge_color %}background-color: {{ opt.badge_color }}; {% endif %}">
                   {{ opt.badge }}
                 </span>
               {% endif %}
@@ -71,7 +71,7 @@
                    data-btn-text="{{ opt.btn_text }}">
                 
                 {% if opt.badge %}
-                  <span class="mp-dt__badge" style="{% if opt.badge_color %}background-color: {{ opt.badge_color }};{% endif %}">
+                  <span class="mp-dt__badge" style="{% if opt.badge_color %}background-color: {{ opt.badge_color }}; {% endif %}">
                     {{ opt.badge }}
                   </span>
                 {% endif %}

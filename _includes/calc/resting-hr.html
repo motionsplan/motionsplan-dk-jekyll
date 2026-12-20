@@ -1,15 +1,15 @@
-<div class="mp-calc-card vbt-premium-card" data-calculator="resting-hr" data-ui-module="resting-hr-ui" style="max-width: 650px; margin: 0 auto; position: relative;">
+<div class="mp-calc-card vbt-premium-card mp-calc-card--narrow" data-calculator="resting-hr" data-ui-module="resting-hr-ui">
 
   <!-- Header -->
-  <div class="mp-calc-header" style="border-bottom: 2px solid var(--mc-border, #e2e8f0); padding-bottom: 0.85rem; margin-bottom: 1.15rem; display: flex; justify-content: space-between; align-items: flex-start;">
+  <div class="mp-calc-header mp-calc-header--divided">
     <div>
-      <div class="mp-calc-title" style="margin: 0 0 4px 0;">❤️ Vurdering af hvilepuls</div>
-      <p style="margin: 0; font-size: 0.825rem; color: var(--mc-text-muted, #64748b); font-weight: 500;">
+      <div class="mp-calc-title">❤️ Vurdering af hvilepuls</div>
+      <p class="mp-calc-subtitle">
         Sammenlign din hvilepuls med videnskabelige befolknings-percentiler (NHANES / YMCA).
       </p>
     </div>
     <div data-html2canvas-ignore="true">
-      <img src="/assets/images/logo-40x40.png" alt="Motionsplan.dk" style="width: 36px; height: 36px; object-fit: contain; border-radius: 6px;">
+      <img class="mp-calc-logo" src="/assets/images/logo-40x40.png" alt="Motionsplan.dk">
     </div>
   </div>
 
@@ -17,13 +17,13 @@
   <div class="mp-rhr-inline-grid">
     <!-- Hvilepuls -->
     <div style="flex: 1.2; min-width: 0;">
-      <label style="font-size: 0.775rem; font-weight: 800; color: var(--mc-heading, #0f172a); display: block; margin-bottom: 0.35rem; white-space: nowrap;">Hvilepuls <span style="font-weight: 600; color: var(--mc-text-muted, #64748b);">(slag/min)</span></label>
+      <label style="font-size: 0.775rem; font-weight: 800; color: var(--mc-heading, #0f172a); display: block; margin-bottom: 0.35rem; white-space: nowrap;">Hvilepuls <span>(slag/min)</span></label>
       <input type="number" name="rhr_bpm" class="mp-rhr-input js-rhr-input" min="30" max="140" placeholder="60" value="53" style="width:100%;">
     </div>
 
     <!-- Alder -->
     <div style="flex: 0.9; min-width: 0;">
-      <label style="font-size: 0.775rem; font-weight: 800; color: var(--mc-heading, #0f172a); display: block; margin-bottom: 0.35rem; white-space: nowrap;">Alder <span style="font-weight: 600; color: var(--mc-text-muted, #64748b);">(år)</span></label>
+      <label style="font-size: 0.775rem; font-weight: 800; color: var(--mc-heading, #0f172a); display: block; margin-bottom: 0.35rem; white-space: nowrap;">Alder <span>(år)</span></label>
       <input type="number" name="rhr_age" class="mp-rhr-input js-rhr-input" min="18" max="100" placeholder="30" value="30" style="width:100%;">
     </div>
 
@@ -31,11 +31,11 @@
     <div style="flex: 1.2; min-width: 0;">
       <label style="font-size: 0.775rem; font-weight: 800; color: var(--mc-heading, #0f172a); display: block; margin-bottom: 0.35rem; white-space: nowrap;">Køn</label>
       <div style="height: 42px; display: flex; background: var(--mc-surface-muted, #f1f5f9); border-radius: 8px; padding: 2px; border: 1.5px solid var(--mc-border-strong, #cbd5e1); box-sizing: border-box;">
-        <label style="flex: 1; margin: 0; position: relative; cursor: pointer;">
+        <label>
           <input type="radio" name="rhr_gender" value="male" class="js-rhr-input" checked style="display:none;">
           <div class="js-rhr-label-male" style="height: 100%; display: flex; align-items: center; justify-content: center; font-size: 0.825rem; font-weight: 800; border-radius: 6px; transition: all 0.15s ease;">Mand</div>
         </label>
-        <label style="flex: 1; margin: 0; position: relative; cursor: pointer;">
+        <label>
           <input type="radio" name="rhr_gender" value="female" class="js-rhr-input" style="display:none;">
           <div class="js-rhr-label-female" style="height: 100%; display: flex; align-items: center; justify-content: center; font-size: 0.825rem; font-weight: 800; border-radius: 6px; transition: all 0.15s ease;">Kvinde</div>
         </label>
@@ -45,7 +45,7 @@
 
   <!-- 2. FULL WIDTH SLIDER KORT -->
   <div class="mp-rhr-slider-card">
-    <div style="font-size: 0.75rem; font-weight: 800; color: var(--mp-primary-text); text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 0.6rem;">
+    <div class="mp-calc-step-title mp-calc-step-title--primary" style="margin-bottom: 0.6rem;">
       Din Placering på Skalaen
     </div>
 
@@ -53,11 +53,11 @@
     <div class="mp-fitness-continuum" style="margin: 0 auto; max-width: 100%;">
       <div class="mp-continuum-bar-wrapper">
         <div class="mp-continuum-bar">
-          <div class="mp-segment" style="background: var(--mp-primary);" title="Top 10%"></div>
-          <div class="mp-segment" style="background: #22c55e;" title="Top 25%"></div>
-          <div class="mp-segment" style="background: #eab308;" title="50%"></div>
-          <div class="mp-segment" style="background: #f97316;" title="75%"></div>
-          <div class="mp-segment" style="background: #ef4444;" title="90%"></div>
+          <div class="mp-segment" title="Top 10%"></div>
+          <div class="mp-segment" title="Top 25%"></div>
+          <div class="mp-segment" title="50%"></div>
+          <div class="mp-segment" title="75%"></div>
+          <div class="mp-segment" title="90%"></div>
         </div>
         <div class="js-rhr-continuum-marker mp-continuum-marker" style="display: none;"></div>
       </div>

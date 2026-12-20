@@ -1,6 +1,6 @@
-<div class="lsi-calculator-wrapper" style="background: #f8f9fa; border: 1px solid #e9ecef; border-radius: 8px; padding: 20px; margin: 25px 0;">
+<div class="lsi-calculator-wrapper" style="background: var(--mc-surface, #f8fafc); border: 1px solid var(--mc-border, #e2e8f0); border-radius: 8px; padding: 20px; margin: 25px 0;">
   <h3 style="margin-top: 0; margin-bottom: 15px;">📊 Beregn Limb Symmetry Index (LSI)</h3>
-  <p style="font-size: 0.95rem; color: #6c757d; margin-bottom: 20px;">
+  <p style="font-size: 0.95rem; color: var(--mc-text-muted, #64748b); margin-bottom: 20px;">
     Indtast de opnåede resultater for hhv. skadet/testet ben og det raske ben. Beregneren udregner automatisk LSI-procenten for hver test samt et samlet gennemsnit.
   </p>
 
@@ -8,7 +8,7 @@
     <div style="overflow-x: auto;">
       <table style="width: 100%; border-collapse: collapse; margin-bottom: 20px;">
         <thead>
-          <tr style="border-bottom: 2px solid #dee2e6; text-align: left;">
+          <tr style="border-bottom: 2px solid var(--mc-border, #e2e8f0); text-align: left;">
             <th style="padding: 10px;">Test type</th>
             <th style="padding: 10px;">Skadet / Testet ben</th>
             <th style="padding: 10px;">Rask ben</th>
@@ -17,57 +17,57 @@
         </thead>
         <tbody>
           <!-- 1. Single Hop -->
-          <tr style="border-bottom: 1px solid #dee2e6;">
+          <tr style="border-bottom: 1px solid var(--mc-border, #e2e8f0);">
             <td style="padding: 10px; font-weight: bold;">
-              Single Hop<br><small style="font-weight: normal; color: #6c757d;">(Afstand i cm)</small>
+              Single Hop<br><small style="font-weight: normal; color: var(--mc-text-muted, #64748b);">(Afstand i cm)</small>
             </td>
             <td style="padding: 10px;">
-              <input type="number" id="single-injured" placeholder="fx 135" step="0.1" style="width: 100%; padding: 8px; border: 1px solid #ced4da; border-radius: 4px;">
+              <input type="number" id="single-injured" placeholder="fx 135" step="0.1" style="width: 100%; padding: 8px; border: 1px solid var(--mc-border-strong, #cbd5e1); border-radius: 4px;">
             </td>
             <td style="padding: 10px;">
-              <input type="number" id="single-uninjured" placeholder="fx 150" step="0.1" style="width: 100%; padding: 8px; border: 1px solid #ced4da; border-radius: 4px;">
+              <input type="number" id="single-uninjured" placeholder="fx 150" step="0.1" style="width: 100%; padding: 8px; border: 1px solid var(--mc-border-strong, #cbd5e1); border-radius: 4px;">
             </td>
             <td style="padding: 10px; text-align: right; font-weight: bold;" id="single-lsi">- %</td>
           </tr>
 
           <!-- 2. Triple Hop -->
-          <tr style="border-bottom: 1px solid #dee2e6;">
+          <tr style="border-bottom: 1px solid var(--mc-border, #e2e8f0);">
             <td style="padding: 10px; font-weight: bold;">
-              Triple Hop<br><small style="font-weight: normal; color: #6c757d;">(Afstand i cm)</small>
+              Triple Hop<br><small style="font-weight: normal; color: var(--mc-text-muted, #64748b);">(Afstand i cm)</small>
             </td>
             <td style="padding: 10px;">
-              <input type="number" id="triple-injured" placeholder="fx 410" step="0.1" style="width: 100%; padding: 8px; border: 1px solid #ced4da; border-radius: 4px;">
+              <input type="number" id="triple-injured" placeholder="fx 410" step="0.1" style="width: 100%; padding: 8px; border: 1px solid var(--mc-border-strong, #cbd5e1); border-radius: 4px;">
             </td>
             <td style="padding: 10px;">
-              <input type="number" id="triple-uninjured" placeholder="fx 450" step="0.1" style="width: 100%; padding: 8px; border: 1px solid #ced4da; border-radius: 4px;">
+              <input type="number" id="triple-uninjured" placeholder="fx 450" step="0.1" style="width: 100%; padding: 8px; border: 1px solid var(--mc-border-strong, #cbd5e1); border-radius: 4px;">
             </td>
             <td style="padding: 10px; text-align: right; font-weight: bold;" id="triple-lsi">- %</td>
           </tr>
 
           <!-- 3. Crossover Hop -->
-          <tr style="border-bottom: 1px solid #dee2e6;">
+          <tr style="border-bottom: 1px solid var(--mc-border, #e2e8f0);">
             <td style="padding: 10px; font-weight: bold;">
-              Crossover Hop<br><small style="font-weight: normal; color: #6c757d;">(Afstand i cm)</small>
+              Crossover Hop<br><small style="font-weight: normal; color: var(--mc-text-muted, #64748b);">(Afstand i cm)</small>
             </td>
             <td style="padding: 10px;">
-              <input type="number" id="cross-injured" placeholder="fx 380" step="0.1" style="width: 100%; padding: 8px; border: 1px solid #ced4da; border-radius: 4px;">
+              <input type="number" id="cross-injured" placeholder="fx 380" step="0.1" style="width: 100%; padding: 8px; border: 1px solid var(--mc-border-strong, #cbd5e1); border-radius: 4px;">
             </td>
             <td style="padding: 10px;">
-              <input type="number" id="cross-uninjured" placeholder="fx 420" step="0.1" style="width: 100%; padding: 8px; border: 1px solid #ced4da; border-radius: 4px;">
+              <input type="number" id="cross-uninjured" placeholder="fx 420" step="0.1" style="width: 100%; padding: 8px; border: 1px solid var(--mc-border-strong, #cbd5e1); border-radius: 4px;">
             </td>
             <td style="padding: 10px; text-align: right; font-weight: bold;" id="cross-lsi">- %</td>
           </tr>
 
           <!-- 4. 6-Meter Timed Hop -->
-          <tr style="border-bottom: 1px solid #dee2e6;">
+          <tr style="border-bottom: 1px solid var(--mc-border, #e2e8f0);">
             <td style="padding: 10px; font-weight: bold;">
-              6-Meter Timed Hop<br><small style="font-weight: normal; color: #6c757d;">(Tid i sekunder)</small>
+              6-Meter Timed Hop<br><small style="font-weight: normal; color: var(--mc-text-muted, #64748b);">(Tid i sekunder)</small>
             </td>
             <td style="padding: 10px;">
-              <input type="number" id="timed-injured" placeholder="fx 2.4" step="0.01" style="width: 100%; padding: 8px; border: 1px solid #ced4da; border-radius: 4px;">
+              <input type="number" id="timed-injured" placeholder="fx 2.4" step="0.01" style="width: 100%; padding: 8px; border: 1px solid var(--mc-border-strong, #cbd5e1); border-radius: 4px;">
             </td>
             <td style="padding: 10px;">
-              <input type="number" id="timed-uninjured" placeholder="fx 2.1" step="0.01" style="width: 100%; padding: 8px; border: 1px solid #ced4da; border-radius: 4px;">
+              <input type="number" id="timed-uninjured" placeholder="fx 2.1" step="0.01" style="width: 100%; padding: 8px; border: 1px solid var(--mc-border-strong, #cbd5e1); border-radius: 4px;">
             </td>
             <td style="padding: 10px; text-align: right; font-weight: bold;" id="timed-lsi">- %</td>
           </tr>
@@ -88,7 +88,7 @@
     <p id="lsi-feedback" style="margin: 0; font-size: 0.95rem;"></p>
   </div>
 
-  <blockquote style="margin-top: 20px; font-size: 0.85rem; color: #495057; border-left: 4px solid #17a2b8; padding-left: 10px;">
+  <blockquote style="margin-top: 20px; font-size: 0.85rem; color: var(--mc-text, #334155); border-left: 4px solid #17a2b8; padding-left: 10px;">
     <strong>Klinisk bemærkning:</strong> Hop-tests måler <em>kvantitet</em> (styrke og fremdrift). Husk altid at kombinere resultatet med en visuel analyse af din landingskvalitet – fx via <strong><a href="/less-test/">LESS-testen</a></strong> – før du vender tilbage til kontaktsport.
   </blockquote>
 </div>

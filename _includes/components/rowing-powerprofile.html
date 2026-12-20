@@ -1,18 +1,18 @@
 <!-- _includes/calc/rowing-powerprofile.html -->
 
 
-<div class="mp-calc-card vbt-premium-card" data-calculator="rowing-powerprofile" style="max-width: 750px; margin: 0 auto; position: relative;">
+<div class="mp-calc-card vbt-premium-card mp-u-mx-auto mp-u-relative" data-calculator="rowing-powerprofile" style="max-width: 750px;">
 
   <!-- Header -->
-  <div class="mp-calc-header" style="border-bottom: 2px solid var(--mc-border, #e2e8f0); padding-bottom: 0.75rem; margin-bottom: 1rem; display: flex; justify-content: space-between; align-items: flex-start;">
+  <div class="mp-calc-header mp-u-border-b-2 mp-u-mb-4 mp-u-flex mp-u-justify-between mp-u-items-start" style="padding-bottom: 0.75rem;">
     <div>
       <h3 class="mp-calc-title" style="margin: 0 0 2px 0;">📈 Powerprofil & Ugetest i Roning</h3>
-      <p style="margin: 0; font-size: 0.825rem; color: var(--mc-text-muted, #64748b); font-weight: 500;">
+      <p class="mp-u-m-0 mp-u-text-sm mp-u-text-muted mp-u-font-medium">
         Beregn dit teoretiske potentiale ud fra 2k, eller log hele ugetesten.
       </p>
     </div>
     <div data-html2canvas-ignore="true">
-      <img src="/assets/images/logo-40x40.png" alt="Motionsplan.dk" style="width: 36px; height: 36px; object-fit: contain; border-radius: 6px;">
+      <img class="mp-u-w-36 mp-u-h-36 mp-u-obj-contain mp-u-rounded" src="/assets/images/logo-40x40.png" alt="Motionsplan.dk">
     </div>
   </div>
 
@@ -30,31 +30,31 @@
 
   <!-- 1. BASELINE (2000M) -->
   <div class="mp-pp-baseline-card">
-    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.5rem;">
-      <h4 class="js-pp-baseline-title" style="font-size: 0.85rem; font-weight: 900; color: var(--mc-heading, #0f172a); margin: 0; text-transform: uppercase;">
+    <div class="mp-u-flex mp-u-justify-between mp-u-items-center mp-u-mb-2">
+      <h4 class="js-pp-baseline-title mp-u-text-sm mp-u-font-black mp-u-text-heading mp-u-m-0 mp-u-uppercase">
         Indtast din 2000m tid (Baseline = 100%)
       </h4>
     </div>
 
     <div class="mp-pp-flex-grid">
       <div class="mp-pp-field" style="flex: 1.5 1 120px;">
-        <label style="font-size: 0.7rem; font-weight: 800; color: var(--mc-heading, #0f172a); display: block; margin-bottom: 0.2rem;">Sluttid (min:sek)</label>
-        <div style="display: flex; gap: 4px;">
+        <label class="mp-u-text-xs-sm mp-u-font-extrabold mp-u-text-heading mp-u-block" style="margin-bottom: 0.2rem;">Sluttid (min:sek)</label>
+        <div class="mp-u-flex mp-u-gap-1">
           <input type="number" class="mp-pp-input js-base-time-m" min="5" max="12" placeholder="7" value="7">
           <input type="number" class="mp-pp-input js-base-time-s" min="0" max="59" step="0.1" placeholder="15" value="15">
         </div>
       </div>
 
       <div class="mp-pp-field">
-        <label style="font-size: 0.7rem; font-weight: 800; color: var(--mc-heading, #0f172a); display: block; margin-bottom: 0.2rem;">Gns. Pace/500m</label>
-        <div style="display: flex; gap: 4px;">
+        <label class="mp-u-text-xs-sm mp-u-font-extrabold mp-u-text-heading mp-u-block" style="margin-bottom: 0.2rem;">Gns. Pace/500m</label>
+        <div class="mp-u-flex mp-u-gap-1">
           <input type="number" class="mp-pp-input js-base-pace-m" min="1" max="3" placeholder="1" value="1">
           <input type="number" class="mp-pp-input js-base-pace-s" min="0" max="59" step="0.1" placeholder="48.7" value="48.7">
         </div>
       </div>
 
       <div class="mp-pp-field">
-        <label style="font-size: 0.7rem; font-weight: 800; color: var(--mc-heading, #0f172a); display: block; margin-bottom: 0.2rem;">Gns. Watt</label>
+        <label class="mp-u-text-xs-sm mp-u-font-extrabold mp-u-text-heading mp-u-block" style="margin-bottom: 0.2rem;">Gns. Watt</label>
         <input type="number" class="mp-pp-input js-base-watt" min="50" max="700" placeholder="302" value="302">
       </div>
     </div>
@@ -62,25 +62,25 @@
 
   <!-- 2. VISUEL GRAF -->
   <div class="mp-pp-graph-container">
-    <div style="position: absolute; top: 12px; left: 15px; font-size: 0.75rem; font-weight: 800; color: var(--mc-heading, #0f172a); text-transform: uppercase;">
+    <div class="mp-u-text-xs mp-u-font-extrabold mp-u-text-heading mp-u-uppercase" style="position: absolute; top: 12px; left: 15px;">
       Powerprofil Kurve
     </div>
-    <div style="position: absolute; top: 12px; right: 15px; font-size: 0.65rem; font-weight: 700; color: var(--mc-text-muted, #64748b); display: flex; gap: 10px;">
-      <span style="display: flex; align-items: center; gap: 4px;"><span style="display: inline-block; width: 10px; height: 3px; background: #94a3b8;"></span> Teoretisk mål</span>
-      <span class="js-pp-legend-actual" style="display: none; align-items: center; gap: 4px;"><span style="display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: #2563eb;"></span> Testresultat</span>
+    <div class="mp-u-text-2xs mp-u-font-bold mp-u-text-muted mp-u-flex mp-u-gap-25" style="position: absolute; top: 12px; right: 15px;">
+      <span class="mp-u-flex mp-u-items-center mp-u-gap-1"><span class="mp-u-inline-block" style="width: 10px; height: 3px; background: #94a3b8;"></span> Teoretisk mål</span>
+      <span class="js-pp-legend-actual mp-u-items-center mp-u-gap-1" style="display: none;"><span class="mp-u-inline-block" style="width: 8px; height: 8px; border-radius: 50%; background: #2563eb;"></span> Testresultat</span>
     </div>
     
     <!-- SVG Area for the smooth curve -->
-    <svg id="mp-pp-svg" width="100%" height="100%" style="display: block;"></svg>
+    <svg class="mp-u-block" id="mp-pp-svg" width="100%" height="100%"></svg>
   </div>
 
   <!-- 3. FULD UGETEST (KUN SYNLIG I FULD MODE) -->
   <div class="js-pp-full-tests" style="display: none;">
-    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.5rem;">
-      <h4 style="font-size: 0.85rem; font-weight: 900; color: var(--mc-heading, #0f172a); margin: 0; text-transform: uppercase;">Log dine faktiske tests</h4>
-      <button type="button" class="js-pp-clear-tests-btn" style="background: none; border: none; font-size: 0.7rem; font-weight: 800; color: #ef4444; cursor: pointer;">Ryd tests</button>
+    <div class="mp-u-flex mp-u-justify-between mp-u-items-center mp-u-mb-2">
+      <h4 class="mp-u-text-sm mp-u-font-black mp-u-text-heading mp-u-m-0 mp-u-uppercase">Log dine faktiske tests</h4>
+      <button type="button" class="js-pp-clear-tests-btn mp-u-bg-none mp-u-border-none mp-u-text-xs-sm mp-u-font-extrabold mp-u-pointer" style="color: #ef4444;">Ryd tests</button>
     </div>
-    <p style="font-size: 0.7rem; color: var(--mc-text-muted, #64748b); margin: 0 0 1rem 0;">Aflæs gennemsnittet på PM5-skærmen. Indtast enten Watt eller Pace – den anden udregnes automatisk.</p>
+    <p class="mp-u-text-xs-sm mp-u-text-muted" style="margin: 0 0 1rem 0;">Aflæs gennemsnittet på PM5-skærmen. Indtast enten Watt eller Pace – den anden udregnes automatisk.</p>
 
     <div class="mp-pp-cards-grid">
       
@@ -97,14 +97,14 @@
         
         <div class="mp-pp-flex-grid">
           <div class="mp-pp-field">
-            <label style="font-size: 0.65rem; font-weight: 700; color: var(--mc-text-muted, #64748b); display: block; margin-bottom: 0.2rem;">Gns. Pace/500m</label>
-            <div style="display: flex; gap: 4px;">
+            <label class="mp-u-text-2xs mp-u-font-bold mp-u-text-muted mp-u-block" style="margin-bottom: 0.2rem;">Gns. Pace/500m</label>
+            <div class="mp-u-flex mp-u-gap-1">
               <input type="number" class="mp-pp-input js-test-pace-m" placeholder="m">
               <input type="number" class="mp-pp-input js-test-pace-s" step="0.1" placeholder="s">
             </div>
           </div>
           <div class="mp-pp-field" style="max-width: 80px;">
-            <label style="font-size: 0.65rem; font-weight: 700; color: var(--mc-text-muted, #64748b); display: block; margin-bottom: 0.2rem;">Gns. Watt</label>
+            <label class="mp-u-text-2xs mp-u-font-bold mp-u-text-muted mp-u-block" style="margin-bottom: 0.2rem;">Gns. Watt</label>
             <input type="number" class="mp-pp-input js-test-watt" placeholder="W">
           </div>
         </div>
@@ -123,14 +123,14 @@
         
         <div class="mp-pp-flex-grid">
           <div class="mp-pp-field">
-            <label style="font-size: 0.65rem; font-weight: 700; color: var(--mc-text-muted, #64748b); display: block; margin-bottom: 0.2rem;">Gns. Pace for de 3</label>
-            <div style="display: flex; gap: 4px;">
+            <label class="mp-u-text-2xs mp-u-font-bold mp-u-text-muted mp-u-block" style="margin-bottom: 0.2rem;">Gns. Pace for de 3</label>
+            <div class="mp-u-flex mp-u-gap-1">
               <input type="number" class="mp-pp-input js-test-pace-m" placeholder="m">
               <input type="number" class="mp-pp-input js-test-pace-s" step="0.1" placeholder="s">
             </div>
           </div>
           <div class="mp-pp-field" style="max-width: 80px;">
-            <label style="font-size: 0.65rem; font-weight: 700; color: var(--mc-text-muted, #64748b); display: block; margin-bottom: 0.2rem;">Gns. Watt</label>
+            <label class="mp-u-text-2xs mp-u-font-bold mp-u-text-muted mp-u-block" style="margin-bottom: 0.2rem;">Gns. Watt</label>
             <input type="number" class="mp-pp-input js-test-watt" placeholder="W">
           </div>
         </div>
@@ -149,14 +149,14 @@
         
         <div class="mp-pp-flex-grid">
           <div class="mp-pp-field">
-            <label style="font-size: 0.65rem; font-weight: 700; color: var(--mc-text-muted, #64748b); display: block; margin-bottom: 0.2rem;">Gns. Pace/500m</label>
-            <div style="display: flex; gap: 4px;">
+            <label class="mp-u-text-2xs mp-u-font-bold mp-u-text-muted mp-u-block" style="margin-bottom: 0.2rem;">Gns. Pace/500m</label>
+            <div class="mp-u-flex mp-u-gap-1">
               <input type="number" class="mp-pp-input js-test-pace-m" placeholder="m">
               <input type="number" class="mp-pp-input js-test-pace-s" step="0.1" placeholder="s">
             </div>
           </div>
           <div class="mp-pp-field" style="max-width: 80px;">
-            <label style="font-size: 0.65rem; font-weight: 700; color: var(--mc-text-muted, #64748b); display: block; margin-bottom: 0.2rem;">Gns. Watt</label>
+            <label class="mp-u-text-2xs mp-u-font-bold mp-u-text-muted mp-u-block" style="margin-bottom: 0.2rem;">Gns. Watt</label>
             <input type="number" class="mp-pp-input js-test-watt" placeholder="W">
           </div>
         </div>
@@ -175,14 +175,14 @@
         
         <div class="mp-pp-flex-grid">
           <div class="mp-pp-field">
-            <label style="font-size: 0.65rem; font-weight: 700; color: var(--mc-text-muted, #64748b); display: block; margin-bottom: 0.2rem;">Gns. Pace/500m</label>
-            <div style="display: flex; gap: 4px;">
+            <label class="mp-u-text-2xs mp-u-font-bold mp-u-text-muted mp-u-block" style="margin-bottom: 0.2rem;">Gns. Pace/500m</label>
+            <div class="mp-u-flex mp-u-gap-1">
               <input type="number" class="mp-pp-input js-test-pace-m" placeholder="m">
               <input type="number" class="mp-pp-input js-test-pace-s" step="0.1" placeholder="s">
             </div>
           </div>
           <div class="mp-pp-field" style="max-width: 80px;">
-            <label style="font-size: 0.65rem; font-weight: 700; color: var(--mc-text-muted, #64748b); display: block; margin-bottom: 0.2rem;">Gns. Watt</label>
+            <label class="mp-u-text-2xs mp-u-font-bold mp-u-text-muted mp-u-block" style="margin-bottom: 0.2rem;">Gns. Watt</label>
             <input type="number" class="mp-pp-input js-test-watt" placeholder="W">
           </div>
         </div>
@@ -192,7 +192,7 @@
   </div>
 
   <!-- Actions -->
-  <div style="display: flex; justify-content: flex-end; gap: 8px;" data-html2canvas-ignore="true">
+  <div class="mp-u-flex mp-u-justify-end mp-u-gap-2" data-html2canvas-ignore="true">
     <button type="button" class="mp-btn-action-wide js-download-btn">Download Dashboard</button>
     <button type="button" class="mp-btn-action-reset js-reset-btn" title="Nulstil alt">Ryd alt</button>
   </div>

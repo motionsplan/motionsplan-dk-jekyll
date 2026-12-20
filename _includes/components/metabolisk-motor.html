@@ -19,20 +19,20 @@
         <div class="card">
             <div class="card-title">Atletens Træningsprofil</div>
             
-            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px;">
+            <div class="mp-u-grid mp-u-gap-4" style="grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));">
                 <div class="control-group">
-                    <label>Anaerob Tærskel (FTP / CP) <span id="val-cp" style="color:var(--atp-color);">250 W</span></label>
+                    <label>Anaerob Tærskel (FTP / CP) <span id="val-cp" style="color: var(--atp-color);">250 W</span></label>
                     <input type="range" id="input-cp" min="150" max="450" value="250" step="5">
-                    <div style="display: flex; justify-content: space-between; font-size: 0.7rem; color: var(--widget-muted);">
-                        <span>Zone 2 max: <b id="val-z2-max" style="color:#10b981;">188 W</b></span>
+                    <div class="mp-u-flex mp-u-justify-between mp-u-text-xs-sm" style="color: var(--widget-muted);">
+                        <span>Zone 2 max: <b id="val-z2-max" style="color: #10b981;">188 W</b></span>
                         <span>Syretærskel (CP)</span>
                     </div>
                 </div>
 
                 <div class="control-group">
-                    <label>Anaerob Kapacitet (W') <span id="val-wprime" style="color:var(--anaerob-color);">18 kJ</span></label>
+                    <label>Anaerob Kapacitet (W') <span id="val-wprime" style="color: var(--anaerob-color);">18 kJ</span></label>
                     <input type="range" id="input-wprime" min="5" max="35" value="18" step="1">
-                    <div style="font-size: 0.7rem; color: var(--widget-muted);">
+                    <div class="mp-u-text-xs-sm" style="color: var(--widget-muted);">
                         Maksimal anaerob energireserve over CP
                     </div>
                 </div>
@@ -48,9 +48,9 @@
                 <div class="control-group">
                     <label>
                         Manuel Mål-Effekt 
-                        <span id="val-target" style="font-weight:800; color:var(--atp-color);">350 W</span>
+                        <span class="mp-u-font-extrabold" id="val-target" style="color: var(--atp-color);">350 W</span>
                     </label>
-                    <div style="margin-bottom: 4px;"><span id="badge-zone" class="badge">Zone 5 (VO2max)</span></div>
+                    <div class="mp-u-mb-1"><span id="badge-zone" class="badge">Zone 5 (VO2max)</span></div>
                     <input type="range" id="input-target" min="50" max="1200" value="350" step="10">
                     
                     <!-- 7-Zone Genveje -->
@@ -63,7 +63,7 @@
                     </div>
 
                     <!-- Forudprogrammerede Intervaller -->
-                    <div class="card-subtitle" style="margin-top:10px; margin-bottom:4px;">Strukturerede Intervalløb:</div>
+                    <div class="card-subtitle mp-u-mb-1" style="margin-top: 10px;">Strukturerede Intervalløb:</div>
                     <div class="workout-btns">
                         <button class="btn-workout" id="wk-4x4" onclick="startWorkout('4x4')">🏃 4x4 min VO2</button>
                         <button class="btn-workout" id="wk-3030" onclick="startWorkout('3030')">⚡ 30/30 Sek</button>
@@ -107,25 +107,25 @@
                     <div class="tank-wrapper">
                         <div class="card-subtitle">ATP-CP</div>
                         <div class="tank-bar-outer">
-                            <div class="tank-bar-inner" id="tank-atp" style="height: 100%;"></div>
+                            <div class="tank-bar-inner mp-u-h-full" id="tank-atp"></div>
                         </div>
-                        <span id="txt-atp" style="font-size: 0.78rem; font-weight: bold; color: var(--widget-text);">100%</span>
+                        <span class="mp-u-text-xs-md mp-u-font-bold" id="txt-atp" style="color: var(--widget-text);">100%</span>
                     </div>
 
                     <div class="tank-wrapper">
                         <div class="card-subtitle">Anaerob ($W'$)</div>
                         <div class="tank-bar-outer">
-                            <div class="tank-bar-inner" id="tank-wprime" style="height: 100%;"></div>
+                            <div class="tank-bar-inner mp-u-h-full" id="tank-wprime"></div>
                         </div>
-                        <span id="txt-wprime" style="font-size: 0.78rem; font-weight: bold; color: var(--widget-text);">100%</span>
+                        <span class="mp-u-text-xs-md mp-u-font-bold" id="txt-wprime" style="color: var(--widget-text);">100%</span>
                     </div>
 
                     <div class="tank-wrapper">
                         <div class="card-subtitle">Aerob Tank</div>
                         <div class="tank-bar-outer">
-                            <div class="tank-bar-inner" id="tank-aerob" style="height: 100%;"></div>
+                            <div class="tank-bar-inner mp-u-h-full" id="tank-aerob"></div>
                         </div>
-                        <span id="txt-aerob" style="font-size: 0.78rem; font-weight: bold; color: var(--widget-text);">100%</span>
+                        <span class="mp-u-text-xs-md mp-u-font-bold" id="txt-aerob" style="color: var(--widget-text);">100%</span>
                     </div>
                 </div>
 
@@ -133,7 +133,7 @@
                 <div class="meter-container">
                     <div class="meter-header-line">
                         <span>Mælkesyre / Træthed:</span>
-                        <span id="txt-acid" style="font-weight: bold; color: var(--acid-color);">0%</span>
+                        <span class="mp-u-font-bold" id="txt-acid" style="color: var(--acid-color);">0%</span>
                     </div>
                     <div class="meter-bar-outer">
                         <div class="acid-bar-inner" id="bar-acid"></div>
@@ -144,9 +144,9 @@
                 <div class="meter-container">
                     <div class="meter-header-line">
                         <span>Brændstofmiks:</span>
-                        <span style="font-size:0.72rem; white-space:nowrap;">
-                            <b style="color:var(--fat-color)" id="txt-fat">0% Fedt</b> | 
-                            <b style="color:var(--carb-color)" id="txt-carb">100% Sukker</b>
+                        <span class="mp-u-text-xs mp-u-nowrap">
+                            <b style="color: var(--fat-color);" id="txt-fat">0% Fedt</b> | 
+                            <b style="color: var(--carb-color);" id="txt-carb">100% Sukker</b>
                         </span>
                     </div>
                     <div class="meter-bar-outer">
@@ -517,7 +517,7 @@ document.addEventListener("DOMContentLoaded", function() {
                 wPrimeCurrent = 0;
                 currentPower = cp; 
 
-                statusText.innerHTML = `<span style="color: var(--acid-color); font-weight:bold;">⚠️ UDMATTELSE!</span> $W'$-tanken er tom! Ydelsen falder til <b>${cp}W (CP)</b>. Sæt effekten ned for at genopfylde tanken!`;
+                statusText.innerHTML = `<span style="color: var(--acid-color); font-weight: bold;">⚠️ UDMATTELSE!</span> $W'$-tanken er tom! Ydelsen falder til <b>${cp}W (CP)</b>. Sæt effekten ned for at genopfylde tanken!`;
             } else {
                 currentPower = targetPower;
                 let phaseInfo = activeWorkoutType ? `[${workoutSchedule[currentWorkoutStep].name}] ` : "";
@@ -540,7 +540,7 @@ document.addEventListener("DOMContentLoaded", function() {
             let phaseInfo = activeWorkoutType ? `[${workoutSchedule[currentWorkoutStep].name}] ` : "";
             
             if (wPct < 100) {
-                statusText.innerHTML = `${phaseInfo}Yder: <b>${currentPower}W</b>.<br>🔋 <span style="color:#10b981;">Restituerer!</span> $W'$-tank genopfyldes (${wPct}%).`;
+                statusText.innerHTML = `${phaseInfo}Yder: <b>${currentPower}W</b>.<br>🔋 <span style="color: #10b981;">Restituerer!</span> $W'$-tank genopfyldes (${wPct}%).`;
             } else {
                 statusText.innerHTML = `${phaseInfo}Yder: <b>${currentPower}W</b> (Aerob). Tankene er helt fulde!`;
             }

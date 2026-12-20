@@ -10,7 +10,7 @@
       <button class="modal-close-btn" type="button" aria-label="Luk modal">✖</button>
     </div>
     <div class="modal-body">
-      <p style="font-size: 0.85rem; line-height: 1.5; color: var(--mc-text, #334155);">
+      <p class="mp-u-text-sm mp-u-leading-normal mp-u-text-body">
         <strong>SÅDAN UDFØRES TESTEN:</strong><br>
         1. Mål atletens <strong>benlængde (cm)</strong> fra ASIS til den mediale malleol.<br>
         2. Atleten står på ét ben på midterpladen og rækker ud med det modsat ben i 3 retninger:<br>
@@ -20,8 +20,8 @@
         3. Registrer den bedste godkendte rækkevidde i cm (3 forsøg pr. retning).
       </p>
 
-      <h5 style="font-size: 0.88rem; font-weight: 800; color: var(--mc-heading, #0f172a); margin: 14px 0 6px 0;">Klinisk vurdering & Skadesrisiko</h5>
-      <ul style="font-size: 0.82rem; color: var(--mc-text, #334155); padding-left: 18px; margin: 0;">
+      <h5 class="mp-u-text-sm-lg mp-u-font-extrabold mp-u-text-heading" style="margin: 14px 0 6px 0;">Klinisk vurdering & Skadesrisiko</h5>
+      <ul class="mp-u-text-body mp-u-m-0" style="font-size: 0.82rem; padding-left: 18px;">
         <li><strong>Anterior asymmetri &gt; 4,0 cm:</strong> Indikerer op til 2.5–4x øget risiko for skader i underekstremiteten.</li>
         <li><strong>Composite Score &lt; 89-95%:</strong> Indikerer nedsat samlet dynamisk balance (afhænger af idræt og køn).</li>
       </ul>
@@ -254,7 +254,7 @@
         </tr>
       </thead>
       <tbody class="log-tbody">
-        <tr class="empty-row"><td colspan="5" style="color: var(--mc-text-muted, #64748b);">Ingen gemte test endnu</td></tr>
+        <tr class="empty-row"><td class="mp-u-text-muted" colspan="5">Ingen gemte test endnu</td></tr>
       </tbody>
     </table>
   </div>
@@ -550,7 +550,7 @@ document.addEventListener("DOMContentLoaded", function() {
         <td><strong>${item.lComp}</strong></td>
         <td><strong>${item.rComp}</strong></td>
         <td>${item.antDiff}</td>
-        <td><span style="color:${item.status.includes('Risiko') ? '#e03131' : '#2b8a3e'}; font-weight:800;">${item.status}</span></td>
+        <td><span style="color:${item.status.includes('Risiko') ? '#e03131' : '#2b8a3e'}; font-weight: 800;">${item.status}</span></td>
       `;
       logTbody.appendChild(tr);
     });

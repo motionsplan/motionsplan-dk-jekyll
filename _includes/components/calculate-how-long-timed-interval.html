@@ -1,4 +1,4 @@
-<div class="calculator-box" style="background: #f8f9fa; border: 1px solid #e9ecef; border-radius: 8px; padding: 20px; margin: 20px 0; font-family: inherit;">
+<div class="calculator-box" style="background: var(--mc-surface, #f8fafc); border: 1px solid var(--mc-border, #e2e8f0); border-radius: 8px; padding: 20px; margin: 20px 0; font-family: inherit;">
   <h3 style="margin-top: 0; color: #212529; font-size: 1.25rem;">⏱️ Beregn intervaldistance</h3>
 
   <!-- Valg af inputmetode -->
@@ -16,8 +16,8 @@
   <div id="group_pace" style="margin-bottom: 15px;">
     <label style="display: block; font-weight: bold; margin-bottom: 5px;">2. Indtast dit interval-pace (min/km):</label>
     <div style="display: flex; align-items: center; gap: 8px;">
-      <input type="number" id="calc_pace_min" value="4" min="2" max="15" style="width: 65px; padding: 6px; border: 1px solid #ced4da; border-radius: 4px;" oninput="calcIntervalDistance()"> min
-      <input type="number" id="calc_pace_sec" value="00" min="0" max="59" step="5" style="width: 65px; padding: 6px; border: 1px solid #ced4da; border-radius: 4px;" oninput="calcIntervalDistance()"> sek / km
+      <input type="number" id="calc_pace_min" value="4" min="2" max="15" style="width: 65px; padding: 6px; border: 1px solid var(--mc-border-strong, #cbd5e1); border-radius: 4px;" oninput="calcIntervalDistance()"> min
+      <input type="number" id="calc_pace_sec" value="00" min="0" max="59" step="5" style="width: 65px; padding: 6px; border: 1px solid var(--mc-border-strong, #cbd5e1); border-radius: 4px;" oninput="calcIntervalDistance()"> sek / km
     </div>
   </div>
 
@@ -25,7 +25,7 @@
   <div id="group_speed" style="margin-bottom: 15px; display: none;">
     <label style="display: block; font-weight: bold; margin-bottom: 5px;">2. Indtast din hastighed (km/t):</label>
     <div style="display: flex; align-items: center; gap: 8px;">
-      <input type="number" id="calc_speed_kmh" value="15.0" min="4" max="30" step="0.1" style="width: 85px; padding: 6px; border: 1px solid #ced4da; border-radius: 4px;" oninput="calcIntervalDistance()"> km/t
+      <input type="number" id="calc_speed_kmh" value="15.0" min="4" max="30" step="0.1" style="width: 85px; padding: 6px; border: 1px solid var(--mc-border-strong, #cbd5e1); border-radius: 4px;" oninput="calcIntervalDistance()"> km/t
     </div>
   </div>
 
@@ -33,15 +33,15 @@
   <div style="margin-bottom: 20px;">
     <label style="display: block; font-weight: bold; margin-bottom: 5px;">3. Indtast intervallets varighed:</label>
     <div style="display: flex; align-items: center; gap: 8px;">
-      <input type="number" id="calc_dur_min" value="4" min="0" max="60" style="width: 65px; padding: 6px; border: 1px solid #ced4da; border-radius: 4px;" oninput="calcIntervalDistance()"> min
-      <input type="number" id="calc_dur_sec" value="0" min="0" max="59" step="5" style="width: 65px; padding: 6px; border: 1px solid #ced4da; border-radius: 4px;" oninput="calcIntervalDistance()"> sek
+      <input type="number" id="calc_dur_min" value="4" min="0" max="60" style="width: 65px; padding: 6px; border: 1px solid var(--mc-border-strong, #cbd5e1); border-radius: 4px;" oninput="calcIntervalDistance()"> min
+      <input type="number" id="calc_dur_sec" value="0" min="0" max="59" step="5" style="width: 65px; padding: 6px; border: 1px solid var(--mc-border-strong, #cbd5e1); border-radius: 4px;" oninput="calcIntervalDistance()"> sek
     </div>
   </div>
 
   <!-- Resultatboks -->
   <div style="background: #e8f4f8; border-left: 4px solid #2b8a3e; padding: 15px; border-radius: 4px;">
-    <div style="font-size: 0.85rem; color: #495057; text-transform: uppercase; font-weight: bold; letter-spacing: 0.5px;">Du skal løbe:</div>
-    <div id="calc_res_distance" style="font-size: 1.8rem; font-weight: bold; color: #2b8a3e; margin: 4px 0;">1.000 meter</div>
+    <div style="font-size: 0.85rem; color: var(--mc-text, #334155); text-transform: uppercase; font-weight: bold; letter-spacing: 0.5px;">Du skal løbe:</div>
+    <div id="calc_res_distance" style="font-size: 1.8rem; font-weight: bold; color: var(--mp-success-text); margin: 4px 0;">1.000 meter</div>
     <div id="calc_res_details" style="font-size: 0.95rem; color: #343a40;">
       Svarer til ca. <strong>2,5 runder</strong> på en 400m bane | <strong>15,0 km/t</strong> (4:00 min/km)
     </div>

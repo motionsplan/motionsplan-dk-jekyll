@@ -1456,7 +1456,7 @@
 .dhf-cod-widget .side-card.active-card-left,
 .ttest-widget .side-card.active-card-left {
   border-color: var(--mp-primary);
-  background: #f4f9ff;
+  background: var(--mp-primary-soft);
   box-shadow: 0 0 0 3px rgba(34, 139, 230, 0.2);
 }
 
@@ -3449,7 +3449,7 @@
 }
 
 .balke-widget .balke-header-card {
-  background: #f0f9ff;
+  background: var(--mp-primary-soft);
   border: 1px solid #bae6fd;
   border-radius: 12px;
   padding: 8px 12px;
@@ -4424,7 +4424,7 @@
   top: 0;
   bottom: 0;
   width: 4px;
-  background: color-mix(in oklch, var(--mc-surface-elevated, var(--mc-surface-elevated, #ffffff)) 92%, transparent);
+  background: color-mix(in oklch, var(--mc-surface-elevated, #ffffff) 92%, transparent);
   border-radius: 4px;
 }
 
@@ -5303,7 +5303,7 @@
 }
 
 .bruce-widget .bruce-total-timer-card.is-running {
-  background: #f4f9ff;
+  background: var(--mp-primary-soft);
   border-color: var(--mp-primary-border);
 }
 
@@ -5353,7 +5353,7 @@
 
 .bruce-widget .current-stage-card {
   border-color: var(--mp-primary);
-  background: #f4f9ff;
+  background: var(--mp-primary-soft);
   box-shadow: 0 0 0 3px rgba(34, 139, 230, 0.15);
 }
 
@@ -5669,7 +5669,7 @@
 .conconi-widget .stat-box,
 .cooper-widget .stat-box,
 .rast-widget .stat-box {
-  background: color-mix(in oklch, var(--mc-surface-elevated, var(--mc-surface-elevated, #ffffff)) 92%, transparent);
+  background: color-mix(in oklch, var(--mc-surface-elevated, #ffffff) 92%, transparent);
   padding: 8px 4px;
   border-radius: 8px;
   display: flex;
@@ -8133,7 +8133,7 @@
   font-weight: 900;
   color: var(--mp-orange-text);
   line-height: 1.25;
-  text-anchor: center;
+  text-align: center;
 }
 
 .cycling-rst-widget .rst-controls {
@@ -8532,7 +8532,7 @@
   width: 48px;
   height: 48px;
   border-radius: 50%;
-  background: color-mix(in oklch, var(--mc-surface-elevated, var(--mc-surface-elevated, #ffffff)) 92%, transparent);
+  background: color-mix(in oklch, var(--mc-surface-elevated, #ffffff) 92%, transparent);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -8643,7 +8643,7 @@
 }
 
 #interval-timer-container .btn-top-icon {
-  background: color-mix(in oklch, var(--mc-surface-elevated, var(--mc-surface-elevated, #ffffff)) 92%, transparent);
+  background: color-mix(in oklch, var(--mc-surface-elevated, #ffffff) 92%, transparent);
   border: none;
   color: white;
   padding: 8px;
@@ -8657,7 +8657,7 @@
 }
 
 #interval-timer-container .btn-top-icon:hover {
-  background: color-mix(in oklch, var(--mc-surface-elevated, var(--mc-surface-elevated, #ffffff)) 92%, transparent);
+  background: color-mix(in oklch, var(--mc-surface-elevated, #ffffff) 92%, transparent);
   transform: scale(1.05);
 }
 
@@ -8765,33 +8765,33 @@
   border-radius: 3px 3px 1px 1px;
   opacity: 0.6;
   transition: all 0.25s ease;
-  background: color-mix(in oklch, var(--mc-surface-elevated, var(--mc-surface-elevated, #ffffff)) 92%, transparent);
+  background: color-mix(in oklch, var(--mc-surface-elevated, #ffffff) 92%, transparent);
 }
 
 #interval-timer-container .viz-timer-state-work {
   height: 100%;
-  background: color-mix(in oklch, var(--mc-surface-elevated, var(--mc-surface-elevated, #ffffff)) 92%, transparent);
+  background: color-mix(in oklch, var(--mc-surface-elevated, #ffffff) 92%, transparent);
 }
 
 #interval-timer-container .viz-timer-state-work-med {
   height: 70%;
-  background: color-mix(in oklch, var(--mc-surface-elevated, var(--mc-surface-elevated, #ffffff)) 92%, transparent);
+  background: color-mix(in oklch, var(--mc-surface-elevated, #ffffff) 92%, transparent);
 }
 
 #interval-timer-container .viz-timer-state-work-low {
   height: 45%;
-  background: color-mix(in oklch, var(--mc-surface-elevated, var(--mc-surface-elevated, #ffffff)) 92%, transparent);
+  background: color-mix(in oklch, var(--mc-surface-elevated, #ffffff) 92%, transparent);
 }
 
 #interval-timer-container .viz-timer-state-rest {
   height: 30%;
-  background: color-mix(in oklch, var(--mc-surface-elevated, var(--mc-surface-elevated, #ffffff)) 92%, transparent);
+  background: color-mix(in oklch, var(--mc-surface-elevated, #ffffff) 92%, transparent);
 }
 
 #interval-timer-container .viz-timer-state-series-rest,
 #interval-timer-container .viz-timer-state-prep {
   height: 18%;
-  background: color-mix(in oklch, var(--mc-surface-elevated, var(--mc-surface-elevated, #ffffff)) 92%, transparent);
+  background: color-mix(in oklch, var(--mc-surface-elevated, #ffffff) 92%, transparent);
 }
 
 #interval-timer-container .viz-bar.completed {
@@ -8856,7 +8856,7 @@
 }
 
 #interval-timer-container .timer-controls button {
-  background: color-mix(in oklch, var(--mc-surface-elevated, var(--mc-surface-elevated, #ffffff)) 92%, transparent);
+  background: color-mix(in oklch, var(--mc-surface-elevated, #ffffff) 92%, transparent);
   border: none;
   color: white;
   padding: 14px;
@@ -8870,7 +8870,7 @@
 }
 
 #interval-timer-container .timer-controls button:hover {
-  background: color-mix(in oklch, var(--mc-surface-elevated, var(--mc-surface-elevated, #ffffff)) 92%, transparent);
+  background: color-mix(in oklch, var(--mc-surface-elevated, #ffffff) 92%, transparent);
   transform: translateY(-1px);
 }
 
@@ -9500,7 +9500,7 @@
 
 .track-test-widget .lap-color-1 {
   border-color: #339af0;
-  background: #f4f9ff;
+  background: var(--mp-primary-soft);
 }
 
 .track-test-widget .lap-color-2 {
@@ -9612,7 +9612,7 @@
   cursor: pointer;
   padding: 4px 6px;
   border-radius: 6px;
-  background: color-mix(in oklch, var(--mc-surface-elevated, var(--mc-surface-elevated, #ffffff)) 92%, transparent);
+  background: color-mix(in oklch, var(--mc-surface-elevated, #ffffff) 92%, transparent);
   border: 1px solid rgba(0,0,0,0.06);
   flex: 1;
   display: flex;
@@ -9746,7 +9746,7 @@
 }
 
 .track-test-widget .grade-badge-inline {
-  background: color-mix(in oklch, var(--mc-surface-elevated, var(--mc-surface-elevated, #ffffff)) 92%, transparent);
+  background: color-mix(in oklch, var(--mc-surface-elevated, #ffffff) 92%, transparent);
   border: 1px solid rgba(255,255,255,0.5);
   padding: 2px 6px;
   border-radius: 5px;
@@ -9896,7 +9896,7 @@
 }
 
 .vameval-widget .vameval-header-card {
-  background: #f0f9ff;
+  background: var(--mp-primary-soft);
   border: 1px solid #bae6fd;
   border-radius: 12px;
   padding: 12px 14px;
@@ -9916,7 +9916,7 @@
 }
 
 .vameval-widget .stat-box.highlight {
-  background: #f0f9ff;
+  background: var(--mp-primary-soft);
   border: 1px solid #7dd3fc;
 }
 
@@ -9928,8 +9928,8 @@
 }
 
 .vameval-widget .vameval-phase-badge.running {
-  background: #e0f2fe;
-  color: #0369a1;
+  background: var(--mp-primary-soft-2);
+  color: var(--mp-primary-text);
 }
 
 .vameval-widget .btn--primary {

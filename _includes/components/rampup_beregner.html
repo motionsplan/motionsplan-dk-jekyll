@@ -82,7 +82,7 @@ function calculateRampUp() {
       tbody.innerHTML += `
         <tr>
           <td><strong>Opvarmningssæt ${currentSetNum}</strong></td>
-          <td>${calcWeight} kg <small style="color:#666">(${Math.round(step.pct * 100)}%)</small></td>
+          <td>${calcWeight} kg <small style="color: var(--mc-text-muted, #64748b)">(${Math.round(step.pct * 100)}%)</small></td>
           <td>${step.reps} reps</td>
           <td><span class="rampup-badge">${step.rpe}</span></td>
           <td>${step.purpose}</td>

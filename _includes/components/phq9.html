@@ -331,7 +331,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
       textEl.innerHTML = `<strong>Resultat (${phq2Score} point):</strong> Din score indikerer tegn på nedtrykthed eller nedsat lyst. En score på 3 eller derover betyder, at der er statistisk grundlag for at lave en grundigere undersøgelse.`;
       actionEl.innerHTML = `
-        <div style="background:#ffedd5; border: 1px solid #fdba74; padding: 14px; border-radius: 8px; font-size: 0.9rem; color: #9a3412;">
+        <div style="background: var(--mp-orange-soft); border: 1px solid #fdba74; padding: 14px; border-radius: 8px; font-size: 0.9rem; color: #9a3412;">
           <strong>Klinisk anbefaling:</strong> Det anbefales stærkt, at du fortsætter til den fulde PHQ-9 (7 yderligere spørgsmål), så du får afdækket søvn, energiniveau og kognitive funktioner.
         </div>`;
       continueBtn.textContent = "👉 Fortsæt til fuld PHQ-9 (Anbefales)";
@@ -343,7 +343,7 @@ document.addEventListener('DOMContentLoaded', function () {
       statusBadge.textContent = "Negativ Screening (Lav risiko)";
 
       textEl.innerHTML = `<strong>Resultat (${phq2Score} point):</strong> Du udviser ingen eller minimale kernetegn på depression. Ved en score under 3 er klinisk depression usandsynlig.`;
-      actionEl.innerHTML = `<p style="font-size:0.9rem; color:#64748b;">💡 <em>Du behøver ikke svare på flere spørgsmål. Hvis du alligevel ønsker at gennemføre det fulde spørgeskema for et samlet overblik, kan du fortsætte nedenfor.</em></p>`;
+      actionEl.innerHTML = `<p style="font-size:0.9rem; color: var(--mc-text-muted, #64748b);">💡 <em>Du behøver ikke svare på flere spørgsmål. Hvis du alligevel ønsker at gennemføre det fulde spørgeskema for et samlet overblik, kan du fortsætte nedenfor.</em></p>`;
       continueBtn.textContent = "📊 Besvar alligevel fuld PHQ-9";
     }
   }
@@ -388,7 +388,7 @@ document.addEventListener('DOMContentLoaded', function () {
       statusBadge.className = "phq9-status-badge status-green";
       statusBadge.textContent = "Ingen til minimal (0-4)";
       textEl.innerHTML = `<strong>Resultat (${phq9Score} point):</strong> Ingen til minimale depressive symptomer.`;
-      actionEl.innerHTML = `<p style="font-size:0.9rem; color:#64748b;"><strong>Opfølgning:</strong> Ingen særlig opfølgning nødvendig.</p>`;
+      actionEl.innerHTML = `<p style="font-size:0.9rem; color: var(--mc-text-muted, #64748b);"><strong>Opfølgning:</strong> Ingen særlig opfølgning nødvendig.</p>`;
     } else if (phq9Score <= 9) {
       scoreCircle.style.borderColor = "#0284c7";
       scoreCircle.style.background = "#f0f9ff";
@@ -396,7 +396,7 @@ document.addEventListener('DOMContentLoaded', function () {
       statusBadge.className = "phq9-status-badge status-blue";
       statusBadge.textContent = "Mild (5-9)";
       textEl.innerHTML = `<strong>Resultat (${phq9Score} point):</strong> Milde depressive symptomer til stede.`;
-      actionEl.innerHTML = `<div style="background:#e0f2fe; border: 1px solid #7dd3fc; padding: 14px; border-radius: 8px; font-size: 0.9rem; color: #0369a1;"><strong>Opfølgning:</strong> Gentag eventuelt testen om et par uger for at følge udviklingen.</div>`;
+      actionEl.innerHTML = `<div style="background: var(--mp-primary-soft); border: 1px solid #7dd3fc; padding: 14px; border-radius: 8px; font-size: 0.9rem; color: #0369a1;"><strong>Opfølgning:</strong> Gentag eventuelt testen om et par uger for at følge udviklingen.</div>`;
     } else if (phq9Score <= 14) {
       scoreCircle.style.borderColor = "#eab308";
       scoreCircle.style.background = "#fefce8";
@@ -404,7 +404,7 @@ document.addEventListener('DOMContentLoaded', function () {
       statusBadge.className = "phq9-status-badge status-yellow";
       statusBadge.textContent = "Moderat (10-14)";
       textEl.innerHTML = `<strong>Resultat (${phq9Score} point):</strong> Moderate depressive symptomer til stede.`;
-      actionEl.innerHTML = `<div style="background:#fef9c3; border: 1px solid #fde047; padding: 14px; border-radius: 8px; font-size: 0.9rem; color: #854d0e;"><strong>Opfølgning:</strong> Det anbefales at drøfte resultatet med din egen læge.</div>`;
+      actionEl.innerHTML = `<div style="background: var(--mp-warning-soft); border: 1px solid var(--mp-warning-border); padding: 14px; border-radius: 8px; font-size: 0.9rem; color: var(--mp-warning-text);"><strong>Opfølgning:</strong> Det anbefales at drøfte resultatet med din egen læge.</div>`;
     } else if (phq9Score <= 19) {
       scoreCircle.style.borderColor = "#f97316";
       scoreCircle.style.background = "#fff7ed";
@@ -412,7 +412,7 @@ document.addEventListener('DOMContentLoaded', function () {
       statusBadge.className = "phq9-status-badge status-orange";
       statusBadge.textContent = "Moderat til svær (15-19)";
       textEl.innerHTML = `<strong>Resultat (${phq9Score} point):</strong> Moderate til svære depressive symptomer til stede.`;
-      actionEl.innerHTML = `<div style="background:#ffedd5; border: 1px solid #fdba74; padding: 14px; border-radius: 8px; font-size: 0.9rem; color: #9a3412;"><strong>Opfølgning:</strong> Du bør søge lægefaglig vurdering for videre udredning og støtte.</div>`;
+      actionEl.innerHTML = `<div style="background: var(--mp-orange-soft); border: 1px solid #fdba74; padding: 14px; border-radius: 8px; font-size: 0.9rem; color: #9a3412;"><strong>Opfølgning:</strong> Du bør søge lægefaglig vurdering for videre udredning og støtte.</div>`;
     } else {
       scoreCircle.style.borderColor = "#ef4444";
       scoreCircle.style.background = "#fef2f2";
@@ -420,7 +420,7 @@ document.addEventListener('DOMContentLoaded', function () {
       statusBadge.className = "phq9-status-badge status-red";
       statusBadge.textContent = "Svær (20-27)";
       textEl.innerHTML = `<strong>Resultat (${phq9Score} point):</strong> Svære depressive symptomer til stede.`;
-      actionEl.innerHTML = `<div style="background:#fee2e2; border: 1px solid #fca5a5; padding: 14px; border-radius: 8px; font-size: 0.9rem; color: #991b1b;"><strong>Opfølgning:</strong> Søg hurtigst muligt lægelig hjælp eller kontakt psykiatrisk rådgivning.</div>`;
+      actionEl.innerHTML = `<div style="background: var(--mp-danger-soft); border: 1px solid var(--mp-danger-border); padding: 14px; border-radius: 8px; font-size: 0.9rem; color: var(--mp-danger-text);"><strong>Opfølgning:</strong> Søg hurtigst muligt lægelig hjælp eller kontakt psykiatrisk rådgivning.</div>`;
     }
   }
 

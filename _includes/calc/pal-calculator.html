@@ -8,14 +8,14 @@
 <div class="mp-calc-card vbt-premium-card" data-calculator="{{ data_id }}" data-ui-module="pal-calculator-ui">
   
   <!-- Header -->
-  <div class="mp-calc-header vbt-header-spacing" style="border-bottom: 2px solid var(--mc-border, #e2e8f0); padding-bottom: 1rem; margin-bottom: 1.25rem; display: flex; justify-content: space-between; align-items: flex-start;">
+  <div class="mp-calc-header vbt-header-spacing mp-calc-header--divided">
     <div>
-      <h3 class="mp-calc-title" style="margin: 0 0 4px 0;">{{ calc_title }}</h3>
-      <p style="margin: 0; font-size: 0.825rem; color: var(--mc-text-muted, #64748b); font-weight: 500;">
+      <h3 class="mp-calc-title">{{ calc_title }}</h3>
+      <p class="mp-calc-subtitle">
         Beregn din samlede PAL-faktor (Physical Activity Level) via NNR-skema, 6-zoner eller dynamisk døgnbygger.
       </p>
     </div>
-    <img src="/assets/images/logo-40x40.png" alt="Motionsplan.dk" style="width: 36px; height: 36px; object-fit: contain; border-radius: 6px; flex-shrink: 0; margin-left: 10px;">
+    <img class="mp-calc-logo" src="/assets/images/logo-40x40.png" alt="Motionsplan.dk" style="margin-left: 10px;">
   </div>
 
   <div class="mp-pal-container" style="width: 100%;">
@@ -111,14 +111,14 @@
       <div style="display: flex; gap: 0.85rem; flex-wrap: wrap;">
         <div style="flex: 1; min-width: 130px;">
           <label style="font-size: 0.725rem; font-weight: 700; color: var(--mc-text-muted, #64748b); display: block; margin-bottom: 0.25rem;">
-            Moderat træning <span style="font-weight: 500; color: var(--mc-text-muted, #64748b);">(timer/uge)</span>
+            Moderat træning <span>(timer/uge)</span>
           </label>
           <input type="number" min="0" max="40" step="0.5" class="vbt-input-mega mp-pal-input-field js-pal-input" data-input="mod_hours" placeholder="0" value="0">
         </div>
 
         <div style="flex: 1; min-width: 130px;">
           <label style="font-size: 0.725rem; font-weight: 700; color: var(--mc-text-muted, #64748b); display: block; margin-bottom: 0.25rem;">
-            Hård træning <span style="font-weight: 500; color: var(--mc-text-muted, #64748b);">(timer/uge)</span>
+            Hård træning <span>(timer/uge)</span>
           </label>
           <input type="number" min="0" max="40" step="0.5" class="vbt-input-mega mp-pal-input-field js-pal-input" data-input="vig_hours" placeholder="0" value="0">
         </div>

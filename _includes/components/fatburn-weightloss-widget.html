@@ -1,15 +1,15 @@
 <!-- Hent Chart.js til grafen -->
 <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
 
-<div class="zacho-widget" style="background: #ffffff; border: 1px solid #e0e0e0; padding: 24px; border-radius: 12px; font-family: system-ui, -apple-system, sans-serif; max-width: 650px; margin: 30px auto; box-shadow: 0 4px 12px rgba(0,0,0,0.05);">
+<div class="zacho-widget" style="background: var(--mc-surface-elevated, #ffffff); border: 1px solid var(--mc-border, #e2e8f0); padding: 24px; border-radius: 12px; font-family: system-ui, -apple-system, sans-serif; max-width: 650px; margin: 30px auto; box-shadow: 0 4px 12px rgba(0,0,0,0.05);">
   <h3 style="margin-top: 0; color: #111; font-size: 1.25rem;"> Hvor mange kalorier forbrænder du reelt?</h3>
-  <p style="font-size: 0.9em; color: #666; margin-bottom: 20px;">Træk i sliderne for at se, hvordan tid og intensitet påvirker dit samlede kalorieforbrug. Intensitetsloftet tilpasses automatisk, da man ikke kan holde høj intensitet i lang tid.</p>
+  <p style="font-size: 0.9em; color: var(--mc-text-muted, #64748b); margin-bottom: 20px;">Træk i sliderne for at se, hvordan tid og intensitet påvirker dit samlede kalorieforbrug. Intensitetsloftet tilpasses automatisk, da man ikke kan holde høj intensitet i lang tid.</p>
 
   <!-- Slider 1: Tid -->
   <div style="margin-bottom: 18px;">
     <div style="display: flex; justify-content: space-between; font-weight: 600; margin-bottom: 6px; font-size: 0.95rem;">
       <span>Træningstid:</span>
-      <span style="color: #0275d8;"><span id="timeVal">30</span> minutter</span>
+      <span style="color: var(--mp-primary-text);"><span id="timeVal">30</span> minutter</span>
     </div>
     <input type="range" id="timeSlider" min="10" max="90" value="30" step="5" style="width: 100%; cursor: pointer;">
   </div>
@@ -24,7 +24,7 @@
     
     <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 4px;">
       <div id="zoneTag" style="font-size: 0.82em; font-weight: 600; color: #f0ad4e;">Zone 2 / FATmax område</div>
-      <div id="maxCapNotice" style="font-size: 0.78em; color: #888; font-style: italic;">Max for 30 min: ~88%</div>
+      <div id="maxCapNotice" style="font-size: 0.78em; color: var(--mc-text-muted, #64748b); font-style: italic;">Max for 30 min: ~88%</div>
     </div>
   </div>
 
@@ -34,7 +34,7 @@
   </div>
 
   <!-- Boks med pædagogisk forklaring -->
-  <div style="background: #f8f9fa; border-left: 4px solid #0275d8; padding: 12px 16px; border-radius: 0 8px 8px 0; font-size: 0.88em; line-height: 1.5; color: #333;">
+  <div style="background: var(--mc-surface, #f8fafc); border-left: 4px solid #0275d8; padding: 12px 16px; border-radius: 0 8px 8px 0; font-size: 0.88em; line-height: 1.5; color: var(--mc-heading, #0f172a);">
     <strong>Zachos pointe:</strong> <span id="zachoText">Indsættes dynamisk...</span>
   </div>
 </div>

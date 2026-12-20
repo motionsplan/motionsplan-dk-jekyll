@@ -146,7 +146,7 @@ document.addEventListener('DOMContentLoaded', function() {
       const modeText = item.mode === 'yrat' ? 'I fart' : 'Stat.';
       return `
         <tr>
-          <td style="color:#64748b;">#${history.length - index}</td>
+          <td style="color: var(--mc-text-muted, #64748b);">#${history.length - index}</td>
           <td style="color:${color}; font-weight:800;">
             ${item.dir} <span class="mp-ag-badge">${modeText}</span>
           </td>

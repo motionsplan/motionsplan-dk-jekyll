@@ -1,55 +1,55 @@
 <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
 
-<div class="mp-calc-card" data-calculator="aastrand-topunktstest" style="max-width: 700px; margin: 0 auto; position: relative;">
+<div class="mp-calc-card" data-calculator="aastrand-topunktstest">
 
   <!-- Header & Introduktion -->
-  <div class="mp-calc-header" style="margin-bottom: 0.35rem; display: flex; justify-content: space-between; align-items: center;">
-    <div class="mp-calc-title" style="margin-bottom: 0; font-size: 1.25rem; font-weight: 800; color: var(--mc-heading, #0f172a);">Åstrands topunktstest</div>
+  <div class="mp-calc-header" style="margin-bottom: 0.35rem;">
+    <div class="mp-calc-title">Åstrands topunktstest</div>
     <div data-html2canvas-ignore="true">
-      <img src="/assets/images/logo-40x40.png" alt="Motionsplan.dk" style="width: 32px; height: 32px; object-fit: contain; border-radius: 6px;">
+      <img class="mp-calc-logo mp-calc-logo--sm" src="/assets/images/logo-40x40.png" alt="Motionsplan.dk">
     </div>
   </div>
   
-  <p class="mp-calc-description" style="margin-top: 0.25rem; margin-bottom: 1rem; font-size: 0.75rem; color: var(--mc-text-muted, #64748b); line-height: 1.4;">
+  <p class="mp-calc-description" style="font-size: 0.75rem;">
     Få vurderet dit kondital via en cykeltest med to submaksimale arbejdsbelastninger.
   </p>
 
   <!-- Skilnelinje -->
-  <hr style="border: none; border-top: 1px solid var(--mc-border, #e2e8f0); margin: 0 0 1.25rem 0;">
+  <hr class="mp-calc-divider">
 
   <!-- 1. Demografi & Maxpuls -->
   <div style="display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1.25rem; align-items: flex-start;">
     
     <!-- Alder -->
     <div class="mp-form-group" style="flex: 0 0 85px;">
-      <label style="font-size: 0.8rem; font-weight: 700;">Alder <span style="font-size: 0.7rem; color: var(--mc-text-muted, #64748b); font-weight: normal;">(år)</span></label>
+      <label>Alder <span>(år)</span></label>
       <input type="number" name="as_age" class="mp-form-control js-as-input" min="10" max="100" placeholder="40" style="padding: 0.4rem; text-align: center;">
     </div>
     
     <!-- Vægt -->
     <div class="mp-form-group" style="flex: 0 0 85px;">
-      <label style="font-size: 0.8rem; font-weight: 700;">Vægt <span style="font-size: 0.7rem; color: var(--mc-text-muted, #64748b); font-weight: normal;">(kg)</span></label>
+      <label>Vægt <span>(kg)</span></label>
       <input type="number" name="as_weight" class="mp-form-control js-as-input" min="30" max="200" placeholder="80" style="padding: 0.4rem; text-align: center;">
     </div>
     
     <!-- Køn -->
     <div class="mp-form-group" style="flex: 1; min-width: 140px;">
-      <label style="font-size: 0.8rem; font-weight: 700;">Køn</label>
-      <div class="mp-toggle-group" style="height: 38px;">
-        <label style="flex: 1; margin: 0; position: relative;">
+      <label>Køn</label>
+      <div class="mp-toggle-group">
+        <label>
           <input type="radio" name="as_gender" value="male" class="js-as-input" checked>
-          <div class="mp-toggle-btn" style="padding: 0 0.4rem; font-size: 0.85rem;">Mand</div>
+          <div class="mp-toggle-btn">Mand</div>
         </label>
-        <label style="flex: 1; margin: 0; position: relative;">
+        <label>
           <input type="radio" name="as_gender" value="female" class="js-as-input">
-          <div class="mp-toggle-btn" style="padding: 0 0.4rem; font-size: 0.85rem;">Kvinde</div>
+          <div class="mp-toggle-btn">Kvinde</div>
         </label>
       </div>
     </div>
     
     <!-- Maxpuls + Estimer-knap -->
     <div class="mp-form-group" style="flex: 1.2; min-width: 160px; position: relative;">
-      <label style="font-size: 0.8rem; font-weight: 700;">Maxpuls <span style="font-size: 0.7rem; color: var(--mc-text-muted, #64748b); font-weight: normal;">(slag/min)</span></label>
+      <label>Maxpuls <span>(slag/min)</span></label>
       <div style="display: flex; gap: 0.35rem; height: 38px;">
         <input type="number" name="as_maxhr" class="mp-form-control js-as-input" min="130" max="220" placeholder="185" style="flex: 1; min-width: 0; padding: 0.4rem; text-align: center;">
         <button type="button" class="js-as-estimate-btn mp-btn-submit" style="flex: 0 0 42px; width: 42px; padding: 0; font-size: 1.1rem; background: var(--mc-surface-muted, #f1f5f9); color: var(--mc-text-muted, #64748b); border: 1.5px solid var(--mc-border-strong, #cbd5e1); border-radius: 8px; display: flex; align-items: center; justify-content: center; cursor: pointer;" title="Estimer maxpuls ud fra alder">
@@ -94,11 +94,11 @@
       
       <div style="display: flex; gap: 0.5rem; margin-bottom: 0.35rem;">
         <div class="mp-form-group" style="flex: 1; margin: 0; min-width: 0;">
-          <label style="font-size: 0.75rem; font-weight: 700;">Belastning <span style="font-weight: normal; color: var(--mc-text-muted, #64748b);">(watt)</span></label>
+          <label style="font-size: 0.75rem; font-weight: 700;">Belastning <span>(watt)</span></label>
           <input type="number" name="as_work1" class="mp-form-control js-as-input" min="50" max="400" placeholder="fx 100" style="width: 100%; box-sizing: border-box;">
         </div>
         <div class="mp-form-group" style="flex: 1; margin: 0; min-width: 0;">
-          <label style="font-size: 0.75rem; font-weight: 700;">Puls <span style="font-weight: normal; color: var(--mc-text-muted, #64748b);">(slag/min)</span></label>
+          <label style="font-size: 0.75rem; font-weight: 700;">Puls <span>(slag/min)</span></label>
           <input type="number" name="as_hr1" class="mp-form-control js-as-input" min="80" max="220" placeholder="fx 130" style="width: 100%; box-sizing: border-box;">
         </div>
       </div>
@@ -114,11 +114,11 @@
       
       <div style="display: flex; gap: 0.5rem; margin-bottom: 0.35rem;">
         <div class="mp-form-group" style="flex: 1; margin: 0; min-width: 0;">
-          <label style="font-size: 0.75rem; font-weight: 700;">Belastning <span style="font-weight: normal; color: var(--mc-text-muted, #64748b);">(watt)</span></label>
+          <label style="font-size: 0.75rem; font-weight: 700;">Belastning <span>(watt)</span></label>
           <input type="number" name="as_work2" class="mp-form-control js-as-input" min="50" max="400" placeholder="fx 180" style="width: 100%; box-sizing: border-box;">
         </div>
         <div class="mp-form-group" style="flex: 1; margin: 0; min-width: 0;">
-          <label style="font-size: 0.75rem; font-weight: 700;">Puls <span style="font-weight: normal; color: var(--mc-text-muted, #64748b);">(slag/min)</span></label>
+          <label style="font-size: 0.75rem; font-weight: 700;">Puls <span>(slag/min)</span></label>
           <input type="number" name="as_hr2" class="mp-form-control js-as-input" min="80" max="220" placeholder="fx 160" style="width: 100%; box-sizing: border-box;">
         </div>
       </div>
@@ -138,7 +138,7 @@
       <!-- Venstre: Kondital & Slider (Kompakt layout med SEE) -->
       <div class="mp-results-left">
         <div class="mp-result-box mp-result-box-primary mp-hero-fullheight" style="flex-direction: column; align-items: stretch; justify-content: center; padding: 0.85rem 1rem; text-align: center;">
-          <div style="text-transform: uppercase; letter-spacing: 0.05em; font-size: 0.75rem; color: var(--mp-primary-text); font-weight: 700; line-height: 1.1;">
+          <div class="mp-calc-step-title mp-calc-step-title--primary" style="line-height: 1.1;">
             Estimeret Kondital
           </div>
           
@@ -150,11 +150,11 @@
           <div class="mp-fitness-continuum" style="margin-top: 0.5rem;">
             <div class="mp-continuum-bar-wrapper">
               <div class="mp-continuum-bar">
-                <div class="mp-segment" style="background: #ef4444;"></div>
-                <div class="mp-segment" style="background: #f97316;"></div>
-                <div class="mp-segment" style="background: #eab308;"></div>
-                <div class="mp-segment" style="background: #22c55e;"></div>
-                <div class="mp-segment" style="background: var(--mp-primary);"></div>
+                <div class="mp-segment"></div>
+                <div class="mp-segment"></div>
+                <div class="mp-segment"></div>
+                <div class="mp-segment"></div>
+                <div class="mp-segment"></div>
               </div>
               <div class="js-as-continuum-marker mp-continuum-marker" style="display: none;"></div>
             </div>
@@ -172,7 +172,7 @@
         
         <!-- Vurdering Badge + Knap -->
         <div class="mp-result-box-split" style="padding: 0.65rem 1rem; align-items: center; justify-content: space-between;">
-          <div class="mp-box-left" style="min-width: 0;">
+          <div class="mp-box-left">
             <div class="js-as-eval-badge" style="font-size: 0.85rem; font-weight: 800; padding: 0.35rem 0.75rem; border-radius: 6px; background: var(--mc-border, #e2e8f0); color: var(--mc-text-muted, #64748b); white-space: nowrap; display: inline-block;">
               -
             </div>
@@ -190,7 +190,7 @@
           <div class="mp-box-left">
             <div style="font-weight: 800; font-size: 0.85rem; color: var(--mc-text-muted, #64748b); line-height: 1.2;">Maksimal<br>iltoptagelse</div>
           </div>
-          <div class="mp-box-right" style="text-align: right; line-height: 1;">
+          <div class="mp-box-right">
             <div class="mp-box-value js-as-vo2max" style="font-weight: 900; font-size: 1.4rem; color: var(--mc-heading, #0f172a);">-</div>
             <div class="mp-box-unit" style="font-size: 0.65rem; color: var(--mc-text-muted, #64748b); font-weight: 700; margin-top: 2px;">L/min</div>
           </div>
@@ -201,7 +201,7 @@
           <div class="mp-box-left">
             <div style="font-weight: 800; font-size: 0.85rem; color: var(--mc-text-muted, #64748b); line-height: 1.2;">Maksimal<br>belastning</div>
           </div>
-          <div class="mp-box-right" style="text-align: right; line-height: 1;">
+          <div class="mp-box-right">
             <div class="mp-box-value js-as-maxwatt" style="font-weight: 900; font-size: 1.4rem; color: var(--mc-heading, #0f172a);">-</div>
             <div class="mp-box-unit" style="font-size: 0.65rem; color: var(--mc-text-muted, #64748b); font-weight: 700; margin-top: 2px;">watt</div>
           </div>
@@ -247,6 +247,6 @@
     <button type="button" class="mp-btn-action-wide js-download-btn">📸 Tag billede</button>
     <button type="button" class="mp-btn-action-reset js-reset-btn" title="Ryd felter">🗑️</button>
   </div>
-  <div style="text-align: center; font-size: 0.7rem; color: var(--mc-text-muted, #64748b); font-weight: 600;">&copy; motionsplan.dk</div>
+  <div class="mp-calc-watermark">&copy; motionsplan.dk</div>
 
 </div>

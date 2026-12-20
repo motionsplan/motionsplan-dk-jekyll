@@ -219,7 +219,7 @@
         const vo2 = parseFloat(valInput.value);
 
         if (!age || age < 5) {
-          msgContainer.innerHTML = `<span style="color: #64748b;">💡 Indtast kondital og alder for at se dit resultat.</span>`;
+          msgContainer.innerHTML = `<span style="color: var(--mc-text-muted, #64748b);">💡 Indtast kondital og alder for at se dit resultat.</span>`;
           return;
         }
 
@@ -260,7 +260,7 @@
             const genderLabel = currentGender === 'male' ? 'mand' : 'kvinde';
             msgContainer.innerHTML = `
               <span class="mp-kt-badge-tag" style="background-color: ${catColors[catIndex]};">${catNames[catIndex]}</span>
-              <span style="font-weight: 700; color: #0f172a;">for en ${genderLabel} på ${age} år.</span>
+              <span style="font-weight: 700; color: var(--mc-heading, #0f172a);">for en ${genderLabel} på ${age} år.</span>
             `;
 
             const minEliteThreshold = currentGender === 'male' ? 60 : 50;
@@ -286,7 +286,7 @@
               }
             }
           } else {
-            msgContainer.innerHTML = `<span style="color: #64748b;">💡 Indtast kondital for at fremhæve din fane i tabellen.</span>`;
+            msgContainer.innerHTML = `<span style="color: var(--mc-text-muted, #64748b);">💡 Indtast kondital for at fremhæve din fane i tabellen.</span>`;
           }
         }
       }

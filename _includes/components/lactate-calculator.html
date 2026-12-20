@@ -297,7 +297,7 @@ function renderSummaryBox(type) {
   box.innerHTML = `
     ${data.rec ? '<span class="mp-badge-rec">⭐ Anbefalet</span>' : ''}
     ${data.isMax ? '<span class="mp-badge-max">🔥 Maxtest</span>' : ''}
-    ${data.isLog ? '<span class="mp-badge-rec" style="background:#f3e8ff; color:#6b21a8;">📈 7+ punkter</span>' : ''}
+    ${data.isLog ? '<span class="mp-badge-rec" style="background: var(--mp-purple-soft); color:#6b21a8;">📈 7+ punkter</span>' : ''}
     <div class="mp-opt-title">${data.title}</div>
     <p class="mp-opt-desc">${data.desc}</p>
   `;

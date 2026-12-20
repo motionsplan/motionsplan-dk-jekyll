@@ -1,43 +1,43 @@
 {% assign recipe = include.recipe %}
 
-<div itemscope itemtype="https://schema.org/Recipe" class="recipe-wrapper" style="margin-bottom: 3rem; padding: 1.5rem; background: #f9f9f9; border-radius: 8px;">
-  <h2 itemprop="name" id="{{ recipe.title | slugify }}" style="margin-top: 0;">{{ recipe.title }}</h2>
-  
+<div itemscope itemtype="https://schema.org/Recipe" class="recipe-wrapper">
+  <h2 itemprop="name" id="{{ recipe.title | slugify }}" class="recipe-wrapper__title">{{ recipe.title }}</h2>
+
   {% if recipe.author %}
-  <p style="font-size: 0.9em; color: #666;">
+  <p class="recipe-wrapper__byline">
     af <span itemprop="author">{{ recipe.author }}</span>,
     <meta itemprop="datePublished" content="{{ page.last_modified_at | date: '%Y-%m-%d' }}">{{ page.last_modified_at | date: "%d. %b, %Y" }}
   </p>
   {% endif %}
-  
-  <p class="recipe-meta" style="font-weight: bold;">
-    <i class="fas fa-clock" aria-hidden="true"></i> Forberedelsestid: 
+
+  <p class="recipe-meta">
+    <i class="fas fa-clock" aria-hidden="true"></i> Forberedelsestid:
     <meta itemprop="prepTime" content="{{ recipe.prep_time }}">{{ recipe.prep_time | replace: 'PT0H', '' | replace: 'M', ' min' | replace: 'PT', '' }}
-    <span style="margin: 0 10px;">|</span>
-    <i class="fas fa-fire" aria-hidden="true"></i> Stegetid: 
+    <span class="recipe-meta__sep">|</span>
+    <i class="fas fa-fire" aria-hidden="true"></i> Stegetid:
     <meta itemprop="cookTime" content="{{ recipe.cook_time }}">{{ recipe.cook_time | replace: 'PT0H', '' | replace: 'M', ' min' | replace: 'PT', '' }}
     {% if recipe.total_time %}
     <meta itemprop="totalTime" content="{{ recipe.total_time }}">
     {% endif %}
   </p>
-  
+
   {% if recipe.image_path %}
-  <figure style="margin-top: 1rem;">
-    <img itemprop="image" src="{{ recipe.image_path }}" alt="{{ recipe.title | downcase }}" style="max-width: 100%; border-radius: 4px;" />
+  <figure class="recipe-wrapper__figure">
+    <img itemprop="image" src="{{ recipe.image_path }}" alt="{{ recipe.title | downcase }}" loading="lazy" />
     {% if recipe.caption %}
-    <figcaption style="font-size: 0.85em; text-align: center; color: #555; margin-top: 0.5rem;">{{ recipe.caption | markdownify | remove: '<p>' | remove: '</p>' }}</figcaption>
+    <figcaption>{{ recipe.caption | markdownify | remove: '<p>' | remove: '</p>' }}</figcaption>
     {% endif %}
   </figure>
   {% endif %}
 
-  <div itemprop="description" style="margin-top: 1.5rem;">
+  <div itemprop="description" class="recipe-wrapper__description">
     {{ recipe.description | markdownify }}
   </div>
-  
+
   {% if recipe.nutrition %}
-  <div itemprop="nutrition" itemscope itemtype="https://schema.org/NutritionInformation" style="background: #eef5f9; padding: 1rem; border-radius: 4px; margin-top: 1.5rem;">
-    <h4 style="margin-top: 0;">Næringsindhold (pr. portion / angivne mængde)</h4>
-    <p style="margin-bottom: 0;">
+  <div itemprop="nutrition" itemscope itemtype="https://schema.org/NutritionInformation" class="recipe-nutrition">
+    <h4>Næringsindhold (pr. portion / angivne mængde)</h4>
+    <p>
       {% if recipe.nutrition.calories %}<strong>Kalorier:</strong> <span itemprop="calories">{{ recipe.nutrition.calories }}</span>{% endif %}
       {% if recipe.nutrition.protein %}&nbsp;|&nbsp; <strong>Protein:</strong> <span itemprop="proteinContent">{{ recipe.nutrition.protein }}</span>{% endif %}
       {% if recipe.nutrition.carbohydrate %}&nbsp;|&nbsp; <strong>Kulhydrat:</strong> <span itemprop="carbohydrateContent">{{ recipe.nutrition.carbohydrate }}</span>{% endif %}
@@ -47,24 +47,23 @@
   {% endif %}
 
   <h3 id="ingredienser--{{ recipe.title | slugify }}">Ingredienser</h3>
-  
+
   <p>
     <i class="fas fa-bread-slice" aria-hidden="true"></i> Giver <span itemprop="recipeYield">{{ recipe.yield }}</span>
     {% if recipe.servings %}(til {{ recipe.servings }}){% endif %}
   </p>
 
-  <ul style="list-style-type: square;">
+  <ul class="recipe-ingredients">
   {% for row in recipe.ingredients %}
     <li itemprop="recipeIngredient">{{ row | markdownify | remove: '<p>' | remove: '</p>' }}</li>
   {% endfor %}
   </ul>
 
   <h3 id="instruktioner--{{ recipe.title | slugify }}">Sådan gør du</h3>
-  
+
   <ol itemscope itemtype="https://schema.org/HowToStep">
   {% for row in recipe.instructions %}
     <li itemprop="recipeInstructions">{{ row | markdownify | remove: '<p>' | remove: '</p>' }}</li>
   {% endfor %}
   </ol>
-
 </div>

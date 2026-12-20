@@ -461,6 +461,24 @@
   border: 1px solid var(--mc-border, #e2e8f0);
   padding: 0.75rem;
   border-radius: var(--mc-radius, 10px);
+
+  .subscale-title {
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: var(--mc-text-muted, #64748b);
+  }
+
+  .subscale-score {
+    font-size: 1.15rem;
+    font-weight: 800;
+    color: var(--mc-heading, #0f172a);
+    margin: 2px 0;
+  }
+
+  .subscale-desc {
+    font-size: 0.68rem;
+    color: var(--mc-text-muted, #64748b);
+  }
 }
 
 [class*="-version-selector"] {

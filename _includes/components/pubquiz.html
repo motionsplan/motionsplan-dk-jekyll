@@ -106,7 +106,7 @@ Brug:
   <!-- 1. LOBBY -->
   <div id="mp-pubquiz-lobby">
     <div class="mp-pubquiz-lobby-inner">
-      <div class="mp-pubquiz-icon" style="font-size: 3rem; margin-bottom: 0.5rem;">🍻</div>
+      <div class="mp-pubquiz-icon mp-u-mb-2" style="font-size: 3rem;">🍻</div>
       <div class="mp-pq-title-main">Pub Quiz Storskærm</div>
       <div class="mp-pq-sub-main">Klargør dyst for klassen, holdet eller pubben.</div>
 
@@ -142,8 +142,8 @@ Brug:
         </div>
       </div>
 
-      <button type="button" class="mp-btn-launch-pubquiz" onclick="MPPubQuiz.startGame()" style="width: 100%; padding: 14px; font-size: 1.05rem; margin-top: 0.5rem;">Start Quizzen på Storskærm!</button>
-      <button type="button" onclick="MPPubQuiz.closeQuiz()" style="margin-top: 1rem; background: none; border: none; color: var(--mc-text-muted, #64748b); font-weight: 700; cursor: pointer;">Annuller</button>
+      <button type="button" class="mp-btn-launch-pubquiz mp-u-w-full mp-u-mt-2" onclick="MPPubQuiz.startGame()" style="padding: 14px; font-size: 1.05rem;">Start Quizzen på Storskærm!</button>
+      <button class="mp-u-mt-4 mp-u-bg-none mp-u-border-none mp-u-text-muted mp-u-font-bold mp-u-pointer" type="button" onclick="MPPubQuiz.closeQuiz()">Annuller</button>
     </div>
   </div>
 
@@ -186,7 +186,7 @@ Brug:
     <div class="mp-pq-results-title">Pub Quizzen er Afsluttet!</div>
     <div class="mp-pq-results-desc">Her er den endelige stilling på podiet:</div>
     <div class="mp-pq-podium" id="mp-pq-podium-list"></div>
-    <button type="button" class="mp-btn-launch-pubquiz" onclick="MPPubQuiz.closeQuiz()" style="padding: 12px 30px; font-size: 1rem;">Afslut & Gå tilbage</button>
+    <button type="button" class="mp-btn-launch-pubquiz mp-u-text-base" onclick="MPPubQuiz.closeQuiz()" style="padding: 12px 30px;">Afslut & Gå tilbage</button>
   </div>
 
 </div>
@@ -578,7 +578,7 @@ window.MPPubQuiz = window.MPPubQuiz || (function() {
       row.className = `mp-pq-podium-row ${idx === 0 ? 'is-winner' : ''}`;
       row.innerHTML = `
         <span>${medals[idx] || (idx+1)+'. Plads'}: ${team.name}</span>
-        <span style="color:#fbbf24;">${team.score} point</span>
+        <span style="color: #fbbf24;">${team.score} point</span>
       `;
       podiumList.appendChild(row);
     });

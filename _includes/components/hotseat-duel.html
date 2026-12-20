@@ -536,7 +536,7 @@ window.MPHotseat = window.MPHotseat || (function() {
     document.getElementById('pass-inter-title').textContent = 'Rundens resultat';
     
     let summaryHtml = `
-      <div style="font-size:0.95rem; text-align:left; background:#f8fafc; border-radius:10px; padding:12px; margin-bottom:1rem; border:1px solid #e2e8f0;">
+      <div style="font-size:0.95rem; text-align:left; background: var(--mc-surface, #f8fafc); border-radius: 10px; padding:12px; margin-bottom:1rem; border: 1px solid var(--mc-border, #e2e8f0);">
         <div><strong>${names.p1}:</strong> ${passPlayRoundData.p1.correct ? `✅ Rigtigt (+${p1Pts} pts)` : '❌ Forkert'}</div>
         <div style="margin-top:6px;"><strong>${names.p2}:</strong> ${passPlayRoundData.p2.correct ? `✅ Rigtigt (+${p2Pts} pts)` : '❌ Forkert'}</div>
       </div>

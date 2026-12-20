@@ -264,14 +264,27 @@ select.mp-form-control {
 
 /* 5. TOGGLES & KØNSVÆLGERE */
 .mp-toggle-group {
-  height: 38px;
   display: flex;
+  align-items: stretch;
+  height: auto;
+  min-height: 38px;
   background: var(--mc-surface-muted, #f1f5f9);
   border: 1.5px solid var(--mc-border-strong, #cbd5e1);
   border-radius: 8px;
   padding: 3px;
   gap: 3px;
   width: 100%;
+  box-sizing: border-box;
+
+  > label {
+    flex: 1 1 0;
+    min-width: 0;
+    margin: 0;
+    display: flex;
+    align-items: stretch;
+    position: relative;
+    cursor: pointer;
+  }
 
   input[type="radio"] {
     @extend %mp-hidden-radio;
@@ -286,21 +299,50 @@ select.mp-form-control {
 
   .mp-toggle-btn {
     flex: 1;
-    height: 100%;
+    width: 100%;
+    height: auto;
+    min-height: 30px;
     display: flex;
     align-items: center;
     justify-content: center;
     gap: 0.38rem;
-    padding: 0 0.5rem;
+    padding: 0.25rem 0.45rem;
     margin: 0;
     font-size: 0.85rem;
     font-weight: 700;
+    line-height: 1.25;
+    text-align: center;
+    white-space: normal;
+    word-break: break-word;
     color: var(--mc-text-muted, #475569);
     background: transparent;
     border-radius: 5px;
     cursor: pointer;
     transition: all 0.15s ease;
     user-select: none;
+    box-sizing: border-box;
+  }
+
+  &.mp-toggle-group--multiline {
+    padding: 4px;
+    gap: 4px;
+
+    .mp-toggle-btn {
+      flex-direction: column;
+      padding: 0.5rem 0.35rem;
+      gap: 2px;
+      border-radius: 6px;
+    }
+  }
+
+  @media (max-width: 520px) {
+    &.mp-toggle-group--multiline {
+      flex-wrap: wrap;
+
+      > label {
+        flex: 1 1 auto;
+      }
+    }
   }
 }
 
@@ -1812,6 +1854,351 @@ select.mp-form-control {
   td {
     color: var(--mc-text, #334155);
   }
+}
+
+/* ==========================================================================
+   12. SEMANTISKE KORT-, FORMULAR- & MOTIONSPLAN-BYGGESTEN
+   Erstatter gentagne inline style="" i _includes/calc/ og _includes/motionsplan/
+   ========================================================================== */
+
+.mp-calc-card {
+  max-width: 700px;
+  margin-inline: auto;
+
+  &.mp-calc-card--narrow {
+    max-width: 650px;
+  }
+
+  &.mp-calc-card--wide {
+    max-width: 720px;
+  }
+
+  > .mp-calc-description {
+    margin-top: 0.25rem;
+    margin-bottom: 1rem;
+    font-size: 0.85rem;
+    color: var(--mc-text-muted, #64748b);
+    line-height: 1.4;
+  }
+}
+
+.mp-calc-header {
+  &.mp-calc-header--divided {
+    border-bottom: 2px solid var(--mc-border, #e2e8f0);
+    padding-bottom: 0.9rem;
+    margin-bottom: 1.2rem;
+    align-items: flex-start;
+  }
+
+  .mp-calc-subtitle {
+    margin: 0;
+    font-size: 0.825rem;
+    color: var(--mc-text-muted, #64748b);
+    font-weight: 500;
+  }
+}
+
+.mp-calc-logo {
+  width: 36px;
+  height: 36px;
+  object-fit: contain;
+  border-radius: 6px;
+  flex-shrink: 0;
+  display: block;
+
+  &--sm {
+    width: 32px;
+    height: 32px;
+  }
+}
+
+.mp-calc-divider {
+  border: none;
+  border-top: 1px solid var(--mc-border, #e2e8f0);
+  margin: 0 0 1.25rem 0;
+}
+
+.mp-calc-step-title {
+  font-size: 0.75rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--mc-text-muted, #64748b);
+  margin-bottom: 0.45rem;
+
+  &--primary {
+    color: var(--mp-primary-text);
+  }
+}
+
+.mp-calc-watermark {
+  text-align: center;
+  font-size: 0.7rem;
+  color: var(--mc-text-muted, #64748b);
+  font-weight: 600;
+  margin-top: 0.75rem;
+}
+
+.mp-form-group > label > span {
+  font-size: 0.7rem;
+  color: var(--mc-text-muted, #64748b);
+  font-weight: 500;
+}
+
+.mp-result-box-split {
+  .mp-box-left {
+    min-width: 0;
+  }
+
+  .mp-box-right {
+    flex-shrink: 0;
+  }
+}
+
+/* Standard 5-trins konditions-/vurderingsskala uden inline farver */
+.mp-fitness-continuum .mp-continuum-bar {
+  .mp-segment:nth-child(1) { background: #ef4444; }
+  .mp-segment:nth-child(2) { background: #f97316; }
+  .mp-segment:nth-child(3) { background: #eab308; }
+  .mp-segment:nth-child(4) { background: #22c55e; }
+  .mp-segment:nth-child(5) { background: var(--mp-primary); }
+}
+
+/* --- Affiliate-kort (_includes/motionsplan/affiliate-box.html) --- */
+.affiliate-card-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1.5rem;
+  margin: 1.5rem 0;
+  padding: 1.25rem;
+  background: var(--mc-surface-elevated, #ffffff);
+  border: 1px solid var(--mc-border, #e2e8f0);
+  border-radius: 6px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.03);
+}
+
+.affiliate-card-img {
+  flex: 0 0 140px;
+  text-align: center;
+  margin: 0 auto;
+
+  img {
+    max-height: 130px;
+    width: auto;
+    object-fit: contain;
+  }
+}
+
+.affiliate-card-content {
+  flex: 1 1 240px;
+
+  h3 {
+    margin-top: 0;
+    margin-bottom: 0.5rem;
+    font-size: 1.2rem;
+    color: var(--mc-heading, #0f172a);
+  }
+}
+
+.affiliate-card-text {
+  margin-bottom: 1rem;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: var(--mc-text, #334155);
+
+  p:last-child {
+    margin-bottom: 0;
+  }
+}
+
+.affiliate-buttons {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+
+  .btn {
+    margin: 0;
+  }
+}
+
+.affiliate-inline-text {
+  font-style: italic;
+  background: var(--mp-warning-soft);
+  color: var(--mc-text, #334155);
+  padding: 0.6rem 0.8rem;
+  border-radius: 4px;
+  display: inline-block;
+  border-left: 3px solid #f0ad4e;
+  margin: 1rem 0;
+}
+
+/* --- Skabelon-kort (_includes/motionsplan/templates.html) --- */
+.mp-templates-wrapper {
+  margin: 1.5rem 0;
+}
+
+.mp-template-card {
+  background: var(--mc-surface-elevated, #ffffff);
+  border: 1px solid var(--mc-border, #e2e8f0);
+  border-radius: 14px;
+  padding: 18px;
+  margin-bottom: 1.25rem;
+  display: grid;
+  grid-template-columns: 1fr 200px;
+  gap: 16px;
+  align-items: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.02);
+
+  @media (max-width: 600px) {
+    grid-template-columns: 1fr;
+  }
+}
+
+.mp-template-card__body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.mp-template-card__badge-row {
+  margin-bottom: 6px;
+}
+
+.mp-template-badge {
+  display: inline-block;
+  font-size: 0.7rem;
+  font-weight: 800;
+  padding: 3px 8px;
+  border-radius: 6px;
+  text-transform: uppercase;
+
+  &--sheet { background: var(--mp-success-soft); color: var(--mp-success-text); }
+  &--doc   { background: var(--mp-primary-soft); color: var(--mp-primary-text); }
+  &--pdf   { background: var(--mp-danger-soft);  color: var(--mp-danger-text); }
+}
+
+.mp-template-card__title {
+  margin: 0 0 6px 0;
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: var(--mc-heading, #0f172a);
+}
+
+.mp-template-card__desc {
+  margin: 0 0 12px 0;
+  font-size: 0.85rem;
+  color: var(--mc-text-muted, #475569);
+  line-height: 1.45;
+}
+
+.mp-template-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-radius: 8px;
+  font-size: 0.78rem;
+  font-weight: 800;
+  text-decoration: none;
+  border: 1.5px solid transparent;
+  transition: all 0.15s ease;
+
+  &--sheet { background: var(--mp-success-soft); color: var(--mp-success-text); border-color: var(--mp-success-border); }
+  &--doc   { background: var(--mp-primary-soft); color: var(--mp-primary-text); border-color: var(--mp-primary-border); }
+  &--pdf   { background: var(--mp-danger-soft);  color: var(--mp-danger-text);  border-color: var(--mp-danger-border); }
+}
+
+.mp-template-card__preview {
+  background: var(--mc-surface, #f8fafc);
+  border: 1px solid var(--mc-border, #e2e8f0);
+  border-radius: 10px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 135px;
+
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top;
+    display: block;
+  }
+}
+
+.mp-template-card__placeholder {
+  font-size: 2.5rem;
+}
+
+/* --- Opskriftskort (_includes/motionsplan/recipe.html) --- */
+.recipe-wrapper {
+  margin-bottom: 3rem;
+  padding: 1.5rem;
+  background: var(--mc-surface, #f8fafc);
+  border: 1px solid var(--mc-border, #e2e8f0);
+  border-radius: 8px;
+  color: var(--mc-text, #334155);
+}
+
+.recipe-wrapper__title {
+  margin-top: 0;
+  color: var(--mc-heading, #0f172a);
+}
+
+.recipe-wrapper__byline {
+  font-size: 0.9em;
+  color: var(--mc-text-muted, #64748b);
+}
+
+.recipe-meta {
+  font-weight: 700;
+}
+
+.recipe-meta__sep {
+  margin: 0 10px;
+}
+
+.recipe-wrapper__figure {
+  margin-top: 1rem;
+
+  img {
+    max-width: 100%;
+    border-radius: 4px;
+  }
+
+  figcaption {
+    font-size: 0.85em;
+    text-align: center;
+    color: var(--mc-text-muted, #64748b);
+    margin-top: 0.5rem;
+  }
+}
+
+.recipe-wrapper__description {
+  margin-top: 1.5rem;
+}
+
+.recipe-nutrition {
+  background: var(--mp-primary-soft);
+  border: 1px solid var(--mp-primary-border);
+  padding: 1rem;
+  border-radius: 4px;
+  margin-top: 1.5rem;
+
+  h4 {
+    margin-top: 0;
+    color: var(--mc-heading, #0f172a);
+  }
+
+  p {
+    margin-bottom: 0;
+  }
+}
+
+.recipe-ingredients {
+  list-style-type: square;
 }
 
 /* Importerer automatisk de udtrukne beregner-specifikke moduler (0 ændringer i main.scss) */

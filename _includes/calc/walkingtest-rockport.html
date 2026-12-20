@@ -1,15 +1,15 @@
-<div class="mp-calc-card vbt-premium-card" data-calculator="walkingtest-combined" data-ui-module="rockport-walking-test-ui" style="max-width: 700px; margin: 0 auto; position: relative;">
+<div class="mp-calc-card vbt-premium-card" data-calculator="walkingtest-combined" data-ui-module="rockport-walking-test-ui">
 
   <!-- 1. Header & Introduktion øverst -->
   <div class="mp-calc-header" style="margin-bottom: 0.5rem; display: flex; justify-content: space-between; align-items: flex-start;">
     <div>
-      <h3 class="mp-calc-title" style="margin: 0 0 2px 0; font-size: 1.25rem; font-weight: 900;">Gåtest</h3>
-      <p class="mp-calc-description js-main-desc" style="margin: 0; font-size: 0.8rem; color: var(--mc-text-muted, #64748b); line-height: 1.35;">
+      <h3 class="mp-calc-title" style="font-weight: 900;">Gåtest</h3>
+      <p class="mp-calc-description js-main-desc" style="margin: 0; font-size: 0.8rem; line-height: 1.35;">
         Beregn dit kondital ved at gå 1,6 km (Rockport) eller 2,0 km (UKK) i så raskt et tempo som muligt og registrere tid samt slutpuls.
       </p>
     </div>
     <div data-html2canvas-ignore="true">
-      <img src="/assets/images/logo-40x40.png" alt="Motionsplan.dk" style="width: 32px; height: 32px; object-fit: contain; border-radius: 6px;">
+      <img class="mp-calc-logo mp-calc-logo--sm" src="/assets/images/logo-40x40.png" alt="Motionsplan.dk">
     </div>
   </div>
 
@@ -31,7 +31,7 @@
     </button>
   </div>
 
-  <hr style="border: none; border-top: 1px solid var(--mc-border, #e2e8f0); margin: 0.65rem 0 0.85rem 0;">
+  <hr class="mp-calc-divider" style="margin: 0.65rem 0 0.85rem 0;">
 
   <!-- 3. Stamdata (Alder, Vægt, Højde, Køn) -->
   <div style="background: var(--mc-surface, #f8fafc); border: 1px solid var(--mc-border, #e2e8f0); border-radius: 12px; padding: 0.85rem 1rem; margin-bottom: 0.85rem;">
@@ -109,7 +109,7 @@
     <div class="mp-results-split">
       <div class="mp-results-left">
         <div class="mp-result-box mp-result-box-primary mp-hero-fullheight" style="flex-direction: column; align-items: stretch; justify-content: center; padding: 1rem; text-align: center;">
-          <div style="text-transform: uppercase; letter-spacing: 0.05em; font-size: 0.75rem; margin-bottom: 0.2rem; color: var(--mp-primary-text); font-weight: 700;">
+          <div class="mp-calc-step-title mp-calc-step-title--primary" style="margin-bottom: 0.2rem;">
             Estimeret Kondital
           </div>
           
@@ -123,11 +123,11 @@
           <div class="mp-fitness-continuum" style="margin-top: 0.75rem;">
             <div class="mp-continuum-bar-wrapper">
               <div class="mp-continuum-bar">
-                <div class="mp-segment" style="background: #ef4444;"></div>
-                <div class="mp-segment" style="background: #f97316;"></div>
-                <div class="mp-segment" style="background: #eab308;"></div>
-                <div class="mp-segment" style="background: #22c55e;"></div>
-                <div class="mp-segment" style="background: var(--mp-primary);"></div>
+                <div class="mp-segment"></div>
+                <div class="mp-segment"></div>
+                <div class="mp-segment"></div>
+                <div class="mp-segment"></div>
+                <div class="mp-segment"></div>
               </div>
               <div class="js-rw-continuum-marker mp-continuum-marker" style="display: none;"></div>
             </div>
@@ -141,7 +141,7 @@
 
       <div class="mp-results-boxes">
         <div class="mp-result-box-split" style="padding: 0.75rem 0.85rem; align-items: center; justify-content: space-between;">
-          <div class="mp-box-left" style="min-width: 0;">
+          <div class="mp-box-left">
             <div class="js-rw-eval-badge" style="font-size: 0.8rem; font-weight: 800; padding: 0.3rem 0.65rem; border-radius: 6px; background: var(--mc-border, #e2e8f0); color: var(--mc-text-muted, #64748b); white-space: nowrap; display: inline-block;">
               -
             </div>
@@ -158,7 +158,7 @@
           <div class="mp-box-left">
             <div style="font-weight: 800; font-size: 0.8rem; color: var(--mc-text-muted, #64748b); line-height: 1.2;">Maksimal<br>iltoptagelse</div>
           </div>
-          <div class="mp-box-right" style="text-align: right; line-height: 1;">
+          <div class="mp-box-right">
             <div class="mp-box-value js-rw-vo2max" style="font-weight: 900; font-size: 1.35rem; color: var(--mc-heading, #0f172a);">-</div>
             <div class="mp-box-unit" style="font-size: 0.625rem; color: var(--mc-text-muted, #64748b); font-weight: 700; margin-top: 2px;">L/min</div>
           </div>

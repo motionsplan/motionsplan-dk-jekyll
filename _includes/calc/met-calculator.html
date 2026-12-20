@@ -5,14 +5,14 @@
 <div class="mp-calc-card vbt-premium-card" data-calculator="{{ data_id }}" data-ui-module="met-calculator-ui">
   
   <!-- Header -->
-  <div class="mp-calc-header vbt-header-spacing" style="border-bottom: 2px solid var(--mc-border, #e2e8f0); padding-bottom: 1rem; margin-bottom: 1.25rem; display: flex; justify-content: space-between; align-items: flex-start;">
+  <div class="mp-calc-header vbt-header-spacing mp-calc-header--divided">
     <div>
-      <h3 class="mp-calc-title" style="margin: 0 0 4px 0;">{{ calc_title }}</h3>
-      <p style="margin: 0; font-size: 0.825rem; color: var(--mc-text-muted, #64748b); font-weight: 500;">
+      <h3 class="mp-calc-title">{{ calc_title }}</h3>
+      <p class="mp-calc-subtitle">
         Søg blandt over 800 aktiviteter og beregn dit præcise energiforbrug ud fra MET-værdier.
       </p>
     </div>
-    <img src="/assets/images/logo-40x40.png" alt="Motionsplan.dk" style="width: 36px; height: 36px; object-fit: contain; border-radius: 6px; flex-shrink: 0; margin-left: 10px;">
+    <img class="mp-calc-logo" src="/assets/images/logo-40x40.png" alt="Motionsplan.dk" style="margin-left: 10px;">
   </div>
 
   <div class="mp-met-container" style="width: 100%;">
@@ -32,12 +32,12 @@
       <!-- VÆGT OG TID -->
       <div style="display: flex; gap: 0.85rem; flex-wrap: wrap;">
         <div style="flex: 1; min-width: 120px;">
-          <label style="font-size: 0.775rem; font-weight: 800; color: var(--mc-text, #334155); display: block; margin-bottom: 0.35rem;">Kropsvægt <span style="font-weight: 500; color: var(--mc-text-muted, #64748b);">(kg)</span></label>
+          <label style="font-size: 0.775rem; font-weight: 800; color: var(--mc-text, #334155); display: block; margin-bottom: 0.35rem;">Kropsvægt <span>(kg)</span></label>
           <input type="number" min="30" max="250" class="vbt-input-mega mp-met-input-field js-met-input" data-input="weight" placeholder="70">
         </div>
 
         <div style="flex: 1; min-width: 120px;">
-          <label style="font-size: 0.775rem; font-weight: 800; color: var(--mc-text, #334155); display: block; margin-bottom: 0.35rem;">Varighed <span style="font-weight: 500; color: var(--mc-text-muted, #64748b);">(minutter)</span></label>
+          <label style="font-size: 0.775rem; font-weight: 800; color: var(--mc-text, #334155); display: block; margin-bottom: 0.35rem;">Varighed <span>(minutter)</span></label>
           <input type="number" min="1" max="1440" class="vbt-input-mega mp-met-input-field js-met-input" data-input="duration" placeholder="60">
         </div>
       </div>

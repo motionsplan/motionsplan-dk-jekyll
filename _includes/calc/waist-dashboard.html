@@ -3,9 +3,9 @@
 
 <div class="mp-calc-card vbt-premium-card" data-calculator="{{ data_id }}" data-ui-module="waist-ui">
   <!-- Header -->
-  <div class="mp-calc-header vbt-header-spacing" style="border-bottom: 2px solid var(--mc-border, #e2e8f0); padding-bottom: 1rem; margin-bottom: 1.5rem; display: flex; justify-content: space-between; align-items: center;">
-    <h3 class="mp-calc-title" style="margin: 0;">{{ calc_title }}</h3>
-    <img src="/assets/images/logo-40x40.png" alt="Motionsplan.dk" style="width: 36px; height: 36px; object-fit: contain; border-radius: 6px;">
+  <div class="mp-calc-header vbt-header-spacing mp-calc-header--divided">
+    <h3 class="mp-calc-title">{{ calc_title }}</h3>
+    <img class="mp-calc-logo" src="/assets/images/logo-40x40.png" alt="Motionsplan.dk">
   </div>
 
   <div class="mp-waist-container">
@@ -54,28 +54,28 @@
         <div class="js-dash-card" data-dash="waistOnly" style="background: var(--mc-surface, #f8fafc); border: 1px solid var(--mc-border, #e2e8f0); border-radius: 12px; padding: 1rem;">
           <div style="font-size: 0.75rem; font-weight: 800; color: var(--mc-text-muted, #64748b); text-transform: uppercase;">Taljemål (Visceralt fedt)</div>
           <div style="font-size: 1.5rem; font-weight: 900; color: var(--mc-heading, #0f172a); margin: 0.2rem 0;"><span class="js-d-val">0.0</span> <small style="font-size: 0.85rem;" class="js-d-unit">cm</small></div>
-          <span class="js-d-badge" style="font-size: 0.75rem; font-weight: 800; padding: 0.25rem 0.6rem; border-radius: 4px; background: #cbd5e1; color: var(--mc-text-muted, #64748b); display: inline-block;">Indtast talje</span>
+          <span class="js-d-badge" style="font-size: 0.75rem; font-weight: 800; padding: 0.25rem 0.6rem; border-radius: 4px; background: var(--mc-border-strong, #cbd5e1); color: var(--mc-text-muted, #64748b); display: inline-block;">Indtast talje</span>
         </div>
 
         <!-- 2. Hofte-Talje (WHR) -->
         <div class="js-dash-card" data-dash="waistHip" style="background: var(--mc-surface, #f8fafc); border: 1px solid var(--mc-border, #e2e8f0); border-radius: 12px; padding: 1rem;">
           <div style="font-size: 0.75rem; font-weight: 800; color: var(--mc-text-muted, #64748b); text-transform: uppercase;">Hofte-Talje Ratio (WHR)</div>
           <div style="font-size: 1.5rem; font-weight: 900; color: var(--mc-heading, #0f172a); margin: 0.2rem 0;"><span class="js-d-val">0.0</span> <small style="font-size: 0.85rem;" class="js-d-unit">ratio</small></div>
-          <span class="js-d-badge" style="font-size: 0.75rem; font-weight: 800; padding: 0.25rem 0.6rem; border-radius: 4px; background: #cbd5e1; color: var(--mc-text-muted, #64748b); display: inline-block;">Indtast hofte</span>
+          <span class="js-d-badge" style="font-size: 0.75rem; font-weight: 800; padding: 0.25rem 0.6rem; border-radius: 4px; background: var(--mc-border-strong, #cbd5e1); color: var(--mc-text-muted, #64748b); display: inline-block;">Indtast hofte</span>
         </div>
 
         <!-- 3. Højde-Talje (WHtR) -->
         <div class="js-dash-card" data-dash="waistHeight" style="background: var(--mc-surface, #f8fafc); border: 1px solid var(--mc-border, #e2e8f0); border-radius: 12px; padding: 1rem;">
           <div style="font-size: 0.75rem; font-weight: 800; color: var(--mc-text-muted, #64748b); text-transform: uppercase;">Højde-Talje Ratio (WHtR)</div>
           <div style="font-size: 1.5rem; font-weight: 900; color: var(--mc-heading, #0f172a); margin: 0.2rem 0;"><span class="js-d-val">0.0</span> <small style="font-size: 0.85rem;" class="js-d-unit">ratio</small></div>
-          <span class="js-d-badge" style="font-size: 0.75rem; font-weight: 800; padding: 0.25rem 0.6rem; border-radius: 4px; background: #cbd5e1; color: var(--mc-text-muted, #64748b); display: inline-block;">Indtast højde</span>
+          <span class="js-d-badge" style="font-size: 0.75rem; font-weight: 800; padding: 0.25rem 0.6rem; border-radius: 4px; background: var(--mc-border-strong, #cbd5e1); color: var(--mc-text-muted, #64748b); display: inline-block;">Indtast højde</span>
         </div>
 
         <!-- 4. Body Adiposity Index (BAI) -->
         <div class="js-dash-card" data-dash="bai" style="background: var(--mc-surface, #f8fafc); border: 1px solid var(--mc-border, #e2e8f0); border-radius: 12px; padding: 1rem;">
           <div style="font-size: 0.75rem; font-weight: 800; color: var(--mc-text-muted, #64748b); text-transform: uppercase;">Body Adiposity Index (BAI)</div>
           <div style="font-size: 1.5rem; font-weight: 900; color: var(--mc-heading, #0f172a); margin: 0.2rem 0;"><span class="js-d-val">0.0</span> <small style="font-size: 0.85rem;" class="js-d-unit">%</small></div>
-          <span class="js-d-badge" style="font-size: 0.75rem; font-weight: 800; padding: 0.25rem 0.6rem; border-radius: 4px; background: #cbd5e1; color: var(--mc-text-muted, #64748b); display: inline-block;">Indtast hofte & højde</span>
+          <span class="js-d-badge" style="font-size: 0.75rem; font-weight: 800; padding: 0.25rem 0.6rem; border-radius: 4px; background: var(--mc-border-strong, #cbd5e1); color: var(--mc-text-muted, #64748b); display: inline-block;">Indtast hofte & højde</span>
         </div>
 
       </div>
