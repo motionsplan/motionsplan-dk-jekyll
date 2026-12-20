@@ -3,11 +3,19 @@ import { calculateBipTest, BIPTEST_FORMULAS } from '../core/biptest.js';
 import { evaluateFitnessLevel, getFitnessThresholds } from '../core/vo2max-norms.js';
 import { StorageAdapter } from '../core/StorageAdapter.js';
 
-// Enkel og direkte mapping
+// Mapping mellem HTML radio-værdi og StorageAdapter-nøgle
 const FORMULA_STORAGE_MAP = {
-  'leger': 'biptest',
-  'yye1': 'yoyo_e1',
-  'yye2': 'yoyo_e2'
+  leger: 'biptest',
+  yye1: 'yoyo_e1',
+  yye2: 'yoyo_e2'
+};
+
+// Mapping mellem HTML radio-værdi og nøgle i BIPTEST_FORMULAS
+const FORMULA_CORE_MAP = {
+  leger: 'leger1988',
+  bip: 'leger1988',
+  yye1: 'yye1',
+  yye2: 'yye2'
 };
 
 export function initBipTest(container) {
@@ -19,7 +27,8 @@ export function initBipTest(container) {
   const weightInput = container.querySelector('[name="bip_weight"]');
 
   const saveBtn = container.querySelector('.js-bip-save-btn') || container.querySelector('.js-save-btn');
-  const saveStatus = container.querySelector('.js-bip-save-status');
+  const downloadBtn = container.querySelector('.js-download-btn');
+  const resetBtn = container.querySelector('.js-reset-btn');
 
   const levelRangeLabel = container.querySelector('.js-bip-level-range-label');
   const shuttleMaxLabel = container.querySelector('.js-bip-shuttle-max-label');
@@ -44,9 +53,16 @@ export function initBipTest(container) {
   const popupClose = container.querySelector('.js-bip-popup-close');
   const tableBody = container.querySelector('.js-bip-table-body');
 
+  let lastFitnessLevel = null;
+
   function getSelectedFormulaKey() {
     const formulaEl = container.querySelector('input[name="bip_formula"]:checked');
-    return formulaEl ? formulaEl.value : 'bip';
+    return formulaEl ? formulaEl.value : 'yye1';
+  }
+
+  function getResolvedCoreKey() {
+    const rawKey = getSelectedFormulaKey();
+    return FORMULA_CORE_MAP[rawKey] || 'yye1';
   }
 
   function getActiveStorageKey() {
@@ -54,10 +70,19 @@ export function initBipTest(container) {
     return FORMULA_STORAGE_MAP[formulaKey] || 'biptest';
   }
 
+  function getNormContext() {
+    const genderEl = container.querySelector('input[name="bip_gender"]:checked');
+    const gender = genderEl ? genderEl.value : 'male';
+    const normGender = (gender === 'male' || gender === 'mand') ? 'male' : 'female';
+    const rawAge = parseInt(ageInput ? ageInput.value : '0', 10);
+    const userAge = rawAge > 0 ? rawAge : 20;
+    return { gender, normGender, rawAge, userAge };
+  }
+
   // Visual animation på gem-knappen
   function animateSaveButton() {
     if (!saveBtn) return;
-    
+
     const originalText = saveBtn.innerHTML;
     saveBtn.style.transition = 'all 0.2s ease';
     saveBtn.style.transform = 'scale(0.96)';
@@ -75,6 +100,107 @@ export function initBipTest(container) {
       saveBtn.style.transform = '';
       saveBtn.innerHTML = originalText;
     }, 1800);
+  }
+
+  function renderNormTable() {
+    if (!tableBody) return;
+
+    const { normGender, rawAge, userAge } = getNormContext();
+    const thresholds = getFitnessThresholds(userAge, normGender);
+    if (!thresholds || thresholds.length < 4) {
+      tableBody.innerHTML = `
+        <tr>
+          <td style="padding: 0.75rem 0; color: var(--mc-text-muted, #64748b); font-size: 0.85rem;">
+            Ingen normtabel tilgængelig for den valgte alder.
+          </td>
+        </tr>`;
+      return;
+    }
+
+    const [t0, t1, t2, t3] = thresholds;
+    const rows = [
+      { label: 'Meget højt', range: `> ${t3}`, color: 'var(--mp-primary, #2563eb)', match: (v) => v > t3 },
+      { label: 'Højt', range: `${t2 + 1} – ${t3}`, color: '#22c55e', match: (v) => v > t2 && v <= t3 },
+      { label: 'Middel', range: `${t1 + 1} – ${t2}`, color: '#eab308', match: (v) => v > t1 && v <= t2 },
+      { label: 'Under middel', range: `${t0 + 1} – ${t1}`, color: '#f97316', match: (v) => v > t0 && v <= t1 },
+      { label: 'Lavt', range: `≤ ${t0}`, color: '#ef4444', match: (v) => v <= t0 }
+    ];
+
+    const genderText = normGender === 'male' ? 'mænd' : 'kvinder';
+    const ageNote = rawAge > 0 ? `${userAge} år` : `20 år (standard – indtast din alder for præcis tabel)`;
+
+    const headerRow = `
+      <tr>
+        <td colspan="2" style="padding: 0 0 0.5rem 0; font-size: 0.75rem; color: var(--mc-text-muted, #64748b);">
+          Normværdier for ${genderText}, ${ageNote} (ml/kg/min)
+        </td>
+      </tr>`;
+
+    const dataRows = rows.map((row) => {
+      const isCurrent = lastFitnessLevel !== null && row.match(lastFitnessLevel);
+      const rowBg = isCurrent ? 'background: var(--mp-primary-soft, #eff6ff);' : '';
+      const weight = isCurrent ? 'font-weight: 800;' : 'font-weight: 600;';
+      const youTag = isCurrent
+        ? ' <span style="font-size: 0.7rem; color: var(--mp-primary-text, #1e40af); font-weight: 800;">(dig)</span>'
+        : '';
+
+      return `
+        <tr style="${rowBg} border-bottom: 1px solid var(--mc-border, #e2e8f0);">
+          <td style="padding: 0.45rem 0.5rem; font-size: 0.85rem; color: var(--mc-heading, #0f172a); ${weight}">
+            <span style="display: inline-block; width: 10px; height: 10px; border-radius: 50%; background: ${row.color}; margin-right: 0.45rem; vertical-align: middle;"></span>
+            ${row.label}${youTag}
+          </td>
+          <td style="padding: 0.45rem 0.5rem; font-size: 0.85rem; text-align: right; color: var(--mc-text, #334155); ${weight}">
+            ${row.range}
+          </td>
+        </tr>`;
+    }).join('');
+
+    tableBody.innerHTML = headerRow + dataRows;
+  }
+
+  function openTablePopup() {
+    if (!popup) return;
+    renderNormTable();
+    popup.style.display = 'flex';
+  }
+
+  function closeTablePopup() {
+    if (!popup) return;
+    popup.style.display = 'none';
+  }
+
+  async function downloadResultImage() {
+    if (!downloadBtn || typeof window.html2canvas !== 'function') return;
+
+    const originalHtml = downloadBtn.innerHTML;
+    downloadBtn.disabled = true;
+    downloadBtn.innerHTML = '⏳';
+
+    const wasPopupOpen = popup && popup.style.display !== 'none';
+    if (wasPopupOpen) popup.style.display = 'none';
+
+    try {
+      const bg = window.getComputedStyle(container).backgroundColor || '#ffffff';
+      const canvas = await window.html2canvas(container, {
+        scale: 2,
+        useCORS: true,
+        backgroundColor: bg === 'rgba(0, 0, 0, 0)' ? '#ffffff' : bg
+      });
+
+      const link = document.createElement('a');
+      const formulaKey = getSelectedFormulaKey();
+      link.download = `motionsplan-${formulaKey}-resultat.png`;
+      link.href = canvas.toDataURL('image/png');
+      link.click();
+    } catch (err) {
+      console.error('Fejl ved eksport af billede:', err);
+      alert('Kunne ikke oprette billedet. Prøv igen om et øjeblik.');
+    } finally {
+      if (wasPopupOpen && popup) popup.style.display = 'flex';
+      downloadBtn.disabled = false;
+      downloadBtn.innerHTML = originalHtml;
+    }
   }
 
   function loadInitialData() {
@@ -104,9 +230,7 @@ export function initBipTest(container) {
   }
 
   function saveDraftAndProfile() {
-    const genderEl = container.querySelector('input[name="bip_gender"]:checked');
-    const gender = genderEl ? genderEl.value : 'male';
-    const age = parseInt(ageInput ? ageInput.value : '0', 10);
+    const { gender, rawAge: age } = getNormContext();
     const weight = parseFloat(weightInput ? weightInput.value : '');
     const activeKey = getActiveStorageKey();
 
@@ -129,14 +253,14 @@ export function initBipTest(container) {
   }
 
   function updateLimitsAndLabels() {
-    const chosenFormulaKey = getSelectedFormulaKey();
-    const formula = BIPTEST_FORMULAS[chosenFormulaKey] || BIPTEST_FORMULAS.bip;
+    const coreKey = getResolvedCoreKey();
+    const formula = BIPTEST_FORMULAS[coreKey] || BIPTEST_FORMULAS.yye1;
 
     if (levelInput) {
       levelInput.min = formula.minLevel;
       levelInput.max = formula.maxLevel;
     }
-    
+
     if (levelRangeLabel) {
       levelRangeLabel.textContent = `(${formula.minLevel}-${formula.maxLevel})`;
     }
@@ -145,7 +269,7 @@ export function initBipTest(container) {
     let displayLevel = isNaN(currentLevel) ? formula.minLevel : currentLevel;
     if (displayLevel < formula.minLevel) displayLevel = formula.minLevel;
     if (displayLevel > formula.maxLevel) displayLevel = formula.maxLevel;
-    
+
     const maxShuttles = formula.getMaxShuttles(displayLevel);
 
     if (shuttlesInput) {
@@ -155,7 +279,7 @@ export function initBipTest(container) {
 
     if (shuttleMaxLabel) {
       if (!levelInput || !levelInput.value || isNaN(currentLevel) || currentLevel < formula.minLevel || currentLevel > formula.maxLevel) {
-        shuttleMaxLabel.textContent = `(på niveauet)`;
+        shuttleMaxLabel.textContent = '(på niveauet)';
       } else {
         shuttleMaxLabel.textContent = `(max ${maxShuttles} på level ${currentLevel})`;
       }
@@ -165,22 +289,19 @@ export function initBipTest(container) {
   function commitResult() {
     const level = levelInput ? levelInput.value : '';
     const shuttles = shuttlesInput ? shuttlesInput.value : '';
-    const age = parseInt(ageInput ? ageInput.value : '0', 10);
     const weight = parseFloat(weightInput ? weightInput.value : '');
-    const genderEl = container.querySelector('input[name="bip_gender"]:checked');
-    const gender = genderEl ? genderEl.value : 'male';
+    const { gender, normGender, rawAge: age, userAge } = getNormContext();
     const chosenFormula = getSelectedFormulaKey();
+    const coreKey = getResolvedCoreKey();
     const activeKey = getActiveStorageKey();
 
-    const res = calculateBipTest(level, shuttles, weight, chosenFormula);
+    const res = calculateBipTest(level, shuttles, weight, coreKey);
 
     if (!res || !res.isValid) {
       alert('Indtast venligst et gyldigt niveau og shuttles for at gemme resultatet.');
       return;
     }
 
-    const normGender = (gender === 'male' || gender === 'mand') ? 'male' : 'female';
-    const userAge = age > 0 ? age : 20;
     const evaluation = evaluateFitnessLevel(res.fitnessLevel, userAge, normGender);
 
     StorageAdapter.commitToLog(activeKey, {
@@ -217,15 +338,15 @@ export function initBipTest(container) {
 
     const level = levelInput ? levelInput.value : '';
     const shuttles = shuttlesInput ? shuttlesInput.value : '';
-    const age = parseInt(ageInput ? ageInput.value : '0', 10);
     const weight = parseFloat(weightInput ? weightInput.value : '');
-    const genderEl = container.querySelector('input[name="bip_gender"]:checked');
-    const gender = genderEl ? genderEl.value : 'male';
-    const chosenFormula = getSelectedFormulaKey();
+    const { normGender, rawAge: age, userAge } = getNormContext();
+    const coreKey = getResolvedCoreKey();
 
-    const res = calculateBipTest(level, shuttles, weight, chosenFormula);
+    const res = calculateBipTest(level, shuttles, weight, coreKey);
 
     if (res && res.isValid) {
+      lastFitnessLevel = res.fitnessLevel;
+
       if (progressCard) progressCard.style.display = 'block';
 
       if (levelText) levelText.textContent = res.level;
@@ -251,8 +372,6 @@ export function initBipTest(container) {
       if (resSdText) resSdText.textContent = `± ${res.sd} ${res.sdUnit}`;
       if (resVo2Max) resVo2Max.textContent = res.formattedVO2Max;
 
-      const normGender = (gender === 'male' || gender === 'mand') ? 'male' : 'female';
-      const userAge = age > 0 ? age : 20;
       const evaluation = evaluateFitnessLevel(res.fitnessLevel, userAge, normGender);
 
       if (resEvalBadge) {
@@ -262,8 +381,8 @@ export function initBipTest(container) {
           resEvalBadge.style.color = '#ffffff';
         } else {
           resEvalBadge.textContent = 'Mangler alder';
-          resEvalBadge.style.backgroundColor = '#e2e8f0';
-          resEvalBadge.style.color = '#64748b';
+          resEvalBadge.style.backgroundColor = 'var(--mc-border, #e2e8f0)';
+          resEvalBadge.style.color = 'var(--mc-text-muted, #64748b)';
         }
       }
 
@@ -290,29 +409,36 @@ export function initBipTest(container) {
         percent = Math.max(2, Math.min(98, percent));
         marker.style.left = `${percent}%`;
         marker.style.display = 'block';
+      } else if (marker) {
+        marker.style.display = 'none';
       }
-
     } else {
       resetResults();
+    }
+
+    if (popup && popup.style.display !== 'none') {
+      renderNormTable();
     }
   }
 
   function resetResults() {
+    lastFitnessLevel = null;
     if (progressCard) progressCard.style.display = 'none';
     if (resFitness) resFitness.textContent = '-';
     if (resSdText) resSdText.textContent = '-';
     if (resVo2Max) resVo2Max.textContent = '-';
     if (resEvalBadge) {
       resEvalBadge.textContent = 'Mangler data';
-      resEvalBadge.style.backgroundColor = '#e2e8f0';
-      resEvalBadge.style.color = '#64748b';
+      resEvalBadge.style.backgroundColor = 'var(--mc-border, #e2e8f0)';
+      resEvalBadge.style.color = 'var(--mc-text-muted, #64748b)';
     }
     if (marker) marker.style.display = 'none';
   }
 
   const allInputs = container.querySelectorAll('input');
-  allInputs.forEach(input => {
-    ['input', 'change', 'click', 'keyup'].forEach(eventType => {
+  allInputs.forEach((input) => {
+    const events = input.type === 'radio' ? ['change'] : ['input', 'change'];
+    events.forEach((eventType) => {
       input.addEventListener(eventType, (e) => {
         if (e.target.name === 'bip_formula') {
           loadInitialData();
@@ -324,19 +450,37 @@ export function initBipTest(container) {
     });
   });
 
+  if (tableBtn) {
+    tableBtn.addEventListener('click', openTablePopup);
+  }
+
+  if (popupClose) {
+    popupClose.addEventListener('click', closeTablePopup);
+  }
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && popup && popup.style.display !== 'none') {
+      closeTablePopup();
+    }
+  });
+
+  if (downloadBtn) {
+    downloadBtn.addEventListener('click', downloadResultImage);
+  }
+
   if (saveBtn) {
     saveBtn.addEventListener('click', commitResult);
   }
 
-  const resetBtn = container.querySelector('.js-reset-btn');
   if (resetBtn) {
     resetBtn.addEventListener('click', () => {
       const activeKey = getActiveStorageKey();
-      allInputs.forEach(input => {
+      allInputs.forEach((input) => {
         if (input.name === 'bip_gender' && input.value === 'male') input.checked = true;
-        else if (input.name === 'bip_formula' && input.value === 'bip') input.checked = true;
+        else if (input.name === 'bip_formula' && input.value === 'yye1') input.checked = true;
         else if (input.type !== 'radio') input.value = '';
       });
+      closeTablePopup();
       StorageAdapter.clearDraft(activeKey);
       StorageAdapter.clearLog(activeKey);
       calculate();

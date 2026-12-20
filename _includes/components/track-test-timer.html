@@ -1074,7 +1074,7 @@ document.addEventListener("DOMContentLoaded", function() {
 
   btnScreenshot.addEventListener("click", function() {
     function capture() { html2canvas(widget, { scale: 2, useCORS: true }).then(canvas => { const link = document.createElement('a'); link.download = `banetest-${new Date().toISOString().slice(0,10)}.png`; link.href = canvas.toDataURL('image/png'); link.click(); }); }
-    if (typeof html2canvas === 'undefined') { const script = document.createElement('script'); script.src = 'https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js'; script.onload = capture; document.head.appendChild(script); } else { capture(); }
+    if (typeof html2canvas === 'undefined') { const script = document.createElement('script'); script.src = 'https://cdn.jsdelivr.net/npm/html2canvas-pro/dist/html2canvas-pro.min.js'; script.onload = capture; document.head.appendChild(script); } else { capture(); }
   });
 
   btnExportCsv.addEventListener("click", exportToCSV);
