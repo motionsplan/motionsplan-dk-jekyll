@@ -5,18 +5,20 @@ on:
     branches:
       - master
   pull_request:
-    types: [opened, synchronize, reopened, closed]
     branches:
       - master
   workflow_dispatch:
 
-env:
-  RUBY_VERSION: "3.3"
-  BUNDLER_VERSION: "2.5.11"
+permissions:
+  contents: read
+
+concurrency:
+  group: deploy-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
   build:
-    name: build
+    name: Build & Pagefind
     runs-on: ubuntu-latest
     steps:
       - name: 🛎 Checkout repository
@@ -24,86 +26,101 @@ jobs:
         with:
           fetch-depth: 1
 
-      - name: ⚡️ Install system dependencies
-        run: |
-          sudo apt-get update
-          sudo apt-get install -y --no-install-recommends bats build-essential ca-certificates curl make shellcheck libffi-dev minify
-          sudo gem install bundler:${{ env.BUNDLER_VERSION }}
-
-      - name: Setup Ruby
+      - name: 💎 Setup Ruby
         uses: ruby/setup-ruby@v1
         with:
-          ruby-version: ${{ env.RUBY_VERSION }}
+          ruby-version: .ruby-version
           bundler-cache: true
 
-      - name: ⚡️ Cache node modules
-        uses: actions/cache@v4
+      - name: 📦 Setup Node.js
+        uses: actions/setup-node@v4
         with:
-          path: ~/.npm
-          key: ${{ runner.os }}-build-${{ hashFiles('**/package-lock.json') }}
+          node-version: "22"
+          cache: "npm"
 
-      - name: ⚡️ Install Node dependencies
-        run: npm ci || npm install
+      - name: ⚡ Install Node dependencies
+        run: npm ci
 
-      - name: Checking Jekyll configuration
+      - name: 🧪 Run JS unit tests
+        run: npm test
+
+      - name: 🩺 Check Jekyll configuration
         run: bundle exec jekyll doctor
 
-      - name: 🔨 Build site
+      - name: 🔨 Build Jekyll site
         run: bundle exec jekyll build
         env:
           JEKYLL_ENV: production
 
-      - name: Cache Jekyll site
-        uses: actions/cache@v4
-        with:
-          path: "_site/"
-          key: ${{ runner.os }}-${{ github.sha }}
+      - name: 🔎 Build Pagefind search index
+        run: npm run build:search
 
-  deploy:
-    if: github.event_name == 'push' && github.ref == 'refs/heads/master'
-    name: deploy
+      - name: 📤 Upload built site
+        uses: actions/upload-artifact@v4
+        with:
+          name: jekyll-site
+          path: _site/
+          include-hidden-files: true
+          retention-days: 1
+
+  test:
+    name: Internal Links
     needs: build
     runs-on: ubuntu-latest
     steps:
-      - name: Use cache
-        uses: actions/cache@v4
+      - name: 🛎 Checkout repository
+        uses: actions/checkout@v4
         with:
-          path: "_site/"
-          key: ${{ runner.os }}-${{ github.sha }}
+          fetch-depth: 1
 
-      - name: 🎉 Deploy to GitHub Pages 🎊
+      - name: 📦 Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: "npm"
+
+      - name: ⚡ Install Node dependencies
+        run: npm ci
+
+      - name: 📥 Download built site
+        uses: actions/download-artifact@v4
+        with:
+          name: jekyll-site
+          path: _site/
+
+      - name: 📉 Check internal links with Linkinator
+        run: |
+          npx serve _site -l 4000 --no-clipboard &
+          SERVER_PID=$!
+          trap "kill $SERVER_PID 2>/dev/null || true" EXIT
+
+          for i in $(seq 1 15); do
+            if curl -sf http://localhost:4000 >/dev/null; then
+              break
+            fi
+            sleep 1
+          done
+
+          npx linkinator http://localhost:4000 --skip '^(?!http://localhost:4000)' --recurse --silent --concurrency 100
+
+  deploy:
+    if: (github.event_name == 'push' && github.ref == 'refs/heads/master') || github.event_name == 'workflow_dispatch'
+    name: Deploy to GitHub Pages
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: 📥 Download built site
+        uses: actions/download-artifact@v4
+        with:
+          name: jekyll-site
+          path: _site/
+
+      - name: 🎉 Deploy to GitHub Pages
         uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: gh-pages
           build_dir: _site
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-
-  test:
-    needs: build
-    runs-on: ubuntu-latest
-    steps:
-      - name: Use cache
-        uses: actions/cache@v4
-        with:
-          path: "_site/"
-          key: ${{ runner.os }}-${{ github.sha }}
-
-      - name: Setup Node.js
-        uses: actions/setup-node@v4
-        with:
-          node-version: '20'
-
-      - name: 📉 Check internal links with Linkinator
-        run: |
-          # 1. Start en lynhurtig statisk webserver i baggrunden (&) for mappen _site
-          npx http-server _site -p 4000 &
-          
-          # 2. Giv serveren 2 sekunder til at boote op
-          sleep 2
-          
-          # 3. Kør Linkinator som en crawler på tværs af hele det lokale site
-          # --skip '^http' sikrer, at vi kun tjekker de interne links
-          # --recurse sikrer, at den crawler hele sitet fra forsiden
-          # --silent sikrer, at du KUN ser fejl/fails i GitHub Actions loggen
-          npx linkinator http://localhost:4000 --skip '^http' --recurse --silent
