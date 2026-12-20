@@ -1,7 +1,7 @@
 source "https://rubygems.org"
 
 gem "jekyll", "~> 4.4"
-gem "minimal-mistakes-jekyll", "~> 4.28"
+gem "minimal-craft", git: "https://github.com/lsolesen/minimal-craft.git", branch: "main"
 gem "liquid-c"
 gem 'faraday-retry'
 

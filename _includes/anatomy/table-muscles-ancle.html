@@ -14,7 +14,7 @@
   
       <tr><td colspan="2" class="joint"><strong>Fodleddet</strong></td></tr>
   
-      {% include group-by-array.html collection=muscles_by_group field='functional_group' %}
+      {% include group-by-array collection=muscles_by_group field='functional_group' %}
   
       {% for joint in group_names %}
         {% assign items = group_items[forloop.index0] | sort: functional_group %}

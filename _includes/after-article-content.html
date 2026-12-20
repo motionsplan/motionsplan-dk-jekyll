@@ -1,0 +1,13 @@
+{% include motionsplan/rating.html %}
+
+{% assign signup = page.signup | default: site.signup.enabled %}
+{% if signup %}{% include_cached motionsplan/signup.html %}{% endif %}
+
+{% if page.permalink %}
+  {% assign size = page.permalink.size | minus: 1 %}
+  {% capture pin_path %}{{ page.permalink | slice: 0, size | remove_first: "/" | replace: "/", "-" | append: ".jpg" | prepend: "/assets/images/pinterest/generated/" }}{% endcapture %}
+  {% assign file_exists = site.static_files | where: "path", pin_path %}
+  {% if file_exists.size != 0 %}
+    {% include motionsplan/pinterest image_path=pin_path hidden="true" %}
+  {% endif %}
+{% endif %}

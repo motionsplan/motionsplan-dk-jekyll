@@ -50,7 +50,7 @@ Vores indhold skabes og valideres af fagfolk med en akademisk baggrund (typisk c
 {% for authors in featured_authors %}
   {% assign author=authors[1] %}
   {% if author.featured == true %}
-    {% include motionsplan/author.html author=author %}
+    {% include author-card.html author=author.author %}
   {% endif %}
 {% endfor %}
 

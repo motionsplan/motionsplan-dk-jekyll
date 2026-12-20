@@ -37,7 +37,7 @@ Motionsplan.dk ejes og drives af **Lars Olesen**, som har det overordnede faglig
 {% for authors in featured_authors %}
   {% assign author=authors[1] %}
   {% if author.name == "Lars Olesen" %}
-    {% include motionsplan/author.html author=author %}
+    {% include author-card.html author=author.author %}
   {% endif %}
 {% endfor %}
 
@@ -82,7 +82,7 @@ Vil du støtte sitet direkte, kan du [købe os en kop kaffe](https://www.buymeac
 {% for authors in featured_authors %}
   {% assign author=authors[1] %}
   {% if author.featured == true %}
-    {% include motionsplan/author.html author=author %}
+    {% include author-card.html author=author.author %}
   {% endif %}
 {% endfor %}
 

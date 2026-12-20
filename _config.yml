@@ -5,7 +5,7 @@
 # For technical reasons, this file is *NOT* reloaded automatically when you use
 # `jekyll serve`. If you change this file, please restart the server process.
 
-theme: minimal-mistakes-jekyll
+theme: minimal-craft
 minimal_mistakes_skin:   "default" # "air", "aqua", "contrast", "dark", "dirt", "neon", "mint", "plum" "sunrise"
 
 # Improvements of pictures
@@ -493,3 +493,26 @@ defaults:
       layout: webslides
       sitemap: false
       search: false
+
+
+author_card: true
+editorial_policy_url: "/om/redaktionelle-proces/"
+default_tool_category: "HealthAndFitnessApplication"
+
+comments:
+  provider: false # uden anførselstegn!
+
+# Midlertidig jQuery-bro KUN til din gamle assets/js/bundle.js
+after_footer_scripts:
+  - https://cdn.jsdelivr.net/npm/jquery@3.7.1/dist/jquery.min.js
+  - /assets/js/bundle.js
+
+card_badges:
+  beregner:          { label: "Beregner",          icon: "fas fa-calculator" }
+  værktøj:           { label: "Værktøj",           icon: "fas fa-tools" }
+  test:              { label: "Test",              icon: "fas fa-stopwatch" }
+  måling:            { label: "Måling",            icon: "fas fa-ruler" }
+  vurderingsværktøj: { label: "Vurderingsværktøj", icon: "fas fa-clipboard-check" }
+  begynder:          { label: "Begynder",          icon: "fas fa-star",          color: "#28a745" }
+  øvet:              { label: "Øvet",              icon: "fas fa-star-half-alt", color: "#ffc107" }
+  erfaren:           { label: "Erfaren",           icon: "fas fa-star-of-david", color: "#dc3545" }
