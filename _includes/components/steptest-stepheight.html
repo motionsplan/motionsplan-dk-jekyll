@@ -2,120 +2,6 @@
 {% assign desc_text = include.description | default: "Find den præcise bokshøjde ud fra din kropshøjde, køn eller aktivitetsniveau." %}
 {% assign preset_test = include.test | default: "auto" %}
 
-<style>
-  .mp-sh-card {
-    background: #ffffff;
-    border: 1.5px solid #e2e8f0;
-    border-radius: 16px;
-    padding: 1.25rem;
-    max-width: 680px;
-    margin: 0 auto 1.5rem auto;
-    box-shadow: 0 4px 20px rgba(0,0,0,0.05);
-    font-family: system-ui, -apple-system, sans-serif;
-    box-sizing: border-box;
-  }
-
-  .mp-sh-card * { box-sizing: border-box; }
-
-  .mp-sh-header {
-    border-bottom: 2px solid #e2e8f0;
-    padding-bottom: 0.85rem;
-    margin-bottom: 1.15rem;
-    display: flex;
-    justify-content: space-between;
-    align-items: flex-start;
-  }
-
-  .mp-sh-title {
-    font-size: 1.15rem;
-    font-weight: 800;
-    color: #0f172a;
-    margin: 0 0 4px 0;
-  }
-
-  .mp-sh-desc {
-    margin: 0;
-    font-size: 0.825rem;
-    color: #64748b;
-    font-weight: 500;
-  }
-
-  .mp-sh-flex-container {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.85rem;
-    align-items: flex-end;
-  }
-
-  .mp-sh-field {
-    flex: 1 1 130px;
-    min-width: 0;
-  }
-
-  .mp-sh-gender-field {
-    flex: 1.5 1 150px;
-    min-width: 150px;
-  }
-
-  .mp-sh-input, .mp-sh-select {
-    height: 42px !important;
-    border-radius: 8px !important;
-    text-align: center !important;
-    font-weight: 800 !important;
-    box-sizing: border-box !important;
-    padding: 0 8px !important;
-    border: 1.5px solid #cbd5e1 !important;
-    background: #ffffff !important;
-    margin: 0 !important;
-    width: 100% !important;
-    font-size: 0.9rem !important;
-    color: #0f172a !important;
-  }
-
-  .mp-sh-select {
-    text-align: left !important;
-    cursor: pointer !important;
-  }
-
-  .mp-sh-result-box {
-    background: #1e3a8a;
-    color: #ffffff;
-    border-radius: 12px;
-    padding: 1.15rem;
-    margin-top: 1.15rem;
-    text-align: center;
-    position: relative;
-  }
-
-  .mp-sh-result-val {
-    font-size: 2.8rem;
-    font-weight: 900;
-    line-height: 1;
-    color: #38bdf8;
-    margin: 0.25rem 0;
-  }
-
-  .mp-sh-result-note {
-    font-size: 0.775rem;
-    color: #93c5fd;
-    font-weight: 600;
-    line-height: 1.35;
-  }
-
-  .mp-sh-sync-badge {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.35rem;
-    background: rgba(255, 255, 255, 0.12);
-    border: 1px solid rgba(255, 255, 255, 0.25);
-    color: #f0f9ff;
-    font-size: 0.7rem;
-    font-weight: 700;
-    padding: 3px 10px;
-    border-radius: 20px;
-    margin-top: 0.65rem;
-  }
-</style>
 
 <div class="mp-sh-card js-sh-container" data-preset-test="{{ preset_test }}">
 
@@ -132,7 +18,7 @@
 
   <!-- 1. Vælg Test -->
   <div class="js-sh-test-select-wrapper" style="margin-bottom: 1rem;">
-    <label style="font-size: 0.75rem; font-weight: 800; color: #0f172a; display: block; margin-bottom: 0.35rem;">
+    <label style="font-size: 0.75rem; font-weight: 800; color: var(--mc-heading, #0f172a); display: block; margin-bottom: 0.35rem;">
       Vælg Steptest Protokol
     </label>
     <select class="mp-sh-select js-sh-test-select">
@@ -147,18 +33,18 @@
   </div>
 
   <!-- 2. Dynamiske Betingelser & Stamdata -->
-  <div style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 12px; padding: 1rem;">
-    <div style="font-size: 0.8rem; font-weight: 800; color: #334155; margin-bottom: 0.75rem;">
+  <div style="background: var(--mc-surface, #f8fafc); border: 1px solid var(--mc-border, #e2e8f0); border-radius: 12px; padding: 1rem;">
+    <div style="font-size: 0.8rem; font-weight: 800; color: var(--mc-text, #334155); margin-bottom: 0.75rem;">
       Indtast dine oplysninger
     </div>
 
     <div class="mp-sh-flex-container">
       <!-- Køn -->
       <div class="mp-sh-field mp-sh-gender-field js-sh-gender-wrapper">
-        <label style="font-size: 0.75rem; font-weight: 800; color: #0f172a; display: block; margin-bottom: 0.35rem;">
+        <label style="font-size: 0.75rem; font-weight: 800; color: var(--mc-heading, #0f172a); display: block; margin-bottom: 0.35rem;">
           Køn
         </label>
-        <div style="height: 42px; display: flex; background: #ffffff; border-radius: 8px; padding: 2px; border: 1.5px solid #cbd5e1; box-sizing: border-box; width: 100%;">
+        <div style="height: 42px; display: flex; background: var(--mc-surface-elevated, #ffffff); border-radius: 8px; padding: 2px; border: 1.5px solid var(--mc-border-strong, #cbd5e1); box-sizing: border-box; width: 100%;">
           <label style="flex: 1; margin: 0; position: relative; cursor: pointer;">
             <input type="radio" name="sh_gender" value="male" class="js-sh-input" checked style="display:none;">
             <div class="js-sh-label-male" style="height: 100%; display: flex; align-items: center; justify-content: center; font-size: 0.825rem; font-weight: 800; border-radius: 6px; transition: all 0.15s ease;">Mand</div>
@@ -172,23 +58,23 @@
 
       <!-- Kropshøjde -->
       <div class="mp-sh-field js-sh-height-wrapper">
-        <label style="font-size: 0.75rem; font-weight: 800; color: #0f172a; display: block; margin-bottom: 0.35rem;">
-          Kropshøjde <span style="font-weight: 600; color: #64748b; font-size: 0.7rem;">(cm)</span>
+        <label style="font-size: 0.75rem; font-weight: 800; color: var(--mc-heading, #0f172a); display: block; margin-bottom: 0.35rem;">
+          Kropshøjde <span style="font-weight: 600; color: var(--mc-text-muted, #64748b); font-size: 0.7rem;">(cm)</span>
         </label>
         <input type="number" name="sh_height" class="mp-sh-input js-sh-input" min="120" max="220" placeholder="180" value="180">
       </div>
 
       <!-- Alder -->
       <div class="mp-sh-field js-sh-age-wrapper">
-        <label style="font-size: 0.75rem; font-weight: 800; color: #0f172a; display: block; margin-bottom: 0.35rem;">
-          Alder <span style="font-weight: 600; color: #64748b; font-size: 0.7rem;">(år)</span>
+        <label style="font-size: 0.75rem; font-weight: 800; color: var(--mc-heading, #0f172a); display: block; margin-bottom: 0.35rem;">
+          Alder <span style="font-weight: 600; color: var(--mc-text-muted, #64748b); font-size: 0.7rem;">(år)</span>
         </label>
         <input type="number" name="sh_age" class="mp-sh-input js-sh-input" min="15" max="90" placeholder="40" value="40">
       </div>
 
       <!-- Aktivitetsniveau / Træningstilstand -->
       <div class="mp-sh-field js-sh-fitness-wrapper" style="flex: 1.5 1 180px; display: none;">
-        <label style="font-size: 0.75rem; font-weight: 800; color: #0f172a; display: block; margin-bottom: 0.35rem;">
+        <label style="font-size: 0.75rem; font-weight: 800; color: var(--mc-heading, #0f172a); display: block; margin-bottom: 0.35rem;">
           Aktivitetsniveau / Tilstand
         </label>
         <select name="sh_fitness" class="mp-sh-select js-sh-input">

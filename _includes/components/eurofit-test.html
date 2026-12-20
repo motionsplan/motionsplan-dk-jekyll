@@ -1,71 +1,3 @@
-<style>
-  /* ====== VANILLA CSS: EUROFIT DASHBOARD (DYNAMISKE ALDERSNORMER) ====== */
-  #euro-widget {
-    max-width: 840px; margin: 0 auto; font-family: inherit; color: #1e293b;
-    background: #ffffff; border: 1px solid #e2e8f0; border-radius: 16px;
-    padding: 24px; box-shadow: 0 4px 12px -2px rgba(0, 0, 0, 0.05); box-sizing: border-box;
-  }
-  #euro-widget * { box-sizing: border-box; }
-
-  /* Header & Setup */
-  .euro-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; }
-  .euro-main-title { font-size: 1.3rem; font-weight: 900; color: #0f172a; margin: 0; letter-spacing: -0.5px; }
-  
-  .euro-setup-card { background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 12px; padding: 14px 16px; margin-bottom: 20px; }
-  .euro-label { display: block; font-size: 0.75rem; font-weight: 700; color: #475569; margin-bottom: 4px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-  .euro-input { width: 100%; height: 36px; padding: 0 8px; border: 1px solid #cbd5e1; border-radius: 8px; font-size: 0.95rem; font-weight: 700; background: #fff; color: #1e293b; text-align: center; }
-
-  /* Toggle for Køn */
-  .euro-toggle-group { display: flex; background: #cbd5e1; border-radius: 8px; padding: 2px; height: 36px; }
-  .euro-toggle-btn { flex: 1; border: none; background: transparent; font-size: 0.8rem; font-weight: 700; color: #475569; border-radius: 6px; cursor: pointer; transition: all 0.15s; }
-  .euro-toggle-btn.active { background: #2563eb; color: #ffffff; box-shadow: 0 1px 3px rgba(0,0,0,0.15); }
-
-  /* 3x3 Grid */
-  .euro-grid-3x3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-bottom: 20px; }
-  @media (max-width: 768px) { .euro-grid-3x3 { grid-template-columns: repeat(2, 1fr); } }
-  @media (max-width: 500px) { .euro-grid-3x3 { grid-template-columns: 1fr; } }
-
-  /* Test Card */
-  .euro-card { background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 12px; padding: 14px; display: flex; flex-direction: column; transition: border-color 0.2s; }
-  .euro-card:hover { border-color: #94a3b8; }
-  .euro-card-title { font-size: 0.88rem; font-weight: 800; color: #0f172a; margin-bottom: 10px; border-bottom: 1px solid #e2e8f0; padding-bottom: 6px; }
-
-  /* Timers */
-  .euro-timer-box { display: flex; justify-content: space-between; align-items: center; background: #f1f5f9; border: 1px solid #cbd5e1; border-radius: 6px; padding: 4px 8px; margin-bottom: 10px; }
-  .euro-timer-display { font-size: 1.05rem; font-weight: 900; font-variant-numeric: tabular-nums; color: #0f172a; }
-  .euro-timer-controls { display: flex; gap: 4px; }
-  
-  .euro-btn-primary { border: none; background: #2563eb; color: #fff; border-radius: 4px; padding: 3px 8px; font-size: 0.68rem; font-weight: 800; cursor: pointer; transition: all 0.15s; display: inline-flex; align-items: center; gap: 4px; text-transform: uppercase; }
-  .euro-btn-primary:hover { background: #1d4ed8; }
-  .euro-btn-running { background: #ef4444 !important; }
-  .euro-btn-running:hover { background: #dc2626 !important; }
-  .euro-btn-icon { border: 1px solid #cbd5e1; background: #fff; color: #475569; border-radius: 4px; padding: 3px 6px; font-size: 0.68rem; font-weight: 700; cursor: pointer; }
-  .euro-btn-icon:hover { background: #e2e8f0; }
-
-  .euro-spacer { flex-grow: 1; }
-
-  /* Badges */
-  .euro-badge { display: inline-block; padding: 5px 8px; border-radius: 6px; font-weight: 800; font-size: 0.72rem; text-align: center; width: 100%; margin-top: 8px; }
-  .euro-badge-gray { background: #f1f5f9; color: #64748b; border: 1px solid #e2e8f0; }
-  .euro-badge-green { background: #dcfce7; color: #15803d; border: 1px solid #86efac; }
-  .euro-badge-yellow { background: #fef3c7; color: #b45309; border: 1px solid #fde68a; }
-  .euro-badge-red { background: #fee2e2; color: #b91c1c; border: 1px solid #fca5a5; }
-
-  /* Summary & Radar Section */
-  .euro-results-wrapper { background: #0f172a; border-radius: 14px; padding: 24px; display: flex; gap: 24px; align-items: center; color: #fff; flex-wrap: wrap; }
-  .euro-results-text { flex: 1; min-width: 250px; }
-  .euro-score-val { font-size: 2.2rem; font-weight: 900; color: #38bdf8; line-height: 1; margin-top: 8px; }
-  .euro-clear-btn { border: none; background: transparent; color: #94a3b8; font-size: 0.75rem; text-decoration: underline; cursor: pointer; margin-top: 16px; padding: 0; }
-  .euro-clear-btn:hover { color: #f87171; }
-  
-  .euro-radar-container { flex: 1; min-width: 300px; display: flex; justify-content: center; align-items: center; background: #1e293b; border-radius: 12px; padding: 16px; position: relative; }
-  #radar-svg { width: 100%; max-width: 320px; height: auto; }
-  
-  .euro-radar-legend { display: flex; gap: 12px; justify-content: center; margin-top: 12px; font-size: 0.75rem; font-weight: 700; color: #cbd5e1; }
-  .euro-legend-item { display: flex; align-items: center; gap: 6px; }
-  .euro-legend-color { width: 12px; height: 12px; border-radius: 3px; }
-</style>
-
 <div id="euro-widget">
 
   <div class="euro-header"><h3 class="euro-main-title">Eurofit Testbatteri</h3></div>
@@ -198,10 +130,10 @@
 
   <div class="euro-results-wrapper">
     <div class="euro-results-text">
-      <div style="font-size:0.8rem; text-transform:uppercase; font-weight:700; color:#94a3b8;">Fysiologisk Profil</div>
+      <div style="font-size: 0.8rem; text-transform: uppercase; font-weight: 700; color: var(--mc-text-muted, #64748b);">Fysiologisk Profil</div>
       <div style="font-size:1.15rem; font-weight:800; margin-top:4px;" id="euro-summary-text">Udfyld testfelterne ovenfor</div>
       <div class="euro-score-val" id="euro-score-count">0 / 9</div>
-      <div style="font-size:0.75rem; color:#94a3b8; margin-top:4px;">Gennemførte deltests</div>
+      <div style="font-size: 0.75rem; color: var(--mc-text-muted, #64748b); margin-top: 4px;">Gennemførte deltests</div>
       <button type="button" class="euro-clear-btn" onclick="clearAllData()">Ryd alle gemte data</button>
     </div>
     
@@ -210,8 +142,8 @@
         <svg id="radar-svg" viewBox="0 0 340 340"></svg>
       </div>
       <div class="euro-radar-legend">
-        <div class="euro-legend-item"><div class="euro-legend-color" style="background:#ef4444;"></div> Din Profil</div>
-        <div class="euro-legend-item"><div class="euro-legend-color" style="background:#10b981;"></div> Eurofit Gennemsnit</div>
+        <div class="euro-legend-item"><div class="euro-legend-color" style="background: #ef4444;"></div> Din Profil</div>
+        <div class="euro-legend-item"><div class="euro-legend-color" style="background: #10b981;"></div> Eurofit Gennemsnit</div>
       </div>
     </div>
   </div>

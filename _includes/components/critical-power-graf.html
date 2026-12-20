@@ -8,7 +8,7 @@
         Critical Power (CP): <span id="cp-val-watt">280</span> W
       </label>
       <input type="range" id="cp-watt" min="150" max="450" value="280" step="5">
-      <small style="color: #6b7280; font-size: 0.8rem;">Din aerobe tærskel i watt (uendelig kapacitet)</small>
+      <small style="color: var(--mc-text-muted, #64748b); font-size: 0.8rem;">Din aerobe tærskel i watt (uendelig kapacitet)</small>
     </div>
 
     <div class="cp-control-group">
@@ -16,20 +16,20 @@
         Anaerob Tank (W'): <span id="cp-val-wprime">20</span> kJ
       </label>
       <input type="range" id="cp-wprime" min="10" max="35" value="20" step="1">
-      <small style="color: #6b7280; font-size: 0.8rem;">Størrelsen på dit anaerobe batteri i kilojoule</small>
+      <small style="color: var(--mc-text-muted, #64748b); font-size: 0.8rem;">Størrelsen på dit anaerobe batteri i kilojoule</small>
     </div>
 
     <div class="cp-control-group">
       <label for="cp-scenario">
         Træningsscenario / Pas:
       </label>
-      <select id="cp-scenario" style="padding: 0.4rem; border-radius: 6px; border: 1px solid #d1d5db; font-size: 0.9rem;">
+      <select id="cp-scenario" style="padding: 0.4rem; border-radius: 6px; border: 1px solid var(--mc-border-strong, #cbd5e1); font-size: 0.9rem;">
         <option value="vo2max_intervals">4x3 min VO₂max Intervaller (120% CP)</option>
         <option value="micro_intervals">30/30s Micro-intervaller (135% CP)</option>
         <option value="breakaway">Løbsryk / Udbrud (500W ryk + over-CP tempo)</option>
         <option value="steady_break">Enkeltstart over CP (108% CP til udmattelse)</option>
       </select>
-      <small style="color: #6b7280; font-size: 0.8rem;">Vælg en belastningsprofil for at teste batteriet</small>
+      <small style="color: var(--mc-text-muted, #64748b); font-size: 0.8rem;">Vælg en belastningsprofil for at teste batteriet</small>
     </div>
   </div>
 
@@ -53,76 +53,6 @@
   </div>
 </div>
 
-<style>
-  .cp-widget {
-    margin: 2rem 0;
-    font-family: system-ui, -apple-system, sans-serif;
-    color: #1f2937;
-  }
-  .cp-card {
-    background: #ffffff;
-    padding: 1.5rem;
-    border-radius: 12px;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
-    margin-bottom: 1.5rem;
-    border: 1px solid #e5e7eb;
-  }
-  .cp-controls {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-    gap: 1.5rem;
-  }
-  .cp-control-group {
-    display: flex;
-    flex-direction: column;
-    gap: 0.4rem;
-  }
-  .cp-control-group label {
-    font-weight: 600;
-    font-size: 0.9rem;
-  }
-  .cp-control-group input[type=range] {
-    width: 100%;
-    cursor: pointer;
-  }
-  .cp-chart-container {
-    position: relative;
-    height: 400px;
-    width: 100%;
-  }
-  .cp-metrics {
-    display: flex;
-    gap: 1rem;
-    margin-top: 1.5rem;
-  }
-  .cp-metric-card {
-    flex: 1;
-    background: #f9fafb;
-    padding: 1rem;
-    border-radius: 8px;
-    text-align: center;
-    border-top: 4px solid #3b82f6;
-  }
-  .cp-metric-card.cp-battery-card {
-    border-top-color: #ef4444;
-  }
-  .cp-metric-value {
-    font-size: 1.5rem;
-    font-weight: 700;
-    margin-top: 0.25rem;
-  }
-  .cp-tte-card .cp-metric-value {
-    color: #3b82f6;
-  }
-  .cp-battery-card .cp-metric-value {
-    color: #ef4444;
-  }
-  @media (max-width: 600px) {
-    .cp-metrics {
-      flex-direction: column;
-    }
-  }
-</style>
 
 <script>
 (function() {

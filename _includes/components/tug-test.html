@@ -1,147 +1,5 @@
 <!-- _includes/calc/tug-test.html -->
 
-<style>
-  .mp-tug-card {
-    background: #ffffff;
-    border: 2px solid #e2e8f0;
-    border-radius: 16px;
-    padding: 20px;
-    max-width: 720px;
-    width: 100% !important;
-    margin: 1.5rem auto;
-    font-family: system-ui, -apple-system, sans-serif;
-    box-shadow: 0 8px 24px rgba(0,0,0,0.06);
-    box-sizing: border-box;
-    position: relative;
-  }
-
-  .mp-tug-header {
-    display: flex;
-    justify-content: space-between;
-    align-items: flex-start;
-    border-bottom: 2px solid #f1f3f5;
-    padding-bottom: 12px;
-    margin-bottom: 14px;
-  }
-  .mp-tug-title { margin: 0 0 4px 0; font-size: 1.15rem; font-weight: 800; color: #0f172a; }
-  .mp-tug-subtitle { margin: 0; font-size: 0.8rem; color: #64748b; line-height: 1.35; }
-
-  /* MODE SELECTOR */
-  .mp-tug-mode-toggle {
-    display: flex;
-    gap: 4px;
-    background: #f1f5f9;
-    padding: 4px;
-    border-radius: 10px;
-    margin-bottom: 14px;
-    border: 1px solid #cbd5e1;
-    width: 100%;
-  }
-  .mp-tug-mode-btn {
-    flex: 1;
-    border: none;
-    padding: 8px 10px;
-    border-radius: 7px;
-    font-size: 0.775rem;
-    font-weight: 800;
-    cursor: pointer;
-    background: transparent;
-    color: #64748b;
-    transition: all 0.15s ease;
-  }
-  .mp-tug-mode-btn.active {
-    background: #ffffff;
-    color: #0f172a;
-    box-shadow: 0 2px 4px rgba(0,0,0,0.06);
-  }
-
-  /* STOPUR DISPLAY */
-  .mp-tug-timer-box {
-    background: #0f172a;
-    border-radius: 12px;
-    padding: 1rem;
-    text-align: center;
-    color: #ffffff;
-    margin-bottom: 1rem;
-  }
-  .mp-tug-timer-digits {
-    font-family: monospace;
-    font-size: 3.2rem;
-    font-weight: 900;
-    color: #38bdf8;
-    letter-spacing: 0.05em;
-    line-height: 1;
-    margin: 0.25rem 0;
-  }
-
-  .mp-tug-input {
-    height: 38px;
-    border-radius: 8px;
-    border: 1.5px solid #cbd5e1;
-    text-align: center;
-    font-weight: 800;
-    font-size: 0.85rem;
-    box-sizing: border-box;
-    width: 100%;
-  }
-
-  /* BUTTONS */
-  .btn--primary { background: #2563eb; color: #ffffff; }
-  .btn--stop { background: #dc2626; color: #ffffff; }
-  .btn--reset { background: #cbd5e1; color: #334155; }
-  .btn--action { background: #16a34a; color: #ffffff; }
-
-  /* BANE ILLUSTRATION (SVG) */
-  .mp-tug-illustration {
-    background: #f8fafc;
-    border: 1.5px solid #e2e8f0;
-    border-radius: 12px;
-    padding: 10px;
-    margin-bottom: 1.25rem;
-    text-align: center;
-  }
-
-  /* STATUS BADGE */
-  .mp-tug-status-badge {
-    padding: 8px 12px;
-    border-radius: 8px;
-    font-weight: 800;
-    font-size: 0.9rem;
-    text-align: center;
-    margin-bottom: 1rem;
-  }
-
-  /* TABLE LOG */
-  .mp-tug-log-table {
-    width: 100% !important;
-    border-collapse: collapse;
-    font-size: 0.825rem;
-    margin-top: 0.5rem;
-  }
-  .mp-tug-log-table th { background: #f1f5f9; color: #475569; padding: 8px; text-align: left; font-weight: 800; border-bottom: 1.5px solid #cbd5e1; }
-  .mp-tug-log-table td { padding: 8px; border-bottom: 1px solid #e2e8f0; color: #0f172a; font-weight: 600; vertical-align: middle; }
-
-  /* MODAL REDIGERING */
-  .mp-tug-modal {
-    display: none;
-    position: absolute;
-    top: 0; left: 0; right: 0; bottom: 0;
-    background: rgba(15, 23, 42, 0.7);
-    z-index: 50;
-    border-radius: 16px;
-    align-items: center;
-    justify-content: center;
-    padding: 1rem;
-  }
-  .mp-tug-modal-card {
-    background: #ffffff;
-    border-radius: 12px;
-    padding: 1.25rem;
-    width: 100%;
-    max-width: 450px;
-    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.2);
-  }
-</style>
 
 <div class="mp-tug-card" data-calculator="tug-test">
   
@@ -165,7 +23,7 @@
 
   <!-- BANE ILLUSTRATION (3M COURSE) -->
   <div class="mp-tug-illustration">
-    <div style="font-size: 0.725rem; font-weight: 800; color: #475569; margin-bottom: 6px; text-transform: uppercase;">Testopstilling (3 Meters Bane)</div>
+    <div style="font-size: 0.725rem; font-weight: 800; color: var(--mc-text-muted, #64748b); margin-bottom: 6px; text-transform: uppercase;">Testopstilling (3 Meters Bane)</div>
     <svg width="100%" height="90" viewBox="0 0 500 90" style="max-width: 480px; margin: 0 auto; display: block;">
       <!-- Gulvlinje -->
       <line x1="40" y1="70" x2="460" y2="70" stroke="#cbd5e1" stroke-width="2" stroke-dasharray="4,4"/>
@@ -201,7 +59,7 @@
 
   <!-- DIGITALT STOPUR -->
   <div class="mp-tug-timer-box">
-    <div style="font-size: 0.725rem; font-weight: 800; color: #94a3b8; text-transform: uppercase;">Stopur / Måltid</div>
+    <div style="font-size: 0.725rem; font-weight: 800; color: var(--mc-text-muted, #64748b); text-transform: uppercase;">Stopur / Måltid</div>
     <div class="js-tug-timer-display mp-tug-timer-digits">00:00.00</div>
     <div style="display: flex; gap: 8px; justify-content: center; margin-top: 8px;" data-html2canvas-ignore="true">
       <button type="button" class="js-tug-start-btn btn--primary" style="padding: 8px 16px; border-radius: 6px; font-weight: 800; border: none; cursor: pointer;">▶️ Start</button>
@@ -211,20 +69,20 @@
   </div>
 
   <!-- INDTASTNINGS ZONE FOR AKTUELE TEST -->
-  <div style="background: #f8fafc; border: 1.5px solid #e2e8f0; border-radius: 12px; padding: 1rem; margin-bottom: 1.25rem;">
-    <h4 style="margin: 0 0 0.75rem 0; font-size: 0.85rem; font-weight: 800; color: #0f172a;">Indtast stamdata og tid</h4>
+  <div style="background: var(--mc-surface, #f8fafc); border: 1.5px solid var(--mc-border, #e2e8f0); border-radius: 12px; padding: 1rem; margin-bottom: 1.25rem;">
+    <h4 style="margin: 0 0 0.75rem 0; font-size: 0.85rem; font-weight: 800; color: var(--mc-heading, #0f172a);">Indtast stamdata og tid</h4>
 
     <div style="display: flex; flex-wrap: wrap; gap: 0.75rem; margin-bottom: 0.75rem;">
       <div style="flex: 1.2; min-width: 120px;">
-        <label style="font-size: 0.725rem; font-weight: 800; color: #475569; display: block; margin-bottom: 2px;">Navn / ID</label>
+        <label style="font-size: 0.725rem; font-weight: 800; color: var(--mc-text-muted, #64748b); display: block; margin-bottom: 2px;">Navn / ID</label>
         <input type="text" class="js-tug-input-name mp-tug-input" placeholder="fx Ole Hansen" style="text-align: left; padding-left: 8px;">
       </div>
       <div style="flex: 0.7; min-width: 70px;">
-        <label style="font-size: 0.725rem; font-weight: 800; color: #475569; display: block; margin-bottom: 2px;">Alder</label>
+        <label style="font-size: 0.725rem; font-weight: 800; color: var(--mc-text-muted, #64748b); display: block; margin-bottom: 2px;">Alder</label>
         <input type="number" class="js-tug-input-age mp-tug-input" min="10" max="110" value="72">
       </div>
       <div style="flex: 0.8; min-width: 80px;">
-        <label style="font-size: 0.725rem; font-weight: 800; color: #475569; display: block; margin-bottom: 2px;">Køn</label>
+        <label style="font-size: 0.725rem; font-weight: 800; color: var(--mc-text-muted, #64748b); display: block; margin-bottom: 2px;">Køn</label>
         <select class="js-tug-input-gender mp-tug-input">
           <option value="male">Mand</option>
           <option value="female">Kvinde</option>
@@ -235,18 +93,18 @@
     <!-- TIDER FOR SINGLE OG DUAL TASK -->
     <div style="display: flex; flex-wrap: wrap; gap: 0.75rem; margin-bottom: 1rem;">
       <div style="flex: 1; min-width: 110px;">
-        <label style="font-size: 0.725rem; font-weight: 800; color: #475569; display: block; margin-bottom: 2px;">Standard TUG (sek)</label>
+        <label style="font-size: 0.725rem; font-weight: 800; color: var(--mc-text-muted, #64748b); display: block; margin-bottom: 2px;">Standard TUG (sek)</label>
         <input type="number" class="js-tug-input-single mp-tug-input" step="0.01" min="1" max="120" placeholder="fx 9.50">
       </div>
 
       <div class="js-dual-input-container" style="flex: 1; min-width: 110px; display: none;">
-        <label class="js-dual-label" style="font-size: 0.725rem; font-weight: 800; color: #475569; display: block; margin-bottom: 2px;">Dual Task Tid (sek)</label>
+        <label class="js-dual-label" style="font-size: 0.725rem; font-weight: 800; color: var(--mc-text-muted, #64748b); display: block; margin-bottom: 2px;">Dual Task Tid (sek)</label>
         <input type="number" class="js-tug-input-dual mp-tug-input" step="0.01" min="1" max="120" placeholder="fx 12.30">
       </div>
     </div>
 
     <!-- VURDERING / RESULTAT KORT -->
-    <div class="js-tug-eval-badge mp-tug-status-badge" style="background: #e2e8f0; color: #475569;">
+    <div class="js-tug-eval-badge mp-tug-status-badge" style="background: var(--mc-border, #e2e8f0); color: var(--mc-text-muted, #64748b);">
       Indtast tid for at se faldrisiko-vurdering
     </div>
 
@@ -257,9 +115,9 @@
   </div>
 
   <!-- RESULTATLOG TABEL -->
-  <div class="js-tug-log-wrapper" style="display: none; border-top: 1.5px dashed #cbd5e1; padding-top: 1rem;">
+  <div class="js-tug-log-wrapper" style="display: none; border-top: 1.5px dashed var(--mc-border-strong, #cbd5e1); padding-top: 1rem;">
     <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.5rem;">
-      <strong style="font-size: 0.85rem; color: #0f172a;">📋 Gemte TUG Testresultater</strong>
+      <strong style="font-size: 0.85rem; color: var(--mc-heading, #0f172a);">📋 Gemte TUG Testresultater</strong>
       <button type="button" class="js-tug-clear-log" style="background: none; border: none; font-size: 0.725rem; font-weight: 800; color: #ef4444; cursor: pointer;">Nulstil liste</button>
     </div>
     <div style="overflow-x: auto;">
@@ -284,22 +142,22 @@
   <div class="js-tug-modal mp-tug-modal">
     <div class="mp-tug-modal-card">
       <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.85rem;">
-        <h4 style="margin:0; font-size:0.95rem; font-weight:800; color:#0f172a;">Redigér TUG Testresultat</h4>
-        <button type="button" class="js-modal-close" style="background:none; border:none; font-size:1.2rem; cursor:pointer; color:#64748b;">✖</button>
+        <h4 style="margin: 0; font-size: 0.95rem; font-weight: 800; color: var(--mc-heading, #0f172a);">Redigér TUG Testresultat</h4>
+        <button type="button" class="js-modal-close" style="background: none; border: none; font-size: 1.2rem; cursor: pointer; color: var(--mc-text-muted, #64748b);">✖</button>
       </div>
 
       <div style="display: flex; flex-direction: column; gap: 0.65rem; margin-bottom: 1.25rem;">
         <div>
-          <label style="font-size: 0.725rem; font-weight: 800; color: #475569;">Navn / ID</label>
+          <label style="font-size: 0.725rem; font-weight: 800; color: var(--mc-text-muted, #64748b);">Navn / ID</label>
           <input type="text" class="js-modal-name mp-tug-input" style="text-align: left; padding-left: 8px;">
         </div>
         <div style="display: flex; gap: 0.5rem;">
           <div style="flex: 1;">
-            <label style="font-size: 0.725rem; font-weight: 800; color: #475569;">Alder</label>
+            <label style="font-size: 0.725rem; font-weight: 800; color: var(--mc-text-muted, #64748b);">Alder</label>
             <input type="number" class="js-modal-age mp-tug-input">
           </div>
           <div style="flex: 1;">
-            <label style="font-size: 0.725rem; font-weight: 800; color: #475569;">Køn</label>
+            <label style="font-size: 0.725rem; font-weight: 800; color: var(--mc-text-muted, #64748b);">Køn</label>
             <select class="js-modal-gender mp-tug-input">
               <option value="male">Mand</option>
               <option value="female">Kvinde</option>
@@ -308,11 +166,11 @@
         </div>
         <div style="display: flex; gap: 0.5rem;">
           <div style="flex: 1;">
-            <label style="font-size: 0.725rem; font-weight: 800; color: #475569;">Standard TUG (s)</label>
+            <label style="font-size: 0.725rem; font-weight: 800; color: var(--mc-text-muted, #64748b);">Standard TUG (s)</label>
             <input type="number" step="0.01" class="js-modal-single mp-tug-input">
           </div>
           <div style="flex: 1;">
-            <label style="font-size: 0.725rem; font-weight: 800; color: #475569;">Dual Task (s)</label>
+            <label style="font-size: 0.725rem; font-weight: 800; color: var(--mc-text-muted, #64748b);">Dual Task (s)</label>
             <input type="number" step="0.01" class="js-modal-dual mp-tug-input">
           </div>
         </div>

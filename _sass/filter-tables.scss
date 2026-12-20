@@ -1,0 +1,628 @@
+/* ==========================================================================
+   MOTIONSPLAN FILTERTABELLER & ANATOMITABELLER (Fase 3e — 15 filer)
+   100% Scoped + Fuld Minimal Craft Light/Dark Mode
+   Importeres automatisk via _sass/timers.scss (0 ændringer i main.scss)
+   ========================================================================== */
+
+table#muscles .joint {
+  background-color: darkgoldenrod;
+  color: #ffffff;
+}
+
+#activityTable {
+  border-collapse: collapse;
+  width: 100%;
+  max-width: 900px;
+  margin-top: 1em;
+}
+
+#activityTable th, #activityTable td {
+  padding: 8px;
+  border: 1px solid var(--mc-border-strong, #cbd5e1);
+  text-align: left;
+}
+
+#activityTable input[type="number"] {
+  width: 80px;
+}
+
+#activityTable select {
+  width: 220px;
+}
+
+#euro-norm-widget {
+  max-width: 840px;
+  margin: 2rem auto;
+  font-family: inherit;
+  color: var(--mc-heading, #0f172a);
+  background: var(--mc-surface-elevated, #ffffff);
+  border: 1px solid var(--mc-border, #e2e8f0);
+  border-radius: 12px;
+  box-shadow: 0 4px 12px -2px rgba(0, 0, 0, 0.05);
+  overflow: hidden;
+}
+
+#euro-norm-widget * {
+  box-sizing: border-box;
+}
+
+#euro-norm-widget .euro-norm-toolbar {
+  background: var(--mc-surface, #f8fafc);
+  padding: 16px 20px;
+  border-bottom: 1px solid var(--mc-border, #e2e8f0);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+#euro-norm-widget .euro-norm-title {
+  font-size: 1.1rem;
+  font-weight: 900;
+  margin: 0;
+  color: var(--mc-heading, #0f172a);
+}
+
+#euro-norm-widget .euro-norm-controls {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+#euro-norm-widget .euro-norm-toggle-group {
+  display: inline-flex;
+  background: #cbd5e1;
+  border-radius: 8px;
+  padding: 2px;
+  flex-wrap: wrap;
+}
+
+#euro-norm-widget .euro-norm-toggle-btn {
+  padding: 6px 12px;
+  border: none;
+  background: transparent;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--mc-text-muted, #64748b);
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.15s;
+  white-space: nowrap;
+}
+
+#euro-norm-widget .euro-norm-toggle-btn:hover {
+  color: var(--mc-heading, #0f172a);
+}
+
+#euro-norm-widget .euro-norm-toggle-btn.active {
+  background: #2563eb;
+  color: #ffffff;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.15);
+}
+
+#euro-norm-widget .euro-norm-table-container {
+  width: 100%;
+  overflow-x: auto;
+}
+
+#euro-norm-widget .euro-norm-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 0.9rem;
+}
+
+#euro-norm-widget .euro-norm-table th {
+  background: #0f172a;
+  color: #fff;
+  font-weight: 700;
+  padding: 12px 16px;
+  white-space: nowrap;
+}
+
+#euro-norm-widget .euro-norm-table td {
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--mc-border, #e2e8f0);
+  font-weight: 600;
+  color: var(--mc-text, #334155);
+}
+
+#euro-norm-widget .euro-norm-table tr:last-child td {
+  border-bottom: none;
+}
+
+#euro-norm-widget .euro-norm-table tr:hover {
+  background: var(--mc-surface-muted, #f1f5f9);
+}
+
+#euro-norm-widget .euro-col-test {
+  font-weight: 800 !important;
+  color: var(--mc-heading, #0f172a) !important;
+}
+
+#euro-norm-widget .euro-col-low {
+  color: var(--mp-danger-text) !important;
+}
+
+#euro-norm-widget .euro-col-mid {
+  color: var(--mp-warning-text) !important;
+}
+
+#euro-norm-widget .euro-col-high {
+  color: var(--mp-success-text) !important;
+}
+
+#euro-norm-widget .euro-th-low {
+  border-bottom: 4px solid #ef4444;
+}
+
+#euro-norm-widget .euro-th-mid {
+  border-bottom: 4px solid #f59e0b;
+}
+
+#euro-norm-widget .euro-th-high {
+  border-bottom: 4px solid #10b981;
+}
+
+.calc-table-widget,
+.tpl-table-widget,
+.test-table-widget {
+  margin: 1.5rem 0;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+.calc-table-widget .calc-search-bar,
+.tpl-table-widget .calc-search-bar,
+.test-table-widget .test-search-bar {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.calc-table-widget .calc-input-wrapper,
+.tpl-table-widget .calc-input-wrapper,
+.test-table-widget .search-input-wrapper {
+  position: relative;
+  flex: 1;
+  display: flex;
+  align-items: center;
+  width: 100%;
+}
+
+.calc-table-widget .calc-svg-icon,
+.tpl-table-widget .calc-svg-icon,
+.test-table-widget .search-svg-icon {
+  position: absolute;
+  left: 14px;
+  pointer-events: none;
+  z-index: 2;
+  transition: stroke 0.2s;
+}
+
+.calc-table-widget .calc-filter-input,
+.tpl-table-widget .calc-filter-input,
+.test-table-widget .filter-table-input {
+  width: 100%;
+  height: 46px;
+  padding: 0 16px 0 42px !important;
+  border: 1px solid var(--mc-border-strong, #cbd5e1);
+  border-radius: 10px;
+  font-size: 0.95rem;
+  color: var(--mc-heading, #0f172a);
+  background: var(--mc-bg, #ffffff);
+  box-shadow: 0 1px 2px rgba(0,0,0,0.04);
+  transition: all 0.2s ease;
+  box-sizing: border-box;
+}
+
+.calc-table-widget .calc-filter-input:focus,
+.tpl-table-widget .calc-filter-input:focus,
+.test-table-widget .filter-table-input:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+.calc-table-widget .calc-filter-input:focus + .calc-svg-icon, .calc-table-widget .calc-input-wrapper:focus-within .calc-svg-icon,
+.tpl-table-widget .calc-filter-input:focus + .calc-svg-icon, .tpl-table-widget .calc-input-wrapper:focus-within .calc-svg-icon {
+  stroke: #2563eb;
+}
+
+.calc-table-widget .calc-toggle-btn,
+.tpl-table-widget .calc-toggle-btn,
+.test-table-widget .toggle-table-btn {
+  height: 46px;
+  padding: 0 18px;
+  background: var(--mc-surface, #f8fafc);
+  border: 1px solid var(--mc-border-strong, #cbd5e1);
+  border-radius: 10px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--mc-text, #334155);
+  cursor: pointer;
+  white-space: nowrap;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.04);
+  transition: all 0.2s ease;
+  box-sizing: border-box;
+}
+
+.calc-table-widget .calc-toggle-btn:hover,
+.tpl-table-widget .calc-toggle-btn:hover,
+.test-table-widget .toggle-table-btn:hover {
+  background: var(--mc-surface-muted, #f1f5f9);
+  border-color: #94a3b8;
+  color: var(--mc-heading, #0f172a);
+}
+
+.calc-table-widget .calc-btn-arrow,
+.tpl-table-widget .calc-btn-arrow,
+.test-table-widget .btn-arrow {
+  font-size: 0.75rem;
+  color: var(--mc-text-muted, #64748b);
+  transition: transform 0.2s;
+}
+
+.calc-table-widget .calc-pills-wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 10px;
+}
+
+.calc-table-widget .calc-pill-btn {
+  background: var(--mc-surface-muted, #f1f5f9);
+  border: 1px solid var(--mc-border-strong, #cbd5e1);
+  border-radius: 20px;
+  padding: 5px 12px;
+  font-size: 0.82rem;
+  font-weight: 500;
+  color: var(--mc-text-muted, #64748b);
+  cursor: pointer;
+  transition: all 0.2s ease;
+  user-select: none;
+}
+
+.calc-table-widget .calc-pill-btn:hover,
+.program-filter-container .program-pill-btn:hover,
+.workout-filter-container .workout-pill-btn:hover {
+  background: var(--mc-border, #e2e8f0);
+  color: var(--mc-heading, #0f172a);
+}
+
+.calc-table-widget .calc-pill-btn.active,
+.program-filter-container .program-pill-btn.active,
+.workout-filter-container .workout-pill-btn.active {
+  background: #2563eb;
+  border-color: #2563eb;
+  color: #ffffff;
+}
+
+.calc-table-widget .calc-table-wrapper,
+.tpl-table-widget .calc-table-wrapper {
+  background: var(--mc-surface-elevated, #ffffff);
+  border: 1px solid var(--mc-border, #e2e8f0);
+  border-radius: 12px;
+  overflow-x: auto;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.03);
+  margin-top: 12px;
+}
+
+.calc-table-widget .calc-table,
+.tpl-table-widget .calc-table {
+  width: 100% !important;
+  display: table !important;
+  table-layout: fixed;
+  border-collapse: collapse;
+  margin: 0;
+  font-size: 0.95rem;
+}
+
+.calc-table-widget .calc-table th, .calc-table-widget .calc-table td,
+.tpl-table-widget .calc-table th, .tpl-table-widget .calc-table td {
+  padding: 12px 16px;
+  text-align: left;
+  border-bottom: 1px solid var(--mc-border, #e2e8f0);
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+  box-sizing: border-box;
+}
+
+.calc-table-widget .calc-table th,
+.tpl-table-widget .calc-table th,
+.test-table-widget .filter-table th {
+  background: var(--mc-surface, #f8fafc);
+  font-weight: 700;
+  color: var(--mc-heading, #0f172a);
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.calc-table-widget .calc-table tr:hover td,
+.tpl-table-widget .calc-table tr:hover td,
+.test-table-widget .filter-table tr:hover td {
+  background: var(--mc-surface, #f8fafc);
+}
+
+.calc-table-widget .calc-no-results-msg,
+.tpl-table-widget .calc-no-results-msg,
+.test-table-widget .no-results-msg {
+  padding: 24px;
+  text-align: center;
+  color: var(--mc-text-muted, #64748b);
+  font-style: italic;
+}
+
+.program-filter-container,
+.workout-filter-container {
+  margin: 1.5rem 0;
+}
+
+.program-filter-container .program-filter-bar,
+.workout-filter-container .workout-filter-bar {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  margin-bottom: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.program-filter-container .program-search-wrapper,
+.workout-filter-container .workout-search-wrapper {
+  position: relative;
+  flex: 1 1 300px;
+}
+
+.program-filter-container .program-search-wrapper .search-icon,
+.workout-filter-container .workout-search-wrapper .search-icon {
+  position: absolute;
+  left: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  align-items: center;
+  pointer-events: none;
+}
+
+.program-filter-container .program-search-input {
+  width: 100%;
+  padding: 10px 16px 10px 40px;
+  border: 1px solid var(--mc-border-strong, #cbd5e1);
+  border-radius: 10px;
+  font-size: 0.95rem;
+  outline: none;
+  background-color: var(--mc-bg, #ffffff);
+  color: #1f2937;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.03);
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+  box-sizing: border-box;
+}
+
+.program-filter-container .program-search-input:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.15);
+}
+
+.program-filter-container .program-select-wrapper,
+.workout-filter-container .workout-select-wrapper {
+  flex: 0 0 auto;
+}
+
+.program-filter-container .program-category-select,
+.workout-filter-container .workout-category-select {
+  padding: 10px 36px 10px 16px;
+  border: 1px solid var(--mc-border-strong, #cbd5e1);
+  border-radius: 10px;
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: #1f2937;
+  background-color: var(--mc-surface, #f8fafc);
+  cursor: pointer;
+  outline: none;
+  appearance: none;
+  background-image: var(--mp-select-arrow);
+  background-repeat: no-repeat;
+  background-position: right 14px center;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.03);
+}
+
+.program-filter-container .program-pills-wrapper,
+.workout-filter-container .workout-pills-wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 0.75rem;
+}
+
+.program-filter-container .program-pill-btn {
+  background: var(--mc-surface-muted, #f1f5f9);
+  border: 1px solid var(--mc-border-strong, #cbd5e1);
+  border-radius: 20px;
+  padding: 5px 12px;
+  font-size: 0.82rem;
+  font-weight: 500;
+  color: var(--mc-text, #334155);
+  cursor: pointer;
+  transition: all 0.2s ease;
+  user-select: none;
+}
+
+.program-filter-container .program-prompt-hint,
+.workout-filter-container .workout-prompt-hint {
+  margin-bottom: 1rem;
+  font-style: italic;
+}
+
+.program-filter-container .program-table-wrapper {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.program-filter-container .program-table {
+  width: 100% !important;
+  display: table !important;
+  table-layout: fixed;
+  border-collapse: collapse;
+}
+
+.program-filter-container .program-table th, .program-filter-container .program-table td {
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+  box-sizing: border-box;
+  padding: 10px 12px;
+}
+
+.program-filter-container .program-badge {
+  display: inline-block;
+  padding: 0.2rem 0.6rem;
+  border-radius: 6px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.program-filter-container .tag-løb,
+.workout-filter-container .tag-roning {
+  background-color: var(--mp-primary-soft);
+  color: var(--mp-primary-text);
+}
+
+.program-filter-container .tag-gang,
+.workout-filter-container .tag-kropsvægt {
+  background-color: var(--mp-success-soft);
+  color: var(--mp-success-text);
+}
+
+.program-filter-container .tag-cykling,
+.workout-filter-container .tag-løb {
+  background-color: var(--mp-orange-soft);
+  color: var(--mp-orange-text);
+}
+
+.program-filter-container .tag-styrke,
+.workout-filter-container .tag-crossfit {
+  background-color: var(--mp-purple-soft);
+  color: var(--mp-purple-text);
+}
+
+.test-table-widget .filter-category-select {
+  height: 46px;
+  padding: 0 12px;
+  border: 1px solid var(--mc-border-strong, #cbd5e1);
+  border-radius: 10px;
+  font-size: 0.9rem;
+  color: var(--mc-text, #334155);
+  background: var(--mc-bg, #ffffff);
+  cursor: pointer;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.04);
+}
+
+.test-table-widget .test-filter-pills {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-top: 10px;
+}
+
+.test-table-widget .pill-btn {
+  background: var(--mc-border, #e2e8f0);
+  border: none;
+  border-radius: 20px;
+  padding: 6px 14px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--mc-text-muted, #64748b);
+  cursor: pointer;
+  transition: all 0.2s ease;
+  user-select: none;
+}
+
+.test-table-widget .pill-btn:hover {
+  background: #cbd5e1;
+  color: var(--mc-heading, #0f172a);
+}
+
+.test-table-widget .pill-btn.active {
+  background: #2563eb;
+  color: #ffffff;
+}
+
+.test-table-widget .filter-table-wrapper {
+  background: var(--mc-surface-elevated, #ffffff);
+  border: 1px solid var(--mc-border, #e2e8f0);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.03);
+  margin-top: 12px;
+}
+
+.test-table-widget .filter-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0;
+  font-size: 0.95rem;
+}
+
+.test-table-widget .filter-table th, .test-table-widget .filter-table td {
+  padding: 12px 16px;
+  text-align: left;
+  border-bottom: 1px solid var(--mc-border, #e2e8f0);
+}
+
+.workout-filter-container .workout-search-input {
+  width: 100%;
+  padding: 10px 16px 10px 40px;
+  border: 1px solid var(--mc-border-strong, #cbd5e1);
+  border-radius: 10px;
+  font-size: 0.95rem;
+  outline: none;
+  background-color: var(--mc-bg, #ffffff);
+  color: #1f2937;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.03);
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.workout-filter-container .workout-search-input:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+.workout-filter-container .workout-pill-btn {
+  background: var(--mc-surface-muted, #f1f5f9);
+  border: 1px solid var(--mc-border-strong, #cbd5e1);
+  border-radius: 20px;
+  padding: 5px 12px;
+  font-size: 0.82rem;
+  font-weight: 500;
+  color: var(--mc-text, #334155);
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.workout-filter-container .workout-badge {
+  display: inline-block;
+  padding: 0.2rem 0.6rem;
+  border-radius: 6px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+@media (min-width: 800px) {
+  #euro-norm-widget .euro-norm-toolbar { flex-direction: row; justify-content: space-between; align-items: center; }
+}
+
+@media (max-width: 640px) {
+  .calc-table-widget .calc-search-bar { flex-direction: column; }
+  .calc-table-widget .calc-toggle-btn { width: 100%; justify-content: center; }
+  .tpl-table-widget .calc-search-bar { flex-direction: column; }
+  .tpl-table-widget .calc-toggle-btn { width: 100%; justify-content: center; }
+}
+
+@media (max-width: 768px) {
+  .test-table-widget .test-search-bar { flex-direction: column; }
+  .test-table-widget .filter-category-select { width: 100%; }
+  .test-table-widget .toggle-table-btn { width: 100%; justify-content: center; }
+}

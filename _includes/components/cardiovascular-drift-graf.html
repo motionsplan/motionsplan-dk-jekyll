@@ -6,28 +6,28 @@
     <div class="cd-control-group">
       <label for="cd-intensity">Arbejdsintensitet: <span id="cd-val-intensity">65% VO₂max (Zone 2)</span></label>
       <input type="range" id="cd-intensity" min="55" max="85" value="65" step="5">
-      <small style="color: #6b7280; font-size: 0.8rem;">Højere intensitet giver mere kropsvarme og hurtigere drift</small>
+      <small style="color: var(--mc-text-muted, #64748b); font-size: 0.8rem;">Højere intensitet giver mere kropsvarme og hurtigere drift</small>
     </div>
 
     <div class="cd-control-group">
       <label for="cd-temp">Temperatur & Varme: <span id="cd-val-temp">18</span> °C</label>
       <input type="range" id="cd-temp" min="10" max="32" value="18" step="1">
-      <small style="color: #6b7280; font-size: 0.8rem;">Varme over 15–18°C kræver ekstra blod afkøling i huden</small>
+      <small style="color: var(--mc-text-muted, #64748b); font-size: 0.8rem;">Varme over 15–18°C kræver ekstra blod afkøling i huden</small>
     </div>
 
     <div class="cd-control-group">
       <label for="cd-fluid">Væskeindtag undervejs: <span id="cd-val-fluid">400</span> mL / t</label>
       <input type="range" id="cd-fluid" min="0" max="800" value="400" step="50">
-      <small style="color: #6b7280; font-size: 0.8rem;">Beskytter blodvolumen og bevarer hjertets slagvolumen</small>
+      <small style="color: var(--mc-text-muted, #64748b); font-size: 0.8rem;">Beskytter blodvolumen og bevarer hjertets slagvolumen</small>
     </div>
 
     <div class="cd-control-group">
       <label for="cd-carbs">Energi- / Glykogenstatus:</label>
-      <select id="cd-carbs" style="padding: 0.4rem; border-radius: 6px; border: 1px solid #d1d5db; font-size: 0.9rem;">
+      <select id="cd-carbs" style="padding: 0.4rem; border-radius: 6px; border: 1px solid var(--mc-border-strong, #cbd5e1); font-size: 0.9rem;">
         <option value="fueled" selected>Optanket (Sukker undervejs)</option>
         <option value="depleted">Fastende / Tømmes efter 60 min</option>
       </select>
-      <small style="color: #6b7280; font-size: 0.8rem;">Glykogentømning kræver mere ilt pga. ren fedtforbrænding</small>
+      <small style="color: var(--mc-text-muted, #64748b); font-size: 0.8rem;">Glykogentømning kræver mere ilt pga. ren fedtforbrænding</small>
     </div>
   </div>
 
@@ -52,71 +52,6 @@
   </div>
 </div>
 
-<style>
-  .cd-widget {
-    margin: 2rem 0;
-    font-family: system-ui, -apple-system, sans-serif;
-    color: #1f2937;
-  }
-  .cd-card {
-    background: #ffffff;
-    padding: 1.5rem;
-    border-radius: 12px;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
-    margin-bottom: 1.5rem;
-    border: 1px solid #e5e7eb;
-  }
-  .cd-controls {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-    gap: 1.25rem;
-  }
-  .cd-control-group {
-    display: flex;
-    flex-direction: column;
-    gap: 0.3rem;
-  }
-  .cd-control-group label {
-    font-weight: 600;
-    font-size: 0.88rem;
-  }
-  .cd-control-group input[type=range] {
-    width: 100%;
-    cursor: pointer;
-  }
-  .cd-chart-container {
-    position: relative;
-    height: 380px;
-    width: 100%;
-  }
-  .cd-metrics {
-    display: flex;
-    gap: 1rem;
-    margin-top: 1.5rem;
-  }
-  .cd-metric-card {
-    flex: 1;
-    background: #f9fafb;
-    padding: 1rem;
-    border-radius: 8px;
-    text-align: center;
-    border-top: 4px solid #ef4444;
-  }
-  .cd-metric-card.cd-sv-card {
-    border-top-color: #3b82f6;
-  }
-  .cd-metric-value {
-    font-size: 1.5rem;
-    font-weight: 700;
-    margin-top: 0.25rem;
-  }
-  .cd-hr-card .cd-metric-value { color: #ef4444; }
-  .cd-sv-card .cd-metric-value { color: #3b82f6; }
-
-  @media (max-width: 600px) {
-    .cd-metrics { flex-direction: column; }
-  }
-</style>
 
 <script>
 (function() {

@@ -1,177 +1,3 @@
-<style>
-  /* ====== FTP TEST & KONDITAL WIDGET ====== */
-  #ftp-widget {
-    max-width: 720px;
-    margin: 0 auto;
-    font-family: inherit;
-    color: #1e293b;
-    background: #ffffff;
-    border: 1px solid #e2e8f0;
-    border-radius: 16px;
-    padding: 24px;
-    box-shadow: 0 4px 12px -2px rgba(0, 0, 0, 0.05);
-    box-sizing: border-box;
-    position: relative;
-    overflow: hidden;
-  }
-  #ftp-widget * { box-sizing: border-box; }
-
-  .ftp-hidden { display: none !important; }
-  .ftp-flex-between { display: flex; justify-content: space-between; align-items: center; }
-
-  #ftp-widget input[type=number]::-webkit-inner-spin-button,
-  #ftp-widget input[type=number]::-webkit-outer-spin-button { -webkit-appearance: none; margin: 0; }
-  #ftp-widget input[type=number] { -moz-appearance: textfield; }
-
-  /* Header */
-  .ftp-main-title { font-size: 1.25rem; font-weight: 800; display: flex; align-items: center; gap: 8px; color: #0f172a; margin: 0; }
-  .ftp-header-actions { display: flex; gap: 8px; align-items: center; }
-  .ftp-toggle-btn {
-    border: 1px solid #cbd5e1; background: #ffffff; color: #334155;
-    padding: 6px 12px; font-size: 0.82rem; font-weight: 700; border-radius: 8px;
-    cursor: pointer; transition: all 0.15s; display: inline-flex; align-items: center; gap: 4px;
-  }
-  .ftp-toggle-btn.active { background: #eff6ff; color: #2563eb; border-color: #3b82f6; }
-  .ftp-icon-btn {
-    border: 1px solid #cbd5e1; background: #ffffff; color: #334155;
-    width: 34px; height: 34px; border-radius: 8px; font-size: 1rem;
-    cursor: pointer; display: inline-flex; justify-content: center; align-items: center; transition: all 0.15s;
-  }
-  .ftp-icon-btn:hover { background: #f1f5f9; color: #0f172a; }
-
-  /* Modal */
-  .ftp-modal-overlay {
-    position: absolute; top: 0; left: 0; width: 100%; height: 100%;
-    background: rgba(15, 23, 42, 0.75); border-radius: 16px; z-index: 70;
-    display: flex; justify-content: center; align-items: center; padding: 20px;
-  }
-  .ftp-modal-content {
-    background: #fff; padding: 24px; border-radius: 12px; max-width: 580px;
-    max-height: 90%; overflow-y: auto; font-size: 0.88rem; line-height: 1.5;
-  }
-
-  /* Cards & Layout */
-  .ftp-card { background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 12px; padding: 14px 16px; margin-bottom: 14px; }
-  .ftp-card-blue { background: #eff6ff; border-color: #bfdbfe; }
-  
-  .ftp-grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; align-items: start; }
-  .ftp-grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; align-items: start; }
-  @media (max-width: 580px) { .ftp-grid-3, .ftp-grid-2 { grid-template-columns: 1fr; } }
-
-  .ftp-label { display: block; font-size: 0.78rem; font-weight: 700; color: #475569; margin-bottom: 5px; line-height: 1.2; white-space: nowrap; }
-  .ftp-input {
-    width: 100%; height: 38px; padding: 0 8px; border: 1px solid #cbd5e1; border-radius: 8px;
-    text-align: center; font-size: 0.92rem; font-weight: 700; background: #fff; line-height: 38px;
-    box-sizing: border-box; margin: 0;
-  }
-
-  .ftp-gender-group { display: flex; gap: 4px; height: 38px; width: 100%; box-sizing: border-box; }
-  .ftp-gender-btn {
-    flex: 1; height: 38px; border: 1px solid #cbd5e1; background: #fff;
-    border-radius: 8px; font-weight: 700; font-size: 0.82rem; cursor: pointer;
-    display: flex; align-items: center; justify-content: center;
-    box-sizing: border-box; margin: 0; padding: 0; transition: all 0.15s ease;
-  }
-  .ftp-gender-btn.active { background: #2563eb; color: #fff; border-color: #2563eb; }
-
-  /* TEST SELECTOR CARDS */
-  .ftp-test-selector-grid {
-    display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-bottom: 14px;
-  }
-  @media (max-width: 600px) { .ftp-test-selector-grid { grid-template-columns: 1fr; } }
-
-  .ftp-test-card {
-    background: #ffffff; border: 2px solid #e2e8f0; border-radius: 12px; padding: 12px;
-    cursor: pointer; transition: all 0.2s ease; text-align: left;
-    display: flex; flex-direction: column; justify-content: space-between; min-height: 100px;
-  }
-  .ftp-test-card:hover { border-color: #93c5fd; background: #f8fafc; }
-  .ftp-test-card.active { border-color: #2563eb; background: #eff6ff; box-shadow: 0 0 0 1px #2563eb; }
-
-  .ftp-test-card-title { font-size: 0.92rem; font-weight: 800; color: #0f172a; margin-bottom: 2px; }
-  .ftp-test-card-sub { font-size: 0.72rem; font-weight: 600; color: #64748b; line-height: 1.25; }
-  
-  .ftp-test-card-footer {
-    display: flex; justify-content: space-between; align-items: center; margin-top: 10px; gap: 6px;
-  }
-  .ftp-test-card-ref { font-size: 0.72rem; font-weight: 800; color: #2563eb; line-height: 1; }
-  .ftp-test-card-badge {
-    background: #2563eb; color: #ffffff; font-size: 0.78rem; font-weight: 900;
-    padding: 3px 8px; border-radius: 6px; white-space: nowrap; flex-shrink: 0; line-height: 1.2;
-  }
-  .ftp-test-card-badge.empty { background: #cbd5e1; color: #475569; font-weight: 700; }
-
-  /* Live Timer & Visual Guidance Card */
-  .ftp-timer-card {
-    position: relative; border-radius: 12px; padding: 16px; border: 2px solid #2563eb;
-    background: #eff6ff; overflow: hidden; margin-bottom: 14px; text-align: center;
-    transition: background-color 0.4s ease, border-color 0.4s ease;
-  }
-  .ftp-timer-card.phase-orange { background: #fff7ed; border-color: #f97316; }
-  .ftp-timer-card.phase-red { background: #fef2f2; border-color: #ef4444; }
-
-  .ftp-timer-display-group {
-    display: grid; grid-template-columns: 1fr 2px 1fr; gap: 16px; align-items: center; margin: 4px 0 10px 0;
-  }
-  .ftp-timer-divider { width: 2px; height: 56px; background: #cbd5e1; margin: 0 auto; }
-  .ftp-timer-col { display: flex; flex-direction: column; align-items: center; justify-content: center; }
-  .ftp-timer-big-val { font-size: 3rem; font-weight: 900; color: #0f172a; line-height: 1; font-variant-numeric: tabular-nums; }
-  .ftp-watt-big-val { font-size: 2.6rem; font-weight: 900; color: #2563eb; line-height: 1; font-variant-numeric: tabular-nums; transition: color 0.3s; }
-  .ftp-timer-card.phase-orange .ftp-watt-big-val { color: #ea580c; }
-  .ftp-timer-card.phase-red .ftp-watt-big-val { color: #dc2626; }
-
-  .ftp-phase-stepper { display: flex; gap: 4px; margin-bottom: 8px; justify-content: center; }
-  .ftp-phase-pill {
-    flex: 1; background: #e2e8f0; color: #64748b; font-size: 0.68rem; font-weight: 800;
-    padding: 5px 2px; border-radius: 6px; text-align: center; transition: all 0.3s ease;
-  }
-  .ftp-phase-pill.active { background: #2563eb; color: #ffffff; box-shadow: 0 2px 4px rgba(37, 99, 235, 0.3); }
-  .ftp-timer-card.phase-orange .ftp-phase-pill.active { background: #ea580c; box-shadow: 0 2px 4px rgba(234, 88, 12, 0.3); }
-  .ftp-timer-card.phase-red .ftp-phase-pill.active { background: #dc2626; box-shadow: 0 2px 4px rgba(220, 38, 38, 0.3); }
-  .ftp-phase-pill.completed { background: #cbd5e1; color: #334155; }
-
-  .ftp-pacing-box {
-    background: #ffffff; border: 1px solid #bfdbfe; border-left: 4px solid #2563eb;
-    padding: 10px 12px; border-radius: 8px; font-size: 0.82rem; color: #1e3a8a;
-    text-align: left; line-height: 1.4; font-weight: 600; margin-top: 6px; transition: all 0.3s ease;
-  }
-  .ftp-timer-card.phase-orange .ftp-pacing-box { border-color: #fed7aa; border-left-color: #ea580c; color: #9a3412; }
-  .ftp-timer-card.phase-red .ftp-pacing-box { border-color: #fca5a5; border-left-color: #dc2626; color: #991b1b; }
-
-  .ftp-progress-bg { position: absolute; bottom: 0; left: 0; width: 100%; height: 5px; background: #cbd5e1; }
-  .ftp-progress-fill { height: 100%; background: #2563eb; width: 0%; transition: width 0.25s linear, background-color 0.3s ease; }
-  .ftp-timer-card.phase-orange .ftp-progress-fill { background: #ea580c; }
-  .ftp-timer-card.phase-red .ftp-progress-fill { background: #dc2626; }
-
-  /* Buttons */
-  .ftp-btn {
-    width: 100%; padding: 12px; border: none; border-radius: 10px; font-size: 1rem;
-    font-weight: 700; cursor: pointer; transition: background 0.2s; text-align: center;
-  }
-  .ftp-btn-blue { background: #2563eb; color: #fff; } .ftp-btn-blue:hover { background: #1d4ed8; }
-  .ftp-btn-red { background: #ef4444; color: #fff; } .ftp-btn-red:hover { background: #dc2626; }
-
-  /* SLEEK RESULT BOXES */
-  .ftp-results-wrapper { display: flex; flex-direction: column; gap: 10px; margin-top: 14px; }
-  .res-box-sleek {
-    background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 14px;
-    padding: 16px 20px; display: flex; justify-content: space-between; align-items: center;
-  }
-  .res-box-sleek.blue-theme { background: #eff6ff; border-color: #bfdbfe; }
-  .res-box-left { display: flex; flex-direction: column; align-items: flex-start; text-align: left; }
-  .res-box-title { font-size: 1.15rem; font-weight: 900; color: #0f172a; line-height: 1.2; }
-  .res-box-sub { font-size: 0.82rem; font-weight: 700; color: #2563eb; margin-top: 2px; }
-  .res-box-ref { font-size: 0.75rem; font-weight: 600; color: #64748b; margin-top: 6px; }
-  .res-box-right { text-align: right; display: flex; flex-direction: column; align-items: flex-end; }
-  .res-box-number { font-size: 3rem; font-weight: 900; color: #0f172a; line-height: 1; font-variant-numeric: tabular-nums; }
-  .res-box-unit { font-size: 1.25rem; font-weight: 900; color: #0f172a; margin-top: 2px; }
-
-  /* History Table */
-  .ftp-table { width: 100%; border-collapse: collapse; font-size: 0.82rem; margin-top: 8px; }
-  .ftp-table th, .ftp-table td { padding: 8px; text-align: left; border-bottom: 1px solid #e2e8f0; }
-  .ftp-table th { background: #f1f5f9; color: #475569; font-weight: 700; }
-</style>
-
 <div class="full">
 <div id="ftp-widget">
 
@@ -190,7 +16,7 @@
             </ul>
             <p><strong>Estimering af VO₂max (Kondital):</strong></p>
             <p>Beregneren benytter den anerkendte formel af <strong>Coggan & Allen (2010)</strong> til estimering af iltoptagelse ud fra tærskeleffekt:</p>
-            <p style="font-family:monospace; background:#f1f5f9; padding:6px; border-radius:6px;">VO₂max (ml/kg/min) = (FTP (W) × 10.8 / Vægt (kg)) + 7</p>
+            <p style="font-family: monospace; background: var(--mc-surface-muted, #f1f5f9); padding: 6px; border-radius: 6px;">VO₂max (ml/kg/min) = (FTP (W) × 10.8 / Vægt (kg)) + 7</p>
         </div>
     </div>
 
@@ -198,7 +24,7 @@
     <div class="ftp-flex-between" style="margin-bottom: 14px;">
         <div class="ftp-main-title">
             ⚡ FTP & Kondital Beregner
-            <button id="ftp-info-trigger" style="background:#0284c7; color:#fff; border:none; border-radius:50%; width:22px; height:22px; font-size:0.8rem; font-weight:bold; cursor:pointer;" title="Læs om FTP">i</button>
+            <button id="ftp-info-trigger" style="background: #0284c7; color: #fff; border: none; border-radius: 50%; width: 22px; height: 22px; font-size: 0.8rem; font-weight: bold; cursor: pointer;" title="Læs om FTP">i</button>
         </div>
         <div class="ftp-header-actions">
             <button id="ftp-btn-sound" class="ftp-toggle-btn active" title="Slå lyd til/fra">🔊 Lyd Til</button>
@@ -280,7 +106,7 @@
             <div class="ftp-timer-divider"></div>
 
             <div class="ftp-timer-col">
-                <span class="ftp-label" style="text-transform:uppercase; color:#1d4ed8;" id="display-ftp-phase">⚡ TESTTID TILBAGE</span>
+                <span class="ftp-label" style="text-transform: uppercase; color: var(--mp-primary-text);" id="display-ftp-phase">⚡ TESTTID TILBAGE</span>
                 <div class="ftp-timer-big-val" id="display-ftp-countdown">20:00</div>
                 <div class="ftp-timer-subtext">Samlet tid: <span id="display-ftp-total">00:00</span></div>
             </div>
@@ -299,7 +125,7 @@
     </div>
 
     <!-- RESULTAT INDTASTNING -->
-    <div class="ftp-card" style="background: #fafafa; margin-bottom: 0;">
+    <div class="ftp-card" style="background: var(--mc-surface, #f8fafc); margin-bottom: 0;">
         <div class="ftp-grid-2">
             <div>
                 <label class="ftp-label">Forventet FTP (Watt)</label>
@@ -333,8 +159,8 @@
                 <div class="res-box-ref" id="res-wkg-text">0.00 W/kg</div>
             </div>
             <div class="res-box-right">
-                <div class="res-box-number" id="res-ftp-number" style="color:#1e3a8a;">0</div>
-                <div class="res-box-unit" style="color:#1e3a8a;">Watt</div>
+                <div class="res-box-number" id="res-ftp-number" style="color: var(--mp-primary-strong);">0</div>
+                <div class="res-box-unit" style="color: var(--mp-primary-strong);">Watt</div>
             </div>
         </div>
     </div>
@@ -342,8 +168,8 @@
     <!-- LOG HISTORIK -->
     <div style="margin-top: 20px;">
         <div class="ftp-flex-between">
-            <strong style="font-size:0.85rem; color:#475569;">Gemte FTP Testresultater (<span id="lbl-active-test-name">20-Minutters Test</span>)</strong>
-            <button id="btn-ftp-clear-history" style="border:none; background:none; color:#ef4444; font-size:0.8rem; font-weight:bold; cursor:pointer;">🗑 Ryd log for denne test</button>
+            <strong style="font-size: 0.85rem; color: var(--mc-text-muted, #64748b);">Gemte FTP Testresultater (<span id="lbl-active-test-name">20-Minutters Test</span>)</strong>
+            <button id="btn-ftp-clear-history" style="border: none; background: none; color: #ef4444; font-size: 0.8rem; font-weight: bold; cursor: pointer;">🗑 Ryd log for denne test</button>
         </div>
         <table class="ftp-table">
             <thead>
@@ -355,7 +181,7 @@
                 </tr>
             </thead>
             <tbody id="ftp-history-body">
-                <tr><td colspan="4" style="text-align:center; color:#94a3b8;">Ingen gemte tests endnu for denne testtype</td></tr>
+                <tr><td colspan="4" style="text-align: center; color: var(--mc-text-muted, #64748b);">Ingen gemte tests endnu for denne testtype</td></tr>
             </tbody>
         </table>
     </div>

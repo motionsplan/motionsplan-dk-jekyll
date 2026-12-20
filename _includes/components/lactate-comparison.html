@@ -1,327 +1,6 @@
 {% assign current_view = include.view | default: "all" %}
 
 <!-- ISOLERET VANILLA CSS -->
-<style>
-  #mplc-app {
-    all: initial;
-    display: block !important;
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif !important;
-    width: 100% !important;
-    max-width: 100% !important;
-    margin: 20px 0 40px 0 !important;
-    padding: 20px !important;
-    background-color: #f8fafc !important;
-    border: 1px solid #e2e8f0 !important;
-    border-radius: 16px !important;
-    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05) !important;
-    box-sizing: border-box !important;
-    clear: both !important;
-    color: #0f172a !important;
-    position: relative !important;
-  }
-
-  /* FULLSCREEN STYLING */
-  #mplc-app:fullscreen,
-  #mplc-app:-webkit-full-screen,
-  #mplc-app:-moz-full-screen {
-    overflow-y: auto !important;
-    width: 100vw !important;
-    height: 100vh !important;
-    border-radius: 0 !important;
-    margin: 0 !important;
-    padding: 24px !important;
-    background-color: #f8fafc !important;
-  }
-
-  #mplc-app * {
-    box-sizing: border-box !important;
-    font-family: inherit !important;
-  }
-
-  #mplc-app p, #mplc-app div, #mplc-app span, #mplc-app label, #mplc-app summary {
-    margin: 0;
-    padding: 0;
-    line-height: 1.35;
-  }
-  
-  #mplc-app table {
-    display: table !important;
-    width: 100% !important;
-    border-collapse: collapse !important;
-    margin: 0 !important;
-    border: none !important;
-    background: #ffffff !important;
-  }
-  #mplc-app tr {
-    display: table-row !important;
-    background: transparent !important;
-    border: none !important;
-  }
-  #mplc-app th, #mplc-app td {
-    display: table-cell !important;
-    padding: 8px 10px !important;
-    border: none !important;
-    border-bottom: 1px solid #f1f5f9 !important;
-    vertical-align: middle !important;
-    text-align: left !important;
-  }
-  #mplc-app th {
-    background-color: #f8fafc !important;
-    color: #475569 !important;
-    font-size: 0.7rem !important;
-    font-weight: 700 !important;
-    text-transform: uppercase !important;
-    letter-spacing: 0.05em !important;
-    border-top: 1px solid #e2e8f0 !important;
-    border-bottom: 1px solid #e2e8f0 !important;
-  }
-
-  #mplc-app input[type="number"], 
-  #mplc-app input[type="text"],
-  #mplc-app select {
-    display: inline-block !important;
-    height: 32px !important;
-    line-height: 32px !important;
-    padding: 0 8px !important;
-    margin: 0 !important;
-    background-color: #ffffff !important;
-    color: #0f172a !important;
-    border: 1px solid #cbd5e1 !important;
-    border-radius: 6px !important;
-    font-size: 0.8rem !important;
-    box-shadow: none !important;
-  }
-  #mplc-app input[type="checkbox"] {
-    width: 15px !important;
-    height: 15px !important;
-    margin: 0 !important;
-    vertical-align: middle !important;
-    cursor: pointer !important;
-  }
-
-  /* BUTTONS STYLING */
-  #mplc-app button {
-    display: inline-flex !important;
-    align-items: center !important;
-    justify-content: center !important;
-    padding: 0 12px !important;
-    margin: 0 !important;
-    font-size: 0.8rem !important;
-    font-weight: 600 !important;
-    border-radius: 6px !important;
-    cursor: pointer !important;
-    border: 1px solid #cbd5e1 !important;
-    background-color: #ffffff !important;
-    color: #334155 !important;
-    box-shadow: none !important;
-    text-decoration: none !important;
-    transition: all 0.15s ease-in-out !important;
-  }
-  #mplc-app button.mplc-btn-action {
-    height: 32px !important;
-    white-space: nowrap !important;
-  }
-  #mplc-app button.mplc-btn-action:hover {
-    background-color: #f8fafc !important;
-    border-color: #94a3b8 !important;
-  }
-  #mplc-app button.mplc-btn-primary {
-    background-color: #2563eb !important;
-    color: #ffffff !important;
-    border-color: #2563eb !important;
-    font-weight: 700 !important;
-    height: 32px !important;
-  }
-  #mplc-app button.mplc-btn-primary:hover {
-    background-color: #1d4ed8 !important;
-  }
-  #mplc-app button.mplc-btn-danger {
-    background: none !important;
-    border: none !important;
-    color: #ef4444 !important;
-    font-size: 1rem !important;
-    height: auto !important;
-    padding: 0 4px !important;
-  }
-
-  /* FULLSCREEN KNAP POSITIONERING */
-  .mplc-fullscreen-btn {
-    position: absolute !important;
-    top: 16px !important;
-    right: 16px !important;
-    z-index: 10 !important;
-    font-size: 0.75rem !important;
-  }
-
-  /* PRESET BUTTONS (3 COLUMN COMPACT GRID) */
-  .mplc-preset-grid {
-    display: grid !important;
-    grid-template-columns: repeat(3, 1fr) !important;
-    gap: 8px !important;
-    width: 100% !important;
-  }
-  @media (max-width: 600px) {
-    .mplc-preset-grid { grid-template-columns: 1fr !important; }
-  }
-
-  .mplc-btn-preset {
-    display: flex !important;
-    flex-direction: column !important;
-    align-items: flex-start !important;
-    justify-content: center !important;
-    padding: 6px 10px !important;
-    text-align: left !important;
-    background-color: #ffffff !important;
-    border: 1px solid #cbd5e1 !important;
-    border-radius: 6px !important;
-    cursor: pointer !important;
-    width: 100% !important;
-  }
-  .mplc-btn-preset:hover {
-    border-color: #2563eb !important;
-    background-color: #f8fafc !important;
-  }
-  .mplc-btn-preset.active {
-    background-color: #eff6ff !important;
-    border-color: #2563eb !important;
-    box-shadow: 0 0 0 1px #2563eb !important;
-  }
-  .mplc-preset-title {
-    text-align: center;
-    font-size: 0.775rem !important;
-    font-weight: 700 !important;
-    color: #0f172a !important;
-    display: block !important;
-  }
-  .mplc-preset-sub {
-    text-align: center;
-    font-size: 0.65rem !important;
-    color: #64748b !important;
-    font-weight: 400 !important;
-    display: block !important;
-  }
-
-  /* CARDS & CONTAINERS */
-  .mplc-card {
-    background-color: #ffffff !important;
-    border: 1px solid #e2e8f0 !important;
-    border-radius: 12px !important;
-    padding: 16px !important;
-    margin-bottom: 16px !important;
-    clear: both !important;
-  }
-
-  .mplc-section-label {
-    font-size: 0.7rem !important;
-    font-weight: 700 !important;
-    color: #64748b !important;
-    text-transform: uppercase !important;
-    letter-spacing: 0.05em !important;
-    margin-bottom: 6px !important;
-    display: block !important;
-  }
-
-  /* CHART BOX */
-  .mplc-chart-box {
-    position: relative !important;
-    width: 100% !important;
-    height: 400px !important;
-  }
-
-  /* SECTION HEADERS */
-  .mplc-section-header {
-    display: flex !important;
-    justify-content: space-between !important;
-    align-items: center !important;
-    width: 100% !important;
-    padding: 10px 14px !important;
-    border-radius: 8px !important;
-    margin-bottom: 10px !important;
-    box-sizing: border-box !important;
-  }
-  .mplc-header-lt1 {
-    background-color: #ecfdf5 !important;
-    border: 1px solid #a7f3d0 !important;
-  }
-  .mplc-header-lt2 {
-    background-color: #fffbeb !important;
-    border: 1px solid #fde68a !important;
-  }
-  .mplc-header-title {
-    font-size: 0.95rem !important;
-    font-weight: 700 !important;
-    color: #0f172a !important;
-    display: flex !important;
-    align-items: center !important;
-    gap: 8px !important;
-  }
-
-  .mplc-badge {
-    font-size: 0.625rem !important;
-    font-weight: 800 !important;
-    padding: 2px 5px !important;
-    border-radius: 4px !important;
-    text-transform: uppercase !important;
-  }
-  .mplc-badge-lt1 { background-color: #10b981 !important; color: #ffffff !important; }
-  .mplc-badge-lt2 { background-color: #f59e0b !important; color: #ffffff !important; }
-
-  /* DROPDOWN MENU */
-  .mplc-dropdown-container {
-    position: relative !important;
-    display: inline-block !important;
-    margin-left: auto !important;
-  }
-  .mplc-dropdown-menu {
-    display: none;
-    position: absolute !important;
-    right: 0 !important;
-    top: 100% !important;
-    z-index: 99999 !important;
-    width: 260px !important;
-    background-color: #ffffff !important;
-    border: 1px solid #cbd5e1 !important;
-    border-radius: 8px !important;
-    box-shadow: 0 10px 25px rgba(0,0,0,0.15) !important;
-    padding: 10px !important;
-    margin-top: 4px !important;
-  }
-  .mplc-dropdown-menu.show {
-    display: block !important;
-  }
-  .mplc-dropdown-item {
-    display: flex !important;
-    align-items: center !important;
-    gap: 8px !important;
-    padding: 5px 0 !important;
-    cursor: pointer !important;
-    font-size: 0.775rem !important;
-    color: #334155 !important;
-  }
-
-  /* FOLD-OUT DETAILS CARD */
-  #mplc-app details.mplc-details-card {
-    background-color: #ffffff !important;
-    border: 1px solid #e2e8f0 !important;
-    border-radius: 8px !important;
-    padding: 10px 12px !important;
-    margin-top: 10px !important;
-    margin-bottom: 0 !important;
-  }
-  #mplc-app details.mplc-details-card summary {
-    cursor: pointer !important;
-    font-size: 0.8rem !important;
-    font-weight: 700 !important;
-    color: #334155 !important;
-    list-style: none !important;
-    display: flex !important;
-    justify-content: space-between !important;
-    align-items: center !important;
-  }
-  #mplc-app details.mplc-details-card summary::-webkit-details-marker {
-    display: none !important;
-  }
-</style>
 
 <div class="full">
 <div id="mplc-app" data-view="{{ current_view | downcase }}">
@@ -332,8 +11,8 @@
   </button>
 
   <!-- HOVEDOVERSKRIFT -->
-  <div style="font-size: 1.3rem; font-weight: 700; color: #0f172a; margin-bottom: 2px; padding-right: 110px;">Sammenlign tærskelberegninger</div>
-  <div style="font-size: 0.825rem; color: #64748b; margin-bottom: 14px;">
+  <div style="font-size: 1.3rem; font-weight: 700; color: var(--mc-heading, #0f172a); margin-bottom: 2px; padding-right: 110px;">Sammenlign tærskelberegninger</div>
+  <div style="font-size: 0.825rem; color: var(--mc-text-muted, #64748b); margin-bottom: 14px;">
     Sammenlign fysiologiske beregningsmodeller for din aerobe (LT1) og anaerobe (LT2) tærskel.
   </div>
 
@@ -358,10 +37,10 @@
     <details class="mplc-details-card">
       <summary>
         <span>Redigér testdata / Indtast egne målinger</span>
-        <span style="font-size: 0.75rem; color: #2563eb; font-weight: 600;">Klik for at folde ud ▾</span>
+        <span style="font-size: 0.75rem; color: var(--mp-primary-text); font-weight: 600;">Klik for at folde ud ▾</span>
       </summary>
 
-      <div style="margin-top: 10px; padding-top: 10px; border-top: 1px solid #f1f5f9;">
+      <div style="margin-top: 10px; padding-top: 10px; border-top: 1px solid var(--mc-border, #e2e8f0);">
         <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; flex-wrap: wrap; gap: 8px;">
           <label style="font-size: 0.75rem; font-weight: 600; color: #be123c; display: flex; align-items: center; gap: 6px; cursor: pointer;">
             <input type="checkbox" id="chkMaxtest" checked onchange="updateCalculations()" style="accent-color: #e11d48;">
@@ -401,7 +80,7 @@
   <!-- SEKTION: LAKTATKURVE MED KURVE-FIT SELECT I ØVERSTE HØJRE HJØRNE -->
   <div class="mplc-card">
     <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px;">
-      <div style="font-size: 0.9rem; font-weight: 700; color: #0f172a;">Laktatkurve & Pulsforløb</div>
+      <div style="font-size: 0.9rem; font-weight: 700; color: var(--mc-heading, #0f172a);">Laktatkurve & Pulsforløb</div>
       
       <!-- FIT MODEL SELECTBOX -->
       <select id="fitModelSelect" onchange="setFitModel(this.value)" style="font-size: 0.725rem !important; height: 28px !important; line-height: 28px !important; padding: 0 6px !important; font-weight: 600;">
@@ -429,7 +108,7 @@
           Vis metoder (<span id="countLT1">0</span>) ▾
         </button>
         <div id="dropdownLT1" class="mplc-dropdown-menu">
-          <div style="font-weight: 700; color: #0f172a; margin-bottom: 6px; padding-bottom: 4px; border-bottom: 1px solid #f1f5f9;">LT1 Beregningsmodeller:</div>
+          <div style="font-weight: 700; color: var(--mc-heading, #0f172a); margin-bottom: 6px; padding-bottom: 4px; border-bottom: 1px solid var(--mc-border, #e2e8f0);">LT1 Beregningsmodeller:</div>
           
           <label class="mplc-dropdown-item">
             <input type="checkbox" id="m_lt1_delta" onchange="updateCalculations()" style="accent-color: #10b981;">
@@ -489,7 +168,7 @@
           Vis metoder (<span id="countLT2">0</span>) ▾
         </button>
         <div id="dropdownLT2" class="mplc-dropdown-menu">
-          <div style="font-weight: 700; color: #0f172a; margin-bottom: 6px; padding-bottom: 4px; border-bottom: 1px solid #f1f5f9;">LT2 Beregningsmodeller:</div>
+          <div style="font-weight: 700; color: var(--mc-heading, #0f172a); margin-bottom: 6px; padding-bottom: 4px; border-bottom: 1px solid var(--mc-border, #e2e8f0);">LT2 Beregningsmodeller:</div>
           
           <label class="mplc-dropdown-item">
             <input type="checkbox" id="m_lt2_delta" onchange="updateCalculations()" style="accent-color: #f59e0b;">

@@ -1,69 +1,23 @@
-<style>
-  .exercise-search-wrapper {
-    margin: 2em 0;
-    background: #f9f9f9;
-    padding: 1.2em;
-    border-radius: 8px;
-    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
-    width: 100%;
-    box-sizing: border-box;
-  }
-  .mp-filter-btn {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    background: #fff;
-    border: 1px solid #ccc;
-    border-radius: 6px;
-    padding: 8px 14px;
-    font-size: 1.1em;
-    cursor: pointer;
-    transition: all 0.2s ease;
-    user-select: none;
-    height: 42px;
-  }
-  .mp-filter-btn:hover {
-    border-color: #999;
-    background: #f0f0f0;
-  }
-  .mp-filter-btn.active {
-    background: #e2e8f0;
-    border-color: #475569;
-    box-shadow: inset 0 1px 3px rgba(0,0,0,0.15);
-  }
-  .mp-heart-btn {
-    background: none;
-    border: none;
-    cursor: pointer;
-    font-size: 1.2em;
-    padding: 4px 8px;
-    transition: transform 0.15s ease;
-  }
-  .mp-heart-btn:hover {
-    transform: scale(1.2);
-  }
-</style>
-
 <div class="exercise-search-wrapper">
   
   <!-- FILTRE -->
   <div style="display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 1em; width: 100%; align-items: center;">
     
     <!-- Søgefelt -->
-    <input type="text" id="exercise-search-input" placeholder="🔍 Søg på øvelsesnavn..." style="flex: 2; min-width: 180px; padding: 9px 12px; border: 1px solid #ccc; border-radius: 6px; font-size: 0.95em; height: 42px; box-sizing: border-box;">
+    <input type="text" id="exercise-search-input" placeholder="🔍 Søg på øvelsesnavn..." style="flex: 2; min-width: 180px; padding: 9px 12px; border: 1px solid var(--mc-border-strong, #cbd5e1); border-radius: 6px; font-size: 0.95em; height: 42px; box-sizing: border-box;">
     
     <!-- Kategori Filter -->
-    <select id="filter-category" style="flex: 1; min-width: 130px; padding: 9px; border: 1px solid #ccc; border-radius: 6px; font-size: 0.9em; height: 42px; box-sizing: border-box;">
+    <select id="filter-category" style="flex: 1; min-width: 130px; padding: 9px; border: 1px solid var(--mc-border-strong, #cbd5e1); border-radius: 6px; font-size: 0.9em; height: 42px; box-sizing: border-box;">
       <option value="">Alle kategorier</option>
     </select>
 
     <!-- Muskelgruppe Filter -->
-    <select id="filter-muscle" style="flex: 1; min-width: 130px; padding: 9px; border: 1px solid #ccc; border-radius: 6px; font-size: 0.9em; height: 42px; box-sizing: border-box;">
+    <select id="filter-muscle" style="flex: 1; min-width: 130px; padding: 9px; border: 1px solid var(--mc-border-strong, #cbd5e1); border-radius: 6px; font-size: 0.9em; height: 42px; box-sizing: border-box;">
       <option value="">Alle muskelgrupper</option>
     </select>
     
     <!-- Udstyr Filter -->
-    <select id="filter-equipment" style="flex: 1; min-width: 130px; padding: 9px; border: 1px solid #ccc; border-radius: 6px; font-size: 0.9em; height: 42px; box-sizing: border-box;">
+    <select id="filter-equipment" style="flex: 1; min-width: 130px; padding: 9px; border: 1px solid var(--mc-border-strong, #cbd5e1); border-radius: 6px; font-size: 0.9em; height: 42px; box-sizing: border-box;">
       <option value="">Alt udstyr</option>
     </select>
 
@@ -74,21 +28,21 @@
 
     <!-- ❤️ Favoritter Toggle Button -->
     <button type="button" id="btn-filter-favorites" class="mp-filter-btn" title="Vis mine favoritter">
-      🤍 <span id="fav-count" style="font-size: 0.75em; margin-left: 4px; font-weight: bold; color: #666;">(0)</span>
+      🤍 <span id="fav-count" style="font-size: 0.75em; margin-left: 4px; font-weight: bold; color: var(--mc-text-muted, #64748b);">(0)</span>
     </button>
 
   </div>
 
   <!-- RESULTAT TÆLLER -->
-  <div id="exercise-count" style="margin-bottom: 0.8em; font-weight: bold; color: #555; font-size: 0.9em;">
+  <div id="exercise-count" style="margin-bottom: 0.8em; font-weight: bold; color: var(--mc-text-muted, #64748b); font-size: 0.9em;">
     Indlæser øvelser...
   </div>
 
   <!-- TABEL -->
-  <div style="overflow-x: auto; width: 100%; background: #fff; border-radius: 6px; border: 1px solid #e0e0e0; box-sizing: border-box;">
+  <div style="overflow-x: auto; width: 100%; background: var(--mc-surface-elevated, #ffffff); border-radius: 6px; border: 1px solid #e0e0e0; box-sizing: border-box;">
     <table id="exercise-table" style="width: 100% !important; min-width: 100% !important; display: table !important; border-collapse: collapse; margin: 0; font-size: 0.95em; table-layout: fixed;">
       <thead>
-        <tr style="background: #f1f1f1; border-bottom: 2px solid #ddd; text-align: left;">
+        <tr style="background: #f1f1f1; border-bottom: 2px solid var(--mc-border, #e2e8f0); text-align: left;">
           <th style="padding: 10px; width: 55px; text-align: center;">Visuel</th>
           <th style="padding: 10px; width: 40%;">Øvelse</th>
           <th style="padding: 10px; width: 25%;">Muskelgruppe</th>
@@ -105,7 +59,7 @@
   <!-- PAGINERING -->
   <div id="pagination-controls" style="display: flex; justify-content: space-between; align-items: center; margin-top: 1em; padding-top: 0.8em; border-top: 1px solid #e0e0e0;">
     <button id="btn-prev" class="btn btn--small" style="margin: 0; padding: 6px 14px;" disabled>&laquo; Forrige</button>
-    <span id="page-info" style="font-size: 0.9em; font-weight: bold; color: #666;">Side 1</span>
+    <span id="page-info" style="font-size: 0.9em; font-weight: bold; color: var(--mc-text-muted, #64748b);">Side 1</span>
     <button id="btn-next" class="btn btn--small" style="margin: 0; padding: 6px 14px;">Næste &raquo;</button>
   </div>
 </div>

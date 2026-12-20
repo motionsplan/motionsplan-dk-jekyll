@@ -1,62 +1,40 @@
-<style>
-  /* CSS-overstyring for at sikre 100% bredde mod tema-konflikter */
-  .rpe-widget-container table#rpe-chart-table {
-    display: table !important;
-    width: 100% !important;
-    margin: 0 !important;
-    table-layout: auto !important;
-  }
-  
-  .rpe-input-grid-1 {
-    display: grid;
-    grid-template-columns: minmax(110px, 1fr) minmax(110px, 1fr) minmax(230px, 1.8fr);
-    gap: 12px;
-  }
-
-  @media (max-width: 640px) {
-    .rpe-input-grid-1 {
-      grid-template-columns: 1fr;
-    }
-  }
-</style>
-
-<div class="rpe-widget-container" style="background: #f8f9fa; border: 1px solid #e2e8f0; border-radius: 10px; padding: 20px; margin: 20px 0; font-family: inherit;">
-  <h3 style="margin-top: 0; color: #0f172a;">🏋️‍♂️ Interaktiv RPE & RIR Beregner</h3>
-  <p style="font-size: 0.9em; color: #475569;">Indtast et gennemført sæt for at udregne dit estimerede 1RM (e1RM), eller beregn den præcise vægt, du skal lægge på stangen i dit næste sæt.</p>
+<div class="rpe-widget-container" style="background: var(--mc-surface, #f8fafc); border: 1px solid var(--mc-border, #e2e8f0); border-radius: 10px; padding: 20px; margin: 20px 0; font-family: inherit;">
+  <h3 style="margin-top: 0; color: var(--mc-heading, #0f172a);">🏋️‍♂️ Interaktiv RPE & RIR Beregner</h3>
+  <p style="font-size: 0.9em; color: var(--mc-text-muted, #64748b);">Indtast et gennemført sæt for at udregne dit estimerede 1RM (e1RM), eller beregn den præcise vægt, du skal lægge på stangen i dit næste sæt.</p>
 
   <!-- QUICK REFERENCE KORT -->
   <div style="margin-bottom: 20px;">
-    <label style="display: block; font-size: 0.85em; font-weight: bold; margin-bottom: 8px; color: #334155;">Hurtig-reference: Vælg eller klik på din RPE / RIR</label>
+    <label style="display: block; font-size: 0.85em; font-weight: bold; margin-bottom: 8px; color: var(--mc-text, #334155);">Hurtig-reference: Vælg eller klik på din RPE / RIR</label>
     <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(110px, 1fr)); gap: 8px;">
       
-      <div onclick="setRPEVal(10)" style="background: #ffffff; border: 2px solid #ef4444; border-radius: 6px; padding: 10px 5px; text-align: center; cursor: pointer; transition: all 0.2s;" onmouseover="this.style.background='#fef2f2'" onmouseout="this.style.background='#ffffff'">
-        <div style="font-size: 1.15em; font-weight: bold; color: #dc2626;">RPE 10</div>
-        <div style="font-size: 0.8em; font-weight: bold; color: #1e293b;">0 RIR</div>
-        <div style="font-size: 0.72em; color: #64748b;">Ingen reps igen</div>
+      <div onclick="setRPEVal(10)" style="background: var(--mc-surface-elevated, #ffffff); border: 2px solid #ef4444; border-radius: 6px; padding: 10px 5px; text-align: center; cursor: pointer; transition: all 0.2s;" onmouseover="this.style.background='#fef2f2'" onmouseout="this.style.background='#ffffff'">
+        <div style="font-size: 1.15em; font-weight: bold; color: var(--mp-danger-text);">RPE 10</div>
+        <div style="font-size: 0.8em; font-weight: bold; color: var(--mc-heading, #0f172a);">0 RIR</div>
+        <div style="font-size: 0.72em; color: var(--mc-text-muted, #64748b);">Ingen reps igen</div>
       </div>
 
-      <div onclick="setRPEVal(9)" style="background: #ffffff; border: 2px solid #f97316; border-radius: 6px; padding: 10px 5px; text-align: center; cursor: pointer; transition: all 0.2s;" onmouseover="this.style.background='#fff7ed'" onmouseout="this.style.background='#ffffff'">
+      <div onclick="setRPEVal(9)" style="background: var(--mc-surface-elevated, #ffffff); border: 2px solid #f97316; border-radius: 6px; padding: 10px 5px; text-align: center; cursor: pointer; transition: all 0.2s;" onmouseover="this.style.background='#fff7ed'" onmouseout="this.style.background='#ffffff'">
         <div style="font-size: 1.15em; font-weight: bold; color: #ea580c;">RPE 9</div>
-        <div style="font-size: 0.8em; font-weight: bold; color: #1e293b;">1 RIR</div>
-        <div style="font-size: 0.72em; color: #64748b;">1 rep i reserve</div>
+        <div style="font-size: 0.8em; font-weight: bold; color: var(--mc-heading, #0f172a);">1 RIR</div>
+        <div style="font-size: 0.72em; color: var(--mc-text-muted, #64748b);">1 rep i reserve</div>
       </div>
 
-      <div onclick="setRPEVal(8)" style="background: #ffffff; border: 2px solid #22c55e; border-radius: 6px; padding: 10px 5px; text-align: center; cursor: pointer; transition: all 0.2s;" onmouseover="this.style.background='#f0fdf4'" onmouseout="this.style.background='#ffffff'">
+      <div onclick="setRPEVal(8)" style="background: var(--mc-surface-elevated, #ffffff); border: 2px solid #22c55e; border-radius: 6px; padding: 10px 5px; text-align: center; cursor: pointer; transition: all 0.2s;" onmouseover="this.style.background='#f0fdf4'" onmouseout="this.style.background='#ffffff'">
         <div style="font-size: 1.15em; font-weight: bold; color: #16a34a;">RPE 8</div>
-        <div style="font-size: 0.8em; font-weight: bold; color: #1e293b;">2 RIR</div>
-        <div style="font-size: 0.72em; color: #64748b;">2 reps i reserve</div>
+        <div style="font-size: 0.8em; font-weight: bold; color: var(--mc-heading, #0f172a);">2 RIR</div>
+        <div style="font-size: 0.72em; color: var(--mc-text-muted, #64748b);">2 reps i reserve</div>
       </div>
 
-      <div onclick="setRPEVal(7)" style="background: #ffffff; border: 2px solid #06b6d4; border-radius: 6px; padding: 10px 5px; text-align: center; cursor: pointer; transition: all 0.2s;" onmouseover="this.style.background='#ecfeff'" onmouseout="this.style.background='#ffffff'">
+      <div onclick="setRPEVal(7)" style="background: var(--mc-surface-elevated, #ffffff); border: 2px solid #06b6d4; border-radius: 6px; padding: 10px 5px; text-align: center; cursor: pointer; transition: all 0.2s;" onmouseover="this.style.background='#ecfeff'" onmouseout="this.style.background='#ffffff'">
         <div style="font-size: 1.15em; font-weight: bold; color: #0891b2;">RPE 7</div>
-        <div style="font-size: 0.8em; font-weight: bold; color: #1e293b;">3 RIR</div>
-        <div style="font-size: 0.72em; color: #64748b;">3 reps i reserve</div>
+        <div style="font-size: 0.8em; font-weight: bold; color: var(--mc-heading, #0f172a);">3 RIR</div>
+        <div style="font-size: 0.72em; color: var(--mc-text-muted, #64748b);">3 reps i reserve</div>
       </div>
 
-      <div onclick="setRPEVal(6)" style="background: #ffffff; border: 2px solid #64748b; border-radius: 6px; padding: 10px 5px; text-align: center; cursor: pointer; transition: all 0.2s;" onmouseover="this.style.background='#f8fafc'" onmouseout="this.style.background='#ffffff'">
-        <div style="font-size: 1.15em; font-weight: bold; color: #475569;">RPE 6</div>
-        <div style="font-size: 0.8em; font-weight: bold; color: #1e293b;">4 RIR</div>
-        <div style="font-size: 0.72em; color: #64748b;">Høj hastighed</div>
+      <div onclick="setRPEVal(6)" style="background: var(--mc-surface-elevated, #ffffff); border: 2px solid #64748b; border-radius: 6px; padding: 10px 5px; text-align: center; cursor: pointer; transition: all 0.2s;" onmouseover="this.style.background='#f8fafc'" onmouseout="this.style.background='#ffffff'">
+        <div style="font-size: 1.15em; font-weight: bold; color: var(--mc-text-muted, #64748b);">RPE 6</div>
+        <div style="font-size: 0.8em; font-weight: bold; color: var(--mc-heading, #0f172a);">4 RIR</div>
+        <div style="font-size: 0.72em; color: var(--mc-text-muted, #64748b);">Høj hastighed</div>
       </div>
 
     </div>
@@ -66,23 +44,23 @@
   <form id="rpe-form" onsubmit="event.preventDefault();">
     
     <!-- INDTASTNING AF LØFTET SÆT -->
-    <div style="background: #ffffff; padding: 15px; border-radius: 8px; border: 1px solid #cbd5e1; margin-bottom: 15px;">
-      <h4 style="margin-top: 0; margin-bottom: 12px; color: #0284c7;">1. Hvad har du løftet?</h4>
+    <div style="background: var(--mc-surface-elevated, #ffffff); padding: 15px; border-radius: 8px; border: 1px solid var(--mc-border-strong, #cbd5e1); margin-bottom: 15px;">
+      <h4 style="margin-top: 0; margin-bottom: 12px; color: var(--mp-primary-text);">1. Hvad har du løftet?</h4>
       <div class="rpe-input-grid-1">
         
         <div>
           <label style="display: block; font-size: 0.85em; font-weight: bold; margin-bottom: 4px;">Vægt løftet (kg):</label>
-          <input type="number" id="rpe-weight" value="100" min="1" step="0.5" required style="width: 100%; padding: 8px; border: 1px solid #cbd5e1; border-radius: 6px;">
+          <input type="number" id="rpe-weight" value="100" min="1" step="0.5" required style="width: 100%; padding: 8px; border: 1px solid var(--mc-border-strong, #cbd5e1); border-radius: 6px;">
         </div>
 
         <div>
           <label style="display: block; font-size: 0.85em; font-weight: bold; margin-bottom: 4px;">Gentagelser (reps):</label>
-          <input type="number" id="rpe-reps" value="5" min="1" max="12" required style="width: 100%; padding: 8px; border: 1px solid #cbd5e1; border-radius: 6px;">
+          <input type="number" id="rpe-reps" value="5" min="1" max="12" required style="width: 100%; padding: 8px; border: 1px solid var(--mc-border-strong, #cbd5e1); border-radius: 6px;">
         </div>
 
         <div>
           <label style="display: block; font-size: 0.85em; font-weight: bold; margin-bottom: 4px;">RPE / RIR i sættet:</label>
-          <select id="rpe-select" required style="width: 100%; padding: 8px; border: 1px solid #cbd5e1; border-radius: 6px; background-color: #ffffff;">
+          <select id="rpe-select" required style="width: 100%; padding: 8px; border: 1px solid var(--mc-border-strong, #cbd5e1); border-radius: 6px; background-color: var(--mc-surface-elevated, #ffffff);">
             <option value="10">RPE 10 — (0 RIR / Failure)</option>
             <option value="9.5">RPE 9.5 — (Måske 1 RIR)</option>
             <option value="9">RPE 9 — (1 RIR / 1 rep tilbage)</option>
@@ -99,18 +77,18 @@
     </div>
 
     <!-- NÆSTE SÆT (VALGFRIT) -->
-    <div style="background: #ffffff; padding: 15px; border-radius: 8px; border: 1px solid #cbd5e1; margin-bottom: 15px;">
+    <div style="background: var(--mc-surface-elevated, #ffffff); padding: 15px; border-radius: 8px; border: 1px solid var(--mc-border-strong, #cbd5e1); margin-bottom: 15px;">
       <h4 style="margin-top: 0; margin-bottom: 12px; color: #16a34a;">2. Hvad vil du gerne løfte i næste sæt? (Valgfrit)</h4>
       <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 12px;">
         
         <div>
           <label style="display: block; font-size: 0.85em; font-weight: bold; margin-bottom: 4px;">Mål-reps:</label>
-          <input type="number" id="target-reps" value="5" min="1" max="12" style="width: 100%; padding: 8px; border: 1px solid #cbd5e1; border-radius: 6px;">
+          <input type="number" id="target-reps" value="5" min="1" max="12" style="width: 100%; padding: 8px; border: 1px solid var(--mc-border-strong, #cbd5e1); border-radius: 6px;">
         </div>
 
         <div>
           <label style="display: block; font-size: 0.85em; font-weight: bold; margin-bottom: 4px;">Mål-RPE / RIR:</label>
-          <select id="target-rpe-select" style="width: 100%; padding: 8px; border: 1px solid #cbd5e1; border-radius: 6px; background-color: #ffffff;">
+          <select id="target-rpe-select" style="width: 100%; padding: 8px; border: 1px solid var(--mc-border-strong, #cbd5e1); border-radius: 6px; background-color: var(--mc-surface-elevated, #ffffff);">
             <option value="10">RPE 10 — (0 RIR / Failure)</option>
             <option value="9.5">RPE 9.5 — (Måske 1 RIR)</option>
             <option value="9">RPE 9 — (1 RIR)</option>
@@ -132,11 +110,11 @@
 
   <!-- ELEGANT HEATMAP RPE PROCENTTABEL (100% BREDDE) -->
   <div style="margin-top: 20px; width: 100%;">
-    <h4 style="margin-bottom: 6px; color: #0f172a;">📊 RTS / Tuchscherer RPE-Procenttabel (% af 1RM)</h4>
-    <p style="font-size: 0.82em; color: #64748b; margin-top: 0;">Farvefordelingen viser belastningen (% af 1RM) ud fra RPE og reps. Det indrammede felt matcher dit nuværende valg.</p>
+    <h4 style="margin-bottom: 6px; color: var(--mc-heading, #0f172a);">📊 RTS / Tuchscherer RPE-Procenttabel (% af 1RM)</h4>
+    <p style="font-size: 0.82em; color: var(--mc-text-muted, #64748b); margin-top: 0;">Farvefordelingen viser belastningen (% af 1RM) ud fra RPE og reps. Det indrammede felt matcher dit nuværende valg.</p>
 
-    <div style="width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; border-radius: 8px; border: 1px solid #cbd5e1; box-shadow: 0 1px 3px rgba(0,0,0,0.05);">
-      <table id="rpe-chart-table" style="width: 100% !important; border-collapse: separate; border-spacing: 0; font-size: 0.8em; text-align: center; background: #ffffff;">
+    <div style="width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; border-radius: 8px; border: 1px solid var(--mc-border-strong, #cbd5e1); box-shadow: 0 1px 3px rgba(0,0,0,0.05);">
+      <table id="rpe-chart-table" style="width: 100% !important; border-collapse: separate; border-spacing: 0; font-size: 0.8em; text-align: center; background: var(--mc-surface-elevated, #ffffff);">
         <thead>
           <tr style="background: #0f172a; color: #f8fafc;">
             <th style="padding: 8px 4px; border-bottom: 1px solid #334155; position: sticky; left: 0; background: #0f172a; z-index: 3;">RPE / Reps</th>
@@ -161,9 +139,9 @@
     </div>
   </div>
 
-  <hr style="border: 0; border-top: 1px solid #e2e8f0; margin: 20px 0 15px 0;">
+  <hr style="border: 0; border-top: 1px solid var(--mc-border, #e2e8f0); margin: 20px 0 15px 0;">
 
-  <div style="font-size: 0.82em; color: #64748b; line-height: 1.4;">
+  <div style="font-size: 0.82em; color: var(--mc-text-muted, #64748b); line-height: 1.4;">
     <strong>Kreditering:</strong> RPE-procenttabellen er udviklet af Mike Tuchscherer (Reactive Training Systems / RTS) og udgør grundstammen i moderne autoreguleret styrketræning.
   </div>
 </div>

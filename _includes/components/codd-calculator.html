@@ -1,106 +1,4 @@
 <div class="codd-calc-wrapper">
-  <style>
-    .codd-calc-wrapper {
-      background: var(--background-color, #ffffff);
-      border: 1px solid var(--border-color, #e2e8f0);
-      border-radius: 12px;
-      padding: 24px;
-      margin: 2em 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-    }
-
-    .codd-inputs-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
-      gap: 14px;
-      margin-bottom: 20px;
-    }
-
-    .codd-input-card {
-      background: #f8fafc;
-      border: 1.5px solid #e2e8f0;
-      border-radius: 10px;
-      padding: 14px;
-    }
-
-    .codd-input-card label {
-      display: block;
-      font-size: 0.80em;
-      font-weight: 700;
-      color: #64748b;
-      text-transform: uppercase;
-      letter-spacing: 0.5px;
-      margin-bottom: 6px;
-    }
-
-    .codd-input-card input[type="number"] {
-      width: 100%;
-      padding: 8px 10px;
-      font-size: 1.1em;
-      font-weight: 700;
-      color: #0284c7;
-      background: #ffffff;
-      border: 1px solid #cbd5e1;
-      border-radius: 6px;
-      box-sizing: border-box;
-    }
-
-    .codd-results-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-      gap: 14px;
-      margin-bottom: 20px;
-    }
-
-    .codd-stat-card {
-      background: #f0f9ff;
-      border: 1.5px solid #bae6fd;
-      border-radius: 10px;
-      padding: 16px;
-      text-align: center;
-    }
-
-    .codd-stat-label {
-      font-size: 0.80em;
-      font-weight: 700;
-      color: #0369a1;
-      text-transform: uppercase;
-      margin-bottom: 4px;
-    }
-
-    .codd-stat-value {
-      font-size: 1.6em;
-      font-weight: 800;
-      color: #0284c7;
-    }
-
-    .codd-stat-sub {
-      font-size: 0.78em;
-      color: #475569;
-      margin-top: 4px;
-    }
-
-    .codd-feedback-card {
-      background: #f8fafc;
-      padding: 16px 18px;
-      border-radius: 8px;
-      border: 1px solid #e2e8f0;
-      border-left: 5px solid #0284c7;
-      line-height: 1.5;
-    }
-
-    .codd-feedback-card h5 {
-      margin: 0 0 6px 0;
-      font-size: 1.02em;
-      color: #0f172a;
-    }
-
-    .codd-feedback-card p {
-      margin: 0;
-      font-size: 0.90em;
-      color: #334155;
-    }
-  </style>
 
   <!-- INDTASTNINGSKORT -->
   <div class="codd-inputs-grid">
@@ -137,9 +35,9 @@
       <div class="codd-stat-sub" id="evalRight">Stort retningsskift-tab</div>
     </div>
 
-    <div class="codd-stat-card" id="asymCard" style="background:#faf5ff; border-color:#e9d5ff;">
-      <div class="codd-stat-label" style="color:#6b21a8;">Side-Asymmetri</div>
-      <div class="codd-stat-value" style="color:#9333ea;" id="resAsymmetry">2,9 %</div>
+    <div class="codd-stat-card" id="asymCard" style="background: var(--mp-purple-soft); border-color: var(--mp-purple-border);">
+      <div class="codd-stat-label" style="color: var(--mp-purple-text);">Side-Asymmetri</div>
+      <div class="codd-stat-value" style="color: #9333ea;" id="resAsymmetry">2,9 %</div>
       <div class="codd-stat-sub" id="evalAsym">Lille forskel (Optimalt)</div>
     </div>
   </div>

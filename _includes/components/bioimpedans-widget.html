@@ -1,4 +1,4 @@
-<div style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; max-width: 800px; margin: 2rem auto; border: 1px solid #e5e7eb; border-radius: 12px; overflow: hidden; box-shadow: 0 10px 15px -3px rgba(0,0,0,0.05); background: #ffffff;">
+<div class="mp-bioimp-widget" style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; max-width: 800px; margin: 2rem auto; border: 1px solid var(--mc-border, #e2e8f0); border-radius: 12px; overflow: hidden; box-shadow: 0 10px 15px -3px rgba(0,0,0,0.05); background: var(--mc-surface-elevated, #ffffff);">
   
   <!-- Header -->
   <div style="background-color: #0f172a; color: white; padding: 1.5rem; text-align: center;">
@@ -9,11 +9,11 @@
   <div style="padding: 1.5rem 2rem;">
     
     <!-- Lækre Skifteknapper (Tabs) -->
-    <div style="display: flex; background: #f1f5f9; border-radius: 8px; padding: 4px; margin-bottom: 2rem;">
-      <button id="tab-cheap" onclick="switchMachine('cheap')" style="flex: 1; padding: 0.85rem 1rem; border: none; border-radius: 6px; font-size: 0.95rem; font-weight: 600; cursor: pointer; transition: all 0.2s; background: #ffffff; color: #047857; box-shadow: 0 1px 3px rgba(0,0,0,0.1);">
+    <div style="display: flex; background: var(--mc-surface-muted, #f1f5f9); border-radius: 8px; padding: 4px; margin-bottom: 2rem;">
+      <button id="tab-cheap" onclick="switchMachine('cheap')" style="flex: 1; padding: 0.85rem 1rem; border: none; border-radius: 6px; font-size: 0.95rem; font-weight: 600; cursor: pointer; transition: all 0.2s; background: var(--mc-surface-elevated, #ffffff); color: var(--mp-success-text); box-shadow: 0 1px 3px rgba(0,0,0,0.1);">
         Billig Badevægt
       </button>
-      <button id="tab-pro" onclick="switchMachine('pro')" style="flex: 1; padding: 0.85rem 1rem; border: none; border-radius: 6px; font-size: 0.95rem; font-weight: 600; cursor: pointer; transition: all 0.2s; background: transparent; color: #64748b; box-shadow: none;">
+      <button id="tab-pro" onclick="switchMachine('pro')" style="flex: 1; padding: 0.85rem 1rem; border: none; border-radius: 6px; font-size: 0.95rem; font-weight: 600; cursor: pointer; transition: all 0.2s; background: transparent; color: var(--mc-text-muted, #64748b); box-shadow: none;">
         Avanceret (fx InBody)
       </button>
     </div>
@@ -22,13 +22,8 @@
     <div style="display: flex; gap: 2.5rem; align-items: center; margin-bottom: 2.5rem; flex-wrap: wrap;">
       
       <!-- Figur (SVG) -->
-      <div style="flex: 0 0 180px; height: 240px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 12px; display: flex; justify-content: center; align-items: center; padding: 1rem; position: relative;">
+      <div style="flex: 0 0 180px; height: 240px; background: var(--mc-surface, #f8fafc); border: 1px solid var(--mc-border, #e2e8f0); border-radius: 12px; display: flex; justify-content: center; align-items: center; padding: 1rem; position: relative;">
         <svg viewBox="0 0 100 200" style="height: 100%; width: 100%;">
-          <style>
-            .flow-blue { stroke: #3b82f6; stroke-width: 2.5; stroke-dasharray: 6, 4; animation: flowAnim 1s linear infinite; fill: none; }
-            .flow-orange { stroke: #ea580c; stroke-width: 2.5; stroke-dasharray: 6, 4; animation: flowAnim 1s linear infinite; fill: none; stroke-dashoffset: 5; }
-            @keyframes flowAnim { to { stroke-dashoffset: -10; } }
-          </style>
           <!-- Silhuet -->
           <circle cx="50" cy="20" r="13" fill="#e2e8f0"/>
           <rect x="33" y="38" width="34" height="70" rx="10" fill="#e2e8f0"/>
@@ -44,21 +39,21 @@
 
       <!-- Kort forklaring -->
       <div style="flex: 1; min-width: 250px;">
-        <div id="sim-title" style="color: #0f172a; font-size: 1.2rem; font-weight: 600; margin-bottom: 0.5rem;">
+        <div id="sim-title" style="color: var(--mc-heading, #0f172a); font-size: 1.2rem; font-weight: 600; margin-bottom: 0.5rem;">
           <!-- JS indsætter titel -->
         </div>
-        <div id="sim-basic-text" style="color: #334155; font-size: 0.9rem; line-height: 1.6;">
+        <div id="sim-basic-text" style="color: var(--mc-text, #334155); font-size: 0.9rem; line-height: 1.6;">
           <!-- JS indsætter praksis og udfordring -->
         </div>
       </div>
     </div>
 
     <!-- BUND SEKTION: 4C-Modellen -->
-    <div style="border-top: 2px solid #f1f5f9; padding-top: 1.5rem;">
-      <div style="font-weight: 600; color: #0f172a; font-size: 1.1rem; margin-bottom: 1.25rem;">
+    <div style="border-top: 2px solid var(--mc-border, #e2e8f0); padding-top: 1.5rem;">
+      <div style="font-weight: 600; color: var(--mc-heading, #0f172a); font-size: 1.1rem; margin-bottom: 1.25rem;">
         Udregningen via 4C-modellen
       </div>
-      <p style="font-size: 0.85rem; color: #64748b; margin-top: -0.75rem; margin-bottom: 1.5rem;">Fra den mest sikre måling til det mest usikre estimat.</p>
+      <p style="font-size: 0.85rem; color: var(--mc-text-muted, #64748b); margin-top: -0.75rem; margin-bottom: 1.5rem;">Fra den mest sikre måling til det mest usikre estimat.</p>
       
       <div id="sim-math-steps" style="display: flex; flex-direction: column; gap: 1rem;">
         <!-- JS indsætter 4C-trin -->

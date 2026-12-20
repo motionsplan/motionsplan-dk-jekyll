@@ -1,209 +1,4 @@
 <div class="pregnancy-calc-wrapper">
-  <style>
-    .pregnancy-calc-wrapper {
-      background: var(--background-color, #ffffff);
-      border: 1px solid var(--border-color, #e2e8f0);
-      border-radius: 12px;
-      padding: 24px;
-      margin: 2em 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-    }
-
-    .summary-cards-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
-      gap: 12px;
-      margin-bottom: 20px;
-      position: relative;
-      z-index: 10;
-    }
-
-    .summary-card {
-      background: #f8fafc;
-      border: 1.5px solid #e2e8f0;
-      border-radius: 10px;
-      padding: 14px 16px;
-      cursor: pointer;
-      position: relative;
-      transition: border-color 0.25s ease, background-color 0.25s ease, transform 0.25s ease;
-      user-select: none;
-      z-index: 1;
-    }
-    .summary-card:hover {
-      border-color: #ec4899;
-      background: #fdf2f8;
-      transform: translateY(-2px);
-      box-shadow: 0 4px 12px rgba(236, 72, 153, 0.08);
-    }
-    .summary-card.open {
-      z-index: 100 !important;
-      border-color: #ec4899;
-      background: #ffffff;
-      box-shadow: 0 6px 16px rgba(236, 72, 153, 0.12);
-    }
-
-    .summary-card-header {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      font-size: 0.78em;
-      font-weight: 700;
-      color: #64748b;
-      text-transform: uppercase;
-      letter-spacing: 0.5px;
-      margin-bottom: 6px;
-    }
-    .gear-icon {
-      font-size: 1.1em;
-      opacity: 0.6;
-      transition: transform 0.3s ease, opacity 0.3s ease;
-    }
-    .summary-card:hover .gear-icon,
-    .summary-card.open .gear-icon {
-      opacity: 1;
-      transform: rotate(45deg);
-      color: #ec4899;
-    }
-
-    .active-val-title {
-      font-size: 0.98em;
-      font-weight: 700;
-      color: #0f172a;
-      margin-bottom: 4px;
-    }
-    .active-val-desc {
-      font-size: 0.80em;
-      color: #475569;
-      line-height: 1.35;
-    }
-
-    .option-picker-dropdown {
-      display: none;
-      position: absolute;
-      top: calc(100% + 6px);
-      left: 0;
-      right: 0;
-      background: #ffffff;
-      border: 1.5px solid #ec4899;
-      border-radius: 8px;
-      box-shadow: 0 10px 25px rgba(0,0,0,0.15);
-      z-index: 101;
-      overflow: hidden;
-    }
-    .summary-card.open .option-picker-dropdown {
-      display: block;
-    }
-    .picker-option {
-      padding: 10px 12px;
-      border-bottom: 1px solid #f1f5f9;
-      transition: background 0.15s ease;
-    }
-    .picker-option:last-child {
-      border-bottom: none;
-    }
-    .picker-option:hover {
-      background: #fdf2f8;
-    }
-    .picker-option.selected {
-      background: #fce7f3;
-      font-weight: 600;
-    }
-    .picker-opt-title {
-      font-size: 0.85em;
-      color: #0f172a;
-      display: block;
-    }
-    .picker-opt-desc {
-      font-size: 0.75em;
-      color: #64748b;
-      display: block;
-    }
-
-    .chart-box {
-      position: relative;
-      background: #ffffff;
-      border-radius: 10px;
-      padding: 18px 16px;
-      border: 1px solid #e2e8f0;
-      box-shadow: 0 2px 6px rgba(0,0,0,0.02);
-      margin-bottom: 20px;
-    }
-    .matrix-bar-group {
-      margin-bottom: 14px;
-    }
-    .matrix-bar-group:last-child {
-      margin-bottom: 0;
-    }
-    .matrix-label-row {
-      display: flex;
-      justify-content: space-between;
-      font-size: 0.85em;
-      font-weight: 700;
-      color: #334155;
-      margin-bottom: 6px;
-    }
-    .matrix-track {
-      height: 10px;
-      background: #f1f5f9;
-      border-radius: 5px;
-      overflow: hidden;
-      position: relative;
-    }
-    .matrix-fill {
-      height: 100%;
-      width: 50%;
-      border-radius: 5px;
-      transition: width 0.4s ease, background-color 0.4s ease;
-    }
-
-    .metrics-stack {
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
-      margin-bottom: 20px;
-    }
-    .metric-card {
-      background: #f8fafc;
-      padding: 16px 18px;
-      border-radius: 8px;
-      border: 1px solid #e2e8f0;
-      border-left: 5px solid #ec4899;
-      line-height: 1.5;
-    }
-    .metric-card h5 {
-      margin: 0 0 6px 0;
-      font-size: 1.02em;
-      color: #0f172a;
-    }
-    .metric-card p {
-      margin: 0;
-      font-size: 0.90em;
-      color: #334155;
-    }
-    .bullet-list {
-      margin: 6px 0 0 16px;
-      padding: 0;
-      font-size: 0.88em;
-      color: #475569;
-    }
-    .bullet-list li {
-      margin-bottom: 4px;
-    }
-
-    /* ANSVARSFRASKRIVELSE & KILDER */
-    .disclaimer-box {
-      background: #f8fafc;
-      border: 1px dashed #cbd5e1;
-      border-radius: 8px;
-      padding: 14px 16px;
-      font-size: 0.80em;
-      color: #64748b;
-      line-height: 1.45;
-    }
-    .disclaimer-box strong {
-      color: #475569;
-    }
-  </style>
 
   <!-- KORT GRID FOR INPUTS -->
   <div class="summary-cards-grid">
@@ -288,7 +83,7 @@
         <span id="lblRpe">RPE 12-14 (Moderat "Snakketempo")</span>
       </div>
       <div class="matrix-track">
-        <div class="matrix-fill" id="barRpe" style="background:#0ea5e9; width:65%;"></div>
+        <div class="matrix-fill" id="barRpe" style="background: #0ea5e9; width: 65%;"></div>
       </div>
     </div>
 
@@ -298,7 +93,7 @@
         <span id="lblStab">80% Symmetriske øvelser</span>
       </div>
       <div class="matrix-track">
-        <div class="matrix-fill" id="barStab" style="background:#ec4899; width:80%;"></div>
+        <div class="matrix-fill" id="barStab" style="background: #ec4899; width: 80%;"></div>
       </div>
     </div>
 
@@ -308,7 +103,7 @@
         <span id="lblPressure">Lav risiko for kompression</span>
       </div>
       <div class="matrix-track">
-        <div class="matrix-fill" id="barPressure" style="background:#10b981; width:30%;"></div>
+        <div class="matrix-fill" id="barPressure" style="background: #10b981; width: 30%;"></div>
       </div>
     </div>
   </div>
