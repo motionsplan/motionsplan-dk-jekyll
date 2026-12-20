@@ -1,5 +1,7 @@
-/* Custom styling til tilmeldingsboks */
-/* Nulstil indre elementer for at fjerne den dobbelte ramme/baggrund */
+/* ==========================================================================
+   NEWSLETTER SIGNUP BOX — Minimal Craft + Light/Dark Mode
+   ========================================================================== */
+
 .page__signup form,
 .page__signup fieldset,
 .page__signup #mc_embed_signup,
@@ -14,12 +16,13 @@
 
 .page__signup {
   width: 100%;
-  background-color: #f8f9fa; /* Lys neutral baggrund */
-  border: 1px solid #e2e8f0;
-  border-radius: 8px;
+  background-color: var(--mc-surface, #f8fafc);
+  border: 1px solid var(--mc-border, #e2e8f0);
+  border-radius: var(--mc-radius-lg, 14px);
   padding: 1.75rem 1.5rem;
   margin: 2rem 0;
   box-sizing: border-box;
+  box-shadow: var(--mc-shadow-sm);
 }
 
 .page__signup fieldset {
@@ -29,24 +32,23 @@
 }
 
 .page__signup .signup__title {
-  font-size: 1.3rem;
-  font-weight: 700;
+  font-size: var(--mc-text-xl, 1.3rem);
+  font-weight: 750;
   margin-top: 0;
   margin-bottom: 0.4rem;
-  color: #1a202c;
+  color: var(--mc-heading, #0f172a);
 }
 
 .page__signup p {
   margin-top: 0;
   margin-bottom: 1.25rem;
-  color: #4a5568;
+  color: var(--mc-text-muted, #475569);
 }
 
-/* Sæt input og knap på linje (desktop) */
 .page__signup .form-inline {
   display: flex;
-  gap: 8px;
-  max-width: 520px; /* Sikrer at inputfeltet ikke bliver absurd bredt */
+  gap: 0.5rem;
+  max-width: 520px;
   margin-bottom: 0.5rem;
 }
 
@@ -54,10 +56,15 @@
   flex: 1;
   min-width: 0;
   padding: 0.65rem 0.85rem;
-  border: 1px solid #cbd5e0;
-  border-radius: 4px;
+  border: 1px solid var(--mc-border-strong, #cbd5e1);
+  border-radius: var(--mc-radius-sm, 6px);
   font-size: 0.95rem;
-  background-color: #fff;
+  background-color: var(--mc-bg, #ffffff);
+  color: var(--mc-text, #1e293b);
+
+  &::placeholder {
+    color: var(--mc-text-muted, #64748b);
+  }
 }
 
 .page__signup input[type="submit"] {
@@ -66,15 +73,13 @@
   white-space: nowrap;
 }
 
-/* Microcopy under formularen */
 .page__signup .signup__microcopy {
   display: block;
-  font-size: 0.825rem;
-  color: #718096;
+  font-size: var(--mc-text-xs, 0.8rem);
+  color: var(--mc-text-muted, #64748b);
   margin-top: 0.5rem;
 }
 
-/* Mobil-tilpasning: stabl automatisk på små skærme */
 @media (max-width: 480px) {
   .page__signup .form-inline {
     flex-direction: column;

@@ -1,50 +1,61 @@
+/* ==========================================================================
+   STRENGTH / TRAINING PYRAMID — Minimal Craft + Light/Dark Mode
+   ========================================================================== */
+
 .pyramid {
-    width: 100%;
-    padding: 0;
-    margin: 2rem 0;
-    list-style: none;
+  --pyr-z1: #f7f4d3;
+  --pyr-z2: #fce3a6;
+  --pyr-z3: #a0d995;
+  --pyr-z4: #8bf080;
+  --pyr-z5: #b2f296;
+  --pyr-z6: #80ffd4;
+  --pyr-text: #0f172a;
+
+  width: 100%;
+  padding: 0;
+  margin: 2rem 0;
+  list-style: none;
+}
+
+:root[data-theme="dark"] .pyramid {
+  --pyr-z1: color-mix(in oklch, #eab308 32%, var(--mc-surface-elevated, #172033));
+  --pyr-z2: color-mix(in oklch, #f59e0b 32%, var(--mc-surface-elevated, #172033));
+  --pyr-z3: color-mix(in oklch, #22c55e 30%, var(--mc-surface-elevated, #172033));
+  --pyr-z4: color-mix(in oklch, #16a34a 34%, var(--mc-surface-elevated, #172033));
+  --pyr-z5: color-mix(in oklch, #10b981 34%, var(--mc-surface-elevated, #172033));
+  --pyr-z6: color-mix(in oklch, #14b8a6 36%, var(--mc-surface-elevated, #172033));
+  --pyr-text: var(--mc-heading, #f8fafc);
 }
 
 .zone {
-    margin: auto;
-    text-align: center;
-    padding-top: 1em;
-    padding-bottom: 1em;
-    transition: background-color 0.2s ease, transform 0.2s ease;
+  margin: 0 auto 2px;
+  text-align: center;
+  padding-block: 1rem;
+  transition: filter var(--mc-transition, 180ms ease), transform var(--mc-transition, 180ms ease);
+
+  &:hover {
+    filter: brightness(1.04);
+    transform: scale(1.01);
+  }
 }
 
 .zone a {
-    display: block;
-    color: #1a252f; /* Mørk, læsbar tekstfarve */
-    text-decoration: none;
-    font-weight: 600;
-    font-size: 1.05rem;
-}
+  display: block;
+  color: var(--pyr-text);
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 1.02rem;
 
-.zone a:hover {
+  &:hover {
+    color: var(--pyr-text);
     text-decoration: underline;
+  }
 }
 
 /* Trapets-former (Clip-paths og bredder) */
-.zone:nth-child(1) { clip-path: polygon(10% 0, 90% 0, 100% 100%, 0% 100%); width: 50%; }
-.zone:nth-child(2) { clip-path: polygon(8.5% 0, 91.5% 0, 100% 100%, 0 100%); width: 60%; }
-.zone:nth-child(3) { clip-path: polygon(7% 0, 93% 0, 100% 100%, 0 100%); width: 70%; }
-.zone:nth-child(4) { clip-path: polygon(6% 0, 94% 0, 100% 100%, 0 100%); width: 80%; }
-.zone:nth-child(5) { clip-path: polygon(5.4% 0, 94.6% 0, 100% 100%, 0 100%); width: 90%; }
-.zone:nth-child(6) { clip-path: polygon(5% 0, 95% 0, 100% 100%, 0 100%); width: 100%; }
-
-/* Gyldige baggrundsfarver (Top til Bund) */
-.zone:nth-child(1) { background: rgba(247, 244, 211, 0.9); } /* Pauser / Tempo */
-.zone:nth-child(2) { background: rgba(252, 227, 166, 0.9); }
-.zone:nth-child(3) { background: rgba(160, 217, 149, 0.9); }
-.zone:nth-child(4) { background: rgba(139, 240, 128, 0.9); }
-.zone:nth-child(5) { background: rgba(178, 242, 150, 0.9); }
-.zone:nth-child(6) { background: rgba(128, 255, 212, 0.9); } /* Vedholdenhed */
-
-/* Hover-effekter */
-.zone:nth-child(1):hover { background-color: rgba(247, 244, 211, 1); }
-.zone:nth-child(2):hover { background-color: rgba(252, 227, 166, 1); }
-.zone:nth-child(3):hover { background-color: rgba(160, 217, 149, 1); }
-.zone:nth-child(4):hover { background-color: rgba(139, 240, 128, 1); }
-.zone:nth-child(5):hover { background-color: rgba(178, 242, 150, 1); }
-.zone:nth-child(6):hover { background-color: rgba(128, 255, 212, 1); }
+.zone:nth-child(1) { clip-path: polygon(10% 0, 90% 0, 100% 100%, 0% 100%); width: 50%; background: var(--pyr-z1); }
+.zone:nth-child(2) { clip-path: polygon(8.5% 0, 91.5% 0, 100% 100%, 0 100%); width: 60%; background: var(--pyr-z2); }
+.zone:nth-child(3) { clip-path: polygon(7% 0, 93% 0, 100% 100%, 0 100%); width: 70%; background: var(--pyr-z3); }
+.zone:nth-child(4) { clip-path: polygon(6% 0, 94% 0, 100% 100%, 0 100%); width: 80%; background: var(--pyr-z4); }
+.zone:nth-child(5) { clip-path: polygon(5.4% 0, 94.6% 0, 100% 100%, 0 100%); width: 90%; background: var(--pyr-z5); }
+.zone:nth-child(6) { clip-path: polygon(5% 0, 95% 0, 100% 100%, 0 100%); width: 100%; background: var(--pyr-z6); }

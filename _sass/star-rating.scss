@@ -1,4 +1,7 @@
-/* 1. STAR RATING (Kompakt, 100% centreret & uden grå kasse) */
+/* ==========================================================================
+   STAR RATING — Minimal Craft + Light/Dark Mode
+   ========================================================================== */
+
 aside#star-rating {
   margin: 2rem 0 1.5rem 0;
   padding: 0.5rem 0;
@@ -10,6 +13,7 @@ aside#star-rating {
 
   fieldset {
     border: 0 !important;
+    background: transparent !important;
     margin: 0 auto !important;
     padding: 0 !important;
     width: 100%;
@@ -21,10 +25,10 @@ aside#star-rating {
     text-align: center;
     margin: 0 auto 0.5rem auto;
     padding: 0;
-    float: none; /* Fjerner tema-floats der skubbede teksten */
+    float: none;
     font-size: 1.05rem;
-    font-weight: 600;
-    color: #2c3e50;
+    font-weight: 700;
+    color: var(--mc-heading, #0f172a);
   }
 
   .rating {
@@ -43,36 +47,50 @@ aside#star-rating {
   .rating > label {
     position: relative;
     width: 1.1em;
+    margin: 0;
     font-size: 1.8em;
-    color: #FFD700;
+    color: #f59e0b;
     cursor: pointer;
     line-height: 1;
+    transition: transform var(--mc-transition, 180ms ease);
+
+    &:hover {
+      transform: scale(1.08);
+    }
   }
 
   .rating > label::before {
     content: "\2605";
     position: absolute;
+    inset-inline-start: 0;
     opacity: 0;
+    color: #f59e0b;
   }
 
-  .rating > label:hover:before,
-  .rating > label:hover ~ label:before {
+  .rating > label:hover::before,
+  .rating > label:hover ~ label::before {
     opacity: 1 !important;
   }
 
-  .rating > input:checked ~ label:before {
+  .rating > input:checked ~ label::before {
     opacity: 1;
   }
 
-  .rating:hover > input:checked ~ label:before {
+  .rating:hover > input:checked ~ label::before {
     opacity: 0.4;
   }
 
-  p, .rating-summary {
+  p,
+  .rating-summary {
     text-align: center;
     width: 100%;
-    font-size: 0.85rem;
-    color: #7f8c8d;
-    margin: 0.4rem auto 0 auto;
+    font-size: var(--mc-text-sm, 0.85rem);
+    color: var(--mc-text-muted, #64748b);
+    margin: 0.45rem auto 0 auto;
   }
+}
+
+:root[data-theme="dark"] aside#star-rating .rating > label,
+:root[data-theme="dark"] aside#star-rating .rating > label::before {
+  color: #fbbf24;
 }

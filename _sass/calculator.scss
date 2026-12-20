@@ -1,134 +1,173 @@
+/* ==========================================================================
+   LEGACY CALCULATOR FORMS & METER — Minimal Craft + Light/Dark Mode
+   ========================================================================== */
+
 form.calculator {
-    fieldset, legend {
-        margin: 0;
-        padding: 0;
-    }
+  fieldset,
+  legend {
+    margin: 0;
+    padding: 0;
+  }
+
+  fieldset {
+    padding: 1.15rem !important;
+    background-color: color-mix(in oklch, var(--mc-info, #0284c7) 12%, var(--mc-surface, #f8fafc));
+    border: 1px solid color-mix(in oklch, var(--mc-info, #0284c7) 26%, var(--mc-border, #e2e8f0));
+    border-radius: var(--mc-radius, 10px);
+    color: var(--mc-text, #1e293b);
+
     fieldset {
-        padding: 1em !important;
-        background-color: #AED6F1;
+      clear: both !important;
+      padding: 0 !important;
+      background-color: transparent !important;
+      border: 0 !important;
 
-        fieldset {
-            clear: both !important;
-            padding: 0 !important;
-            legend {
-                float: none !important;
-                font-weight: normal;
-            }
+      legend {
+        float: none !important;
+        font-weight: 500;
+      }
+    }
+
+    &.results {
+      color: #ffffff !important;
+      background-color: color-mix(in oklch, #1d4ed8 72%, #0f172a) !important;
+      border-color: color-mix(in oklch, #3b82f6 45%, #0f172a) !important;
+
+      legend,
+      label {
+        color: #ffffff !important;
+      }
+
+      .help-block,
+      .help-inline {
+        color: rgba(255, 255, 255, 0.85);
+      }
+
+      input,
+      select,
+      textarea {
+        background-color: var(--mc-bg, #ffffff);
+        color: var(--mc-text, #1e293b);
+      }
+
+      table {
+        border-color: rgba(255, 255, 255, 0.2);
+
+        thead tr,
+        thead,
+        thead th {
+          background-color: transparent !important;
+          color: #ffffff;
         }
 
-        &.results {
-            color: white !important;
-            background-color: #21618C !important;
-
-            legend, label {
-                color: white !important;
-            }
-            .help-block, .help-inline {
-                color: #eee;
-            }
-
-            table thead tr, table thead, table thead th {
-              background-color: transparent !important;
-            }
+        th,
+        td {
+          color: #ffffff;
+          border-color: rgba(255, 255, 255, 0.2);
         }
 
-        legend {
-	        font-weight: bold;
-            float: left;
-            margin-bottom: .5em;
-            width: 100%;
+        tbody tr:nth-child(even) {
+          background-color: rgba(255, 255, 255, 0.08);
         }
+      }
     }
-    input[type="submit"] {
-        @extend .btn;
-        @extend .btn--large;
-        @extend .btn--success;
+
+    legend {
+      font-weight: 700;
+      float: left;
+      margin-bottom: 0.5rem;
+      width: 100%;
+      color: var(--mc-heading, #0f172a);
     }
-    .notes {
-        margin-top: 0.4em;
-        font-size: 0.9em;
-        color: #bbb;
+  }
+
+  input[type="submit"] {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.45rem;
+    padding: 0.75rem 1.4rem;
+    font-family: var(--mc-font-sans, inherit);
+    font-size: var(--mc-text-base, 1rem);
+    font-weight: 700;
+    line-height: 1.25;
+    border: 1px solid transparent;
+    border-radius: var(--mc-radius-sm, 6px);
+    background-color: var(--mc-success, #15803d);
+    color: #ffffff;
+    cursor: pointer;
+    transition: filter var(--mc-transition, 180ms ease), transform var(--mc-transition, 180ms ease);
+
+    &:hover {
+      filter: brightness(0.92);
     }
+  }
+
+  .notes {
+    margin-top: 0.5rem;
+    font-size: var(--mc-text-sm, 0.875rem);
+    color: var(--mc-text-muted, #475569);
+  }
 }
 
+/* Native HTML5 <meter> styling (Light + Dark Mode) */
 meter {
-    --background: #dadada;
-    --optimum: forestgreen;
-    --sub-optimum: gold;
-    --sub-sub-optimum: crimson;
-  }
-  
-  .meter-overlay-text {
-    margin: auto;
-    text-align: center;
-  }
-  
-  /* The gray background in Chrome, etc. */
-  meter::-webkit-meter-bar {
-    background: var(--background);
-  }
-  
-  /* The green (optimum) bar in Firefox */
-  meter:-moz-meter-optimum::-moz-meter-bar {
-    background: var(--optimum);
-  }
-  
-  /* The green (optimum) bar in Chrome etc. */
-  meter::-webkit-meter-optimum-value {
-    background: var(--optimum);
-  }
-  
-  /* The yellow (sub-optimum) bar in Firefox */
-  meter:-moz-meter-sub-optimum::-moz-meter-bar {
-    background: var(--sub-optimum);
-  }
-  
-  /* The yellow (sub-optimum) bar in Chrome etc. */
-  meter::-webkit-meter-suboptimum-value {
-    background: var(--sub-optimum);
-  }
-  
-  /* The red (even less good) bar in Firefox */
-  meter:-moz-meter-sub-sub-optimum::-moz-meter-bar {
-    background: var(--sub-sub-optimum);
-  }
-  
-  /* The red (even less good) bar in Chrome etc. */
-  meter::-webkit-meter-even-less-good-value {
-    background: var(--sub-sub-optimum);
-  }
+  --background: var(--mc-surface-muted, #e2e8f0);
+  --optimum: #16a34a;
+  --sub-optimum: #eab308;
+  --sub-sub-optimum: #dc2626;
+  width: 100%;
+  height: 24px;
+  border-radius: var(--mc-radius-sm, 6px);
+  overflow: hidden;
+}
 
-  meter {
-    width: 100%;
+.meter-overlay-text {
+  margin: auto;
+  text-align: center;
+  color: var(--mc-text, #1e293b);
 }
 
 meter::-webkit-meter-bar {
-  height: 25px;
-  background: none;
-  background-color: whitesmoke;
-  box-shadow: 0 5px 5px -5px #333 inset;
+  height: 24px;
+  background: var(--background);
+  border: 1px solid var(--mc-border, #e2e8f0);
+  border-radius: var(--mc-radius-sm, 6px);
+  box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.12);
   margin-bottom: 10px;
+}
+
+meter:-moz-meter-optimum::-moz-meter-bar {
+  background: var(--optimum);
+}
+
+meter::-webkit-meter-optimum-value {
+  background: var(--optimum);
+  transition: width 0.6s ease;
+}
+
+meter:-moz-meter-sub-optimum::-moz-meter-bar {
+  background: var(--sub-optimum);
+}
+
+meter::-webkit-meter-suboptimum-value {
+  background: var(--sub-optimum);
+}
+
+meter:-moz-meter-sub-sub-optimum::-moz-meter-bar {
+  background: var(--sub-sub-optimum);
+}
+
+meter::-webkit-meter-even-less-good-value {
+  background: var(--sub-sub-optimum);
 }
 
 .scale {
   display: flex;
   width: 100%;
-  padding: 0px;
+  padding: 0;
   justify-content: space-between;
   list-style: none;
-}
-
-meter::-webkit-meter-optimum-value {
-  background-image: -webkit-linear-gradient(/*90deg,
-            #8bcf69 20%,
-            #e6d450 20%,
-            #e6d450 40%,
-            #f28f68 40%,
-            #f28f68 60%,
-            #cf82bf 60%,
-            #cf82bf 80%,
-            #719fd1 80%,
-            #719fd1 100%*/
-  );
-  transition: width 1s;
+  font-size: var(--mc-text-xs, 0.78rem);
+  color: var(--mc-text-muted, #475569);
 }

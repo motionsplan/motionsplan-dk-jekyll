@@ -1,9 +1,18 @@
-// assets/scss/components/_dashboard.scss
+/* ==========================================================================
+   MOTIONSPLAN DASHBOARD CARDS — Minimal Craft + Light/Dark Mode
+   ========================================================================== */
 
 .mp-db-wrapper {
+  --mp-db-primary: #2563eb;
+  --mp-db-primary-hover: #1d4ed8;
   max-width: 1000px;
   margin: 2rem auto;
-  font-family: system-ui, -apple-system, sans-serif;
+  font-family: var(--mc-font-sans, inherit);
+}
+
+:root[data-theme="dark"] .mp-db-wrapper {
+  --mp-db-primary: #3b82f6;
+  --mp-db-primary-hover: #60a5fa;
 }
 
 .mp-db-topbar {
@@ -18,13 +27,13 @@
   .mp-db-title {
     font-size: 1.2rem;
     font-weight: 800;
-    color: #0f172a;
+    color: var(--mc-heading, #0f172a);
   }
 
   .mp-db-subtitle {
     margin: 0.15rem 0 0 0;
-    font-size: 0.78rem;
-    color: #64748b;
+    font-size: 0.8rem;
+    color: var(--mc-text-muted, #64748b);
   }
 
   .mp-db-actions {
@@ -35,27 +44,27 @@
 
 .mp-db-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr));
   gap: 1rem;
 }
 
-/* Kompakt kort-design */
 .mp-db-card {
-  background: #ffffff;
-  border: 1.5px solid #e2e8f0;
-  border-radius: 12px;
+  background: var(--mc-surface-elevated, #ffffff);
+  border: 1.5px solid var(--mc-border, #e2e8f0);
+  border-radius: var(--mc-radius, 12px);
   padding: 1rem;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
   position: relative;
-  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.02);
+  box-shadow: var(--mc-shadow-sm);
   min-height: 140px;
   box-sizing: border-box;
-  transition: border-color 0.15s ease;
+  transition: border-color var(--mc-transition, 180ms ease), box-shadow var(--mc-transition, 180ms ease);
 
   &:hover {
-    border-color: #cbd5e1;
+    border-color: var(--mc-border-strong, #cbd5e1);
+    box-shadow: var(--mc-shadow-md);
   }
 
   .mp-db-card-header {
@@ -68,24 +77,25 @@
   .mp-db-tag {
     font-size: 0.68rem;
     font-weight: 800;
-    color: #2563eb;
-    background: #eff6ff;
+    color: var(--mp-db-primary);
+    background: color-mix(in oklch, var(--mp-db-primary) 14%, var(--mc-bg, #ffffff));
     padding: 0.2rem 0.5rem;
-    border-radius: 6px;
+    border-radius: var(--mc-radius-sm, 6px);
     text-transform: uppercase;
+    letter-spacing: 0.04em;
   }
 
   .mp-db-remove-btn {
     background: none;
     border: none;
     font-size: 1.1rem;
-    color: #94a3b8;
+    color: var(--mc-text-muted, #94a3b8);
     cursor: pointer;
     padding: 0 0.2rem;
     line-height: 1;
 
     &:hover {
-      color: #ef4444;
+      color: var(--mc-danger, #ef4444);
     }
   }
 
@@ -93,46 +103,49 @@
     margin: 0 0 0.25rem 0;
     font-size: 0.95rem;
     font-weight: 800;
-    color: #0f172a;
+    color: var(--mc-heading, #0f172a);
     line-height: 1.3;
   }
 
   .mp-db-card-desc {
     margin: 0 0 0.8rem 0;
-    font-size: 0.75rem;
-    color: #64748b;
+    font-size: 0.78rem;
+    color: var(--mc-text-muted, #64748b);
     line-height: 1.35;
-  }
-
-  /* Bundrække: Resultat til venstre, Blå CTA til højre */
-  .mp-db-card-bottom {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 0.5rem;
-    border-top: 1px solid #f1f5f9;
-    padding-top: 0.75rem;
   }
 }
 
-/* Interaktiv Resultat-Pillekasse */
+.mp-db-card-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  border-top: 1px solid var(--mc-border, #e2e8f0);
+  padding-top: 0.75rem;
+}
+
 .mp-db-score-pill {
+  flex: 1;
+  text-align: center;
   font-weight: 900;
-  font-size: 0.95rem;
-  padding: 0.35rem 0.65rem;
+  font-size: 0.92rem;
+  padding: 0.35rem 0.55rem;
   border-radius: 8px;
   white-space: nowrap;
-  text-align: center;
-  border: 1px solid transparent;
+  border: 1px solid var(--mc-border, transparent);
+  background: var(--mc-surface, #f8fafc);
+  color: var(--mc-heading, #0f172a);
   user-select: none;
+  overflow: hidden;
+  text-overflow: ellipsis;
 
   &.is-interactive {
     cursor: pointer;
-    transition: transform 0.15s ease, box-shadow 0.15s ease;
+    transition: transform var(--mc-transition, 180ms ease), box-shadow var(--mc-transition, 180ms ease);
 
     &:hover {
       transform: translateY(-1px);
-      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+      box-shadow: var(--mc-shadow-sm);
     }
   }
 
@@ -144,98 +157,46 @@
   }
 }
 
-/* Primær Blå Knap */
+.mp-db-unit {
+  font-size: 0.68rem;
+  font-weight: 700;
+  opacity: 0.75;
+  margin-inline-start: 2px;
+}
+
 .mp-db-btn-primary {
-  background: #2563eb;
+  flex-shrink: 0;
+  background: var(--mp-db-primary);
   color: #ffffff !important;
   text-decoration: none !important;
   font-size: 0.78rem;
   font-weight: 800;
-  padding: 0.45rem 0.8rem;
+  padding: 0.45rem 0.75rem;
   border-radius: 8px;
   white-space: nowrap;
-  transition: background 0.15s ease;
+  transition: background var(--mc-transition, 180ms ease);
   border: none;
   cursor: pointer;
 
   &:hover {
-    background: #1d4ed8;
+    background: var(--mp-db-primary-hover);
   }
 }
 
 .mp-db-btn-outline {
-  background: #ffffff;
-  border: 1px solid #cbd5e1;
+  background: var(--mc-surface-elevated, #ffffff);
+  border: 1px solid var(--mc-border-strong, #cbd5e1);
   border-radius: 8px;
   padding: 0.45rem 0.75rem;
   font-size: 0.8rem;
   font-weight: 700;
-  color: #64748b;
+  color: var(--mc-text-muted, #64748b);
   cursor: pointer;
+  transition: background var(--mc-transition, 180ms ease), border-color var(--mc-transition, 180ms ease), color var(--mc-transition, 180ms ease);
 
   &:hover {
-    background: #f8fafc;
-  }
-}
-
-/* Bundrække med fast layout-balance */
-.mp-db-card-bottom {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 0.5rem;
-  border-top: 1px solid #f1f5f9;
-  padding-top: 0.75rem;
-
-  .mp-db-score-pill {
-    flex: 1; /* Fylder venstresiden ud med ensartet margin til knappen */
-    text-align: center;
-    font-weight: 900;
-    font-size: 0.92rem;
-    padding: 0.35rem 0.5rem;
-    border-radius: 8px;
-    white-space: nowrap;
-    border: 1px solid transparent;
-    user-select: none;
-    overflow: hidden;
-    text-overflow: ellipsis;
-
-    &.is-interactive {
-      cursor: pointer;
-      transition: transform 0.15s ease, box-shadow 0.15s ease;
-
-      &:hover {
-        transform: translateY(-1px);
-        box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
-      }
-    }
-  }
-
-  /* Lille nedtonet enhed */
-  .mp-db-unit {
-    font-size: 0.68rem;
-    font-weight: 700;
-    opacity: 0.75;
-    margin-left: 2px;
-  }
-
-  /* Kompakt blå knap */
-  .mp-db-btn-primary {
-    flex-shrink: 0; /* Sikrer at knappen aldrig trykkes flad */
-    background: #2563eb;
-    color: #ffffff !important;
-    text-decoration: none !important;
-    font-size: 0.78rem;
-    font-weight: 800;
-    padding: 0.45rem 0.75rem;
-    border-radius: 8px;
-    white-space: nowrap;
-    transition: background 0.15s ease;
-    border: none;
-    cursor: pointer;
-
-    &:hover {
-      background: #1d4ed8;
-    }
+    background: var(--mc-surface-muted, #f1f5f9);
+    color: var(--mc-heading, #0f172a);
+    border-color: var(--mc-accent, #0f766e);
   }
 }

@@ -1,6 +1,10 @@
-/* Generelle MathJax v3 indstillinger */
+/* ==========================================================================
+   MATHJAX v3 & v2 — Minimal Craft + Light/Dark Mode
+   ========================================================================== */
+
 mjx-container {
   max-width: 100% !important;
+  color: inherit;
   -webkit-overflow-scrolling: touch;
 }
 
@@ -14,11 +18,12 @@ mjx-container:not([display="true"]) {
 /* Blok-formler (display math) får kun scrollbar hvis nødvendigt */
 mjx-container[display="true"] {
   display: block !important;
-  margin: 1em 0 !important;
+  margin: 1rem 0 !important;
   overflow-x: auto !important;
   overflow-y: hidden !important;
-  padding-top: 0.15em;
-  padding-bottom: 0.15em;
+  padding-block: 0.25rem;
+  scrollbar-width: thin;
+  scrollbar-color: var(--mc-border-strong, #cbd5e1) transparent;
 }
 
 /* Fallback til MathJax v2 */

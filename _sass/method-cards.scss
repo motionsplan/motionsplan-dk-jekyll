@@ -1,49 +1,52 @@
 /* ==========================================================================
-   METODE-KORT (Method Cards) - Motionsplan.dk
+   METODE-KORT (Method Cards) — Minimal Craft + Light/Dark Mode
    ========================================================================== */
 
-/* 1. Grid Wrapper (Brug denne klasse omkring kortene på hub-siden) */
 .method-cards-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
-  gap: 24px;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 310px), 1fr));
+  gap: 1.5rem;
   margin: 2rem 0;
 }
 
-/* 2. Hovedkort Container */
 .method-card {
-  background: #ffffff;
-  border: 1px solid #e2e8f0;
-  border-radius: 14px;
-  padding: 18px;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+  width: 100%;
+  box-sizing: border-box;
+  min-width: 0;
+  background: var(--mc-surface-elevated, #ffffff);
+  border: 1px solid var(--mc-border, #e2e8f0);
+  border-radius: var(--mc-radius-lg, 14px);
+  padding: 1.15rem;
+  box-shadow: var(--mc-shadow-sm);
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  transition: transform var(--mc-transition, 180ms ease), box-shadow var(--mc-transition, 180ms ease), border-color var(--mc-transition, 180ms ease);
   position: relative;
   overflow: hidden;
-  margin-bottom: 0.5em;
+  margin-bottom: 0.5rem;
+
+  &:hover {
+    transform: translateY(-3px);
+    border-color: var(--mc-border-strong, #cbd5e1);
+    box-shadow: var(--mc-shadow-md);
+  }
 }
 
-.method-card:hover {
-  transform: translateY(-3px);
-  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
-}
-
-/* 3. Header & QR-kode */
+/* Header & QR-kode */
 .method-card__header {
   display: flex;
   justify-content: space-between;
   align-items: flex-start;
-  border-bottom: 2px solid #f1f5f9;
-  padding-bottom: 10px;
-  margin-bottom: 12px;
+  border-bottom: 1.5px solid var(--mc-border, #e2e8f0);
+  padding-bottom: 0.65rem;
+  margin-bottom: 0.75rem;
 }
 
 .method-card__title-group {
   flex: 1;
-  padding-right: 12px;
+  min-width: 0;
+  padding-inline-end: 0.75rem;
 }
 
 .method-card__category {
@@ -51,55 +54,59 @@
   font-size: 0.72rem;
   text-transform: uppercase;
   font-weight: 700;
-  color: #64748b;
-  letter-spacing: 0.5px;
+  color: var(--mc-accent, #0f766e);
+  letter-spacing: 0.05em;
 }
 
 .method-card__title {
-  margin: 2px 0 0 0;
-  font-size: 1.35rem;
+  margin: 0.15rem 0 0 0;
+  font-size: 1.3rem;
   font-weight: 800;
-  color: #0f172a;
+  color: var(--mc-heading, #0f172a);
   line-height: 1.2;
 }
 
+/* QR-koder bevarer hvid baggrund i Dark Mode så mobilkameraer altid kan scanne dem */
 .method-card__qr {
   display: flex;
   flex-direction: column;
   align-items: center;
-  background: #f8fafc;
+  background: #ffffff;
   padding: 4px;
-  border: 1px solid #e2e8f0;
+  border: 1px solid var(--mc-border-strong, #cbd5e1);
   border-radius: 8px;
+  flex-shrink: 0;
+
+  img {
+    width: 48px;
+    height: 48px;
+    display: block;
+    border-radius: 0;
+  }
+
+  span {
+    font-size: 0.55rem;
+    font-weight: 800;
+    color: #334155;
+    margin-top: 2px;
+    letter-spacing: 0.3px;
+  }
 }
 
-.method-card__qr img {
-  width: 48px;
-  height: 48px;
-  display: block;
-}
-
-.method-card__qr span {
-  font-size: 0.55rem;
-  font-weight: 800;
-  color: #475569;
-  margin-top: 2px;
-  letter-spacing: 0.3px;
-}
-
-/* 4. Badges (Tid, Puls, RPE, RIR) */
+/* Badges (Tid, Puls, RPE, RIR) */
 .method-card__badges {
   display: flex;
   flex-wrap: wrap;
   gap: 6px;
-  margin-bottom: 14px;
+  margin-bottom: 0.9rem;
 }
 
 .badge {
-  background: #f1f5f9;
-  color: #334155;
+  background: var(--mc-surface-muted, #f1f5f9);
+  color: var(--mc-text, #334155);
+  border: 1px solid var(--mc-border, #e2e8f0);
   padding: 4px 10px;
-  border-radius: 6px;
+  border-radius: var(--mc-radius-sm, 6px);
   font-size: 0.78rem;
   font-weight: 600;
   display: inline-flex;
@@ -107,32 +114,36 @@
 }
 
 .badge--rpe {
-  background: #fff7ed;
+  background: color-mix(in oklch, #ea580c 14%, var(--mc-bg, #ffffff));
   color: #c2410c;
-  border: 1px solid #ffedd5;
+  border: 1px solid color-mix(in oklch, #ea580c 30%, var(--mc-border, #e2e8f0));
 }
 
-/* 5. Visuel Sektion (Container til grafer og sekvenser) */
+:root[data-theme="dark"] .badge--rpe {
+  color: #fb923c;
+}
+
+/* Visuel Sektion (Grafer & sekvenser) */
 .method-card__visual {
-  background: #f8fafc;
-  border: 1px solid #f1f5f9;
-  border-radius: 10px;
-  padding: 12px;
-  margin-bottom: 14px;
+  background: var(--mc-surface, #f8fafc);
+  border: 1px solid var(--mc-border, #e2e8f0);
+  border-radius: var(--mc-radius, 10px);
+  padding: 0.75rem;
+  margin-bottom: 0.9rem;
   flex-grow: 1;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
 }
 
-/* 5a. KONDITION: Interval-søjler */
+/* Kondition: Interval-søjler */
 .interval-bars {
   display: flex;
   align-items: flex-end;
   gap: 6px;
   height: 100px;
   padding-top: 15px;
-  border-bottom: 2px solid #cbd5e1;
+  border-bottom: 2px solid var(--mc-border-strong, #cbd5e1);
   margin-bottom: 8px;
 }
 
@@ -146,8 +157,8 @@
   padding: 4px 2px;
   color: #ffffff;
   font-weight: 700;
-  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.4);
-  min-width: 0; /* Hindrer teksten i at trykke kassen */
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.45);
+  min-width: 0;
 }
 
 .interval-bar__label {
@@ -161,210 +172,190 @@
   font-size: 0.75rem;
 }
 
-/* 5b. STYRKE: Sekvens-linjer */
+/* Styrke: Sekvens-linjer */
 .strength-sequence {
   display: flex;
   flex-direction: column;
   gap: 6px;
   margin-bottom: 8px;
+  min-width: 0;
 }
 
 .strength-step {
-  background: #ffffff;
+  min-width: 0;
+  background: var(--mc-surface-elevated, #ffffff);
+  border: 1px solid var(--mc-border, #e2e8f0);
   padding: 8px 12px;
-  border-radius: 0 6px 6px 0;
+  border-radius: 0 var(--mc-radius-sm, 6px) var(--mc-radius-sm, 6px) 0;
   display: flex;
   justify-content: space-between;
   align-items: center;
+  gap: 0.5rem;
   font-size: 0.82rem;
-  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+  box-shadow: var(--mc-shadow-sm);
 }
 
 .strength-step__label {
-  color: #475569;
+  color: var(--mc-text-muted, #475569);
   font-weight: 600;
 }
 
 .strength-step__detail {
-  color: #0f172a;
+  color: var(--mc-heading, #0f172a);
+  text-align: end;
+  word-break: break-word;
+
+  strong {
+    font-weight: 700;
+  }
 }
 
-.strength-step__detail strong {
-  font-weight: 700;
-}
-
-/* Meta-tekst under grafikken (fx pause og gentagelser) */
 .method-card__meta-text {
   font-size: 0.82rem;
   text-align: center;
-  color: #475569;
+  color: var(--mc-text-muted, #475569);
   margin-top: 6px;
-  line-height: 1.3;
+  line-height: 1.35;
 }
 
-/* 6. Footer (Branding & Links) */
+/* Footer */
 .method-card__footer {
   display: flex;
   justify-content: space-between;
   align-items: center;
   font-size: 0.78rem;
-  padding-top: 10px;
-  border-top: 1px solid #f1f5f9;
+  padding-top: 0.65rem;
+  border-top: 1px solid var(--mc-border, #e2e8f0);
 }
 
 .brand {
-  color: #94a3b8;
+  color: var(--mc-text-muted, #94a3b8);
   font-weight: 600;
 }
 
 .method-card__link {
   font-weight: 700;
-  color: #16a34a;
+  color: var(--mc-accent, #16a34a);
   text-decoration: none;
-  transition: color 0.15s ease;
-}
+  transition: color var(--mc-transition, 180ms ease);
 
-.method-card__link:hover {
-  color: #15803d;
-  text-decoration: underline;
+  &:hover {
+    color: var(--mc-accent-hover, #15803d);
+    text-decoration: underline;
+  }
 }
 
 .method-card__badge-quick {
-  color: #94a3b8;
+  color: var(--mc-text-muted, #94a3b8);
   font-style: italic;
   font-size: 0.75rem;
 }
 
-/* ==========================================================================
-   ILLUSTRATIONER & DYNAMISKE BADGES
-   ========================================================================== */
-
-/* 1. PNG / SVG Illustration Container */
+/* Illustration Container */
 .method-card__illustration {
   display: flex;
   justify-content: center;
   align-items: center;
   padding: 10px 0;
   min-height: 140px;
+
+  img {
+    max-height: 160px;
+    width: auto;
+    object-fit: contain;
+    display: block;
+  }
 }
 
-.method-card__illustration img {
-  max-height: 160px;
-  width: auto;
-  object-fit: contain;
-  display: block;
-}
-
-/* 2. RIR BATTERI BADGE */
+/* RIR Batteri Badge */
 .badge-battery {
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  background: #f1f5f9;
+  background: var(--mc-surface-muted, #f1f5f9);
   padding: 4px 10px;
-  border-radius: 6px;
+  border-radius: var(--mc-radius-sm, 6px);
   font-size: 0.78rem;
   font-weight: 700;
-  border: 1px solid #e2e8f0;
+  border: 1px solid var(--mc-border, #e2e8f0);
 }
 
 .badge-battery__label {
-  color: #475569;
+  color: var(--mc-text-muted, #475569);
 }
 
-/* Selve Batteri-kroppen med den lille pol på højre side */
 .badge-battery__body {
   width: 32px;
   height: 14px;
-  border: 2px solid #1e293b;
+  border: 2px solid var(--mc-heading, #1e293b);
   border-radius: 3px;
   padding: 1px;
   position: relative;
-  background: #ffffff;
+  background: var(--mc-bg, #ffffff);
+
+  &::after {
+    content: "";
+    position: absolute;
+    right: -4px;
+    top: 3px;
+    width: 2px;
+    height: 4px;
+    background: var(--mc-heading, #1e293b);
+    border-radius: 0 1px 1px 0;
+  }
 }
 
-.badge-battery__body::after {
-  content: '';
-  position: absolute;
-  right: -4px;
-  top: 3px;
-  width: 2px;
-  height: 4px;
-  background: #1e293b;
-  border-radius: 0 1px 1px 0;
-}
-
-/* Fyld i batteriet */
 .badge-battery__fill {
   height: 100%;
   border-radius: 1px;
   transition: width 0.3s ease;
 }
 
-/* Forskellige RIR niveauer (Farvekoder) */
 .badge-battery__fill--low {
   width: 25%;
-  background: #ef4444; /* Rød: 0-1 RIR (Meget hårdt) */
+  background: #ef4444;
 }
 
 .badge-battery__fill--medium {
   width: 60%;
-  background: #f59e0b; /* Gul/Orange: 1-3 RIR */
+  background: #f59e0b;
 }
 
 .badge-battery__fill--high {
   width: 90%;
-  background: #10b981; /* Grøn: 3+ RIR */
+  background: #10b981;
 }
 
 .badge-battery__val {
-  color: #0f172a;
+  color: var(--mc-heading, #0f172a);
 }
 
-/* 3. SPEEDOMETER BADGE */
+/* Speedometer Badge */
 .badge-speedometer {
   display: inline-flex;
   align-items: center;
   gap: 4px;
-  background: #fef3c7;
+  background: color-mix(in oklch, #f59e0b 18%, var(--mc-bg, #ffffff));
   color: #92400e;
   padding: 4px 10px;
-  border-radius: 6px;
+  border-radius: var(--mc-radius-sm, 6px);
   font-size: 0.78rem;
   font-weight: 700;
-  border: 1px solid #fde68a;
+  border: 1px solid color-mix(in oklch, #f59e0b 35%, var(--mc-border, #e2e8f0));
 }
 
-/* 1. Tving kortet til aldrig at blive bredere end sin grid-celle */
-.method-card {
-  width: 100%;
-  box-sizing: border-box;
-  min-width: 0; /* VIGTIG: Forhindrer flex-børn i at skubbe kortets bredde ud */
+:root[data-theme="dark"] .badge-speedometer {
+  color: #fcd34d;
 }
 
-/* 2. Tillad styrke-trinene at håndtere lang tekst pænt */
-.strength-sequence {
-  min-width: 0;
-}
-
-.strength-step {
-  min-width: 0;
-}
-
-.strength-step__detail {
-  text-align: right;
-  word-break: break-word; /* Ombryder lange tekststrenge hvis nødvendigt */
-}
-
-/* 3. (Valgfrit) Gør styrkestrinene ekstra responsive på helt små skærme */
 @media (max-width: 480px) {
   .strength-step {
     flex-direction: column;
     align-items: flex-start;
     gap: 2px;
   }
-  
+
   .strength-step__detail {
-    text-align: left;
+    text-align: start;
   }
 }

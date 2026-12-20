@@ -77,7 +77,7 @@ Hvilke typer muskelfibre har mennesker? Hvad er forskellene på de hurtige og la
 
 </div>
 
-[Vil du estimere din egen fibertypefordeling? Prøv vores guide til muskelfibertypetest](#) -> link til `/test-muskelfibertyper/`{: .btn .btn--success .btn--jump }
+[Vil du estimere din egen fibertypefordeling? Prøv vores guide til muskelfibertypetest](/test-muskelfibertyper/){: .btn .btn--success .btn--jump }
 
 ---
 
