@@ -1,6 +1,6 @@
 GIT
   remote: https://github.com/lsolesen/minimal-craft.git
-  revision: aac972baea721fb8f3a454ce283991b62224e8bc
+  revision: 6d1078cb66fe426b8596373576bf964d4e8441a9
   branch: main
   specs:
     minimal-craft (1.0.7)
@@ -13,7 +13,7 @@ GIT
 GEM
   remote: https://rubygems.org/
   specs:
-    Ascii85 (2.0.2)
+    Ascii85 (3.0.0)
     addressable (2.10.0)
       public_suffix (>= 2.0.2, < 8.0)
     afm (1.0.1)
@@ -111,8 +111,8 @@ GEM
       racc (~> 1.4)
     pathutil (0.16.2)
       forwardable-extended (~> 2.6)
-    pdf-reader (2.16.0)
-      Ascii85 (>= 1.0, < 3.0, != 2.0.0)
+    pdf-reader (2.17.0)
+      Ascii85 (>= 1.0, < 4.0, != 2.0.0)
       afm (>= 0.2.1, < 2)
       hashery (~> 2.0)
       ttfunk
