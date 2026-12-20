@@ -1,4 +1,4 @@
-<div class="politi-widget">
+<div class="politi-widget mp-timer-app">
   
   <!-- Info Modal med Vurderingstabel -->
   <div class="politi-info-modal" style="display: none;">
@@ -10,7 +10,7 @@
       <button class="modal-close-btn" type="button" aria-label="Luk modal">✖</button>
     </div>
     <div class="modal-body">
-      <p style="font-size: 0.85rem; line-height: 1.5; color: #495057; margin-bottom: 12px;">
+      <p style="font-size: 0.85rem; line-height: 1.5; color: var(--mc-text, #334155); margin-bottom: 12px;">
         <strong>UDFØRELSE OG REGLER:</strong><br>
         1. Yderkeglerne er opstillet med en samlet afstand på <strong>13,40 meter</strong>.<br>
         2. Midterkeglen står stillet lidt forskudt for ruten som referencemærke.<br>
@@ -20,7 +20,7 @@
         6. Under løbet må du <strong>ikke røre keglerne</strong>.
       </p>
 
-      <h5 style="font-size: 0.88rem; font-weight: 800; color: #212529; margin: 14px 0 6px 0;">Officiel Karakterskala</h5>
+      <h5 style="font-size: 0.88rem; font-weight: 800; color: var(--mc-heading, #0f172a); margin: 14px 0 6px 0;">Officiel Karakterskala</h5>
       <table class="modal-grade-table">
         <thead>
           <tr>
@@ -177,7 +177,7 @@
         </tr>
       </thead>
       <tbody class="log-tbody">
-        <tr class="empty-row"><td colspan="4" style="color: #adb5bd;">Ingen gemte forsøg endnu</td></tr>
+        <tr class="empty-row"><td colspan="4" style="color: var(--mc-text-muted, #64748b);">Ingen gemte forsøg endnu</td></tr>
       </tbody>
     </table>
   </div>
@@ -189,141 +189,6 @@
 
 </div>
 
-<style>
-.politi-widget {
-  background: #ffffff; border: 2px solid #e9ecef; border-radius: 16px; padding: 20px;
-  max-width: 640px; width: 100%; margin: 2rem auto; text-align: center; font-family: system-ui, -apple-system, sans-serif;
-  box-shadow: 0 8px 24px rgba(0,0,0,0.08); box-sizing: border-box; position: relative; overflow: hidden;
-}
-.politi-widget * { box-sizing: border-box; }
-
-.politi-topbar { display: flex; flex-direction: column; gap: 10px; margin-bottom: 14px; text-align: left; }
-.politi-header-card { background: #e7f5ff; border: 1px solid #a5d8ff; border-radius: 12px; padding: 12px 14px; }
-.card-title-row { display: flex; align-items: center; justify-content: space-between; gap: 6px; }
-.card-title { font-weight: 800; font-size: 0.95rem; color: #1e293b; }
-.info-icon-btn { background: transparent; border: none; font-size: 1.1rem; cursor: pointer; padding: 2px 4px; border-radius: 6px; }
-.card-desc { font-size: 0.78rem; color: #475569; margin-top: 4px; line-height: 1.35; }
-
-/* Modal */
-.politi-info-modal { position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: #ffffff; z-index: 20; padding: 20px; display: flex; flex-direction: column; text-align: left; }
-.modal-header { display: flex; justify-content: space-between; align-items: flex-start; padding-bottom: 10px; border-bottom: 2px solid #f1f3f5; }
-.modal-title-text { font-size: 1rem; font-weight: 800; color: #212529; margin: 0; }
-.modal-subtitle-text { font-size: 0.75rem; color: #868e96; }
-.modal-close-btn { background: #f1f3f5; border: none; font-size: 1rem; width: 30px; height: 30px; border-radius: 50%; cursor: pointer; }
-.modal-body { flex: 1; overflow-y: auto; margin-top: 10px; }
-
-/* Modal Vurderingstabel */
-.modal-grade-table { width: 100%; border-collapse: collapse; font-size: 0.78rem; margin-top: 6px; }
-.modal-grade-table th { background: #f8f9fa; padding: 6px; border-bottom: 2px solid #dee2e6; text-align: center; font-weight: 800; color: #343a40; }
-.modal-grade-table td { padding: 6px; border-bottom: 1px solid #f1f3f5; text-align: center; }
-
-/* Settings */
-.topbar-subrow { display: flex; align-items: center; justify-content: flex-start; gap: 10px; margin-top: 4px; flex-wrap: wrap; }
-.setting-item { display: flex; align-items: center; gap: 6px; }
-.setting-label { font-size: 0.80rem; font-weight: 800; color: #495057; }
-
-.btn-toggle-group { display: inline-flex; background: #f1f3f5; padding: 2px; border-radius: 8px; border: 1px solid #ced4da; }
-.toggle-btn { background: transparent; border: none; padding: 3px 8px; font-size: 0.75rem; font-weight: 700; color: #495057; border-radius: 6px; cursor: pointer; }
-.toggle-btn.active { background: #228be6; color: #ffffff; }
-
-.wakelock-status { font-size: 0.70rem; font-weight: bold; color: #2b8a3e; background: #ebfbee; border: 1px solid #b2f2bb; padding: 3px 6px; border-radius: 12px; opacity: 0; margin-left: auto; }
-.wakelock-status.active { opacity: 1; }
-
-/* Display Skærm */
-.politi-display-screen {
-  padding: 16px; border-radius: 16px; margin-bottom: 14px; background: #f1f3f5; border: 3px solid #dee2e6; color: #343a40; transition: all 0.2s ease;
-}
-.track-viz-container { margin: 0 auto 10px; max-width: 480px; width: 100%; }
-.main-timer-display { font-size: 4.2rem; font-weight: 900; line-height: 1; margin: 4px 0; font-variant-numeric: tabular-nums; color: #1e293b; }
-
-.politi-display-screen.state-running { background: #e7f5ff; border-color: #74c0fc; }
-.politi-display-screen.state-running .main-timer-display { color: #1c7ed6; }
-
-/* Karakter Resultat Card */
-.grade-result-card {
-  padding: 10px 14px; border-radius: 12px; margin-top: 10px; display: flex; align-items: center; justify-content: center; gap: 14px; text-align: left; transition: all 0.2s ease;
-}
-.grade-result-card.neutral { background: #ffffff; border: 1px solid #ced4da; color: #495057; }
-.grade-result-card.pass { background: #d3f9d8; border: 2px solid #51cf66; color: #2b8a3e; }
-.grade-result-card.fail { background: #ffe3e3; border: 2px solid #ff6b6b; color: #c92a2a; }
-
-.grade-badge-value {
-  font-size: 2.2rem; font-weight: 900; line-height: 1; padding: 6px 12px; border-radius: 8px; background: rgba(0,0,0,0.06); min-width: 55px; text-align: center;
-}
-.grade-text-group { display: flex; flex-direction: column; }
-.grade-title { font-size: 0.9rem; font-weight: 900; letter-spacing: 0.03em; }
-.grade-subtext { font-size: 0.78rem; font-weight: 700; opacity: 0.85; margin-top: 2px; }
-
-/* KÆMPE KNAPPER FOR TIDTAGER MED LOW-LATENCY TOUCH */
-.politi-controls { display: flex; gap: 10px; margin-bottom: 14px; }
-.btn--giant-action {
-  flex: 3; padding: 18px 12px; font-size: 1.35rem; font-weight: 900; border-radius: 14px; border: none; cursor: pointer; color: white; background: #228be6;
-  box-shadow: 0 6px 16px rgba(34, 139, 230, 0.35); transition: transform 0.05s ease, background-color 0.2s ease;
-  outline: none;
-  
-  /* LOW LATENCY OPTIMERING: Ingen skærmpanorering eller zoom-delay */
-  touch-action: manipulation;
-  -webkit-tap-highlight-color: transparent;
-}
-.btn--giant-action:active { transform: scale(0.97); }
-.btn--giant-action.is-running { background: #fa5252; box-shadow: 0 6px 16px rgba(250, 82, 82, 0.35); }
-
-.btn--secondary { flex: 1; background: #868e96; color: white; border: none; padding: 14px; border-radius: 14px; font-weight: 800; font-size: 0.95rem; cursor: pointer; }
-
-/* Manuel Tidsindtastning */
-.politi-manual-card { background: #f8f9fa; border: 1px solid #e9ecef; border-radius: 12px; padding: 10px; margin-bottom: 14px; }
-.manual-input-row { display: flex; align-items: center; justify-content: center; gap: 8px; flex-wrap: wrap; }
-.manual-label { font-size: 0.80rem; font-weight: 800; color: #495057; }
-.manual-input-field { width: 80px; padding: 6px; border: 1px solid #ced4da; border-radius: 8px; font-weight: 900; font-size: 1rem; text-align: center; }
-.unit-text { font-size: 0.80rem; font-weight: 700; color: #868e96; }
-.btn--save-manual { background: #12b886; color: white; border: none; padding: 6px 12px; border-radius: 8px; font-weight: 800; font-size: 0.80rem; cursor: pointer; }
-
-/* TABEL GENNEMT VUNGET TIL 100% BREDDE */
-.politi-log-wrapper {
-  margin-top: 16px; text-align: left; border-top: 1px solid #e9ecef; padding-top: 12px;
-  width: 100% !important; display: block !important; box-sizing: border-box !important;
-}
-.log-header-row { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; width: 100%; }
-.log-title { font-size: 0.88rem; font-weight: 800; margin: 0; color: #343a40; }
-.btn--clear-log { background: transparent; border: none; color: #fa5252; font-weight: 800; font-size: 0.75rem; cursor: pointer; }
-
-.politi-log-table {
-  width: 100% !important; max-width: 100% !important; display: table !important; border-collapse: collapse;
-  font-size: 0.80rem; table-layout: fixed; margin: 0; box-sizing: border-box;
-}
-.politi-log-table th { background: #f8f9fa; padding: 8px 4px; border-bottom: 2px solid #dee2e6; text-align: center; font-weight: 800; color: #495057; }
-.politi-log-table td { padding: 8px 4px; border-bottom: 1px solid #f1f3f5; text-align: center; vertical-align: middle; }
-
-/* Kolonnebredder */
-.politi-log-table th:nth-child(1), .politi-log-table td:nth-child(1) { width: 30%; }
-.politi-log-table th:nth-child(2), .politi-log-table td:nth-child(2) { width: 25%; }
-.politi-log-table th:nth-child(3), .politi-log-table td:nth-child(3) { width: 25%; }
-.politi-log-table th:nth-child(4), .politi-log-table td:nth-child(4) { width: 20%; }
-
-/* Redigerbar køn-dropdown i tabellen */
-.log-gender-select {
-  padding: 2px 4px; border: 1px solid #ced4da; border-radius: 6px; background: #ffffff;
-  font-size: 0.75rem; font-weight: 700; color: #495057; cursor: pointer; text-align: center; width: 100%; max-width: 75px; outline: none;
-}
-
-/* Farvede karakter-badges */
-.log-grade-badge {
-  display: inline-block; padding: 4px 8px; border-radius: 6px; font-weight: 900; font-size: 0.85rem; color: #ffffff; min-width: 34px; text-align: center;
-}
-.badge-green { background: #2b8a3e; }
-.badge-blue { background: #1c7ed6; }
-.badge-yellow { background: #fcc419; color: #212529; }
-.badge-red { background: #e03131; }
-.badge-gray { background: #868e96; }
-
-.politi-screenshot-wrapper { margin-top: 16px; width: 100%; }
-.btn--screenshot {
-  width: 100%; padding: 12px; font-size: 0.95rem; font-weight: 800; border-radius: 10px;
-  border: none; background: #228be6; color: #ffffff; cursor: pointer;
-  box-shadow: 0 4px 12px rgba(34, 139, 230, 0.25); transition: background 0.15s ease;
-}
-.btn--screenshot:hover { background: #1c7ed6; }
-</style>
 
 <script>
 document.addEventListener("DOMContentLoaded", function() {
@@ -412,32 +277,10 @@ document.addEventListener("DOMContentLoaded", function() {
   setupToggleGroup("sound-toggle", (val) => { selectedSound = val; });
 
   function playSound(type) {
-    if (selectedSound === 'off') return;
-    if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
-    if (audioCtx.state === 'suspended') audioCtx.resume();
-
-    const osc = audioCtx.createOscillator();
-    const gain = audioCtx.createGain();
-    osc.connect(gain); gain.connect(audioCtx.destination);
-    const now = audioCtx.currentTime;
-
-    if (type === 'start') {
-      osc.frequency.value = 1000;
-      gain.gain.setValueAtTime(0.3, now);
-      gain.gain.exponentialRampToValueAtTime(0.001, now + 0.3);
-      osc.start(now); osc.stop(now + 0.3);
-    } else if (type === 'stop') {
-      [800, 1200].forEach((freq, idx) => {
-        const o = audioCtx.createOscillator();
-        const g = audioCtx.createGain();
-        o.connect(g); g.connect(audioCtx.destination);
-        o.frequency.value = freq;
-        g.gain.setValueAtTime(0.3, now + (idx * 0.12));
-        g.gain.exponentialRampToValueAtTime(0.001, now + (idx * 0.12) + 0.25);
-        o.start(now + (idx * 0.12)); o.stop(now + (idx * 0.12) + 0.25);
-      });
+      if (selectedSound === 'off') return;
+      if (window.mpAudio) window.mpAudio.playCue(type);
+      else import('/assets/js/lib/audio.js').then((m) => m.playCue(type)).catch(() => {});
     }
-  }
 
   async function requestWakeLock() {
     if ('wakeLock' in navigator) {

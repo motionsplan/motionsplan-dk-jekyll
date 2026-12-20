@@ -12,9 +12,13 @@ if ("serviceWorker" in navigator) {
 </script>
 {% endif %}
 
-{% comment %} Lazy-load ES-module beregnere kun på sider med [data-calculator] {% endcomment %}
+{% comment %} Lazy-load ES-module beregnere + fælles timer-lydmotor kun på sider der bruger dem {% endcomment %}
 <script type="module">
   document.addEventListener('DOMContentLoaded', async () => {
+    if (document.querySelector('.mp-timer-app')) {
+      import('/assets/js/lib/audio.js').catch(() => {});
+    }
+
     const calculators = [...document.querySelectorAll('[data-calculator]')];
     if (!calculators.length) return;
 

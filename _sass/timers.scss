@@ -1,0 +1,75 @@
+/* ==========================================================================
+   MOTIONSPLAN TIMERS & TEST-TIMERS — Fælles Fundament + Fuld Light/Dark Mode
+   Tilføj `@import "timers";` i assets/css/main.scss (lige efter @import "components";)
+   ========================================================================== */
+
+.mp-timer-app {
+  color: var(--mc-text, #1e293b);
+  font-family: var(--mc-font-sans, system-ui, -apple-system, sans-serif);
+
+  /* Fælles småkontroller der går igen i ~20+ timere */
+  .info-icon-btn {
+    background: transparent;
+    border: none;
+    font-size: 1rem;
+    cursor: pointer;
+    padding: 0 3px;
+    color: var(--mp-primary-text, #2563eb);
+    line-height: 1;
+    transition: transform 0.15s ease;
+
+    &:hover {
+      transform: scale(1.1);
+    }
+  }
+
+  .wakelock-status.active {
+    opacity: 1;
+  }
+
+  .btn--clear-log {
+    background: transparent;
+    border: 1px solid var(--mp-danger-border);
+    color: var(--mp-danger-text);
+    font-size: 0.72rem;
+    font-weight: 700;
+    padding: 3px 8px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.15s ease, color 0.15s ease;
+
+    &:hover {
+      background: var(--mp-danger-soft);
+    }
+  }
+
+  /* Sikrer skarpe inputs & tabeller i Dark Mode i alle timere */
+  input[type="text"],
+  input[type="number"],
+  select,
+  textarea {
+    background-color: var(--mc-bg, #ffffff);
+    color: var(--mc-heading, #0f172a);
+    border-color: var(--mc-border-strong, #cbd5e1);
+  }
+
+  table {
+    display: table;
+    width: 100%;
+    border-color: var(--mc-border, #e2e8f0);
+  }
+}
+
+/* Mørkt tema: løft kontrast i fullscreen & modals */
+:root[data-theme="dark"] .mp-timer-app {
+  .modal-close-btn {
+    color: var(--mc-text, #e2e8f0);
+  }
+
+  canvas {
+    border-radius: var(--mc-radius-sm, 6px);
+  }
+}
+
+/* Importerer automatisk de 30 widget-scopede & dedupliserede timer-moduler */
+@import "timer-modules";

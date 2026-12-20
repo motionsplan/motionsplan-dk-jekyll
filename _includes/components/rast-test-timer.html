@@ -1,4 +1,4 @@
-<div class="rast-widget">
+<div class="rast-widget mp-timer-app">
   
   <!-- Info Modal -->
   <div class="rast-info-modal" style="display: none;">
@@ -10,7 +10,7 @@
       <button class="modal-close-btn" type="button" aria-label="Luk modal">✖</button>
     </div>
     <div class="modal-body">
-      <p style="font-size: 0.85rem; line-height: 1.5; color: #495057;">
+      <p style="font-size: 0.85rem; line-height: 1.5; color: var(--mc-text, #334155);">
         <strong>SÅDAN UDFØRES TESTEN:</strong><br>
         1. Indtast løberens kropsvægt, den valgte sprintdistance (standard 35m) og antal repetioner (standard 6).<br>
         2. Tryk på <strong>Start Test</strong>. Modulet tæller 3... 2... 1... LØB! ned.<br>
@@ -112,7 +112,7 @@
         </tr>
       </thead>
       <tbody class="log-tbody">
-        <tr class="empty-row"><td colspan="4" style="color: #adb5bd;">Ingen registrerede sprints endnu</td></tr>
+        <tr class="empty-row"><td colspan="4" style="color: var(--mc-text-muted, #64748b);">Ingen registrerede sprints endnu</td></tr>
       </tbody>
     </table>
   </div>
@@ -134,122 +134,6 @@
 
 </div>
 
-<style>
-.rast-widget {
-  background: #ffffff; border: 2px solid #e9ecef; border-radius: 16px; padding: 20px;
-  max-width: 640px; width: 100%; margin: 2rem auto; text-align: center; font-family: system-ui, -apple-system, sans-serif;
-  box-shadow: 0 8px 24px rgba(0,0,0,0.08); box-sizing: border-box; position: relative; overflow: hidden;
-}
-.rast-widget * { box-sizing: border-box; }
-
-/* REDUCERET AFSTAND I TOPBAR OG TIL TIMERBOKS */
-.rast-topbar { display: flex; flex-direction: column; gap: 6px; margin-bottom: 8px; text-align: left; }
-.rast-header-card { background: #e7f5ff; border: 1px solid #a5d8ff; border-radius: 12px; padding: 10px 12px; }
-.card-title-row { display: flex; align-items: center; justify-content: space-between; gap: 6px; }
-.card-title { font-weight: 800; font-size: 0.95rem; color: #1e293b; }
-.info-icon-btn { background: transparent; border: none; font-size: 1.1rem; cursor: pointer; padding: 2px 4px; border-radius: 6px; }
-.card-desc { font-size: 0.78rem; color: #475569; margin-top: 2px; line-height: 1.3; }
-
-/* Topbar Settings */
-.topbar-subrow { display: flex; align-items: center; justify-content: flex-start; gap: 8px; margin-top: 2px; flex-wrap: wrap; }
-.setting-item { display: flex; align-items: center; gap: 4px; }
-.setting-label { font-size: 0.78rem; font-weight: 800; color: #495057; }
-.setting-input-field { width: 52px; padding: 4px; border: 1px solid #ced4da; border-radius: 6px; font-size: 0.85rem; font-weight: 800; text-align: center; }
-.setting-unit { font-size: 0.75rem; font-weight: 800; color: #868e96; }
-
-.btn-toggle-group { display: inline-flex; background: #f1f3f5; padding: 2px; border-radius: 8px; border: 1px solid #ced4da; }
-.toggle-btn { background: transparent; border: none; padding: 3px 8px; font-size: 0.75rem; font-weight: 700; color: #495057; border-radius: 6px; cursor: pointer; }
-.toggle-btn.active { background: #228be6; color: #ffffff; }
-
-.wakelock-status { font-size: 0.70rem; font-weight: bold; color: #2b8a3e; background: #ebfbee; border: 1px solid #b2f2bb; padding: 3px 6px; border-radius: 12px; opacity: 0; margin-left: auto; }
-.wakelock-status.active { opacity: 1; }
-
-/* Modal */
-.rast-info-modal { position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: #ffffff; z-index: 20; padding: 20px; display: flex; flex-direction: column; text-align: left; }
-.modal-header { display: flex; justify-content: space-between; align-items: flex-start; padding-bottom: 10px; border-bottom: 2px solid #f1f3f5; }
-.modal-title-text { font-size: 1rem; font-weight: 800; color: #212529; margin: 0; }
-.modal-subtitle-text { font-size: 0.75rem; color: #868e96; }
-.modal-close-btn { background: #f1f3f5; border: none; font-size: 1rem; width: 30px; height: 30px; border-radius: 50%; cursor: pointer; }
-.modal-body { flex: 1; overflow-y: auto; margin-top: 10px; }
-
-/* Display Skærm */
-.rast-display-screen {
-  padding: 14px; border-radius: 16px; margin-bottom: 12px; background: #e7f5ff; border: 3px solid #a5d8ff; color: #1c7ed6;
-  transition: background-color 0.2s ease, border-color 0.2s ease;
-  min-height: 240px; display: flex; flex-direction: column; justify-content: space-between;
-}
-.rast-display-screen.state-sprinting { background: #e7f5ff; border-color: #339af0; color: #1c7ed6; }
-.rast-display-screen.state-pause { background: #fff9db; border-color: #fcc419; color: #e67700; }
-.rast-display-screen.state-countdown { background: #fff0f6; border-color: #f783ac; color: #d6336c; }
-.rast-display-screen.state-finished { background: #d3f9d8; border-color: #51cf66; color: #2b8a3e; }
-
-.sprint-stage-badge { font-size: 1.05rem; font-weight: 900; text-transform: uppercase; letter-spacing: 0.03em; }
-.main-timer-display { font-size: 3.8rem; font-weight: 900; line-height: 1; margin: 2px 0; font-variant-numeric: tabular-nums; }
-
-/* Træner Banner */
-.trainer-callout-banner {
-  background: #ffffff; border: 2px solid #fcc419; border-radius: 10px; padding: 6px 12px;
-  margin: 6px 0; display: flex; align-items: center; justify-content: center; gap: 8px;
-  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
-  height: 50px; min-height: 50px; box-sizing: border-box; flex-shrink: 0;
-}
-.trainer-icon { font-size: 1.2rem; flex-shrink: 0; }
-.trainer-command-text {
-  font-size: 0.90rem; font-weight: 900; color: #d9480f; line-height: 1.25; text-align: center;
-}
-
-/* Stats grid */
-.rast-stats-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; margin-top: 4px; }
-.stat-box { background: rgba(255,255,255,0.9); padding: 8px 4px; border-radius: 8px; display: flex; flex-direction: column; align-items: center; }
-.stat-value { font-size: 1.1rem; font-weight: 900; color: #212529; }
-.stat-label { font-size: 0.58rem; font-weight: 800; color: #868e96; margin-top: 2px; }
-
-/* Knapper */
-.rast-controls { display: flex; gap: 10px; margin-bottom: 14px; }
-.btn--action { flex: 2; padding: 14px; font-size: 1.15rem; font-weight: 900; border-radius: 10px; border: none; cursor: pointer; color: white; background: #228be6; box-shadow: 0 4px 12px rgba(34, 139, 230, 0.3); transition: all 0.15s ease; }
-.btn--action.btn-sprinting { background: #12b886; box-shadow: 0 4px 12px rgba(18, 184, 134, 0.3); }
-.btn--action.btn-countdown { background: #e64980; opacity: 0.8; }
-.btn--action:disabled { opacity: 0.5; cursor: not-allowed; }
-
-.btn--warning { flex: 1; background: #fa5252; color: white; border: none; padding: 14px; border-radius: 10px; font-weight: 800; font-size: 1rem; cursor: pointer; }
-
-/* DATATABEL I PRECISELY 100% BREDDE MED HELE KANTEN */
-.rast-log-wrapper { margin-top: 14px; text-align: left; border-top: 1px solid #e9ecef; padding-top: 10px; width: 100%; display: block; box-sizing: border-box; }
-.log-title { font-size: 0.88rem; font-weight: 800; margin: 0 0 6px 0; color: #343a40; }
-
-.rast-log-table {
-  width: 100% !important;
-  display: table !important;
-  border-collapse: collapse;
-  font-size: 0.80rem;
-  table-layout: fixed;
-  margin: 0;
-}
-.rast-log-table th {
-  background: #f8f9fa; padding: 8px 4px; border-bottom: 2px solid #dee2e6;
-  text-align: center; font-weight: 800; color: #495057;
-}
-.rast-log-table td {
-  padding: 8px 4px; border-bottom: 1px solid #f1f3f5;
-  text-align: center; word-break: break-word; color: #212529;
-}
-
-.rast-log-table th:nth-child(1), .rast-log-table td:nth-child(1) { width: 22%; }
-.rast-log-table th:nth-child(2), .rast-log-table td:nth-child(2) { width: 23%; }
-.rast-log-table th:nth-child(3), .rast-log-table td:nth-child(3) { width: 28%; }
-.rast-log-table th:nth-child(4), .rast-log-table td:nth-child(4) { width: 27%; }
-
-/* Chart Section */
-.rast-chart-wrapper { margin-top: 16px; text-align: left; background: #f8f9fa; border: 1px solid #e9ecef; border-radius: 12px; padding: 10px; width: 100%; box-sizing: border-box; }
-.chart-title { font-size: 0.85rem; font-weight: 800; margin: 0 0 6px 0; color: #343a40; }
-.chart-container { background: #ffffff; border: 1px solid #dee2e6; border-radius: 8px; padding: 6px; width: 100%; }
-.chart-legend { display: flex; justify-content: space-around; margin-top: 6px; font-size: 0.70rem; font-weight: 700; color: #6c757d; }
-.legend-item { display: flex; align-items: center; gap: 4px; }
-.legend-dot { width: 10px; height: 10px; border-radius: 3px; }
-.legend-dot.peak { background: #2b8a3e; }
-.legend-dot.min { background: #fa5252; }
-.legend-dot.normal { background: #228be6; }
-</style>
 
 <script>
 document.addEventListener("DOMContentLoaded", function() {
@@ -321,27 +205,10 @@ document.addEventListener("DOMContentLoaded", function() {
   setupToggleGroup("sound-toggle", (val) => { selectedSound = val; });
 
   function playSound(type) {
-    if (selectedSound === 'off') return;
-    if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
-    if (audioCtx.state === 'suspended') audioCtx.resume();
-
-    const osc = audioCtx.createOscillator();
-    const gain = audioCtx.createGain();
-    osc.connect(gain); gain.connect(audioCtx.destination);
-    const now = audioCtx.currentTime;
-
-    if (type === 'pip') {
-      osc.frequency.value = 800;
-      gain.gain.setValueAtTime(0.2, now);
-      gain.gain.exponentialRampToValueAtTime(0.001, now + 0.15);
-      osc.start(now); osc.stop(now + 0.15);
-    } else if (type === 'go') {
-      osc.frequency.value = 1400;
-      gain.gain.setValueAtTime(0.4, now);
-      gain.gain.exponentialRampToValueAtTime(0.001, now + 0.4);
-      osc.start(now); osc.stop(now + 0.4);
+      if (selectedSound === 'off') return;
+      if (window.mpAudio) window.mpAudio.playCue(type);
+      else import('/assets/js/lib/audio.js').then((m) => m.playCue(type)).catch(() => {});
     }
-  }
 
   async function requestWakeLock() {
     if ('wakeLock' in navigator) {

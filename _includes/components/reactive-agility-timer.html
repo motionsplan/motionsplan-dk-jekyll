@@ -1,95 +1,11 @@
 <!-- _includes/calc/reactive-agility-timer.html -->
-<style>
-  .mp-ag-card { 
-    position: relative !important; 
-    font-family: system-ui, -apple-system, sans-serif; 
-    background: #ffffff;
-    border: 1px solid #e2e8f0;
-    border-radius: 12px;
-    padding: 1.25rem;
-    max-width: 600px;
-    margin: 0 auto;
-    box-shadow: 0 4px 6px rgba(0,0,0,0.02);
-    overflow: hidden;
-  }
 
-  .mp-ag-header {
-    border-bottom: 2px solid #e2e8f0;
-    padding-bottom: 0.75rem;
-    margin-bottom: 1rem;
-    display: flex;
-    justify-content: space-between;
-    align-items: flex-start;
-  }
-
-  /* SCREENS */
-  .mp-ag-screen { display: none; flex-direction: column; align-items: center; justify-content: center; width: 100%; min-height: 350px; border-radius: 12px; text-align: center; position: relative; }
-  .mp-ag-screen.active { display: flex; }
-
-  /* Screen: Setup */
-  .mp-ag-setup { background: #f8fafc; border: 2px dashed #cbd5e1; padding: 1rem; }
-  
-  .mp-ag-mode-toggle {
-    display: flex; flex-direction: column; gap: 8px; width: 100%; margin-bottom: 1.5rem;
-  }
-  .mp-ag-mode-btn {
-    border: 2px solid #e2e8f0; padding: 12px; border-radius: 8px; font-size: 0.9rem; font-weight: 800;
-    cursor: pointer; background: #ffffff; color: #64748b; transition: all 0.2s ease;
-    text-align: left; display: flex; flex-direction: column;
-  }
-  .mp-ag-mode-btn span { font-size: 0.7rem; font-weight: 600; margin-top: 4px; color: #94a3b8; }
-  .mp-ag-mode-btn.active { border-color: #2563eb; background: #eff6ff; color: #1e40af; }
-  .mp-ag-mode-btn.active span { color: #3b82f6; }
-
-  .mp-ag-btn-start {
-    background: #2563eb; color: #fff; font-size: 1.25rem; font-weight: 900; text-transform: uppercase;
-    padding: 1rem 2.5rem; border: none; border-radius: 8px; cursor: pointer; box-shadow: 0 4px 12px rgba(37,99,235,0.2);
-    transition: transform 0.1s ease; width: 100%; max-width: 300px;
-  }
-  .mp-ag-btn-start:active { transform: scale(0.96); background: #1d4ed8; }
-
-  /* Screen: Waiting (Stationary Mode) */
-  .mp-ag-waiting { background: #facc15; cursor: wait; }
-  .mp-ag-wait-text { font-size: 2.5rem; font-weight: 900; color: #854d0e; letter-spacing: 2px; animation: pulse 1s infinite alternate; }
-
-  /* Screen: Trigger (Y-RAT Mode) */
-  .mp-ag-trigger { background: #3b82f6; cursor: pointer; user-select: none; -webkit-tap-highlight-color: transparent; }
-  .mp-ag-trigger-text { font-size: 2rem; font-weight: 900; color: #ffffff; line-height: 1.2; padding: 0 20px; }
-  .mp-ag-trigger-sub { font-size: 1rem; font-weight: 600; color: #bfdbfe; margin-top: 1rem; }
-
-  /* Screen: Running */
-  .mp-ag-running { cursor: pointer; user-select: none; -webkit-tap-highlight-color: transparent; }
-  .mp-ag-dir-text { font-size: 3.5rem; font-weight: 900; color: #ffffff; text-transform: uppercase; margin-bottom: 0.5rem; line-height: 1; }
-  .mp-ag-dir-arrow { font-size: 6rem; line-height: 1; margin-bottom: 1rem; color: #ffffff; }
-  .mp-ag-stop-hint { font-size: 1rem; font-weight: 700; color: rgba(255,255,255,0.8); background: rgba(0,0,0,0.2); padding: 8px 16px; border-radius: 20px; }
-
-  /* Screen: Result */
-  .mp-ag-result { background: #eff6ff; border: 2px solid #bfdbfe; }
-  .mp-ag-res-time { font-size: 4.5rem; font-weight: 900; color: #1e3a8a; line-height: 1; font-variant-numeric: tabular-nums; }
-  .mp-ag-res-unit { font-size: 1.5rem; font-weight: 700; color: #3b82f6; }
-  .mp-ag-res-dir { font-size: 1.1rem; font-weight: 800; color: #64748b; margin-top: 0.5rem; text-transform: uppercase; }
-  .mp-ag-res-mode { font-size: 0.75rem; font-weight: 700; color: #94a3b8; margin-top: 0.5rem; }
-  .mp-ag-btn-reset { margin-top: 1.5rem; background: #2563eb; color: #fff; font-size: 1.1rem; font-weight: 800; padding: 0.85rem 2rem; border: none; border-radius: 8px; cursor: pointer; }
-
-  /* History Table */
-  .mp-ag-history { margin-top: 1.5rem; width: 100%; text-align: left; border-collapse: collapse; font-size: 0.85rem; }
-  .mp-ag-history th { background: #f1f5f9; padding: 8px; border-bottom: 2px solid #cbd5e1; color: #475569; font-weight: 800; }
-  .mp-ag-history td { padding: 8px; border-bottom: 1px solid #e2e8f0; color: #0f172a; font-weight: 600; }
-  .mp-ag-history-clear { font-size: 0.75rem; color: #ef4444; background: none; border: none; cursor: pointer; font-weight: 700; float: right; padding: 4px; }
-  .mp-ag-badge { font-size: 0.6rem; background: #e2e8f0; padding: 2px 4px; border-radius: 4px; margin-left: 4px; color: #64748b; }
-
-  @keyframes pulse {
-    0% { transform: scale(0.95); opacity: 0.8; }
-    100% { transform: scale(1.05); opacity: 1; }
-  }
-</style>
-
-<div class="mp-ag-card" data-tool="agility-timer">
+<div class="mp-ag-card mp-timer-app" data-tool="agility-timer">
   
   <div class="mp-ag-header">
     <div>
-      <h3 style="margin: 0 0 2px 0; font-size: 1.1rem; font-weight: 900; color: #0f172a;">⚡ Reaktiv Agility Smart-Timer</h3>
-      <p style="margin: 0; font-size: 0.75rem; color: #64748b; font-weight: 500;">
+      <h3 style="margin: 0 0 2px 0; font-size: 1.1rem; font-weight: 900; color: var(--mc-heading, #0f172a);">⚡ Reaktiv Agility Smart-Timer</h3>
+      <p style="margin: 0; font-size: 0.75rem; color: var(--mc-text-muted, #64748b); font-weight: 500;">
         Universelt testværktøj til Y-RAT og Generic Agility Tests.
       </p>
     </div>
@@ -97,7 +13,7 @@
 
   <!-- SETUP SCREEN -->
   <div class="mp-ag-screen mp-ag-setup active" id="screen-setup">
-    <div style="width: 100%; text-align: left; margin-bottom: 0.5rem; font-weight: 800; font-size: 0.85rem; color: #0f172a;">Vælg test-type:</div>
+    <div style="width: 100%; text-align: left; margin-bottom: 0.5rem; font-weight: 800; font-size: 0.85rem; color: var(--mc-heading, #0f172a);">Vælg test-type:</div>
     
     <div class="mp-ag-mode-toggle">
       <!-- Mode 1: Y-RAT -->
@@ -137,7 +53,7 @@
 
   <!-- RESULT SCREEN -->
   <div class="mp-ag-screen mp-ag-result" id="screen-result">
-    <div style="font-size: 0.85rem; font-weight: 800; color: #475569; text-transform: uppercase; margin-bottom: 0.5rem;">Reaktion & Sprint</div>
+    <div style="font-size: 0.85rem; font-weight: 800; color: var(--mc-text-muted, #64748b); text-transform: uppercase; margin-bottom: 0.5rem;">Reaktion & Sprint</div>
     <div>
       <span class="mp-ag-res-time" id="res-time">0.00</span>
       <span class="mp-ag-res-unit">sek</span>
@@ -149,8 +65,8 @@
 
   <!-- HISTORY SECTION -->
   <div style="margin-top: 1.5rem;">
-    <div style="display: flex; justify-content: space-between; align-items: flex-end; border-bottom: 2px solid #e2e8f0; padding-bottom: 4px;">
-      <strong style="font-size: 0.85rem; color: #0f172a;">Seneste Resultater</strong>
+    <div style="display: flex; justify-content: space-between; align-items: flex-end; border-bottom: 2px solid var(--mc-border, #e2e8f0); padding-bottom: 4px;">
+      <strong style="font-size: 0.85rem; color: var(--mc-heading, #0f172a);">Seneste Resultater</strong>
       <button class="mp-ag-history-clear" id="btn-clear-history">Ryd liste</button>
     </div>
     <table class="mp-ag-history" id="history-table">

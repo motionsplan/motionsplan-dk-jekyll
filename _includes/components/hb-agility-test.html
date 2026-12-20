@@ -1,4 +1,4 @@
-<div class="hb-agility-widget">
+<div class="hb-agility-widget mp-timer-app">
   
   <!-- Info Modal -->
   <div class="hb-agility-info-modal" style="display: none;">
@@ -10,7 +10,7 @@
       <button class="modal-close-btn" type="button" aria-label="Luk modal">✖</button>
     </div>
     <div class="modal-body">
-      <p style="font-size: 0.85rem; line-height: 1.5; color: #495057;">
+      <p style="font-size: 0.85rem; line-height: 1.5; color: var(--mc-text, #334155);">
         <strong>TESTENS PROTOKOL OG RUTE:</strong><br>
         1. <strong>Start:</strong> Hånd placeres på startkeglen ved målfeltets baglinjekryds[cite: 6]. Tiden starter, idet keglen slippes[cite: 6].<br>
         2. <strong>Rute:</strong><br>
@@ -23,8 +23,8 @@
         &nbsp;&nbsp;• Spurt frem og passer mållinjen ved <strong>7m straffekastlinjen</strong> (tiden stoppes)[cite: 6].
       </p>
 
-      <h5 style="font-size: 0.88rem; font-weight: 800; color: #212529; margin: 14px 0 6px 0;">Betingelser & Tidtagning</h5>
-      <ul style="font-size: 0.82rem; color: #495057; padding-left: 18px; margin: 0;">
+      <h5 style="font-size: 0.88rem; font-weight: 800; color: var(--mc-heading, #0f172a); margin: 14px 0 6px 0;">Betingelser & Tidtagning</h5>
+      <ul style="font-size: 0.82rem; color: var(--mc-text, #334155); padding-left: 18px; margin: 0;">
         <li><strong>Midterste tid:</strong> 3 stopure benyttes, og den midterste tid registreres[cite: 6].</li>
         <li><strong>3-5 min. pause:</strong> Krævet hhv. pause mellem forsøgene[cite: 6]. Roter spillere i mellemtiden.</li>
         <li><strong>Ekstra forsøg-regel:</strong> Standard er 3 forsøg[cite: 6]. Hvis 3. forsøg er det bedste, gives ekstra forsøg, indtil tiden ikke forbedres[cite: 6].</li>
@@ -194,7 +194,7 @@
         </tr>
       </thead>
       <tbody class="log-tbody" id="squad-table-body">
-        <tr class="empty-row"><td colspan="6" style="color: #adb5bd;">Ingen spillere oprettet endnu</td></tr>
+        <tr class="empty-row"><td colspan="6" style="color: var(--mc-text-muted, #64748b);">Ingen spillere oprettet endnu</td></tr>
       </tbody>
     </table>
   </div>
@@ -207,117 +207,6 @@
 
 </div>
 
-<style>
-.hb-agility-widget {
-  background: #ffffff; border: 2px solid #e9ecef; border-radius: 16px; padding: 18px;
-  max-width: 680px; width: 100%; margin: 2rem auto; text-align: center; font-family: system-ui, -apple-system, sans-serif;
-  box-shadow: 0 8px 24px rgba(0,0,0,0.08); box-sizing: border-box; position: relative; overflow: hidden;
-}
-.hb-agility-widget * { box-sizing: border-box; }
-
-.hb-agility-topbar { display: flex; flex-direction: column; gap: 8px; margin-bottom: 12px; text-align: left; }
-.hb-agility-header-card { background: #e7f5ff; border: 1px solid #a5d8ff; border-radius: 12px; padding: 10px 12px; }
-.card-title-row { display: flex; align-items: center; justify-content: space-between; gap: 6px; }
-.card-title { font-weight: 800; font-size: 0.95rem; color: #1e293b; }
-.info-icon-btn { background: transparent; border: none; font-size: 1.1rem; cursor: pointer; padding: 2px 4px; border-radius: 6px; }
-.card-desc { font-size: 0.76rem; color: #475569; margin-top: 3px; line-height: 1.35; }
-
-/* Modal */
-.hb-agility-info-modal { position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: #ffffff; z-index: 20; padding: 20px; display: flex; flex-direction: column; text-align: left; }
-.modal-header { display: flex; justify-content: space-between; align-items: flex-start; padding-bottom: 10px; border-bottom: 2px solid #f1f3f5; }
-.modal-title-text { font-size: 1rem; font-weight: 800; color: #212529; margin: 0; }
-.modal-subtitle-text { font-size: 0.75rem; color: #868e96; }
-.modal-close-btn { background: #f1f3f5; border: none; font-size: 1rem; width: 30px; height: 30px; border-radius: 50%; cursor: pointer; }
-.modal-body { flex: 1; overflow-y: auto; margin-top: 10px; }
-
-/* Topbar Settings & Player Add */
-.topbar-subrow { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-top: 4px; flex-wrap: wrap; }
-.add-player-box { display: flex; gap: 4px; flex: 1; min-width: 220px; }
-.player-input-field { flex: 1; padding: 6px 8px; border: 1px solid #ced4da; border-radius: 6px; font-size: 0.82rem; font-weight: 700; outline: none; }
-.btn-add-player { background: #228be6; color: white; border: none; border-radius: 6px; padding: 6px 10px; font-size: 0.80rem; font-weight: 800; cursor: pointer; }
-
-.btn-toggle-group { display: inline-flex; background: #f1f3f5; padding: 2px; border-radius: 8px; border: 1px solid #ced4da; }
-.toggle-btn { background: transparent; border: none; padding: 3px 8px; font-size: 0.75rem; font-weight: 700; color: #495057; border-radius: 6px; cursor: pointer; }
-.toggle-btn.active { background: #228be6; color: #ffffff; }
-
-.wakelock-status { font-size: 0.70rem; font-weight: bold; color: #2b8a3e; background: #ebfbee; border: 1px solid #b2f2bb; padding: 3px 6px; border-radius: 12px; opacity: 0; margin-left: auto; }
-.wakelock-status.active { opacity: 1; }
-
-/* Queue & Player Cards Bar */
-.players-queue-wrapper { background: #f8f9fa; border: 1px solid #e9ecef; border-radius: 12px; padding: 10px; margin-bottom: 12px; text-align: left; }
-.queue-title-row { display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px; }
-.queue-title { font-size: 0.78rem; font-weight: 800; color: #343a40; }
-.queue-hint { font-size: 0.65rem; color: #868e96; font-weight: 700; }
-
-.players-cards-container { display: flex; gap: 6px; overflow-x: auto; padding-bottom: 4px; }
-.player-card {
-  min-width: 120px; background: #ffffff; border: 2px solid #ced4da; border-radius: 8px; padding: 6px 8px;
-  cursor: pointer; transition: all 0.15s ease; display: flex; flex-direction: column; justify-content: space-between;
-}
-.player-card.active-player { border-color: #228be6; background: #e7f5ff; box-shadow: 0 0 0 2px rgba(34, 139, 230, 0.25); }
-.player-card-name { font-size: 0.78rem; font-weight: 900; color: #212529; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.player-card-best { font-size: 0.70rem; font-weight: 800; color: #2b8a3e; margin-top: 2px; }
-.player-card-status { font-size: 0.62rem; font-weight: 800; padding: 2px 4px; border-radius: 4px; margin-top: 4px; text-align: center; }
-.player-card-status.ready { background: #ebfbee; color: #2b8a3e; }
-.player-card-status.resting { background: #fff9db; color: #f59f00; }
-
-/* SVG Section */
-.hb-agility-svg-card { background: #ffffff; border: 1px solid #dee2e6; border-radius: 12px; padding: 8px; margin-bottom: 12px; }
-.svg-header { font-size: 0.72rem; font-weight: 800; color: #495057; margin-bottom: 4px; text-align: center; }
-
-/* Main Control Card */
-.hb-agility-main-card { background: #f1f3f5; border: 2.5px solid #dee2e6; border-radius: 14px; padding: 12px; margin-bottom: 12px; text-align: center; }
-.active-player-banner { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; background: #ffffff; padding: 6px 12px; border-radius: 8px; border: 1px solid #ced4da; }
-.player-title { font-size: 0.90rem; font-weight: 900; color: #1c7ed6; }
-.attempt-badge { font-size: 0.75rem; font-weight: 800; color: #495057; background: #e9ecef; padding: 2px 6px; border-radius: 5px; }
-
-.mode-selector-row { display: flex; align-items: center; justify-content: center; gap: 8px; margin-bottom: 10px; }
-.mode-label { font-size: 0.72rem; font-weight: 800; color: #495057; }
-
-.main-timer-display { font-size: 3.8rem; font-weight: 900; color: #1e293b; font-variant-numeric: tabular-nums; line-height: 1.0; margin: 4px 0 10px 0; }
-.btn--giant-action {
-  width: 100%; padding: 14px; font-size: 1.10rem; font-weight: 900; border-radius: 10px; border: none; cursor: pointer; color: white; background: #228be6;
-  box-shadow: 0 4px 12px rgba(34, 139, 230, 0.35); transition: all 0.15s ease;
-}
-.btn--giant-action.is-running { background: #e03131; box-shadow: 0 4px 12px rgba(224, 49, 49, 0.35); }
-
-/* Triple Stopwatch Grid */
-.triple-inputs-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; margin-bottom: 8px; }
-.stopwatch-box { background: #ffffff; border: 1px solid #ced4da; border-radius: 8px; padding: 6px; display: flex; flex-direction: column; align-items: center; }
-.sw-label { font-size: 0.65rem; font-weight: 800; color: #495057; margin-bottom: 2px; }
-.sw-input { width: 100%; max-width: 70px; text-align: center; border: 1px solid #ced4da; border-radius: 5px; font-size: 0.85rem; font-weight: 900; padding: 4px 1px; outline: none; }
-
-.calculated-mid-box { display: flex; justify-content: center; align-items: center; gap: 6px; margin-bottom: 10px; background: #ebfbee; border: 1px solid #b2f2bb; padding: 6px; border-radius: 8px; }
-.mid-label { font-size: 0.75rem; font-weight: 800; color: #2b8a3e; }
-.mid-value { font-size: 1.1rem; font-weight: 900; color: #2b8a3e; }
-
-/* Results & Attempts */
-.hb-agility-results-card { background: #ffffff; border: 1px solid #dee2e6; border-radius: 12px; padding: 10px; margin-bottom: 12px; text-align: left; }
-.results-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px; flex-wrap: wrap; gap: 4px; }
-.section-title { font-size: 0.85rem; font-weight: 800; margin: 0; color: #343a40; }
-.extra-attempt-badge { font-size: 0.70rem; font-weight: 900; color: #d9480f; background: #fff4e6; border: 1px solid #ffd8a8; padding: 2px 6px; border-radius: 6px; }
-
-.attempts-summary-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(80px, 1fr)); gap: 6px; }
-.attempt-mini-box { background: #f8f9fa; border: 1px solid #e9ecef; border-radius: 8px; padding: 6px; text-align: center; }
-.attempt-mini-box.is-best { background: #ebfbee; border-color: #51cf66; }
-.att-title { font-size: 0.62rem; font-weight: 800; color: #868e96; }
-.att-time { font-size: 0.95rem; font-weight: 900; color: #212529; line-height: 1.1; margin-top: 2px; }
-
-/* Log Tabel */
-.hb-agility-log-wrapper { margin-top: 14px; text-align: left; border-top: 1px solid #e9ecef; padding-top: 10px; width: 100%; display: block; box-sizing: border-box; }
-.log-header-row { display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px; width: 100%; }
-.log-title { font-size: 0.85rem; font-weight: 800; margin: 0; color: #343a40; }
-.btn--clear-log { background: transparent; border: none; color: #fa5252; font-weight: 800; font-size: 0.75rem; cursor: pointer; }
-
-.hb-agility-log-table { width: 100% !important; display: table !important; border-collapse: collapse; font-size: 0.76rem; table-layout: fixed; margin: 0; }
-.hb-agility-log-table th { background: #f8f9fa; padding: 6px 4px; border-bottom: 2px solid #dee2e6; text-align: center; font-weight: 800; color: #495057; }
-.hb-agility-log-table td { padding: 6px 4px; border-bottom: 1px solid #f1f3f5; text-align: center; vertical-align: middle; }
-
-/* Bottom Action Knapper */
-.hb-agility-bottom-actions { display: flex; gap: 8px; margin-top: 12px; width: 100%; }
-.hb-agility-bottom-actions .btn--action { flex: 1; padding: 10px; font-size: 0.82rem; font-weight: 800; border-radius: 8px; border: 1px solid #ced4da; background: #f8f9fa; color: #343a40; cursor: pointer; }
-.hb-agility-bottom-actions .btn--action:hover { background: #e9ecef; }
-</style>
 
 <script>
 (function() {
@@ -403,25 +292,8 @@
 
     function playSound(type) {
       if (selectedSound === 'off') return;
-      if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
-      if (audioCtx.state === 'suspended') audioCtx.resume();
-
-      const osc = audioCtx.createOscillator();
-      const gain = audioCtx.createGain();
-      osc.connect(gain); gain.connect(audioCtx.destination);
-      const now = audioCtx.currentTime;
-
-      if (type === 'start') {
-        osc.frequency.value = 1000;
-        gain.gain.setValueAtTime(0.3, now);
-        gain.gain.exponentialRampToValueAtTime(0.001, now + 0.25);
-        osc.start(now); osc.stop(now + 0.25);
-      } else if (type === 'stop') {
-        osc.frequency.value = 1400;
-        gain.gain.setValueAtTime(0.3, now);
-        gain.gain.exponentialRampToValueAtTime(0.001, now + 0.3);
-        osc.start(now); osc.stop(now + 0.3);
-      }
+      if (window.mpAudio) window.mpAudio.playCue(type);
+      else import('/assets/js/lib/audio.js').then((m) => m.playCue(type)).catch(() => {});
     }
 
     async function requestWakeLock() {

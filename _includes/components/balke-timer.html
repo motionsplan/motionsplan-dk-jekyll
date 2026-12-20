@@ -1,4 +1,4 @@
-<div class="balke-widget">
+<div class="balke-widget mp-timer-app">
   
   <!-- Info Modal -->
   <div class="balke-info-modal" style="display: none;">
@@ -10,7 +10,7 @@
       <button class="modal-close-btn" type="button" aria-label="Luk modal">✖</button>
     </div>
     <div class="modal-body">
-      <p style="font-size: 0.85rem; line-height: 1.5; color: #495057;">
+      <p style="font-size: 0.85rem; line-height: 1.5; color: var(--mc-text, #334155);">
         <strong>TESTENS OPBYGNING:</strong><br>
         1. Vælg <strong>Gang (max)</strong>, <strong>Gang (mod)</strong> eller <strong>Løb</strong>.<br>
         2. Hastigheden holdes helt fast under hele testen ($5{,}3 \text{ km/t}$ for gang, $8{,}0 \text{ km/t}$ for løb)[cite: 2].<br>
@@ -18,8 +18,8 @@
         4. <em>Modificeret Balke:</em> Submaksimal test, der afbrydes ved <strong>85 % af din maksimale hjertefrekvens</strong>[cite: 2].
       </p>
 
-      <div style="font-size: 0.88rem; font-weight: 800; color: #212529; margin: 14px 0 6px 0;">Beregningsformler</div>
-      <ul style="font-size: 0.82rem; color: #495057; background: #f8f9fa; padding: 10px 10px 10px 25px; border-radius: 6px; border: 1px solid #e9ecef; margin: 0;">
+      <div style="font-size: 0.88rem; font-weight: 800; color: var(--mc-heading, #0f172a); margin: 14px 0 6px 0;">Beregningsformler</div>
+      <ul style="font-size: 0.82rem; color: var(--mc-text, #334155); background: var(--mc-surface, #f8fafc); padding: 10px 10px 10px 25px; border-radius: 6px; border: 1px solid var(--mc-border, #e2e8f0); margin: 0;">
         <li style="margin-bottom: 4px;"><strong>Gang (Mand):</strong> $\text{VO}_2\max = 14{,}99 + (1{,}444 \cdot T)$ <small>(Pollock et al. 1976)</small>[cite: 2]</li>
         <li style="margin-bottom: 4px;"><strong>Gang (Kvinde):</strong> $\text{VO}_2\max = 5{,}22 + (1{,}38 \cdot T)$ <small>(Pollock et al. 1982)</small>[cite: 2]</li>
         <li style="margin-bottom: 4px;"><strong>Gang (Modificeret 85%):</strong> Ekstrapoleret $T_{est} = \frac{T}{0{,}85}$ anvendt i Pollock-ligningen[cite: 2].</li>
@@ -195,7 +195,7 @@
         </tr>
       </thead>
       <tbody class="log-tbody">
-        <tr class="empty-row"><td colspan="5" style="color: #adb5bd;">Ingen gemte test endnu</td></tr>
+        <tr class="empty-row"><td colspan="5" style="color: var(--mc-text-muted, #64748b);">Ingen gemte test endnu</td></tr>
       </tbody>
     </table>
   </div>
@@ -207,197 +207,6 @@
 
 </div>
 
-<style>
-.balke-widget {
-  background: #ffffff; border: 2px solid #e2e8f0; border-radius: 16px; padding: 14px;
-  max-width: 680px; width: 100%; margin: 1.5rem auto; text-align: center; font-family: system-ui, -apple-system, sans-serif;
-  box-shadow: 0 8px 24px rgba(0,0,0,0.06); box-sizing: border-box; position: relative; overflow: hidden;
-}
-.balke-widget * { box-sizing: border-box; }
-
-/* FULLSCREEN REGULERING (Skjuler log og screenshot knap i fuld skærm) */
-.balke-widget:fullscreen,
-.balke-widget:-webkit-full-screen {
-  width: 100vw !important;
-  height: 100vh !important;
-  max-width: 100% !important;
-  border-radius: 0 !important;
-  border: none !important;
-  padding: 20px !important;
-  display: flex !important;
-  flex-direction: column !important;
-  justify-content: center !important;
-  overflow-y: auto !important;
-  background: #ffffff !important;
-}
-.balke-widget:fullscreen .balke-log-wrapper,
-.balke-widget:fullscreen .balke-screenshot-wrapper,
-.balke-widget:-webkit-full-screen .balke-log-wrapper,
-.balke-widget:-webkit-full-screen .balke-screenshot-wrapper {
-  display: none !important;
-}
-
-.balke-topbar { display: flex; flex-direction: column; gap: 8px; margin-bottom: 10px; text-align: left; }
-.balke-header-card { background: #f0f9ff; border: 1px solid #bae6fd; border-radius: 12px; padding: 8px 12px; }
-.card-title-row { display: flex; align-items: center; justify-content: space-between; gap: 6px; }
-.card-title { font-weight: 800; font-size: 0.95rem; color: #0f172a; display: flex; align-items: center; gap: 6px; }
-.icon-btn { background: #ffffff; border: 1px solid #cbd5e1; font-size: 0.95rem; cursor: pointer; padding: 3px 6px; border-radius: 6px; line-height: 1; }
-
-.balke-info-modal { position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: #ffffff; z-index: 30; padding: 18px; display: flex; flex-direction: column; text-align: left; }
-.modal-header { display: flex; justify-content: space-between; align-items: flex-start; padding-bottom: 8px; border-bottom: 2px solid #f1f3f5; }
-.modal-title-text { font-size: 1rem; font-weight: 800; color: #0f172a; margin: 0; }
-.modal-subtitle-text { font-size: 0.75rem; color: #64748b; }
-.modal-close-btn { background: #f1f3f5; border: none; font-size: 1rem; width: 30px; height: 30px; border-radius: 50%; cursor: pointer; }
-.modal-body { flex: 1; overflow-y: auto; margin-top: 10px; }
-
-.mode-select-row { width: 100%; margin-top: 2px; }
-.mode-toggle-3 { display: flex; width: 100%; background: #f1f5f9; padding: 3px; border-radius: 10px; border: 1px solid #cbd5e1; gap: 3px; }
-.mode-btn-rich {
-  flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center;
-  padding: 6px 2px; border-radius: 8px; text-align: center; line-height: 1.25;
-}
-.btn-main-title { font-size: 0.82rem; font-weight: 800; }
-.btn-sub-desc { font-size: 0.64rem; font-weight: 600; opacity: 0.85; margin-top: 1px; }
-.toggle-btn.active .btn-sub-desc { color: #dbeafe; }
-
-.inputs-inline-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-start; gap: 10px; margin-top: 4px; }
-.control-item { display: flex; align-items: center; gap: 4px; }
-.control-label { font-size: 0.68rem; font-weight: 900; color: #64748b; letter-spacing: 0.03em; }
-
-.small-num-input {
-  width: 54px; height: 30px; border: 1px solid #cbd5e1; border-radius: 6px; text-align: center;
-  font-size: 0.88rem; font-weight: 800; color: #0f172a; background: #ffffff; padding: 0;
-}
-.small-num-input:focus { outline: none; border-color: #2563eb; }
-.unit-tag { font-size: 0.68rem; color: #64748b; font-weight: 700; }
-
-.tanaka-btn {
-  background: #fdf4ff; border: 1px solid #f0abfc; color: #a21caf; font-size: 0.85rem; font-weight: 800;
-  padding: 2px 6px; border-radius: 6px; cursor: pointer; transition: all 0.15s ease; line-height: 1.2;
-}
-.tanaka-btn:hover { background: #fae8ff; }
-
-.btn-toggle-group { display: inline-flex; background: #f1f5f9; padding: 2px; border-radius: 8px; border: 1px solid #cbd5e1; }
-.toggle-btn { background: transparent; border: none; padding: 4px 8px; font-size: 0.75rem; font-weight: 700; color: #475569; border-radius: 6px; cursor: pointer; transition: all 0.15s ease; }
-.toggle-btn.active { background: #2563eb; color: #ffffff; }
-
-.balke-unified-card {
-  background: #f8fafc; border: 2px solid #2563eb; border-radius: 14px; padding: 12px; margin-bottom: 10px;
-  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.08); transition: all 0.2s ease;
-}
-.balke-unified-card.is-running { background: #eff6ff; border-color: #1d4ed8; }
-
-.unified-card-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px; flex-wrap: wrap; gap: 4px; }
-.timer-header-left { display: flex; align-items: center; gap: 8px; }
-.timer-top-label { font-size: 0.68rem; font-weight: 900; color: #64748b; letter-spacing: 0.04em; text-align: left; }
-.stop-criterion-badge { font-size: 0.68rem; font-weight: 800; color: #1e40af; background: #dbeafe; padding: 2px 8px; border-radius: 8px; border: 1px solid #bfdbfe; }
-
-.card-tools-right { display: flex; align-items: center; gap: 6px; margin-left: auto; }
-
-.wakelock-btn {
-  background: #f1f5f9; border: 1px solid #cbd5e1; font-size: 0.72rem; font-weight: 800; color: #64748b;
-  padding: 3px 8px; border-radius: 8px; cursor: pointer; transition: all 0.15s ease;
-}
-.wakelock-btn.active { background: #dcfce7; border-color: #86efac; color: #15803d; }
-
-.card-divider { border: none; border-top: 1px solid #e2e8f0; margin: 10px 0; }
-
-.time-display-row { display: flex; align-items: center; justify-content: center; gap: 6px; }
-
-.large-time-input {
-  width: 90px; height: 56px; text-align: center; font-size: 2.6rem; font-weight: 900; color: #0f172a;
-  border: 1.5px solid #cbd5e1; border-radius: 10px; background: #ffffff; padding: 0 6px; line-height: 56px;
-  font-variant-numeric: tabular-nums; box-sizing: border-box; -moz-appearance: textfield;
-}
-.large-time-input::-webkit-outer-spin-button,
-.large-time-input::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
-.large-time-input:focus { outline: none; border-color: #2563eb; box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15); }
-
-.large-colon { font-size: 2.2rem; font-weight: 900; color: #0f172a; line-height: 1; }
-.time-unit-sub { font-size: 0.65rem; color: #64748b; font-weight: 700; margin-top: 2px; }
-
-.slider-container { width: 100%; margin-top: 8px; padding: 0 4px; }
-.balke-slider {
-  width: 100%; height: 6px; border-radius: 3px; background: #cbd5e1; outline: none; -webkit-appearance: none; cursor: pointer;
-}
-.balke-slider::-webkit-slider-thumb {
-  -webkit-appearance: none; appearance: none; width: 20px; height: 20px; border-radius: 50%; background: #2563eb; cursor: pointer; border: 2px solid #ffffff; box-shadow: 0 2px 5px rgba(0,0,0,0.2);
-}
-
-.stage-section { background: #ffffff; border: 1.5px solid #bfdbfe; border-radius: 10px; padding: 8px 10px; margin-top: 4px; }
-.stage-header-line { display: flex; justify-content: space-between; align-items: center; margin-bottom: 4px; }
-.badge-current { font-size: 0.82rem; font-weight: 900; color: #1d4ed8; }
-.badge-speed { font-size: 0.72rem; font-weight: 800; background: #dbeafe; color: #1e40af; padding: 2px 6px; border-radius: 6px; }
-
-.stage-metrics-row { display: flex; justify-content: space-around; align-items: center; margin: 2px 0 6px 0; }
-.metric-block { text-align: center; }
-.metric-sub { font-size: 0.60rem; font-weight: 800; color: #64748b; letter-spacing: 0.04em; display: block; }
-.metric-val-hero { font-size: 2.0rem; font-weight: 900; color: #0f172a; line-height: 1; }
-.metric-val-hero small { font-size: 1.1rem; color: #2563eb; margin-left: 1px; }
-
-.stage-timer-prominent { font-size: 1.35rem; font-weight: 900; color: #1e293b; font-variant-numeric: tabular-nums; line-height: 1; }
-
-.stage-progress-wrapper { height: 6px; background: #e2e8f0; border-radius: 3px; overflow: hidden; width: 100%; margin-top: 4px; }
-.stage-progress-fill { height: 100%; background: #2563eb; transition: width 0.2s linear; }
-
-.next-strip {
-  background: #fffbeb; border: 1px solid #fef08a; border-radius: 8px; padding: 6px 10px;
-  display: flex; justify-content: space-between; align-items: center; margin-top: 6px; text-align: left;
-}
-.badge-next { font-size: 0.78rem; font-weight: 900; color: #b45309; }
-.next-incline-sub { font-size: 0.68rem; color: #78350f; font-weight: 700; margin-top: 1px; }
-.next-strip-right { text-align: right; }
-.next-timer-sub { font-size: 0.65rem; color: #78350f; font-weight: 700; display: block; }
-.time-rem-val { font-size: 1.05rem; font-weight: 900; color: #b45309; font-variant-numeric: tabular-nums; }
-
-@keyframes warningPulse {
-  0% { transform: scale(1); border-color: #ef4444; background: #fef2f2; }
-  50% { transform: scale(1.01); border-color: #dc2626; background: #fee2e2; }
-  100% { transform: scale(1); border-color: #ef4444; background: #fef2f2; }
-}
-.next-strip.is-warning { animation: warningPulse 1s infinite ease-in-out; }
-.next-strip.is-warning .badge-next, .next-strip.is-warning .time-rem-val { color: #dc2626; }
-
-.result-section { background: #ffffff; border: 1.5px solid #bbf7d0; border-radius: 10px; padding: 8px 10px; margin-top: 4px; }
-.res-title { font-size: 0.68rem; font-weight: 900; color: #166534; letter-spacing: 0.04em; }
-.vo2-value-main { font-size: 2.6rem; font-weight: 900; color: #15803d; line-height: 1; margin: 2px 0 0 0; }
-.vo2-unit { font-size: 0.65rem; font-weight: 800; color: #16a34a; }
-
-.fitness-eval-badge { font-size: 0.70rem; font-weight: 900; padding: 2px 10px; border-radius: 12px; background: #cbd5e1; color: #ffffff; display: inline-block; }
-
-.formula-badge-container { margin-top: 4px; }
-.formula-badge { font-size: 0.65rem; font-weight: 700; color: #475569; background: #f1f5f9; padding: 3px 8px; border-radius: 6px; border: 1px solid #cbd5e1; display: inline-block; }
-
-.balke-controls-card { margin-bottom: 12px; }
-.balke-controls { display: flex; gap: 8px; width: 100%; }
-.btn--giant-action {
-  flex: 1; height: 44px; font-size: 1.05rem; font-weight: 900; border-radius: 10px; border: none; cursor: pointer; color: white; background: #2563eb;
-  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.25); transition: all 0.15s ease; display: flex; align-items: center; justify-content: center;
-}
-.btn--giant-action.is-running { background: #ef4444; box-shadow: 0 4px 12px rgba(239, 68, 68, 0.3); }
-.btn--giant-action:active { transform: scale(0.98); }
-
-.btn--icon-reset {
-  width: 44px; height: 44px; background: #64748b; color: white; border: none; border-radius: 10px;
-  font-size: 1.1rem; cursor: pointer; display: flex; align-items: center; justify-content: center; flex-shrink: 0;
-}
-
-.balke-log-wrapper { margin-top: 10px; text-align: left; border-top: 1px solid #e2e8f0; padding-top: 8px; width: 100%; }
-.log-header-row { display: flex; justify-content: space-between; align-items: center; margin-bottom: 4px; }
-.log-title { font-size: 0.80rem; font-weight: 800; margin: 0; color: #334155; }
-.btn--clear-log { background: transparent; border: none; color: #ef4444; font-weight: 800; font-size: 0.72rem; cursor: pointer; }
-
-.balke-log-table { width: 100% !important; border-collapse: collapse; font-size: 0.75rem; table-layout: fixed; margin: 0; }
-.balke-log-table th { background: #f8f9fa; padding: 5px 4px; border-bottom: 2px solid #cbd5e1; text-align: center; font-weight: 800; color: #475569; }
-.balke-log-table td { padding: 5px 4px; border-bottom: 1px solid #f1f5f9; text-align: center; vertical-align: middle; }
-
-.balke-screenshot-wrapper { margin-top: 10px; width: 100%; }
-.btn--screenshot {
-  width: 100%; padding: 8px; font-size: 0.85rem; font-weight: 800; border-radius: 8px;
-  border: none; background: #2563eb; color: #ffffff; cursor: pointer; transition: background 0.15s ease;
-}
-.btn--screenshot:hover { background: #1d4ed8; }
-</style>
 
 <script type="module">
 import { StorageAdapter } from '/assets/js/core/StorageAdapter.js';
@@ -615,28 +424,10 @@ document.addEventListener("DOMContentLoaded", function() {
   });
 
   function playSound(type) {
-    if (selectedSound === 'off') return;
-    if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
-    if (audioCtx.state === 'suspended') audioCtx.resume();
-    const osc = audioCtx.createOscillator();
-    const gain = audioCtx.createGain();
-    osc.connect(gain); gain.connect(audioCtx.destination);
-    const now = audioCtx.currentTime;
-
-    if (type === 'warn') {
-      osc.frequency.value = 880; gain.gain.setValueAtTime(0.2, now);
-      gain.gain.exponentialRampToValueAtTime(0.001, now + 0.15);
-      osc.start(now); osc.stop(now + 0.15);
-    } else if (type === 'stage') {
-      osc.frequency.value = 1200; gain.gain.setValueAtTime(0.4, now);
-      gain.gain.exponentialRampToValueAtTime(0.001, now + 0.4);
-      osc.start(now); osc.stop(now + 0.4);
-    } else if (type === 'stop') {
-      osc.frequency.value = 500; gain.gain.setValueAtTime(0.3, now);
-      gain.gain.exponentialRampToValueAtTime(0.001, now + 0.3);
-      osc.start(now); osc.stop(now + 0.3);
+      if (selectedSound === 'off') return;
+      if (window.mpAudio) window.mpAudio.playCue(type);
+      else import('/assets/js/lib/audio.js').then((m) => m.playCue(type)).catch(() => {});
     }
-  }
 
   async function requestWakeLock() {
     if ('wakeLock' in navigator) {

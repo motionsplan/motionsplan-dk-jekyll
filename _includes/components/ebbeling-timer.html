@@ -1,4 +1,4 @@
-<div class="ebbeling-widget">
+<div class="ebbeling-widget mp-timer-app">
   
   <!-- Info Modal -->
   <div class="ebbeling-info-modal" style="display: none;">
@@ -10,17 +10,17 @@
       <button class="modal-close-btn" type="button" aria-label="Luk modal">✖</button>
     </div>
     <div class="modal-body">
-      <p style="font-size: 0.85rem; line-height: 1.5; color: #495057;">
+      <p style="font-size: 0.85rem; line-height: 1.5; color: var(--mc-text, #334155);">
         <strong>TESTENS OPBYGNING (8 MINUTTER I ALT):</strong><br>
         1. <strong>Fase 1 – Opvarmning (0:00 - 4:00 min ved 0% hældning):</strong> Vælg en fast gå-hastighed (mellem 3,2 og 7,2 km/t), hvor din puls ligger stabilt i zonen <strong>50–70 % af din makspuls</strong>.[cite: 3]<br>
         2. <strong>Fase 2 – Testfase (4:00 - 8:00 min ved 5,0% hældning):</strong> Farten holdes 100 % uændret, men løbebåndet skrues op til <strong>5,0 % hældning</strong>.[cite: 3]<br>
         3. <strong>Registrering:</strong> Notér din puls ved 6:45–7:00 min (min 3) og 7:45–8:00 min (min 4). Afviger de med under 5 bpm, er der opnået steady-state.[cite: 3]
       </p>
 
-      <h5 style="font-size: 0.88rem; font-weight: 800; color: #212529; margin: 14px 0 6px 0;">Ebbeling Ligningen (Ebbeling et al., 1991)</h5>
-      <p style="font-size: 0.82rem; color: #495057; background: #f8f9fa; padding: 10px; border-radius: 6px; border: 1px solid #e9ecef; margin: 0;">
+      <h5 style="font-size: 0.88rem; font-weight: 800; color: var(--mc-heading, #0f172a); margin: 14px 0 6px 0;">Ebbeling Ligningen (Ebbeling et al., 1991)</h5>
+      <p style="font-size: 0.82rem; color: var(--mc-text, #334155); background: var(--mc-surface, #f8fafc); padding: 10px; border-radius: 6px; border: 1px solid var(--mc-border, #e2e8f0); margin: 0;">
         $$\text{VO}_2\max = 15{,}1 + (21{,}8 \cdot S) - (0{,}327 \cdot HR) - (0{,}263 \cdot A) + (5{,}98 \cdot G)$$<br>
-        <small style="color: #6c757d;">$S = \text{Hastighed i mph}$ ($\text{km/t} / 1{,}60934$), $HR = \text{Steady-State Puls (bpm)}$, $A = \text{Alder (år)}$, $G = \text{Køn (Mand = 1, Kvinde = 0)}$.</small>
+        <small style="color: var(--mc-text-muted, #64748b);">$S = \text{Hastighed i mph}$ ($\text{km/t} / 1{,}60934$), $HR = \text{Steady-State Puls (bpm)}$, $A = \text{Alder (år)}$, $G = \text{Køn (Mand = 1, Kvinde = 0)}$.</small>
       </p>
     </div>
   </div>
@@ -215,7 +215,7 @@
         </tr>
       </thead>
       <tbody class="log-tbody">
-        <tr class="empty-row"><td colspan="5" style="color: #adb5bd;">Ingen gemte test endnu</td></tr>
+        <tr class="empty-row"><td colspan="5" style="color: var(--mc-text-muted, #64748b);">Ingen gemte test endnu</td></tr>
       </tbody>
     </table>
   </div>
@@ -227,246 +227,6 @@
 
 </div>
 
-<style>
-.ebbeling-widget {
-  background: #ffffff; border: 2px solid #e2e8f0; border-radius: 16px; padding: 14px;
-  max-width: 680px; width: 100%; margin: 1.5rem auto; text-align: center; font-family: system-ui, -apple-system, sans-serif;
-  box-shadow: 0 8px 24px rgba(0,0,0,0.06); box-sizing: border-box; position: relative; overflow: hidden;
-}
-.ebbeling-widget * { box-sizing: border-box; }
-
-/* FULLSCREEN SKJULER LOG OG SCREENSHOT KNAP */
-.ebbeling-widget:fullscreen,
-.ebbeling-widget:-webkit-full-screen {
-  width: 100vw !important;
-  height: 100vh !important;
-  max-width: 100% !important;
-  border-radius: 0 !important;
-  border: none !important;
-  padding: 20px !important;
-  display: flex !important;
-  flex-direction: column !important;
-  justify-content: center !important;
-  overflow-y: auto !important;
-  background: #ffffff !important;
-}
-.ebbeling-widget:fullscreen .ebbeling-log-wrapper,
-.ebbeling-widget:fullscreen .ebbeling-screenshot-wrapper,
-.ebbeling-widget:-webkit-full-screen .ebbeling-log-wrapper,
-.ebbeling-widget:-webkit-full-screen .ebbeling-screenshot-wrapper {
-  display: none !important;
-}
-
-.ebbeling-topbar { display: flex; flex-direction: column; gap: 8px; margin-bottom: 10px; text-align: left; }
-.ebbeling-header-card { background: #f0fdf4; border: 1px solid #bbf7d0; border-radius: 12px; padding: 8px 12px; }
-.card-title-row { display: flex; align-items: center; justify-content: space-between; gap: 6px; }
-.card-title { font-weight: 800; font-size: 0.95rem; color: #166534; display: flex; align-items: center; gap: 6px; }
-.icon-btn { background: #ffffff; border: 1px solid #cbd5e1; font-size: 0.95rem; cursor: pointer; padding: 3px 6px; border-radius: 6px; line-height: 1; }
-
-.ebbeling-info-modal { position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: #ffffff; z-index: 30; padding: 18px; display: flex; flex-direction: column; text-align: left; }
-.modal-header { display: flex; justify-content: space-between; align-items: flex-start; padding-bottom: 8px; border-bottom: 2px solid #f1f3f5; }
-.modal-title-text { font-size: 1rem; font-weight: 800; color: #0f172a; margin: 0; }
-.modal-subtitle-text { font-size: 0.75rem; color: #64748b; }
-.modal-close-btn { background: #f1f3f5; border: none; font-size: 1rem; width: 30px; height: 30px; border-radius: 50%; cursor: pointer; }
-.modal-body { flex: 1; overflow-y: auto; margin-top: 10px; }
-
-.inputs-inline-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-start; gap: 10px; margin-top: 4px; }
-.control-item { display: flex; align-items: center; gap: 4px; }
-.control-label { font-size: 0.68rem; font-weight: 900; color: #64748b; letter-spacing: 0.03em; }
-
-.small-num-input {
-  width: 58px; height: 32px; border: 1.5px solid #cbd5e1; border-radius: 6px; text-align: center;
-  font-size: 0.90rem; font-weight: 800; color: #0f172a; background: #ffffff; padding: 0 4px;
-  box-sizing: border-box; -moz-appearance: textfield;
-}
-.small-num-input::-webkit-outer-spin-button,
-.small-num-input::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
-.small-num-input.wide-num-input { width: 62px; }
-.small-num-input:focus { outline: none; border-color: #16a34a; box-shadow: 0 0 0 3px rgba(22, 163, 74, 0.15); }
-.unit-tag { font-size: 0.68rem; color: #64748b; font-weight: 700; }
-
-.tanaka-btn {
-  background: #fdf4ff; border: 1px solid #f0abfc; color: #a21caf; font-size: 0.85rem; font-weight: 800;
-  padding: 2px 6px; border-radius: 6px; cursor: pointer; transition: all 0.15s ease; line-height: 1.2;
-}
-.tanaka-btn:hover { background: #fae8ff; }
-
-.btn-toggle-group { display: inline-flex; background: #f1f5f9; padding: 2px; border-radius: 8px; border: 1px solid #cbd5e1; }
-.toggle-btn { background: transparent; border: none; padding: 4px 8px; font-size: 0.75rem; font-weight: 700; color: #475569; border-radius: 6px; cursor: pointer; transition: all 0.15s ease; }
-.toggle-btn.active { background: #16a34a; color: #ffffff; }
-
-.ebbeling-unified-card {
-  background: #f8fafc; border: 2px solid #16a34a; border-radius: 14px; padding: 12px; margin-bottom: 10px;
-  box-shadow: 0 4px 12px rgba(22, 163, 74, 0.08); transition: all 0.2s ease;
-}
-.ebbeling-unified-card.is-running { background: #f0fdf4; border-color: #15803d; }
-
-.unified-card-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px; flex-wrap: wrap; gap: 4px; }
-.timer-header-left { display: flex; flex-direction: column; align-items: flex-start; gap: 2px; }
-.timer-top-label { font-size: 0.68rem; font-weight: 900; color: #64748b; letter-spacing: 0.04em; text-align: left; }
-
-.card-tools-right { display: flex; align-items: center; gap: 6px; margin-left: auto; }
-
-.wakelock-btn {
-  background: #f1f5f9; border: 1px solid #cbd5e1; font-size: 0.72rem; font-weight: 800; color: #64748b;
-  padding: 3px 8px; border-radius: 8px; cursor: pointer; transition: all 0.15s ease;
-}
-.wakelock-btn.active { background: #dcfce7; border-color: #86efac; color: #15803d; }
-
-.card-divider { border: none; border-top: 1px solid #e2e8f0; margin: 10px 0; }
-
-.time-display-row { display: flex; align-items: center; justify-content: center; gap: 6px; }
-
-.large-time-input {
-  width: 96px; height: 58px; text-align: center; font-size: 2.8rem; font-weight: 900; color: #0f172a;
-  border: 1.5px solid #cbd5e1; border-radius: 10px; background: #ffffff; padding: 0 8px; line-height: 58px;
-  font-variant-numeric: tabular-nums; box-sizing: border-box; -moz-appearance: textfield;
-}
-.large-time-input::-webkit-outer-spin-button,
-.large-time-input::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
-.large-time-input:focus { outline: none; border-color: #16a34a; box-shadow: 0 0 0 3px rgba(22, 163, 74, 0.15); }
-
-.large-colon { font-size: 2.4rem; font-weight: 900; color: #0f172a; line-height: 1; }
-.time-unit-sub { font-size: 0.65rem; color: #64748b; font-weight: 700; margin-top: 2px; }
-
-.slider-container { width: 100%; margin-top: 8px; padding: 0 4px; }
-.ebbeling-slider {
-  width: 100%; height: 6px; border-radius: 3px; background: #cbd5e1; outline: none; -webkit-appearance: none; cursor: pointer;
-}
-.ebbeling-slider::-webkit-slider-thumb {
-  -webkit-appearance: none; appearance: none; width: 20px; height: 20px; border-radius: 50%; background: #16a34a; cursor: pointer; border: 2px solid #ffffff; box-shadow: 0 2px 5px rgba(0,0,0,0.2);
-}
-
-.stage-section { background: #ffffff; border: 1.5px solid #bbf7d0; border-radius: 10px; padding: 8px 10px; margin-top: 4px; }
-.stage-header-line { display: flex; justify-content: space-between; align-items: center; margin-bottom: 4px; flex-wrap: wrap; gap: 4px; }
-.badge-phase { font-size: 0.78rem; font-weight: 900; color: #15803d; }
-
-.speed-input-badge {
-  display: inline-flex; align-items: center; gap: 4px; background: #dcfce7; border: 1.5px solid #86efac;
-  padding: 2px 8px; border-radius: 8px; font-size: 0.75rem; font-weight: 800; color: #166534;
-}
-.speed-label { font-size: 0.70rem; color: #15803d; font-weight: 800; }
-.badge-speed-input {
-  width: 50px; height: 26px; border: 1px solid #86efac; border-radius: 5px; text-align: center;
-  font-size: 0.90rem; font-weight: 900; color: #15803d; background: #ffffff; padding: 0 2px;
-  box-sizing: border-box; -moz-appearance: textfield;
-}
-.badge-speed-input::-webkit-outer-spin-button,
-.badge-speed-input::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
-.badge-speed-input:focus { outline: none; border-color: #16a34a; box-shadow: 0 0 0 2px rgba(22, 163, 74, 0.2); }
-.speed-unit { font-size: 0.72rem; font-weight: 800; color: #166534; }
-
-.stage-metrics-row { display: flex; justify-content: space-around; align-items: center; margin: 2px 0 6px 0; }
-.metric-block { text-align: center; }
-.metric-sub { font-size: 0.60rem; font-weight: 800; color: #64748b; letter-spacing: 0.04em; display: block; }
-.metric-val-hero { font-size: 2.0rem; font-weight: 900; color: #0f172a; line-height: 1; }
-.metric-val-hero small { font-size: 1.1rem; color: #16a34a; margin-left: 1px; }
-
-.stage-timer-prominent { font-size: 1.35rem; font-weight: 900; color: #1e293b; font-variant-numeric: tabular-nums; line-height: 1; }
-
-.stage-progress-wrapper { height: 6px; background: #e2e8f0; border-radius: 3px; overflow: hidden; width: 100%; margin-top: 4px; }
-.stage-progress-fill { height: 100%; background: #16a34a; transition: width 0.2s linear; }
-
-.hr-input-section { background: #ffffff; border: 1.5px solid #cbd5e1; border-radius: 10px; padding: 8px 10px; margin-top: 4px; transition: all 0.3s ease; }
-.hr-section-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px; flex-wrap: wrap; gap: 4px; }
-.hr-section-title { font-size: 0.70rem; font-weight: 900; color: #334155; letter-spacing: 0.03em; }
-
-@keyframes alertPulse {
-  0% { transform: scale(1); opacity: 1; }
-  50% { transform: scale(1.05); opacity: 0.85; }
-  100% { transform: scale(1); opacity: 1; }
-}
-.hr-alert-badge {
-  font-size: 0.68rem; font-weight: 900; color: #ffffff; background: #ef4444; padding: 2px 8px;
-  border-radius: 10px; animation: alertPulse 1s infinite ease-in-out;
-}
-
-.hr-inputs-grid { display: flex; justify-content: center; gap: 8px; flex-wrap: wrap; }
-
-.hr-input-box {
-  background: #f8fafc; border: 1.5px solid #cbd5e1; border-radius: 8px; padding: 6px 8px;
-  display: flex; flex-direction: column; align-items: center; flex: 1 1 100px; min-width: 100px;
-  transition: all 0.25s ease;
-}
-.hr-info-box { background: #f0fdf4; border-color: #bbf7d0; }
-
-.hr-box-top { display: flex; align-items: center; justify-content: space-between; width: 100%; margin-bottom: 4px; }
-.hr-time-tag { font-size: 0.64rem; font-weight: 800; color: #64748b; }
-.hr-prompt-dot { width: 8px; height: 8px; border-radius: 50%; background: #cbd5e1; display: inline-block; }
-
-.hr-input-field-row { display: flex; align-items: center; justify-content: center; gap: 4px; width: 100%; height: 36px; }
-.hr-target-val { font-size: 1.05rem; font-weight: 900; color: #166534; font-variant-numeric: tabular-nums; }
-
-.hr-num-input {
-  width: 64px; height: 36px; border: 1.5px solid #cbd5e1; border-radius: 6px; text-align: center;
-  font-size: 1.15rem; font-weight: 900; color: #0f172a; background: #ffffff; padding: 0 2px;
-  box-sizing: border-box; -moz-appearance: textfield;
-}
-.hr-num-input::-webkit-outer-spin-button,
-.hr-num-input::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
-.hr-num-input:focus { outline: none; border-color: #16a34a; box-shadow: 0 0 0 3px rgba(22, 163, 74, 0.2); }
-.hr-unit-tag { font-size: 0.70rem; font-weight: 800; color: #64748b; }
-
-.hr-info-box.is-warmup-active {
-  border-color: #16a34a; background: #dcfce7; box-shadow: 0 0 0 3px rgba(22, 163, 74, 0.15);
-}
-.hr-info-box.is-warmup-active .hr-time-tag { color: #15803d; font-weight: 900; }
-.hr-info-box.is-warmup-active .hr-prompt-dot { background: #16a34a; box-shadow: 0 0 6px #16a34a; }
-
-@keyframes activeHrGlow {
-  0% { border-color: #ef4444; box-shadow: 0 0 0 0 rgba(239, 68, 68, 0.4); background: #fef2f2; }
-  50% { border-color: #dc2626; box-shadow: 0 0 0 5px rgba(239, 68, 68, 0.15); background: #fee2e2; }
-  100% { border-color: #ef4444; box-shadow: 0 0 0 0 rgba(239, 68, 68, 0.4); background: #fef2f2; }
-}
-
-.hr-input-box.is-prompting {
-  animation: activeHrGlow 1.2s infinite ease-in-out;
-}
-.hr-input-box.is-prompting .hr-time-tag { color: #dc2626; font-weight: 900; }
-.hr-input-box.is-prompting .hr-prompt-dot { background: #ef4444; box-shadow: 0 0 6px #ef4444; }
-
-.steady-state-msg { font-size: 0.68rem; font-weight: 700; color: #64748b; margin-top: 6px; }
-
-.result-section { background: #ffffff; border: 1.5px solid #bbf7d0; border-radius: 10px; padding: 8px 10px; margin-top: 4px; }
-.res-title { font-size: 0.68rem; font-weight: 900; color: #166534; letter-spacing: 0.04em; }
-.vo2-value-main { font-size: 2.6rem; font-weight: 900; color: #15803d; line-height: 1; margin: 2px 0 0 0; }
-.vo2-unit { font-size: 0.65rem; font-weight: 800; color: #16a34a; }
-
-.fitness-eval-badge { font-size: 0.70rem; font-weight: 900; padding: 2px 10px; border-radius: 12px; background: #cbd5e1; color: #ffffff; display: inline-block; }
-
-.formula-badge-container { margin-top: 4px; }
-.formula-badge { font-size: 0.65rem; font-weight: 700; color: #475569; background: #f1f5f9; padding: 3px 8px; border-radius: 6px; border: 1px solid #cbd5e1; display: inline-block; }
-
-.ebbeling-controls-card { margin-bottom: 12px; }
-.ebbeling-controls { display: flex; gap: 8px; width: 100%; }
-.btn--giant-action {
-  flex: 1; height: 44px; font-size: 1.05rem; font-weight: 900; border-radius: 10px; border: none; cursor: pointer; color: white; background: #16a34a;
-  box-shadow: 0 4px 12px rgba(22, 163, 74, 0.25); transition: all 0.15s ease; display: flex; align-items: center; justify-content: center;
-}
-.btn--giant-action.is-running { background: #ef4444; box-shadow: 0 4px 12px rgba(239, 68, 68, 0.3); }
-.btn--giant-action:active { transform: scale(0.98); }
-
-.btn--icon-reset {
-  width: 44px; height: 44px; background: #64748b; color: white; border: none; border-radius: 10px;
-  font-size: 1.1rem; cursor: pointer; display: flex; align-items: center; justify-content: center; flex-shrink: 0;
-}
-
-.ebbeling-log-wrapper { margin-top: 10px; text-align: left; border-top: 1px solid #e2e8f0; padding-top: 8px; width: 100%; }
-.log-header-row { display: flex; justify-content: space-between; align-items: center; margin-bottom: 4px; }
-.log-title { font-size: 0.80rem; font-weight: 800; margin: 0; color: #334155; }
-.btn--clear-log { background: transparent; border: none; color: #ef4444; font-weight: 800; font-size: 0.72rem; cursor: pointer; }
-
-.ebbeling-log-table { width: 100% !important; border-collapse: collapse; font-size: 0.75rem; table-layout: fixed; margin: 0; }
-.ebbeling-log-table th { background: #f8fafc; padding: 5px 4px; border-bottom: 2px solid #cbd5e1; text-align: center; font-weight: 800; color: #475569; }
-.ebbeling-log-table td { padding: 5px 4px; border-bottom: 1px solid #f1f5f9; text-align: center; vertical-align: middle; }
-
-.ebbeling-screenshot-wrapper { margin-top: 10px; width: 100%; }
-.btn--screenshot {
-  width: 100%; padding: 8px; font-size: 0.85rem; font-weight: 800; border-radius: 8px;
-  border: none; background: #16a34a; color: #ffffff; cursor: pointer; transition: background 0.15s ease;
-}
-.btn--screenshot:hover { background: #15803d; }
-</style>
 
 <script type="module">
 import { StorageAdapter } from '/assets/js/core/StorageAdapter.js';
@@ -639,32 +399,10 @@ document.addEventListener("DOMContentLoaded", function() {
   });
 
   function playSound(type) {
-    if (selectedSound === 'off') return;
-    if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
-    if (audioCtx.state === 'suspended') audioCtx.resume();
-    const osc = audioCtx.createOscillator();
-    const gain = audioCtx.createGain();
-    osc.connect(gain); gain.connect(audioCtx.destination);
-    const now = audioCtx.currentTime;
-
-    if (type === 'warn') {
-      osc.frequency.value = 880; gain.gain.setValueAtTime(0.2, now);
-      gain.gain.exponentialRampToValueAtTime(0.001, now + 0.15);
-      osc.start(now); osc.stop(now + 0.15);
-    } else if (type === 'prompt') {
-      osc.frequency.value = 1000; gain.gain.setValueAtTime(0.3, now);
-      gain.gain.exponentialRampToValueAtTime(0.001, now + 0.2);
-      osc.start(now); osc.stop(now + 0.2);
-    } else if (type === 'stage') {
-      osc.frequency.value = 1200; gain.gain.setValueAtTime(0.4, now);
-      gain.gain.exponentialRampToValueAtTime(0.001, now + 0.4);
-      osc.start(now); osc.stop(now + 0.4);
-    } else if (type === 'stop') {
-      osc.frequency.value = 500; gain.gain.setValueAtTime(0.3, now);
-      gain.gain.exponentialRampToValueAtTime(0.001, now + 0.3);
-      osc.start(now); osc.stop(now + 0.3);
+      if (selectedSound === 'off') return;
+      if (window.mpAudio) window.mpAudio.playCue(type);
+      else import('/assets/js/lib/audio.js').then((m) => m.playCue(type)).catch(() => {});
     }
-  }
 
   async function requestWakeLock() {
     if ('wakeLock' in navigator) {

@@ -1,4 +1,4 @@
-<div class="five0five-widget">
+<div class="five0five-widget mp-timer-app">
   
   <!-- Info Modal -->
   <div class="five0five-info-modal" style="display: none;">
@@ -10,14 +10,14 @@
       <button class="modal-close-btn" type="button" aria-label="Luk modal">✖</button>
     </div>
     <div class="modal-body">
-      <p style="font-size: 0.85rem; line-height: 1.5; color: #495057;">
+      <p style="font-size: 0.85rem; line-height: 1.5; color: var(--mc-text, #334155);">
         <strong>OFFICIEL OPSTILLING OG BANEMÅL:</strong><br>
         1. <strong>Linje A til Linje B (Tilløbszone):</strong> 10,0 meter (ikke-tidtaget tilløb til opbygning af max fart).<br>
         2. <strong>Linje B til Linje C (Tidtagningszone):</strong> 5,0 meter frem + 5,0 meter tilbage.<br>
         3. Samlet tidtaget distance pr. gennemløb: <strong>10,0 meter</strong>.
       </p>
 
-      <p style="font-size: 0.85rem; line-height: 1.5; color: #495057; margin-top: 10px;">
+      <p style="font-size: 0.85rem; line-height: 1.5; color: var(--mc-text, #334155); margin-top: 10px;">
         <strong>SÅDAN TAGES TIDEN I WIDGETTEN:</strong><br>
         1. Tryk <strong>START / VENSTRE BOKS</strong> eller Space ➔ Knappen tæller 3.. 2.. 1.. ➔ <strong>📢 RÅB "LØB!"</strong><br>
         2. Tiden starter straks ved "LØB!". Knappen er låst et kort øjeblik for at undgå fejl-tryk.<br>
@@ -26,8 +26,8 @@
         • Widgetten trækker automatisk tilløbstiden fra, så kun den rene 5-0-5 vendetid gemmes!
       </p>
 
-      <h5 style="font-size: 0.88rem; font-weight: 800; color: #212529; margin: 14px 0 6px 0;">Vurderingsskala & Asymmetri (Elite Fodbold)</h5>
-      <ul style="font-size: 0.82rem; color: #495057; padding-left: 18px; margin: 0;">
+      <h5 style="font-size: 0.88rem; font-weight: 800; color: var(--mc-heading, #0f172a); margin: 14px 0 6px 0;">Vurderingsskala & Asymmetri (Elite Fodbold)</h5>
+      <ul style="font-size: 0.82rem; color: var(--mc-text, #334155); padding-left: 18px; margin: 0;">
         <li><strong>Fremragende (Mænd):</strong> &lt; 2.20 sek.</li>
         <li><strong>Middel (Mænd):</strong> 2.25 – 2.45 sek.</li>
         <li><strong>Side-asymmetri &lt; 3.0%:</strong> Optimal balance mellem benene.</li>
@@ -279,7 +279,7 @@
         </tr>
       </thead>
       <tbody class="log-tbody">
-        <tr class="empty-row"><td colspan="5" style="color: #adb5bd;">Ingen gemte test endnu</td></tr>
+        <tr class="empty-row"><td colspan="5" style="color: var(--mc-text-muted, #64748b);">Ingen gemte test endnu</td></tr>
       </tbody>
     </table>
   </div>
@@ -290,157 +290,6 @@
 
 </div>
 
-<style>
-.five0five-widget {
-  background: #ffffff; border: 2px solid #e9ecef; border-radius: 16px; padding: 16px;
-  max-width: 680px; width: 100%; margin: 1.5rem auto; text-align: center; font-family: system-ui, -apple-system, sans-serif;
-  box-shadow: 0 8px 24px rgba(0,0,0,0.08); box-sizing: border-box; position: relative; overflow: hidden;
-}
-.five0five-widget * { box-sizing: border-box; }
-
-.five0five-topbar { display: flex; flex-direction: column; gap: 8px; margin-bottom: 10px; text-align: left; }
-.five0five-header-card { background: #e7f5ff; border: 1px solid #a5d8ff; border-radius: 12px; padding: 10px 12px; }
-.card-title-row { display: flex; align-items: center; justify-content: space-between; gap: 6px; }
-.card-title { font-weight: 800; font-size: 0.92rem; color: #1e293b; display: flex; align-items: center; gap: 6px; }
-.info-icon-btn { background: transparent; border: none; font-size: 1.0rem; cursor: pointer; padding: 0 2px; }
-.card-desc { font-size: 0.76rem; color: #475569; margin-top: 3px; line-height: 1.3; }
-
-/* Modal */
-.five0five-info-modal { position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: #ffffff; z-index: 30; padding: 20px; display: flex; flex-direction: column; text-align: left; }
-.modal-header { display: flex; justify-content: space-between; align-items: flex-start; padding-bottom: 10px; border-bottom: 2px solid #f1f3f5; }
-.modal-title-text { font-size: 1rem; font-weight: 800; color: #212529; margin: 0; }
-.modal-subtitle-text { font-size: 0.75rem; color: #868e96; }
-.modal-close-btn { background: #f1f3f5; border: none; font-size: 1rem; width: 30px; height: 30px; border-radius: 50%; cursor: pointer; }
-.modal-body { flex: 1; overflow-y: auto; margin-top: 10px; }
-
-/* Topbar Settings */
-.topbar-subrow { display: flex; align-items: center; justify-content: flex-start; gap: 10px; margin-top: 2px; }
-.btn-toggle-group { display: inline-flex; background: #f1f3f5; padding: 2px; border-radius: 8px; border: 1px solid #ced4da; }
-.toggle-btn { background: transparent; border: none; padding: 3px 8px; font-size: 0.75rem; font-weight: 700; color: #495057; border-radius: 6px; cursor: pointer; }
-.toggle-btn.active { background: #228be6; color: #ffffff; }
-
-.wakelock-status { font-size: 0.70rem; font-weight: bold; color: #2b8a3e; background: #ebfbee; border: 1px solid #b2f2bb; padding: 3px 6px; border-radius: 12px; opacity: 0; margin-left: auto; }
-.wakelock-status.active { opacity: 1; }
-
-/* Side Grid */
-.five0five-sides-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 10px; }
-@media (max-width: 580px) { .five0five-sides-grid { grid-template-columns: 1fr; } }
-
-.side-card { background: #ffffff; border: 2px solid #dee2e6; border-radius: 14px; padding: 10px; transition: all 0.2s ease-in-out; position: relative; }
-.side-card.active-card-left { border-color: #228be6; background: #f4f9ff; box-shadow: 0 0 0 3px rgba(34, 139, 230, 0.2); }
-.side-card.active-card-right { border-color: #e03131; background: #fff5f5; box-shadow: 0 0 0 3px rgba(224, 49, 49, 0.2); }
-
-.side-card-header { display: flex; justify-content: center; align-items: center; font-size: 0.82rem; font-weight: 900; margin-bottom: 6px; height: 20px; }
-.left-header { color: #1c7ed6; }
-.right-header { color: #e03131; }
-
-.side-svg-container { width: 100%; margin-bottom: 6px; }
-
-/* Trial Boxes */
-.trials-row { display: flex; gap: 4px; justify-content: center; width: 100%; }
-.trial-box { flex: 1; background: #f8f9fa; border: 2px solid #ced4da; border-radius: 8px; padding: 5px 2px; display: flex; flex-direction: column; align-items: center; cursor: pointer; transition: all 0.15s ease; min-width: 0; }
-.trial-box:hover { border-color: #74c0fc; }
-.trial-box.active-target { border-color: #228be6; background: #e7f5ff; box-shadow: 0 0 0 2px rgba(34, 139, 230, 0.25); }
-.trial-box.completed { border-color: #51cf66; background: #ebfbee; }
-
-.trial-label { font-size: 0.65rem; font-weight: 800; color: #495057; margin-bottom: 2px; white-space: nowrap; }
-.trial-input { width: 100%; max-width: 68px; text-align: center; border: 1px solid #ced4da; border-radius: 5px; font-size: 0.80rem; font-weight: 900; color: #212529; background: #ffffff; padding: 4px 1px; outline: none; }
-.trial-input:focus { border-color: #228be6; background: #ffffff; }
-.trial-unit { font-size: 0.60rem; font-weight: 700; color: #868e96; margin-top: 1px; }
-
-/* Control Grid */
-.five0five-main-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 12px; }
-@media (max-width: 580px) { .five0five-main-grid { grid-template-columns: 1fr; } }
-
-.main-control-card { background: #f1f3f5; border: 2px solid #dee2e6; border-radius: 14px; padding: 10px 12px; display: flex; flex-direction: column; justify-content: space-between; transition: all 0.2s ease; box-sizing: border-box; min-height: 145px; position: relative; }
-
-.control-card-left { cursor: pointer; user-select: none; touch-action: manipulation; }
-.control-card-left:hover { border-color: #74c0fc; box-shadow: 0 4px 12px rgba(34, 139, 230, 0.15); }
-.control-card-left:active { transform: translateY(1px); }
-
-.control-card-left:fullscreen { display: flex; flex-direction: column; justify-content: center; align-items: center; padding: 2rem; background: #0f172a; border: none; border-radius: 0; }
-.control-card-left:fullscreen .main-timer-display { font-size: 7rem; color: #38bdf8; }
-.control-card-left:fullscreen .active-trial-badge { font-size: 1.5rem; color: #94a3b8; }
-.control-card-left:fullscreen .btn--giant-action { font-size: 1.8rem; height: 70px; max-width: 500px; }
-
-.btn-timer-fullscreen { position: absolute; top: 8px; right: 8px; background: #ffffff; border: 1px solid #cbd5e1; border-radius: 6px; font-size: 0.95rem; width: 30px; height: 30px; cursor: pointer; display: flex; align-items: center; justify-content: center; color: #475569; z-index: 10; }
-.btn-timer-fullscreen:hover { background: #f1f5f9; }
-
-.control-card-left.is-countdown { background: #fff9db; border-color: #fcc419; }
-.control-card-left.is-sayrun { background: #ffe3e3; border-color: #ff6b6b; }
-.control-card-left.is-approach { background: #e7f5ff; border-color: #74c0fc; }
-.control-card-left.is-agility { background: #ebfbee; border-color: #51cf66; }
-
-.control-card-left .active-trial-badge { font-size: 0.76rem; font-weight: 900; color: #1c7ed6; letter-spacing: 0.01em; margin-bottom: 2px; text-align: center; }
-.control-card-left .main-timer-display { font-size: 3.5rem; font-weight: 900; color: #1e293b; font-variant-numeric: tabular-nums; line-height: 0.95; margin: 2px 0 6px 0; text-align: center; }
-
-.left-buttons-row { display: flex; gap: 6px; width: 100%; align-items: center; margin-top: auto; }
-.left-buttons-row .btn--giant-action { flex: 1; height: 44px; padding: 0 8px; font-size: 0.92rem; font-weight: 900; border-radius: 8px; border: none; cursor: pointer; color: white; background: #228be6; box-shadow: 0 3px 10px rgba(34, 139, 230, 0.3); transition: transform 0.1s ease, background-color 0.2s ease, opacity 0.2s ease; display: flex; align-items: center; justify-content: center; outline: none; touch-action: manipulation; }
-.left-buttons-row .btn--giant-action:disabled { opacity: 0.85; cursor: not-allowed; }
-
-.left-buttons-row .btn--giant-action.state-countdown { background: #f59f00; box-shadow: 0 3px 10px rgba(245, 159, 0, 0.3); }
-.left-buttons-row .btn--giant-action.state-sayrun { background: #e03131; box-shadow: 0 3px 10px rgba(224, 49, 49, 0.3); }
-.left-buttons-row .btn--giant-action.state-approach { background: #1c7ed6; box-shadow: 0 3px 10px rgba(28, 126, 214, 0.3); }
-.left-buttons-row .btn--giant-action.state-agility { background: #2b8a3e; box-shadow: 0 3px 10px rgba(43, 138, 62, 0.3); }
-
-.left-buttons-row .btn--icon-reset { width: 44px; height: 44px; background: #868e96; color: white; border: none; border-radius: 8px; font-size: 1.1rem; cursor: pointer; display: flex; align-items: center; justify-content: center; flex-shrink: 0; transition: background 0.15s ease; z-index: 2; }
-.left-buttons-row .btn--icon-reset:hover { background: #495057; }
-
-.control-card-right { background: #ffffff; }
-.instructions-wrapper { display: flex; flex-direction: column; gap: 4px; text-align: center; }
-.step-instructions { display: flex; align-items: center; justify-content: center; gap: 2px; font-size: 0.65rem; font-weight: 800; color: #495057; flex-wrap: wrap; margin-bottom: 2px; }
-.step-chip { background: #f1f3f5; border: 1px solid #ced4da; padding: 2px 5px; border-radius: 5px; color: #212529; white-space: nowrap; }
-
-.timer-phase-subtitle { font-size: 0.75rem; font-weight: 800; color: #495057; line-height: 1.25; }
-
-.splits-breakdown-card { height: 44px; display: flex; justify-content: space-around; align-items: center; background: #f8f9fa; border: 1.5px solid #dee2e6; border-radius: 8px; padding: 2px 6px; box-sizing: border-box; margin-top: auto; }
-.split-item { display: flex; flex-direction: column; align-items: center; }
-.split-label { font-size: 0.58rem; font-weight: 800; color: #868e96; line-height: 1; }
-.split-val { font-size: 0.90rem; font-weight: 900; color: #212529; line-height: 1.1; }
-.split-item.highlight-split .split-val { color: #2b8a3e; font-size: 1.0rem; }
-
-/* Stats Section */
-.five0five-stats-wrapper { margin-top: 12px; text-align: left; }
-.section-title { font-size: 0.85rem; font-weight: 800; margin: 0 0 6px 0; color: #343a40; }
-
-.five0five-stats-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; }
-.stat-box { background: #f8f9fa; border: 1px solid #e9ecef; border-radius: 10px; padding: 8px 4px; display: flex; flex-direction: column; align-items: center; text-align: center; }
-.stat-box.highlight-box { background: #fff9db; border-color: #fcc419; }
-.stat-box.alert-box { background: #ffe3e3; border-color: #ff6b6b; }
-
-.stat-value { font-size: 1.2rem; font-weight: 900; color: #212529; line-height: 1; }
-.stat-label { font-size: 0.60rem; font-weight: 800; color: #868e96; margin-top: 3px; }
-.stat-sub { font-size: 0.70rem; font-weight: 800; color: #1c7ed6; margin-top: 2px; }
-
-/* Chart Section */
-.five0five-chart-wrapper { margin-top: 14px; text-align: left; background: #f8f9fa; border: 1px solid #e9ecef; border-radius: 12px; padding: 10px; }
-.chart-container { background: #ffffff; border: 1px solid #dee2e6; border-radius: 8px; padding: 6px; width: 100%; }
-.chart-legend { display: flex; justify-content: center; gap: 14px; margin-top: 6px; font-size: 0.70rem; font-weight: 700; color: #6c757d; }
-.legend-item { display: flex; align-items: center; gap: 4px; }
-.legend-dot { width: 9px; height: 9px; border-radius: 3px; }
-.legend-dot.left { background: #228be6; }
-.legend-dot.right { background: #e03131; }
-
-/* Log Tabel */
-.five0five-log-wrapper { margin-top: 14px; text-align: left; border-top: 1px solid #e9ecef; padding-top: 10px; width: 100%; display: block; box-sizing: border-box; }
-.log-header-row { display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px; width: 100%; }
-.log-title { font-size: 0.85rem; font-weight: 800; margin: 0; color: #343a40; }
-.btn--clear-log { background: transparent; border: none; color: #fa5252; font-weight: 800; font-size: 0.75rem; cursor: pointer; }
-
-.five0five-log-table { width: 100% !important; display: table !important; border-collapse: collapse; font-size: 0.78rem; table-layout: fixed; margin: 0; }
-.five0five-log-table th { background: #f8f9fa; padding: 6px 4px; border-bottom: 2px solid #dee2e6; text-align: center; font-weight: 800; color: #495057; }
-.five0five-log-table td { padding: 6px 4px; border-bottom: 1px solid #f1f3f5; text-align: center; vertical-align: middle; }
-
-.five0five-log-table th:nth-child(1), .five0five-log-table td:nth-child(1) { width: 32%; }
-.five0five-log-table th:nth-child(2), .five0five-log-table td:nth-child(2) { width: 17%; }
-.five0five-log-table th:nth-child(3), .five0five-log-table td:nth-child(3) { width: 17%; }
-.five0five-log-table th:nth-child(4), .five0five-log-table td:nth-child(4) { width: 18%; }
-.five0five-log-table th:nth-child(5), .five0five-log-table td:nth-child(5) { width: 16%; font-weight: 900; }
-
-.five0five-screenshot-wrapper { margin-top: 12px; width: 100%; }
-.btn--screenshot { width: 100%; padding: 10px; font-size: 0.90rem; font-weight: 800; border-radius: 10px; border: none; background: #228be6; color: #ffffff; cursor: pointer; box-shadow: 0 4px 12px rgba(34, 139, 230, 0.25); transition: background 0.15s ease; }
-.btn--screenshot:hover { background: #1c7ed6; }
-</style>
 
 <script type="module">
 import { StorageAdapter } from '/assets/js/core/StorageAdapter.js';
@@ -559,50 +408,8 @@ import { StorageAdapter } from '/assets/js/core/StorageAdapter.js';
 
     function playSound(type) {
       if (selectedSound === 'off') return;
-      if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
-      if (audioCtx.state === 'suspended') audioCtx.resume();
-
-      const now = audioCtx.currentTime;
-
-      if (type === 'beep') {
-        const osc = audioCtx.createOscillator();
-        const gain = audioCtx.createGain();
-        osc.connect(gain); gain.connect(audioCtx.destination);
-        osc.frequency.value = 800;
-        gain.gain.setValueAtTime(0.25, now);
-        gain.gain.exponentialRampToValueAtTime(0.001, now + 0.15);
-        osc.start(now); osc.stop(now + 0.15);
-
-      } else if (type === 'go') {
-        const osc1 = audioCtx.createOscillator();
-        const osc2 = audioCtx.createOscillator();
-        const gain = audioCtx.createGain();
-        osc1.connect(gain); osc2.connect(gain); gain.connect(audioCtx.destination);
-        osc1.frequency.value = 1200;
-        osc2.frequency.value = 1600;
-        gain.gain.setValueAtTime(0.4, now);
-        gain.gain.exponentialRampToValueAtTime(0.001, now + 0.35);
-        osc1.start(now); osc1.stop(now + 0.35);
-        osc2.start(now); osc2.stop(now + 0.35);
-
-      } else if (type === 'split') {
-        const osc = audioCtx.createOscillator();
-        const gain = audioCtx.createGain();
-        osc.connect(gain); gain.connect(audioCtx.destination);
-        osc.frequency.value = 1000;
-        gain.gain.setValueAtTime(0.3, now);
-        gain.gain.exponentialRampToValueAtTime(0.001, now + 0.2);
-        osc.start(now); osc.stop(now + 0.2);
-
-      } else if (type === 'stop') {
-        const osc = audioCtx.createOscillator();
-        const gain = audioCtx.createGain();
-        osc.connect(gain); gain.connect(audioCtx.destination);
-        osc.frequency.value = 1400;
-        gain.gain.setValueAtTime(0.4, now);
-        gain.gain.exponentialRampToValueAtTime(0.001, now + 0.3);
-        osc.start(now); osc.stop(now + 0.3);
-      }
+      if (window.mpAudio) window.mpAudio.playCue(type);
+      else import('/assets/js/lib/audio.js').then((m) => m.playCue(type)).catch(() => {});
     }
 
     async function requestWakeLock() {

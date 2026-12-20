@@ -1,4 +1,4 @@
-<div class="arrowhead-widget">
+<div class="arrowhead-widget mp-timer-app">
   
   <!-- Info Modal -->
   <div class="arrowhead-info-modal" style="display: none;">
@@ -10,7 +10,7 @@
       <button class="modal-close-btn" type="button" aria-label="Luk modal">✖</button>
     </div>
     <div class="modal-body">
-      <p style="font-size: 0.85rem; line-height: 1.5; color: #495057;">
+      <p style="font-size: 0.85rem; line-height: 1.5; color: var(--mc-text, #334155);">
         <strong>OFFICIEL LØBERUTE OG OPSTILLING:</strong><br>
         1. Start/Mål-port til Midterport A: <strong>10,0 meter</strong>.<br>
         2. Midterport A til Topkegler C: <strong>5,0 meter</strong>.<br>
@@ -18,7 +18,7 @@
         4. Samlet tilbagelagt distance pr. gennemløb: <strong>37,0 meter</strong>.
       </p>
 
-      <p style="font-size: 0.85rem; line-height: 1.5; color: #495057; margin-top: 10px;">
+      <p style="font-size: 0.85rem; line-height: 1.5; color: var(--mc-text, #334155); margin-top: 10px;">
         <strong>KORREKT LØBESEKVENS:</strong><br>
         1. Spurt lige op igennem port A og forbi keglen.<br>
         2. Sving ned under sideport B, og løb <strong>lige igennem port B nedefra og op</strong>.<br>
@@ -27,8 +27,8 @@
         • Der afvikles i alt <strong>2 forsøg til hver side</strong>.
       </p>
 
-      <h5 style="font-size: 0.88rem; font-weight: 800; color: #212529; margin: 14px 0 6px 0;">Vurdering af Side-asymmetri</h5>
-      <ul style="font-size: 0.82rem; color: #495057; padding-left: 18px; margin: 0;">
+      <h5 style="font-size: 0.88rem; font-weight: 800; color: var(--mc-heading, #0f172a); margin: 14px 0 6px 0;">Vurdering af Side-asymmetri</h5>
+      <ul style="font-size: 0.82rem; color: var(--mc-text, #334155); padding-left: 18px; margin: 0;">
         <li><strong>&lt; 3.0%:</strong> Optimal balance mellem højre og venstre side.</li>
         <li><strong>3.0% – 5.0%:</strong> Acceptabel/normal funktionel sideforskel.</li>
         <li><strong>&gt; 5.0%:</strong> Markant side-asymmetri (øget skadesrisiko/ubalance).</li>
@@ -235,7 +235,7 @@
         </tr>
       </thead>
       <tbody class="log-tbody">
-        <tr class="empty-row"><td colspan="5" style="color: #adb5bd;">Ingen gemte test endnu</td></tr>
+        <tr class="empty-row"><td colspan="5" style="color: var(--mc-text-muted, #64748b);">Ingen gemte test endnu</td></tr>
       </tbody>
     </table>
   </div>
@@ -247,145 +247,6 @@
 
 </div>
 
-<style>
-.arrowhead-widget {
-  background: #ffffff; border: 2px solid #e9ecef; border-radius: 16px; padding: 20px;
-  max-width: 680px; width: 100%; margin: 2rem auto; text-align: center; font-family: system-ui, -apple-system, sans-serif;
-  box-shadow: 0 8px 24px rgba(0,0,0,0.08); box-sizing: border-box; position: relative; overflow: hidden;
-}
-.arrowhead-widget * { box-sizing: border-box; }
-
-.arrowhead-topbar { display: flex; flex-direction: column; gap: 10px; margin-bottom: 14px; text-align: left; }
-.arrowhead-header-card { background: #e7f5ff; border: 1px solid #a5d8ff; border-radius: 12px; padding: 12px 14px; }
-.card-title-row { display: flex; align-items: center; justify-content: space-between; gap: 6px; }
-.card-title { font-weight: 800; font-size: 0.95rem; color: #1e293b; }
-.info-icon-btn { background: transparent; border: none; font-size: 1.1rem; cursor: pointer; padding: 2px 4px; border-radius: 6px; }
-.card-desc { font-size: 0.78rem; color: #475569; margin-top: 4px; line-height: 1.35; }
-
-/* Modal */
-.arrowhead-info-modal { position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: #ffffff; z-index: 20; padding: 20px; display: flex; flex-direction: column; text-align: left; }
-.modal-header { display: flex; justify-content: space-between; align-items: flex-start; padding-bottom: 10px; border-bottom: 2px solid #f1f3f5; }
-.modal-title-text { font-size: 1rem; font-weight: 800; color: #212529; margin: 0; }
-.modal-subtitle-text { font-size: 0.75rem; color: #868e96; }
-.modal-close-btn { background: #f1f3f5; border: none; font-size: 1rem; width: 30px; height: 30px; border-radius: 50%; cursor: pointer; }
-.modal-body { flex: 1; overflow-y: auto; margin-top: 10px; }
-
-/* Topbar Settings */
-.topbar-subrow { display: flex; align-items: center; justify-content: flex-start; gap: 10px; margin-top: 4px; }
-.btn-toggle-group { display: inline-flex; background: #f1f3f5; padding: 2px; border-radius: 8px; border: 1px solid #ced4da; }
-.toggle-btn { background: transparent; border: none; padding: 3px 8px; font-size: 0.75rem; font-weight: 700; color: #495057; border-radius: 6px; cursor: pointer; }
-.toggle-btn.active { background: #228be6; color: #ffffff; }
-
-.wakelock-status { font-size: 0.70rem; font-weight: bold; color: #2b8a3e; background: #ebfbee; border: 1px solid #b2f2bb; padding: 3px 6px; border-radius: 12px; opacity: 0; margin-left: auto; }
-.wakelock-status.active { opacity: 1; }
-
-/* Side Grid (Venstre / Højre Kort) */
-.arrowhead-sides-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 14px; }
-@media (max-width: 580px) {
-  .arrowhead-sides-grid { grid-template-columns: 1fr; }
-}
-
-/* KORT STYLING OG REN FREMHÆVNING */
-.side-card {
-  background: #ffffff; border: 2px solid #dee2e6; border-radius: 14px; padding: 12px;
-  transition: all 0.2s ease-in-out; position: relative;
-}
-.side-card.active-card-left {
-  border-color: #228be6; background: #f4f9ff; box-shadow: 0 0 0 3px rgba(34, 139, 230, 0.2);
-}
-.side-card.active-card-right {
-  border-color: #e03131; background: #fff5f5; box-shadow: 0 0 0 3px rgba(224, 49, 49, 0.2);
-}
-
-.side-card-header { display: flex; justify-content: center; align-items: center; font-size: 0.82rem; font-weight: 900; margin-bottom: 8px; height: 22px; }
-.left-header { color: #1c7ed6; }
-.right-header { color: #e03131; }
-
-.side-svg-container { width: 100%; margin-bottom: 8px; }
-.side-best-footer { font-size: 0.75rem; font-weight: 800; color: #495057; margin-top: 6px; text-align: center; }
-
-/* BREDERE INPUTBOKSE OG MINDRE SKRIFT */
-.trials-row { display: flex; gap: 8px; justify-content: center; }
-.trial-box {
-  flex: 1; background: #f8f9fa; border: 2px solid #ced4da; border-radius: 10px; padding: 6px 4px;
-  display: flex; flex-direction: column; align-items: center; cursor: pointer; transition: all 0.15s ease;
-}
-.trial-box:hover { border-color: #74c0fc; }
-.trial-box.active-target { border-color: #228be6; background: #e7f5ff; box-shadow: 0 0 0 3px rgba(34, 139, 230, 0.25); }
-.trial-box.completed { border-color: #51cf66; background: #ebfbee; }
-
-.trial-label { font-size: 0.68rem; font-weight: 800; color: #495057; margin-bottom: 3px; }
-.trial-input {
-  width: 100%; max-width: 90px; text-align: center; border: 1px solid #ced4da; border-radius: 6px;
-  font-size: 0.82rem; font-weight: 900; color: #212529; background: #ffffff; padding: 5px 2px; outline: none;
-}
-.trial-input:focus { border-color: #228be6; background: #ffffff; }
-.trial-unit { font-size: 0.65rem; font-weight: 700; color: #868e96; margin-top: 2px; }
-
-/* Hoved kontrol & timer skærm */
-.arrowhead-main-control-card { background: #f1f3f5; border: 3px solid #dee2e6; border-radius: 16px; padding: 14px; margin-bottom: 16px; transition: all 0.2s ease; }
-.arrowhead-main-control-card.is-timing { background: #e7f5ff; border-color: #74c0fc; }
-
-.active-trial-badge { font-size: 0.85rem; font-weight: 900; color: #1c7ed6; letter-spacing: 0.02em; }
-.main-timer-display { font-size: 3.8rem; font-weight: 900; color: #1e293b; font-variant-numeric: tabular-nums; line-height: 1.1; margin: 4px 0 10px 0; }
-
-.arrowhead-controls { display: flex; gap: 10px; }
-.btn--giant-action {
-  flex: 3; padding: 16px; font-size: 1.25rem; font-weight: 900; border-radius: 12px; border: none; cursor: pointer; color: white; background: #228be6;
-  box-shadow: 0 4px 14px rgba(34, 139, 230, 0.35); transition: transform 0.1s ease, background-color 0.2s ease;
-}
-.btn--giant-action:active { transform: scale(0.97); }
-.btn--giant-action.is-running { background: #fa5252; box-shadow: 0 4px 14px rgba(250, 82, 82, 0.35); }
-
-.btn--secondary { flex: 1; background: #868e96; color: white; border: none; padding: 14px; border-radius: 12px; font-weight: 800; font-size: 0.90rem; cursor: pointer; }
-
-/* Stats Section */
-.arrowhead-stats-wrapper { margin-top: 16px; text-align: left; }
-.section-title { font-size: 0.88rem; font-weight: 800; margin: 0 0 8px 0; color: #343a40; }
-
-.arrowhead-stats-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
-.stat-box { background: #f8f9fa; border: 1px solid #e9ecef; border-radius: 10px; padding: 10px 6px; display: flex; flex-direction: column; align-items: center; text-align: center; }
-.stat-box.highlight-box { background: #fff9db; border-color: #fcc419; }
-.stat-box.alert-box { background: #ffe3e3; border-color: #ff6b6b; }
-
-.stat-value { font-size: 1.3rem; font-weight: 900; color: #212529; line-height: 1; }
-.stat-label { font-size: 0.62rem; font-weight: 800; color: #868e96; margin-top: 4px; }
-.stat-sub { font-size: 0.72rem; font-weight: 800; color: #1c7ed6; margin-top: 2px; }
-
-/* Chart Section */
-.arrowhead-chart-wrapper { margin-top: 18px; text-align: left; background: #f8f9fa; border: 1px solid #e9ecef; border-radius: 12px; padding: 12px; }
-.chart-container { background: #ffffff; border: 1px solid #dee2e6; border-radius: 8px; padding: 8px; width: 100%; }
-.chart-legend { display: flex; justify-content: center; gap: 16px; margin-top: 8px; font-size: 0.72rem; font-weight: 700; color: #6c757d; }
-.legend-item { display: flex; align-items: center; gap: 4px; }
-.legend-dot { width: 10px; height: 10px; border-radius: 3px; }
-.legend-dot.left { background: #228be6; }
-.legend-dot.right { background: #e03131; }
-
-/* Log Tabel 100% */
-.arrowhead-log-wrapper { margin-top: 18px; text-align: left; border-top: 1px solid #e9ecef; padding-top: 12px; width: 100%; display: block; box-sizing: border-box; }
-.log-header-row { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; width: 100%; }
-.log-title { font-size: 0.88rem; font-weight: 800; margin: 0; color: #343a40; }
-.btn--clear-log { background: transparent; border: none; color: #fa5252; font-weight: 800; font-size: 0.75rem; cursor: pointer; }
-
-.arrowhead-log-table { width: 100% !important; display: table !important; border-collapse: collapse; font-size: 0.80rem; table-layout: fixed; margin: 0; }
-.arrowhead-log-table th { background: #f8f9fa; padding: 8px 4px; border-bottom: 2px solid #dee2e6; text-align: center; font-weight: 800; color: #495057; }
-.arrowhead-log-table td { padding: 8px 4px; border-bottom: 1px solid #f1f3f5; text-align: center; vertical-align: middle; }
-
-.arrowhead-log-table th:nth-child(1), .arrowhead-log-table td:nth-child(1) { width: 32%; }
-.arrowhead-log-table th:nth-child(2), .arrowhead-log-table td:nth-child(2) { width: 17%; }
-.arrowhead-log-table th:nth-child(3), .arrowhead-log-table td:nth-child(3) { width: 17%; }
-.arrowhead-log-table th:nth-child(4), .arrowhead-log-table td:nth-child(4) { width: 18%; }
-.arrowhead-log-table th:nth-child(5), .arrowhead-log-table td:nth-child(5) { width: 16%; font-weight: 900; }
-
-/* Billed knap */
-.arrowhead-screenshot-wrapper { margin-top: 16px; width: 100%; }
-.btn--screenshot {
-  width: 100%; padding: 12px; font-size: 0.95rem; font-weight: 800; border-radius: 10px;
-  border: none; background: #228be6; color: #ffffff; cursor: pointer;
-  box-shadow: 0 4px 12px rgba(34, 139, 230, 0.25); transition: background 0.15s ease;
-}
-.btn--screenshot:hover { background: #1c7ed6; }
-</style>
 
 <script>
 document.addEventListener("DOMContentLoaded", function() {
@@ -474,27 +335,10 @@ document.addEventListener("DOMContentLoaded", function() {
   setupToggleGroup("sound-toggle", (val) => { selectedSound = val; });
 
   function playSound(type) {
-    if (selectedSound === 'off') return;
-    if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
-    if (audioCtx.state === 'suspended') audioCtx.resume();
-
-    const osc = audioCtx.createOscillator();
-    const gain = audioCtx.createGain();
-    osc.connect(gain); gain.connect(audioCtx.destination);
-    const now = audioCtx.currentTime;
-
-    if (type === 'start') {
-      osc.frequency.value = 1000;
-      gain.gain.setValueAtTime(0.3, now);
-      gain.gain.exponentialRampToValueAtTime(0.001, now + 0.25);
-      osc.start(now); osc.stop(now + 0.25);
-    } else if (type === 'stop') {
-      osc.frequency.value = 1400;
-      gain.gain.setValueAtTime(0.3, now);
-      gain.gain.exponentialRampToValueAtTime(0.001, now + 0.3);
-      osc.start(now); osc.stop(now + 0.3);
+      if (selectedSound === 'off') return;
+      if (window.mpAudio) window.mpAudio.playCue(type);
+      else import('/assets/js/lib/audio.js').then((m) => m.playCue(type)).catch(() => {});
     }
-  }
 
   async function requestWakeLock() {
     if ('wakeLock' in navigator) {

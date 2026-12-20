@@ -1,4 +1,4 @@
-<div class="cooper-widget">
+<div class="cooper-widget mp-timer-app">
   
   <!-- Info Modal -->
   <div class="cooper-info-modal" style="display: none;">
@@ -10,7 +10,7 @@
       <button class="modal-close-btn" type="button" aria-label="Luk modal">✖</button>
     </div>
     <div class="modal-body">
-      <p style="font-size: 0.85rem; line-height: 1.5; color: #495057;">
+      <p style="font-size: 0.85rem; line-height: 1.5; color: var(--mc-text, #334155);">
         <strong>SÅDAN UDFØRES TESTEN:</strong><br>
         1. Vælg din måldistance (eller dit forventede tempo) øverst.<br>
         2. Løb så langt du kan på 12 minutter på en 400m bane.<br>
@@ -129,140 +129,6 @@
   </div>
 </div>
 
-<style>
-.cooper-widget {
-  background: #ffffff;
-  border: 2px solid #e9ecef;
-  border-radius: 16px;
-  padding: 20px;
-  max-width: 700px;
-  width: 100%;
-  margin: 2rem auto;
-  text-align: center;
-  font-family: system-ui, -apple-system, sans-serif;
-  box-shadow: 0 8px 24px rgba(0,0,0,0.08);
-  box-sizing: border-box;
-  position: relative;
-  overflow: hidden;
-}
-.cooper-widget * { box-sizing: border-box; }
-
-.cooper-topbar { display: flex; flex-direction: column; gap: 10px; margin-bottom: 14px; text-align: left; }
-.cooper-header-card {
-  background: #e7f5ff;
-  border: 1px solid #a5d8ff;
-  border-radius: 12px;
-  padding: 12px 14px;
-}
-.card-title-row { display: flex; align-items: center; justify-content: space-between; gap: 6px; }
-.card-title { font-weight: 800; font-size: 0.95rem; color: #1e293b; }
-.info-icon-btn {
-  background: transparent; border: none; font-size: 1.1rem; cursor: pointer; padding: 2px 4px;
-  border-radius: 6px; transition: transform 0.1s ease;
-}
-.info-icon-btn:hover { transform: scale(1.15); }
-.card-desc { font-size: 0.78rem; color: #475569; margin-top: 4px; line-height: 1.35; }
-
-/* Modal */
-.cooper-info-modal {
-  position: absolute; top: 0; left: 0; right: 0; bottom: 0;
-  background: #ffffff; z-index: 20; padding: 20px; display: flex; flex-direction: column; text-align: left;
-}
-.modal-header { display: flex; justify-content: space-between; align-items: flex-start; padding-bottom: 10px; border-bottom: 2px solid #f1f3f5; }
-.modal-title-text { font-size: 1rem; font-weight: 800; color: #212529; margin: 0; }
-.modal-subtitle-text { font-size: 0.75rem; color: #868e96; }
-.modal-close-btn { background: #f1f3f5; border: none; font-size: 1rem; width: 30px; height: 30px; border-radius: 50%; cursor: pointer; }
-.modal-body { flex: 1; overflow-y: auto; margin-top: 10px; }
-
-/* Topbar Knapper */
-.topbar-subrow { 
-  display: flex; align-items: center; justify-content: flex-start; gap: 8px; margin-top: 4px; flex-wrap: nowrap; width: 100%;
-}
-.setting-item { display: flex; align-items: center; gap: 4px; flex-shrink: 0; }
-.setting-label { font-size: 0.72rem; font-weight: 800; color: #495057; white-space: nowrap; }
-
-.btn-toggle-group {
-  display: inline-flex; background: #f1f3f5; padding: 2px; border-radius: 8px; border: 1px solid #ced4da; flex-shrink: 0;
-}
-.toggle-btn {
-  background: transparent; border: none; padding: 3px 6px; font-size: 0.72rem; font-weight: 700;
-  color: #495057; border-radius: 6px; cursor: pointer; transition: all 0.15s ease; white-space: nowrap;
-}
-.toggle-btn:hover:not(.active) { color: #212529; background: rgba(0,0,0,0.04); }
-.toggle-btn.active { background: #228be6; color: #ffffff; box-shadow: 0 1px 3px rgba(34, 139, 230, 0.3); }
-.toggle-btn:disabled { cursor: not-allowed; opacity: 0.6; }
-
-.wakelock-status { 
-  font-size: 0.70rem; font-weight: bold; color: #2b8a3e; background: #ebfbee; border: 1px solid #b2f2bb;
-  padding: 3px 6px; border-radius: 12px; opacity: 0; margin-left: auto; white-space: nowrap; flex-shrink: 0;
-}
-.wakelock-status.active { opacity: 1; }
-
-/* Display skærm */
-.cooper-display-screen {
-  padding: 16px; border-radius: 16px; margin-bottom: 12px; transition: all 0.3s ease;
-  background: #f1f3f5; border: 3px solid #dee2e6; color: #343a40; position: relative;
-}
-.cooper-display-screen.state-running { background: #e7f5ff; border-color: #a5d8ff; color: #1c7ed6; }
-.cooper-display-screen.state-sprint { background: #fff3bf; border-color: #fcc419; color: #f59f00; animation: pulseBorder 1s infinite alternate; }
-.cooper-display-screen.state-finished { background: #d3f9d8; border-color: #51cf66; color: #2b8a3e; }
-
-@keyframes pulseBorder { from { border-color: #fcc419; } to { border-color: #f59f00; } }
-
-.phase-title { font-size: 1.1rem; font-weight: 900; text-transform: uppercase; letter-spacing: 0.03em; }
-.total-timer-display { font-size: 3.6rem; font-weight: 900; line-height: 1; margin: 4px 0; font-variant-numeric: tabular-nums; }
-.phase-subtitle { font-size: 0.8rem; font-weight: 700; opacity: 0.85; margin-bottom: 12px; }
-
-/* Stats grid */
-.cooper-stats-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; margin-bottom: 10px; }
-.stat-box { background: rgba(255,255,255,0.8); padding: 8px 4px; border-radius: 8px; display: flex; flex-direction: column; align-items: center; }
-.stat-box.highlight { background: #ffffff; border: 1px solid #a5d8ff; }
-.stat-value { font-size: 1.2rem; font-weight: 900; color: #212529; }
-.stat-label { font-size: 0.58rem; font-weight: 800; color: #868e96; margin-top: 2px; }
-
-.delta-badge {
-  padding: 6px 12px; border-radius: 8px; font-weight: 800; font-size: 0.82rem; display: inline-block;
-}
-.delta-neutral { background: #e9ecef; color: #495057; }
-.delta-ahead { background: #d3f9d8; color: #2b8a3e; }
-.delta-behind { background: #ffe3e3; color: #c92a2a; }
-
-/* Action zone (Lap Button) */
-.cooper-action-zone { margin-bottom: 10px; }
-.btn--lap {
-  width: 100%; padding: 14px; font-size: 1.1rem; font-weight: 900; border-radius: 12px;
-  background: #12b886; color: white; border: none; cursor: pointer; box-shadow: 0 4px 12px rgba(18, 184, 134, 0.3);
-  transition: all 0.1s ease;
-}
-.btn--lap:active:not(:disabled) { transform: scale(0.98); background: #0ca678; }
-.btn--lap:disabled { opacity: 0.4; cursor: not-allowed; box-shadow: none; }
-
-/* Progress bar */
-.cooper-progress-container { margin-bottom: 12px; text-align: left; }
-.progress-label-row { display: flex; justify-content: space-between; font-size: 0.68rem; font-weight: 800; color: #868e96; margin-bottom: 4px; }
-.progress-bar-track { background: #e9ecef; height: 8px; border-radius: 4px; overflow: hidden; }
-.progress-bar-fill { background: #228be6; height: 100%; width: 0%; transition: width 0.2s linear; }
-
-/* Controls */
-.cooper-controls { display: flex; gap: 8px; margin-bottom: 12px; }
-.cooper-controls button { flex: 1; padding: 12px; font-size: 1rem; font-weight: 800; border-radius: 8px; border: none; cursor: pointer; }
-.btn--primary { background: #228be6; color: white; }
-.btn--secondary { background: #868e96; color: white; }
-.btn--warning { background: #fa5252; color: white; }
-
-/* Log Table */
-.cooper-log-wrapper { margin-top: 14px; text-align: left; border-top: 1px solid #e9ecef; padding-top: 10px; }
-.log-title { font-size: 0.85rem; font-weight: 800; margin: 0 0 6px 0; color: #495057; }
-.cooper-log-table { width: 100%; border-collapse: collapse; font-size: 0.78rem; }
-.cooper-log-table th { background: #f8f9fa; padding: 6px; border-bottom: 2px solid #dee2e6; text-align: center; }
-.cooper-log-table td { padding: 5px 6px; border-bottom: 1px solid #f1f3f5; text-align: center; }
-
-.cooper-download-zone { padding-top: 10px; border-top: 1px dashed #e9ecef; }
-.btn--download { background: transparent; color: #6c757d; border: 1px solid #ced4da; padding: 6px 12px; font-size: 0.78rem; font-weight: 700; border-radius: 6px; cursor: pointer; }
-.btn--download:hover:not(:disabled) { background: #f8f9fa; color: #212529; }
-
-.cooper-controls button:disabled, .btn--download:disabled { opacity: 0.4; cursor: not-allowed; }
-</style>
 
 <script>
 document.addEventListener("DOMContentLoaded", function() {

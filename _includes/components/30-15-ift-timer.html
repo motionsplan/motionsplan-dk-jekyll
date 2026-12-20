@@ -1,203 +1,7 @@
 <!-- _includes/calc/30-15-ift.html -->
 
-<style>
-  .mp-ift-card {
-    background: #ffffff;
-    border: 2px solid #e2e8f0;
-    border-radius: 16px;
-    padding: 20px;
-    max-width: 720px;
-    width: 100% !important;
-    margin: 1.5rem auto;
-    font-family: system-ui, -apple-system, sans-serif;
-    box-shadow: 0 8px 24px rgba(0,0,0,0.06);
-    box-sizing: border-box;
-    position: relative;
-  }
 
-  .mp-ift-header {
-    display: flex;
-    justify-content: space-between;
-    align-items: flex-start;
-    border-bottom: 2px solid #f1f3f5;
-    padding-bottom: 12px;
-    margin-bottom: 14px;
-  }
-  .mp-ift-title { margin: 0 0 4px 0; font-size: 1.15rem; font-weight: 800; color: #0f172a; }
-  .mp-ift-subtitle { margin: 0; font-size: 0.8rem; color: #64748b; line-height: 1.35; }
-
-  /* MODE SELECTOR */
-  .mp-ift-mode-toggle {
-    display: flex;
-    gap: 4px;
-    background: #f1f5f9;
-    padding: 4px;
-    border-radius: 10px;
-    margin-bottom: 14px;
-    border: 1px solid #cbd5e1;
-    width: 100%;
-  }
-  .mp-ift-mode-btn {
-    flex: 1;
-    border: none;
-    padding: 8px 12px;
-    border-radius: 7px;
-    font-size: 0.8rem;
-    font-weight: 800;
-    cursor: pointer;
-    background: transparent;
-    color: #64748b;
-    transition: all 0.15s ease;
-  }
-  .mp-ift-mode-btn.active {
-    background: #ffffff;
-    color: #0f172a;
-    box-shadow: 0 2px 4px rgba(0,0,0,0.06);
-  }
-
-  /* STATS GRID */
-  .mp-ift-stats-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-bottom: 12px; width: 100%; }
-  .mp-ift-stat-box { background: #f1f5f9; padding: 10px 4px; border-radius: 10px; text-align: center; }
-  .mp-ift-stat-box.highlight { background: #eff6ff; border: 1.5px solid #bfdbfe; }
-  .mp-ift-stat-val { font-size: 1.5rem; font-weight: 900; color: #0f172a; line-height: 1; }
-  .mp-ift-stat-lbl { font-size: 0.625rem; font-weight: 800; color: #64748b; margin-top: 4px; display: block; text-transform: uppercase; }
-
-  .mp-ift-phase-badge { padding: 8px 12px; border-radius: 8px; font-weight: 800; font-size: 0.95rem; text-align: center; background: #e2e8f0; color: #475569; margin-bottom: 14px; width: 100%; }
-  .mp-ift-phase-badge.running { background: #dbeafe; color: #1e40af; }
-  .mp-ift-phase-badge.resting { background: #fef3c7; color: #b45309; }
-
-  /* BANE MED 3M ZONER OG KEGLER */
-  .mp-ift-pitch {
-    background: linear-gradient(90deg, #15803d 0%, #16a34a 25%, #15803d 50%, #16a34a 75%, #15803d 100%);
-    border: 2px solid #ffffff;
-    border-radius: 12px;
-    position: relative;
-    height: 110px;
-    margin: 14px 0;
-    box-shadow: inset 0 0 12px rgba(0,0,0,0.25);
-    overflow: hidden;
-    width: 100%;
-  }
-
-  .mp-ift-zone-3m {
-    position: absolute;
-    top: 0; bottom: 0;
-    background: rgba(253, 224, 71, 0.22);
-    border-left: 1px dashed rgba(255, 255, 255, 0.8);
-    border-right: 1px dashed rgba(255, 255, 255, 0.8);
-    display: flex;
-    align-items: flex-end;
-    justify-content: center;
-    padding-bottom: 4px;
-    font-size: 0.55rem;
-    font-weight: 900;
-    color: #fef08a;
-    pointer-events: none;
-  }
-  .zone-a { left: 2%; width: 7.5%; }
-  .zone-b { left: 46.25%; width: 7.5%; }
-  .zone-c { right: 2%; width: 7.5%; }
-
-  .mp-ift-pitch-line { position: absolute; top: 0; bottom: 0; width: 3px; background: #ffffff; }
-  .line-a-pos { left: 5%; }
-  .line-b-pos { left: 50%; }
-  .line-c-pos { right: 5%; }
-
-  .mp-ift-cone { position: absolute; font-size: 0.85rem; line-height: 1; z-index: 2; }
-  .cone-a-top { top: 6px; left: calc(5% - 7px); }
-  .cone-a-bot { bottom: 6px; left: calc(5% - 7px); }
-  .cone-b-top { top: 6px; left: calc(50% - 7px); }
-  .cone-b-bot { bottom: 6px; left: calc(50% - 7px); }
-  .cone-c-top { top: 6px; right: calc(5% - 7px); }
-  .cone-c-bot { bottom: 6px; right: calc(5% - 7px); }
-
-  .mp-ift-line-label {
-    position: absolute;
-    top: 50%;
-    transform: translateY(-50%);
-    font-size: 0.75rem;
-    font-weight: 900;
-    color: #ffffff;
-    background: rgba(0,0,0,0.4);
-    padding: 2px 6px;
-    border-radius: 4px;
-  }
-  .label-a { left: calc(5% + 6px); }
-  .label-b { left: calc(50% + 6px); }
-  .label-c { right: calc(5% + 6px); }
-
-  .mp-ift-runner {
-    position: absolute;
-    top: 50%;
-    left: 5%;
-    transform: translate(-50%, -50%);
-    font-size: 1.7rem;
-    z-index: 4;
-  }
-
-  .mp-ift-input { height: 38px; border-radius: 8px; border: 1.5px solid #cbd5e1; text-align: center; font-weight: 800; font-size: 0.85rem; box-sizing: border-box; width: 100%; }
-  
-  .btn--primary { background: #2563eb; color: #ffffff; }
-  .btn--stop { background: #dc2626; color: #ffffff; }
-  .btn--reset { background: #cbd5e1; color: #334155; }
-  .btn--fault { background: #ea580c; color: #ffffff; }
-
-  /* GENDER SWITCH STYLES */
-  .mp-ift-gender-switch {
-    height: 38px;
-    display: flex;
-    background: #ffffff;
-    border-radius: 8px;
-    padding: 2px;
-    border: 1.5px solid #cbd5e1;
-    box-sizing: border-box;
-    width: 100%;
-  }
-  .mp-ift-gender-switch label {
-    flex: 1;
-    margin: 0;
-    position: relative;
-    cursor: pointer;
-  }
-  .mp-ift-gender-box {
-    height: 100%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 0.8rem;
-    font-weight: 800;
-    border-radius: 6px;
-    transition: all 0.15s ease;
-  }
-
-  /* 100% BREDDE PA LOG TABEL */
-  .mp-ift-log-wrapper { width: 100% !important; box-sizing: border-box; }
-  .mp-ift-log-table {
-    width: 100% !important;
-    border-collapse: collapse;
-    font-size: 0.825rem;
-    margin-top: 0.5rem;
-  }
-  .mp-ift-log-table th { background: #f1f5f9; color: #475569; padding: 8px; text-align: left; font-weight: 800; border-bottom: 1.5px solid #cbd5e1; }
-  .mp-ift-log-table td { padding: 8px; border-bottom: 1px solid #e2e8f0; color: #0f172a; font-weight: 600; vertical-align: middle; }
-
-  .mp-gender-toggle-btn {
-    background: #eff6ff;
-    border: 1.5px solid #bfdbfe;
-    color: #1d4ed8;
-    padding: 3px 8px;
-    border-radius: 6px;
-    font-size: 0.725rem;
-    font-weight: 800;
-    cursor: pointer;
-    transition: all 0.15s ease;
-  }
-  .mp-gender-toggle-btn:hover {
-    background: #dbeafe;
-  }
-</style>
-
-<div class="mp-ift-card" data-calculator="30-15-ift">
+<div class="mp-ift-card mp-timer-app" data-calculator="30-15-ift">
   
   <!-- Header -->
   <div class="mp-ift-header">
@@ -220,11 +24,11 @@
   <div class="js-section-timer">
     <!-- Topbar Controls -->
     <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px;">
-      <select class="js-ift-sound-select" style="padding: 4px 8px; border-radius: 6px; border: 1.5px solid #cbd5e1; font-weight: 800; font-size: 0.75rem; background: #f8fafc;">
+      <select class="js-ift-sound-select" style="padding: 4px 8px; border-radius: 6px; border: 1.5px solid var(--mc-border-strong, #cbd5e1); font-weight: 800; font-size: 0.75rem; background: var(--mc-surface, #f8fafc);">
         <option value="on">🔊 Lyd til</option>
         <option value="off">🔇 Lydløs</option>
       </select>
-      <div class="js-ift-wakelock" style="font-size: 0.725rem; font-weight: 800; color: #166534; background: #dcfce7; border: 1px solid #86efac; padding: 3px 8px; border-radius: 10px; opacity: 0; transition: opacity 0.3s ease;">
+      <div class="js-ift-wakelock" style="font-size: 0.725rem; font-weight: 800; color: var(--mp-success-text); background: var(--mp-success-soft); border: 1px solid var(--mp-success-border); padding: 3px 8px; border-radius: 10px; opacity: 0; transition: opacity 0.3s ease;">
         📱 Skærm holdes tændt
       </div>
     </div>
@@ -273,9 +77,9 @@
     </div>
 
     <!-- Countdown Bar -->
-    <div style="display: flex; justify-content: space-between; font-size: 0.85rem; font-weight: 700; color: #475569; margin-bottom: 12px;">
-      <span>Næste linje om: <strong class="js-ift-time-to-beep" style="color:#0f172a;">0.0s</strong></span>
-      <span>Fasetid tilbage: <strong class="js-ift-phase-time" style="color:#2563eb;">30.0s</strong></span>
+    <div style="display: flex; justify-content: space-between; font-size: 0.85rem; font-weight: 700; color: var(--mc-text-muted, #64748b); margin-bottom: 12px;">
+      <span>Næste linje om: <strong class="js-ift-time-to-beep" style="color: var(--mc-heading, #0f172a);">0.0s</strong></span>
+      <span>Fasetid tilbage: <strong class="js-ift-phase-time" style="color: var(--mp-primary-text);">30.0s</strong></span>
     </div>
 
     <!-- Controls (START / STOP / GENOPTAG) -->
@@ -289,8 +93,8 @@
     </div>
 
     <!-- ATLET GEMME-ZONEN -->
-    <div style="background: #f8fafc; border: 1.5px solid #cbd5e1; border-radius: 10px; padding: 0.85rem; margin-bottom: 1.25rem;" data-html2canvas-ignore="true">
-      <div style="font-size: 0.775rem; font-weight: 800; color: #0f172a; margin-bottom: 6px;">Markér atlet der udgår på dette trin:</div>
+    <div style="background: var(--mc-surface, #f8fafc); border: 1.5px solid var(--mc-border-strong, #cbd5e1); border-radius: 10px; padding: 0.85rem; margin-bottom: 1.25rem;" data-html2canvas-ignore="true">
+      <div style="font-size: 0.775rem; font-weight: 800; color: var(--mc-heading, #0f172a); margin-bottom: 6px;">Markér atlet der udgår på dette trin:</div>
       <div style="display: flex; gap: 6px;">
         <input type="text" class="js-ift-runner-name mp-ift-input" placeholder="Atletens navn (valgfrit)" style="text-align: left; padding-left: 10px; flex: 1;">
         <button type="button" class="js-ift-log-runner btn--fault" style="padding: 0 14px; font-weight: 800; border-radius: 8px; border: none; cursor: pointer; white-space: nowrap;">
@@ -301,58 +105,58 @@
   </div>
 
   <!-- SEKTION 2: BEREGNER MED KØN-SWITCH (100% BREDDE) -->
-  <div style="background: #f8fafc; border: 1.5px solid #e2e8f0; border-radius: 12px; padding: 1.15rem; text-align: left; width: 100%; box-sizing: border-box;">
-    <h4 style="margin: 0 0 0.75rem 0; font-size: 0.875rem; font-weight: 800; color: #0f172a;">📊 Stamdata til VO₂max (Buchheit Formel)</h4>
+  <div style="background: var(--mc-surface, #f8fafc); border: 1.5px solid var(--mc-border, #e2e8f0); border-radius: 12px; padding: 1.15rem; text-align: left; width: 100%; box-sizing: border-box;">
+    <h4 style="margin: 0 0 0.75rem 0; font-size: 0.875rem; font-weight: 800; color: var(--mc-heading, #0f172a);">📊 Stamdata til VO₂max (Buchheit Formel)</h4>
     
     <div style="display: flex; flex-wrap: wrap; gap: 0.75rem; margin-bottom: 1rem;">
       <div style="flex: 1; min-width: 100px;">
-        <label style="font-size: 0.725rem; font-weight: 800; color: #475569; display: block; margin-bottom: 2px;">V_IFT (km/t)</label>
+        <label style="font-size: 0.725rem; font-weight: 800; color: var(--mc-text-muted, #64748b); display: block; margin-bottom: 2px;">V_IFT (km/t)</label>
         <input type="number" class="js-ift-input-vift mp-ift-input" step="0.5" min="8" max="26" value="18.0">
       </div>
       <div style="flex: 0.8; min-width: 80px;">
-        <label style="font-size: 0.725rem; font-weight: 800; color: #475569; display: block; margin-bottom: 2px;">Alder (år)</label>
+        <label style="font-size: 0.725rem; font-weight: 800; color: var(--mc-text-muted, #64748b); display: block; margin-bottom: 2px;">Alder (år)</label>
         <input type="number" class="js-ift-input-age mp-ift-input" min="10" max="80" value="25">
       </div>
       <div style="flex: 0.8; min-width: 80px;">
-        <label style="font-size: 0.725rem; font-weight: 800; color: #475569; display: block; margin-bottom: 2px;">Vægt (kg)</label>
+        <label style="font-size: 0.725rem; font-weight: 800; color: var(--mc-text-muted, #64748b); display: block; margin-bottom: 2px;">Vægt (kg)</label>
         <input type="number" class="js-ift-input-weight mp-ift-input" min="30" max="150" value="75">
       </div>
 
       <!-- KØN-SWITCH I STEDET FOR DROPDOWN -->
       <div style="flex: 1.2; min-width: 130px;">
-        <label style="font-size: 0.725rem; font-weight: 800; color: #475569; display: block; margin-bottom: 2px;">Køn</label>
+        <label style="font-size: 0.725rem; font-weight: 800; color: var(--mc-text-muted, #64748b); display: block; margin-bottom: 2px;">Køn</label>
         <div class="mp-ift-gender-switch">
           <label>
             <input type="radio" name="ift_form_gender" value="male" class="js-ift-gender-radio" checked style="display:none;">
-            <div class="js-ift-box-male mp-ift-gender-box" style="background: #2563eb; color: #ffffff;">Mand</div>
+            <div class="js-ift-box-male mp-ift-gender-box" style="background: var(--mp-primary); color: #ffffff;">Mand</div>
           </label>
           <label>
             <input type="radio" name="ift_form_gender" value="female" class="js-ift-gender-radio" style="display:none;">
-            <div class="js-ift-box-female mp-ift-gender-box" style="color: #475569;">Kvinde</div>
+            <div class="js-ift-box-female mp-ift-gender-box" style="color: var(--mc-text-muted, #64748b);">Kvinde</div>
           </label>
         </div>
       </div>
     </div>
 
     <!-- Output Boks -->
-    <div style="display: flex; gap: 1rem; align-items: center; background: #ffffff; border: 1px solid #cbd5e1; border-radius: 10px; padding: 0.85rem 1.15rem; margin-bottom: 1rem; width: 100%; box-sizing: border-box;">
+    <div style="display: flex; gap: 1rem; align-items: center; background: var(--mc-surface-elevated, #ffffff); border: 1px solid var(--mc-border-strong, #cbd5e1); border-radius: 10px; padding: 0.85rem 1.15rem; margin-bottom: 1rem; width: 100%; box-sizing: border-box;">
       <div style="flex: 1;">
-        <div style="font-size: 0.725rem; font-weight: 800; color: #64748b; text-transform: uppercase;">Estimeret VO₂max</div>
-        <div class="js-ift-vo2-result" style="font-size: 2.2rem; font-weight: 900; color: #1e3a8a; line-height: 1.1;">-</div>
-        <div style="font-size: 0.725rem; color: #3b82f6; font-weight: 700;">ml/kg/min</div>
+        <div style="font-size: 0.725rem; font-weight: 800; color: var(--mc-text-muted, #64748b); text-transform: uppercase;">Estimeret VO₂max</div>
+        <div class="js-ift-vo2-result" style="font-size: 2.2rem; font-weight: 900; color: var(--mp-primary-strong); line-height: 1.1;">-</div>
+        <div style="font-size: 0.725rem; color: var(--mp-primary-text); font-weight: 700;">ml/kg/min</div>
       </div>
-      <div style="flex: 1.2; border-left: 1px solid #e2e8f0; padding-left: 1rem;">
-        <div style="font-size: 0.75rem; font-weight: 800; color: #475569; margin-bottom: 4px;">HIIT Målzoner (baseret på V_IFT)</div>
-        <div style="font-size: 0.725rem; color: #334155; line-height: 1.4;" class="js-ift-zones">
+      <div style="flex: 1.2; border-left: 1px solid var(--mc-border, #e2e8f0); padding-left: 1rem;">
+        <div style="font-size: 0.75rem; font-weight: 800; color: var(--mc-text-muted, #64748b); margin-bottom: 4px;">HIIT Målzoner (baseret på V_IFT)</div>
+        <div style="font-size: 0.725rem; color: var(--mc-text, #334155); line-height: 1.4;" class="js-ift-zones">
           Udfyld V_IFT for at beregne træningszoner.
         </div>
       </div>
     </div>
 
     <!-- RESULTATLOG MED DIREKTE KØN-SKIFT I TABELLEN (100% BREDDE) -->
-    <div class="js-ift-log-wrapper mp-ift-log-wrapper" style="display: none; border-top: 1.5px dashed #cbd5e1; padding-top: 0.85rem; margin-top: 0.85rem;">
+    <div class="js-ift-log-wrapper mp-ift-log-wrapper" style="display: none; border-top: 1.5px dashed var(--mc-border-strong, #cbd5e1); padding-top: 0.85rem; margin-top: 0.85rem;">
       <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.4rem;">
-        <strong style="font-size: 0.8rem; color: #0f172a;">📋 Registrerede Atleter & Resultater</strong>
+        <strong style="font-size: 0.8rem; color: var(--mc-heading, #0f172a);">📋 Registrerede Atleter & Resultater</strong>
         <button type="button" class="js-ift-clear-log" style="background: none; border: none; font-size: 0.725rem; font-weight: 800; color: #ef4444; cursor: pointer;">Nulstil liste</button>
       </div>
       <table class="mp-ift-log-table">
@@ -373,7 +177,7 @@
 
   <!-- Actions -->
   <div class="mp-action-group" style="margin-top: 1.15rem;" data-html2canvas-ignore="true">
-    <button type="button" class="mp-btn-action-wide js-download-btn" style="width: 100%; padding: 10px; background: #2563eb; color: #fff; font-weight: 800; border: none; border-radius: 8px; cursor: pointer;">📸 Download rapport</button>
+    <button type="button" class="mp-btn-action-wide js-download-btn" style="width: 100%; padding: 10px; background: var(--mp-primary); color: #fff; font-weight: 800; border: none; border-radius: 8px; cursor: pointer;">📸 Download rapport</button>
   </div>
 </div>
 
@@ -516,26 +320,8 @@ document.addEventListener("DOMContentLoaded", function() {
 
   function playBeep(type) {
     if (soundSelect.value === 'off') return;
-    if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
-    if (audioCtx.state === 'suspended') audioCtx.resume();
-
-    const osc = audioCtx.createOscillator();
-    const gain = audioCtx.createGain();
-    osc.connect(gain);
-    gain.connect(audioCtx.destination);
-
-    const now = audioCtx.currentTime;
-    if (type === 'line') {
-      osc.frequency.value = 800;
-      gain.gain.setValueAtTime(0.2, now);
-      gain.gain.exponentialRampToValueAtTime(0.001, now + 0.12);
-      osc.start(now); osc.stop(now + 0.12);
-    } else if (type === 'stage_change') {
-      osc.frequency.value = 1200;
-      gain.gain.setValueAtTime(0.3, now);
-      gain.gain.exponentialRampToValueAtTime(0.001, now + 0.3);
-      osc.start(now); osc.stop(now + 0.3);
-    }
+    if (window.mpAudio) window.mpAudio.playCue(type);
+    else import('/assets/js/lib/audio.js').then((m) => m.playCue(type)).catch(() => {});
   }
 
   async function requestWakeLock() {

@@ -1,143 +1,9 @@
 {% assign preset_protocol = include.protocol | default: include.preset | default: "" %}
 {% assign default_start_watt = include.start_watt | default: 150 %}
 
-<style>
-  /* ====== TRAPPETEST & RAMP TEST WIDGET ====== */
-  #ramp-widget {
-    max-width: 720px;
-    margin: 0 auto;
-    font-family: inherit;
-    color: #1e293b;
-    background: #ffffff;
-    border: 1px solid #e2e8f0;
-    border-radius: 16px;
-    padding: 24px;
-    box-shadow: 0 4px 12px -2px rgba(0, 0, 0, 0.05);
-    box-sizing: border-box;
-    position: relative;
-    overflow: hidden;
-  }
-  #ramp-widget * { box-sizing: border-box; }
-
-  /* Utilities & Inputs */
-  .ramp-hidden { display: none !important; }
-  .ramp-flex-between { display: flex; justify-content: space-between; align-items: center; }
-
-  #ramp-widget input[type=number]::-webkit-inner-spin-button,
-  #ramp-widget input[type=number]::-webkit-outer-spin-button { -webkit-appearance: none; margin: 0; }
-  #ramp-widget input[type=number] { -moz-appearance: textfield; }
-
-  /* Header & Titles */
-  .ramp-main-title { font-size: 1.25rem; font-weight: 800; display: flex; align-items: center; gap: 8px; color: #0f172a; margin: 0; }
-  .ramp-header-actions { display: flex; gap: 8px; align-items: center; }
-  .ramp-toggle-btn {
-    border: 1px solid #cbd5e1; background: #ffffff; color: #334155;
-    padding: 6px 12px; font-size: 0.82rem; font-weight: 700; border-radius: 8px;
-    cursor: pointer; transition: all 0.15s; display: inline-flex; align-items: center; gap: 4px;
-  }
-  .ramp-toggle-btn.active { background: #eff6ff; color: #2563eb; border-color: #3b82f6; }
-  .ramp-icon-btn {
-    border: 1px solid #cbd5e1; background: #ffffff; color: #334155;
-    width: 34px; height: 34px; border-radius: 8px; font-size: 1rem;
-    cursor: pointer; display: inline-flex; justify-content: center; align-items: center; transition: all 0.15s;
-  }
-  .ramp-icon-btn:hover { background: #f1f5f9; color: #0f172a; }
-
-  /* Info Modal */
-  .ramp-modal-overlay {
-    position: absolute; top: 0; left: 0; width: 100%; height: 100%;
-    background: rgba(15, 23, 42, 0.75); border-radius: 16px; z-index: 70;
-    display: flex; justify-content: center; align-items: center; padding: 20px;
-  }
-  .ramp-modal-content {
-    background: #fff; padding: 24px; border-radius: 12px; max-width: 580px;
-    max-height: 90%; overflow-y: auto; font-size: 0.88rem; line-height: 1.5;
-  }
-
-  /* Cards & Layout */
-  .ramp-card { background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 12px; padding: 14px 16px; margin-bottom: 14px; }
-  .ramp-card-blue { background: #eff6ff; border-color: #bfdbfe; }
-  
-  .ramp-grid-4 { display: grid; grid-template-columns: 1.2fr 1fr 1fr 1fr; gap: 10px; align-items: end; }
-  .ramp-grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; align-items: end; }
-  @media (max-width: 540px) {
-    .ramp-grid-4, .ramp-grid-2 { grid-template-columns: 1fr 1fr; }
-  }
-
-  .ramp-label { display: block; font-size: 0.78rem; font-weight: 700; color: #475569; margin-bottom: 5px; white-space: nowrap; }
-  .ramp-input, .ramp-select {
-    width: 100%; height: 38px; padding: 0 8px; border: 1px solid #cbd5e1; border-radius: 8px;
-    text-align: center; font-size: 0.92rem; font-weight: 700; background: #fff; line-height: 38px;
-  }
-  .ramp-select { text-align: left; }
-
-  .ramp-gender-group { display: flex; gap: 4px; height: 38px; }
-  .ramp-gender-btn {
-    flex: 1; height: 38px; border: 1px solid #cbd5e1; background: #fff;
-    border-radius: 8px; font-weight: 700; font-size: 0.8rem; cursor: pointer;
-    display: flex; align-items: center; justify-content: center;
-  }
-  .ramp-gender-btn.active { background: #2563eb; color: #fff; border-color: #2563eb; }
-
-  /* Live Timer Display Card */
-  .ramp-timer-card {
-    position: relative; border-radius: 12px; padding: 14px 18px; border: 2px solid #2563eb;
-    background: #eff6ff; overflow: hidden; margin-bottom: 14px; text-align: center;
-  }
-  .ramp-timer-display-group {
-    display: grid; grid-template-columns: 1fr 2px 1fr; gap: 16px; align-items: center; margin: 2px 0;
-  }
-  .ramp-timer-divider { width: 2px; height: 64px; background: #cbd5e1; margin: 0 auto; }
-  .ramp-timer-col { display: flex; flex-direction: column; align-items: center; justify-content: center; }
-  .ramp-timer-big-val { font-size: 3rem; font-weight: 900; color: #0f172a; line-height: 1; font-variant-numeric: tabular-nums; }
-  .ramp-watt-big-val { font-size: 3rem; font-weight: 900; color: #2563eb; line-height: 1; font-variant-numeric: tabular-nums; }
-  .ramp-timer-subtext { font-size: 0.80rem; font-weight: 700; color: #64748b; margin-top: 4px; }
-  
-  .ramp-progress-bg { position: absolute; bottom: 0; left: 0; width: 100%; height: 5px; background: #cbd5e1; }
-  .ramp-progress-fill { height: 100%; background: #2563eb; width: 0%; transition: width 0.25s linear; }
-
-  /* Buttons */
-  .ramp-btn {
-    width: 100%; padding: 12px; border: none; border-radius: 10px; font-size: 1rem;
-    font-weight: 700; cursor: pointer; transition: background 0.2s; text-align: center;
-  }
-  .ramp-btn-blue { background: #2563eb; color: #fff; } .ramp-btn-blue:hover { background: #1d4ed8; }
-  .ramp-btn-red { background: #ef4444; color: #fff; } .ramp-btn-red:hover { background: #dc2626; }
-
-  /* Result Grid */
-  .ramp-result-grid {
-    display: grid; grid-template-columns: 1.35fr 1fr; gap: 14px; align-items: stretch; margin-top: 14px;
-  }
-  @media (max-width: 580px) { .ramp-result-grid { grid-template-columns: 1fr; } }
-
-  .ramp-left-card {
-    background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 14px;
-    padding: 18px; display: flex; flex-direction: column; justify-content: space-between; text-align: center;
-  }
-  .ramp-kondital-val { font-size: 4rem; font-weight: 900; color: #1e3a8a; line-height: 1; margin: 2px 0; }
-  .ramp-kondital-unit-line { font-size: 0.88rem; font-weight: 800; color: #2563eb; margin-top: 2px; }
-
-  .ramp-slider-container { position: relative; margin: 14px 0 4px 0; }
-  .ramp-slider-track { display: flex; height: 10px; border-radius: 5px; overflow: hidden; }
-  .ramp-slider-track div { flex: 1; }
-  .ramp-slider-pointer {
-    position: absolute; top: -5px; width: 14px; height: 20px; background: #1e293b;
-    border: 2px solid #fff; border-radius: 4px; transform: translateX(-50%); transition: left 0.4s ease;
-    box-shadow: 0 2px 4px rgba(0,0,0,0.3);
-  }
-
-  .ramp-right-stack { display: flex; flex-direction: column; gap: 10px; justify-content: space-between; }
-  .ramp-subcard {
-    background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 12px;
-    padding: 12px 14px; height: 100%; display: flex; flex-direction: column; justify-content: center;
-  }
-  .ramp-table { width: 100%; border-collapse: collapse; font-size: 0.82rem; margin-top: 8px; }
-  .ramp-table th, .ramp-table td { padding: 8px; text-align: left; border-bottom: 1px solid #e2e8f0; }
-  .ramp-table th { background: #f1f5f9; color: #475569; font-weight: 700; }
-</style>
 
 <div class="full">
-<div id="ramp-widget">
+<div id="ramp-widget" class="mp-timer-app">
 
     <!-- INFO MODAL -->
     <div id="ramp-modal" class="ramp-modal-overlay ramp-hidden">
@@ -159,7 +25,7 @@
     <div class="ramp-flex-between" style="margin-bottom: 14px;">
         <div class="ramp-main-title">
             🚴 Trappetest & Ramptest
-            <button id="ramp-info-trigger" style="background:#0284c7; color:#fff; border:none; border-radius:50%; width:22px; height:22px; font-size:0.8rem; font-weight:bold; cursor:pointer;" title="Læs om testen">i</button>
+            <button id="ramp-info-trigger" style="background: #0284c7; color: #fff; border: none; border-radius: 50%; width: 22px; height: 22px; font-size: 0.8rem; font-weight: bold; cursor: pointer;" title="Læs om testen">i</button>
         </div>
         <div class="ramp-header-actions">
             <button id="ramp-btn-sound" class="ramp-toggle-btn active" title="Slå lyd til/fra">🔊 Lyd Til</button>
@@ -217,7 +83,7 @@
             <div class="ramp-timer-divider"></div>
 
             <div class="ramp-timer-col">
-                <span class="ramp-label" style="text-transform:uppercase; color:#1d4ed8;" id="display-ramp-stage">⚡ TRIN 1</span>
+                <span class="ramp-label" style="text-transform: uppercase; color: var(--mp-primary-text);" id="display-ramp-stage">⚡ TRIN 1</span>
                 <div class="ramp-timer-big-val" id="display-ramp-countdown">00:00</div>
                 <div class="ramp-timer-subtext">Samlet tid: <span id="display-ramp-total">00:00</span></div>
             </div>
@@ -231,7 +97,7 @@
     </div>
 
     <!-- MANUEL ELLER AUTOMATISK SLUT-RESULTAT -->
-    <div class="ramp-card" style="background: #fafafa; margin-bottom: 0;">
+    <div class="ramp-card" style="background: var(--mc-surface, #f8fafc); margin-bottom: 0;">
         <div class="ramp-grid-2">
             <div>
                 <label class="ramp-label">Højeste påbegyndte Watt</label>
@@ -248,7 +114,7 @@
     <div class="ramp-result-grid">
         <div class="ramp-left-card">
             <div>
-                <div style="font-size:0.85rem; font-weight:800; color:#1e40af; text-transform:uppercase;">ESTIMERET KONDITAL</div>
+                <div style="font-size: 0.85rem; font-weight: 800; color: var(--mp-primary-text); text-transform: uppercase;">ESTIMERET KONDITAL</div>
                 <div id="res-ramp-kondital" class="ramp-kondital-val">0.0</div>
                 <div class="ramp-kondital-unit-line">ml/kg/min</div>
             </div>
@@ -256,18 +122,18 @@
             <div>
                 <div class="ramp-slider-container">
                     <div class="ramp-slider-track">
-                        <div style="background:#ef4444;"></div>
-                        <div style="background:#f97316;"></div>
-                        <div style="background:#facc15;"></div>
-                        <div style="background:#4ade80;"></div>
-                        <div style="background:#2563eb;"></div>
+                        <div style="background: #ef4444;"></div>
+                        <div style="background: #f97316;"></div>
+                        <div style="background: #facc15;"></div>
+                        <div style="background: #4ade80;"></div>
+                        <div style="background: var(--mp-primary);"></div>
                     </div>
                     <div id="res-ramp-pointer" class="ramp-slider-pointer" style="left: 0%;"></div>
                 </div>
-                <div class="ramp-flex-between" style="font-size:0.7rem; font-weight:bold; color:#64748b;">
+                <div class="ramp-flex-between" style="font-size: 0.7rem; font-weight: bold; color: var(--mc-text-muted, #64748b);">
                     <span>LAV</span><span>HØJ</span>
                 </div>
-                <div id="res-ramp-level" style="margin-top:6px; font-weight:800; font-size:0.9rem; color:#2563eb;">-</div>
+                <div id="res-ramp-level" style="margin-top: 6px; font-weight: 800; font-size: 0.9rem; color: var(--mp-primary-text);">-</div>
             </div>
         </div>
 
@@ -275,30 +141,30 @@
             <div class="ramp-subcard">
                 <div class="ramp-flex-between">
                     <div>
-                        <strong style="font-size:0.85rem; color:#1e293b;">Peak Power (PPO)</strong>
-                        <div style="font-size:0.75rem; color:#64748b;">Maksimal effekt</div>
+                        <strong style="font-size: 0.85rem; color: var(--mc-heading, #0f172a);">Peak Power (PPO)</strong>
+                        <div style="font-size: 0.75rem; color: var(--mc-text-muted, #64748b);">Maksimal effekt</div>
                     </div>
-                    <span id="res-ramp-ppo" style="font-size:1.3rem; font-weight:900; color:#0f172a;">-</span>
+                    <span id="res-ramp-ppo" style="font-size: 1.3rem; font-weight: 900; color: var(--mc-heading, #0f172a);">-</span>
                 </div>
             </div>
 
             <div class="ramp-subcard">
                 <div class="ramp-flex-between">
                     <div>
-                        <strong style="font-size:0.85rem; color:#1e293b;">Max Iltoptagelse</strong>
-                        <div style="font-size:0.75rem; color:#64748b;">VO₂max (L/min)</div>
+                        <strong style="font-size: 0.85rem; color: var(--mc-heading, #0f172a);">Max Iltoptagelse</strong>
+                        <div style="font-size: 0.75rem; color: var(--mc-text-muted, #64748b);">VO₂max (L/min)</div>
                     </div>
-                    <span id="res-ramp-vo2" style="font-size:1.3rem; font-weight:900; color:#0f172a;">-</span>
+                    <span id="res-ramp-vo2" style="font-size: 1.3rem; font-weight: 900; color: var(--mc-heading, #0f172a);">-</span>
                 </div>
             </div>
 
             <div class="ramp-subcard">
                 <div class="ramp-flex-between">
                     <div>
-                        <strong style="font-size:0.85rem; color:#1e3a8a;">Estimeret FTP</strong>
-                        <div style="font-size:0.75rem; color:#64748b;">Tærskeleffekt</div>
+                        <strong style="font-size: 0.85rem; color: var(--mp-primary-strong);">Estimeret FTP</strong>
+                        <div style="font-size: 0.75rem; color: var(--mc-text-muted, #64748b);">Tærskeleffekt</div>
                     </div>
-                    <span id="res-ramp-ftp" style="font-size:1.3rem; font-weight:900; color:#2563eb;">-</span>
+                    <span id="res-ramp-ftp" style="font-size: 1.3rem; font-weight: 900; color: var(--mp-primary-text);">-</span>
                 </div>
             </div>
         </div>
@@ -307,8 +173,8 @@
     <!-- LOG HISTORIK -->
     <div style="margin-top: 20px;">
         <div class="ramp-flex-between">
-            <strong style="font-size:0.85rem; color:#475569;">Gemte Testresultater (<span id="lbl-active-ramp-title">Hawley & Noakes</span>)</strong>
-            <button id="btn-ramp-clear-history" style="border:none; background:none; color:#ef4444; font-size:0.8rem; font-weight:bold; cursor:pointer;">🗑 Ryd log for denne test</button>
+            <strong style="font-size: 0.85rem; color: var(--mc-text-muted, #64748b);">Gemte Testresultater (<span id="lbl-active-ramp-title">Hawley & Noakes</span>)</strong>
+            <button id="btn-ramp-clear-history" style="border: none; background: none; color: #ef4444; font-size: 0.8rem; font-weight: bold; cursor: pointer;">🗑 Ryd log for denne test</button>
         </div>
         <table class="ramp-table">
             <thead>
@@ -320,7 +186,7 @@
                 </tr>
             </thead>
             <tbody id="ramp-history-body">
-                <tr><td colspan="4" style="text-align:center; color:#94a3b8;">Ingen gemte tests endnu</td></tr>
+                <tr><td colspan="4" style="text-align: center; color: var(--mc-text-muted, #64748b);">Ingen gemte tests endnu</td></tr>
             </tbody>
         </table>
     </div>
@@ -417,17 +283,8 @@ document.addEventListener("DOMContentLoaded", function() {
     // Sound & Wake Lock
     function playBeep(freq = 600, duration = 0.08) {
         if (!isSoundOn) return;
-        try {
-            if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
-            if (audioCtx.state === 'suspended') audioCtx.resume();
-            const osc = audioCtx.createOscillator();
-            const gain = audioCtx.createGain();
-            osc.frequency.value = freq;
-            osc.connect(gain); gain.connect(audioCtx.destination);
-            osc.start();
-            gain.gain.exponentialRampToValueAtTime(0.0001, audioCtx.currentTime + duration);
-            setTimeout(() => osc.stop(), duration * 1000);
-        } catch (e) {}
+        if (window.mpAudio) window.mpAudio.playTone(freq, duration, { gain: 0.18 });
+        else import('/assets/js/lib/audio.js').then((m) => m.playTone(freq, duration, { gain: 0.18 })).catch(() => {});
     }
 
     async function requestWakeLock() {

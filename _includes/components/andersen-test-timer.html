@@ -1,4 +1,4 @@
-<div class="andersen-widget">
+<div class="andersen-widget mp-timer-app">
   
   <!-- Info Modal -->
   <div class="andersen-info-modal" style="display: none;">
@@ -10,7 +10,7 @@
       <button class="modal-close-btn" type="button" aria-label="Luk modal">✖</button>
     </div>
     <div class="modal-body">
-      <p style="font-size: 0.85rem; line-height: 1.5; color: #495057;">
+      <p style="font-size: 0.85rem; line-height: 1.5; color: var(--mc-text, #334155);">
         <strong>SÅDAN UDFØRES TESTEN:</strong><br>
         1. Placér to kridtstreger/kegler med præcis <strong>20 meters afstand</strong>.<br>
         2. Løb frem og tilbage i 15 sekunder (rør stregen med foden ved vending).<br>
@@ -83,140 +83,6 @@
   </div>
 </div>
 
-<style>
-.andersen-widget {
-  background: #ffffff;
-  border: 2px solid #e9ecef;
-  border-radius: 16px;
-  padding: 20px;
-  max-width: 700px;
-  width: 100%;
-  margin: 2rem auto;
-  text-align: center;
-  font-family: system-ui, -apple-system, sans-serif;
-  box-shadow: 0 8px 24px rgba(0,0,0,0.08);
-  box-sizing: border-box;
-  position: relative;
-  overflow: hidden;
-}
-.andersen-widget * { box-sizing: border-box; }
-
-.andersen-topbar { display: flex; flex-direction: column; gap: 8px; margin-bottom: 14px; text-align: left; }
-.andersen-header-card {
-  background: #e7f5ff;
-  border: 1px solid #a5d8ff;
-  border-radius: 12px;
-  padding: 12px 14px;
-}
-.card-title-row { display: flex; align-items: center; justify-content: space-between; gap: 6px; }
-.card-title { font-weight: 800; font-size: 0.95rem; color: #1e293b; }
-.info-icon-btn {
-  background: transparent; border: none; font-size: 1.1rem; cursor: pointer; padding: 2px 4px;
-  border-radius: 6px; transition: transform 0.1s ease;
-}
-.info-icon-btn:hover { transform: scale(1.15); }
-.card-desc { font-size: 0.78rem; color: #475569; margin-top: 4px; line-height: 1.35; }
-
-/* Info Modal */
-.andersen-info-modal {
-  position: absolute; top: 0; left: 0; right: 0; bottom: 0;
-  background: #ffffff; z-index: 20; padding: 20px; display: flex; flex-direction: column; text-align: left;
-}
-.modal-header { display: flex; justify-content: space-between; align-items: flex-start; padding-bottom: 10px; border-bottom: 2px solid #f1f3f5; }
-.modal-title-text { font-size: 1rem; font-weight: 800; color: #212529; margin: 0; }
-.modal-subtitle-text { font-size: 0.75rem; color: #868e96; }
-.modal-close-btn { background: #f1f3f5; border: none; font-size: 1rem; width: 30px; height: 30px; border-radius: 50%; cursor: pointer; }
-.modal-body { flex: 1; overflow-y: auto; margin-top: 10px; }
-
-.topbar-subrow { display: flex; justify-content: space-between; align-items: center; margin-top: 4px; }
-.sound-select { padding: 6px 10px; border-radius: 8px; border: 1px solid #ced4da; font-weight: bold; font-size: 0.8rem; background: #f8f9fa; }
-.wakelock-status { font-size: 0.75rem; font-weight: bold; color: #2b8a3e; background: #ebfbee; border: 1px solid #b2f2bb; padding: 4px 10px; border-radius: 12px; opacity: 0; }
-.wakelock-status.active { opacity: 1; }
-
-/* STOR VISUEL SKÆRM MED SKIFT MELLEM GRØN OG RØD */
-.andersen-display-screen {
-  padding: 24px 16px;
-  border-radius: 16px;
-  margin-bottom: 14px;
-  transition: background-color 0.3s ease, border-color 0.3s ease, color 0.3s ease;
-  background: #f1f3f5;
-  border: 3px solid #dee2e6;
-  color: #343a40;
-}
-
-/* Grøn Løbe-fase */
-.andersen-display-screen.state-run {
-  background: #2b8a3e;
-  border-color: #2b8a3e;
-  color: #ffffff;
-  box-shadow: 0 8px 24px rgba(43, 138, 62, 0.25);
-}
-
-/* Rød Pause-fase */
-.andersen-display-screen.state-rest {
-  background: #c92a2a;
-  border-color: #c92a2a;
-  color: #ffffff;
-  box-shadow: 0 8px 24px rgba(201, 42, 42, 0.25);
-}
-
-/* Afsluttet tilstand */
-.andersen-display-screen.state-finished {
-  background: #1864ab;
-  border-color: #1864ab;
-  color: #ffffff;
-}
-
-.phase-title {
-  font-size: 1.35rem;
-  font-weight: 900;
-  text-transform: uppercase;
-  letter-spacing: 0.04em;
-  margin-bottom: 4px;
-}
-
-.phase-countdown {
-  font-size: 3.8rem;
-  font-weight: 900;
-  line-height: 1;
-  margin: 10px 0 16px 0;
-  font-variant-numeric: tabular-nums;
-}
-
-.meta-subrow {
-  display: flex;
-  justify-content: space-around;
-  background: rgba(0, 0, 0, 0.12);
-  padding: 10px 14px;
-  border-radius: 10px;
-}
-.andersen-display-screen.state-idle .meta-subrow {
-  background: rgba(0, 0, 0, 0.05);
-}
-
-.meta-item { display: flex; flex-direction: column; align-items: center; }
-.meta-label { font-size: 0.65rem; font-weight: 800; opacity: 0.85; letter-spacing: 0.03em; }
-.meta-item strong { font-size: 1.15rem; font-weight: 900; margin-top: 2px; }
-
-/* Progress bar */
-.andersen-progress-container { margin-bottom: 14px; text-align: left; }
-.progress-label-row { display: flex; justify-content: space-between; font-size: 0.68rem; font-weight: 800; color: #868e96; margin-bottom: 4px; }
-.progress-bar-track { background: #e9ecef; height: 8px; border-radius: 4px; overflow: hidden; }
-.progress-bar-fill { background: #228be6; height: 100%; width: 0%; transition: width 0.2s linear; }
-
-/* Knapper */
-.andersen-controls { display: flex; gap: 8px; margin-bottom: 14px; }
-.andersen-controls button { flex: 1; padding: 12px; font-size: 1rem; font-weight: 800; border-radius: 8px; border: none; cursor: pointer; }
-.btn--primary { background: #228be6; color: white; }
-.btn--secondary { background: #868e96; color: white; }
-.btn--warning { background: #fa5252; color: white; }
-
-.andersen-download-zone { padding-top: 10px; border-top: 1px dashed #e9ecef; }
-.btn--download { background: transparent; color: #6c757d; border: 1px solid #ced4da; padding: 6px 12px; font-size: 0.78rem; font-weight: 700; border-radius: 6px; cursor: pointer; }
-.btn--download:hover:not(:disabled) { background: #f8f9fa; color: #212529; }
-
-.andersen-controls button:disabled, .btn--download:disabled { opacity: 0.4; cursor: not-allowed; }
-</style>
 
 <script>
 document.addEventListener("DOMContentLoaded", function() {

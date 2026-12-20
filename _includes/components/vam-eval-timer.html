@@ -1,4 +1,4 @@
-<div class="vameval-widget">
+<div class="vameval-widget mp-timer-app">
   
   <!-- Fuld Overlay Modal til Niveauskema -->
   <div class="vameval-table-modal" style="display: none;">
@@ -101,7 +101,7 @@
   <!-- Bip-nedtælling & Live Kondital (VO2max) -->
   <div class="vameval-countdown-bar" style="display: flex; justify-content: space-between; align-items: center; margin-top: 10px;">
     <div class="countdown-text">Næste kegle-bip (20m) om: <strong class="time-to-beep">0.0s</strong></div>
-    <div class="live-vo2-text" style="font-size: 0.75rem; color: #868e96; font-weight: 700;">Estimeret VO₂max: <strong class="live-vo2-display" style="color: #212529;">0.0</strong> ml/kg/min</div>
+    <div class="live-vo2-text" style="font-size: 0.75rem; color: var(--mc-text-muted, #64748b); font-weight: 700;">Estimeret VO₂max: <strong class="live-vo2-display" style="color: var(--mc-heading, #0f172a);">0.0</strong> ml/kg/min</div>
   </div>
 
   <!-- Kontroller -->
@@ -149,103 +149,6 @@
 
 </div>
 
-<style>
-.vameval-widget {
-  background: #ffffff;
-  border: 2px solid #e9ecef;
-  border-radius: 16px;
-  padding: 20px;
-  max-width: 700px;
-  width: 100%;
-  margin: 2rem auto;
-  text-align: center;
-  font-family: system-ui, -apple-system, sans-serif;
-  box-shadow: 0 8px 24px rgba(0,0,0,0.08);
-  box-sizing: border-box;
-  position: relative;
-  overflow: hidden;
-}
-.vameval-widget * { box-sizing: border-box; }
-
-.vameval-topbar { display: flex; flex-direction: column; gap: 8px; margin-bottom: 14px; text-align: left; }
-.vameval-header-card {
-  background: #f0f9ff;
-  border: 1px solid #bae6fd;
-  border-radius: 12px;
-  padding: 12px 14px;
-}
-.card-title-row { display: flex; align-items: center; justify-content: space-between; gap: 6px; }
-.card-title { font-weight: 800; font-size: 0.95rem; color: #0369a1; }
-.table-icon-btn {
-  background: transparent; border: none; font-size: 1.1rem; cursor: pointer; padding: 2px 4px;
-  border-radius: 6px; transition: transform 0.1s ease;
-}
-.table-icon-btn:hover { transform: scale(1.15); }
-.card-desc { font-size: 0.78rem; color: #0369a1; margin-top: 4px; line-height: 1.35; }
-
-.vameval-table-modal {
-  position: absolute; top: 0; left: 0; right: 0; bottom: 0;
-  background: #ffffff; z-index: 20; padding: 20px; display: flex; flex-direction: column; text-align: left;
-}
-.modal-header { display: flex; justify-content: space-between; align-items: flex-start; padding-bottom: 10px; border-bottom: 2px solid #f1f3f5; }
-.modal-title-text { font-size: 1rem; font-weight: 800; color: #212529; margin: 0; }
-.modal-subtitle-text { font-size: 0.75rem; color: #868e96; }
-.modal-close-btn { background: #f1f3f5; border: none; font-size: 1rem; width: 30px; height: 30px; border-radius: 50%; cursor: pointer; }
-.modal-body { flex: 1; overflow-y: auto; margin-top: 10px; }
-
-.vameval-modal-table { width: 100%; border-collapse: collapse; font-size: 0.82rem; }
-.vameval-modal-table th { background: #f8f9fa; padding: 8px; border-bottom: 2px solid #dee2e6; text-align: center; }
-.vameval-modal-table td { padding: 6px 8px; border-bottom: 1px solid #f1f3f5; text-align: center; }
-
-.topbar-subrow { display: flex; justify-content: space-between; align-items: center; margin-top: 4px; }
-.sound-select { padding: 6px 10px; border-radius: 8px; border: 1px solid #ced4da; font-weight: bold; font-size: 0.8rem; background: #f8f9fa; }
-.wakelock-status { font-size: 0.75rem; font-weight: bold; color: #2b8a3e; background: #ebfbee; border: 1px solid #b2f2bb; padding: 4px 10px; border-radius: 12px; opacity: 0; }
-.wakelock-status.active { opacity: 1; }
-
-.vameval-stats-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-bottom: 10px; }
-.stat-box { background: #f1f3f5; padding: 10px 4px; border-radius: 10px; display: flex; flex-direction: column; align-items: center; }
-.stat-box.highlight { background: #f0f9ff; border: 1px solid #7dd3fc; }
-.stat-value { font-size: 1.3rem; font-weight: 900; color: #212529; }
-.stat-label { font-size: 0.62rem; font-weight: 800; color: #868e96; margin-top: 4px; }
-
-.vameval-progress-container { margin-bottom: 10px; text-align: left; }
-.progress-label-row { display: flex; justify-content: space-between; font-size: 0.68rem; font-weight: 800; color: #868e96; margin-bottom: 4px; }
-.progress-bar-track { background: #e9ecef; height: 8px; border-radius: 4px; overflow: hidden; }
-.progress-bar-fill { background: #0284c7; height: 100%; width: 0%; transition: width 0.2s linear; }
-
-.vameval-phase-badge { padding: 8px 12px; border-radius: 8px; font-weight: 800; font-size: 0.95rem; background: #e9ecef; color: #495057; margin-bottom: 10px; }
-.vameval-phase-badge.running { background: #e0f2fe; color: #0369a1; }
-.vameval-phase-badge.finished { background: #ffe3e3; color: #c92a2a; }
-
-.vameval-track-wrapper { background: #f8f9fa; border-radius: 12px; padding: 10px; border: 1px solid #e9ecef; }
-.vameval-track-svg { width: 100%; height: auto; display: block; }
-
-.vameval-controls { display: flex; gap: 8px; }
-.vameval-controls button { flex: 1; padding: 12px; font-size: 0.95rem; font-weight: 800; border-radius: 8px; border: none; cursor: pointer; transition: background 0.15s ease; }
-.btn--primary { background: #0284c7; color: white; }
-.btn--stop { background: #e03131; color: white; }
-.btn--secondary { background: #495057; color: white; }
-.btn--warning { background: #fa5252; color: white; }
-.btn--fault { background: #ff922b; color: white; width: 100%; padding: 10px; font-weight: 800; border: none; border-radius: 8px; cursor: pointer; }
-
-.vameval-laps-wrapper { width: 100%; margin-top: 16px; text-align: left; }
-.laps-title { font-size: 0.82rem; font-weight: 800; color: #495057; margin: 0 0 8px 0; text-transform: uppercase; letter-spacing: 0.5px; }
-.laps-table-container { width: 100%; max-height: 220px; overflow-y: auto; border: 1px solid #dee2e6; border-radius: 8px; background: #ffffff; }
-.vameval-laps-table { width: 100%; table-layout: fixed; border-collapse: collapse; font-size: 0.8rem; }
-.vameval-laps-table th { background: #f1f3f5; padding: 9px 4px; border-bottom: 2px solid #ced4da; text-align: center; font-weight: 800; color: #343a40; position: sticky; top: 0; z-index: 2; }
-.vameval-laps-table td { padding: 7px 4px; border-bottom: 1px solid #f1f3f5; text-align: center; color: #212529; word-break: break-word; }
-.vameval-laps-table tr:nth-child(even) { background: #f8f9fa; }
-
-.vameval-download-zone { margin-top: 14px; padding-top: 10px; border-top: 1px dashed #e9ecef; }
-.btn--download { background: transparent; color: #6c757d; border: 1px solid #ced4da; padding: 6px 12px; font-size: 0.78rem; font-weight: 700; border-radius: 6px; cursor: pointer; width: 100%; }
-.btn--download:hover:not(:disabled) { background: #f8f9fa; color: #212529; }
-
-.vameval-bottom-actions { display: flex; gap: 10px; margin-top: 12px; width: 100%; }
-.vameval-bottom-actions .btn--action { flex: 1; padding: 10px 8px; font-size: 0.85rem; font-weight: 800; border-radius: 8px; border: 1px solid #ced4da; background: #f8f9fa; color: #343a40; cursor: pointer; transition: all 0.15s ease; }
-.vameval-bottom-actions .btn--action:hover:not(:disabled) { background: #e9ecef; color: #000; border-color: #adb5bd; }
-
-.vameval-controls button:disabled, .btn--fault:disabled, .btn--download:disabled, .btn--action:disabled { opacity: 0.4; cursor: not-allowed; }
-</style>
 
 <script>
 (function() {

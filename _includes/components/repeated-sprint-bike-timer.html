@@ -1,4 +1,4 @@
-<div class="cycling-rst-widget">
+<div class="cycling-rst-widget mp-timer-app">
   
   <!-- Info Modal -->
   <div class="rst-info-modal" style="display: none;">
@@ -10,7 +10,7 @@
       <button class="modal-close-btn" type="button" aria-label="Luk modal">✖</button>
     </div>
     <div class="modal-body">
-      <p style="font-size: 0.85rem; line-height: 1.5; color: #495057;">
+      <p style="font-size: 0.85rem; line-height: 1.5; color: var(--mc-text, #334155);">
         <strong>SÅDAN UDFØRES TESTEN:</strong><br>
         1. Indtast rytterens <strong>Kropsvægt</strong>, <strong>Antal Sprints</strong> (fx 6), <strong>Arbejdstid</strong> (fx 6s) og <strong>Pausetid</strong> (fx 30s).<br>
         2. Tryk på <strong>Start Test</strong>. Modulet tæller 5... 4... 3... 2... 1... KØR! ned.<br>
@@ -174,7 +174,7 @@
         </tr>
       </thead>
       <tbody class="history-tbody" id="history-tbody">
-        <tr class="empty-row"><td colspan="5" style="color: #adb5bd;">Ingen gemte test endnu</td></tr>
+        <tr class="empty-row"><td colspan="5" style="color: var(--mc-text-muted, #64748b);">Ingen gemte test endnu</td></tr>
       </tbody>
     </table>
   </div>
@@ -186,146 +186,6 @@
 
 </div>
 
-<style>
-.cycling-rst-widget {
-  background: #ffffff; border: 2px solid #e9ecef; border-radius: 16px; padding: 20px;
-  max-width: 660px; width: 100%; margin: 2rem auto; text-align: center; font-family: system-ui, -apple-system, sans-serif;
-  box-shadow: 0 8px 24px rgba(0,0,0,0.08); box-sizing: border-box; position: relative; overflow: hidden;
-}
-.cycling-rst-widget * { box-sizing: border-box; }
-
-.rst-topbar { display: flex; flex-direction: column; gap: 10px; margin-bottom: 14px; text-align: left; }
-.rst-header-card { background: #e7f5ff; border: 1px solid #a5d8ff; border-radius: 12px; padding: 12px 14px; }
-.card-title-row { display: flex; align-items: center; justify-content: space-between; gap: 6px; }
-.card-title { font-weight: 800; font-size: 0.95rem; color: #1e293b; }
-.info-icon-btn { background: transparent; border: none; font-size: 1.1rem; cursor: pointer; padding: 2px 4px; border-radius: 6px; }
-.card-desc { font-size: 0.78rem; color: #475569; margin-top: 4px; line-height: 1.35; }
-
-/* Modal */
-.rst-info-modal { position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: #ffffff; z-index: 20; padding: 20px; display: flex; flex-direction: column; text-align: left; }
-.modal-header { display: flex; justify-content: space-between; align-items: flex-start; padding-bottom: 10px; border-bottom: 2px solid #f1f3f5; }
-.modal-title-text { font-size: 1rem; font-weight: 800; color: #212529; margin: 0; }
-.modal-subtitle-text { font-size: 0.75rem; color: #868e96; }
-.modal-close-btn { background: #f1f3f5; border: none; font-size: 1rem; width: 30px; height: 30px; border-radius: 50%; cursor: pointer; }
-.modal-body { flex: 1; overflow-y: auto; margin-top: 10px; }
-
-/* Topbar Settings */
-.topbar-subrow { display: flex; align-items: center; justify-content: flex-start; gap: 8px; margin-top: 4px; flex-wrap: wrap; }
-.setting-item { display: flex; align-items: center; gap: 4px; }
-.setting-label { font-size: 0.78rem; font-weight: 800; color: #495057; }
-.setting-input-field { width: 55px; padding: 4px; border: 1px solid #ced4da; border-radius: 6px; font-size: 0.85rem; font-weight: 800; text-align: center; }
-.setting-unit { font-size: 0.75rem; font-weight: 700; color: #868e96; }
-
-.btn-toggle-group { display: inline-flex; background: #f1f3f5; padding: 2px; border-radius: 8px; border: 1px solid #ced4da; }
-.toggle-btn { background: transparent; border: none; padding: 3px 8px; font-size: 0.75rem; font-weight: 700; color: #495057; border-radius: 6px; cursor: pointer; }
-.toggle-btn.active { background: #228be6; color: #ffffff; }
-
-.wakelock-status { font-size: 0.70rem; font-weight: bold; color: #2b8a3e; background: #ebfbee; border: 1px solid #b2f2bb; padding: 3px 6px; border-radius: 12px; opacity: 0; margin-left: auto; }
-.wakelock-status.active { opacity: 1; }
-
-/* Display Skærm med Låst Stabil Højde */
-.rst-display-screen {
-  padding: 16px; border-radius: 16px; margin-bottom: 14px; background: #e7f5ff; border: 3px solid #a5d8ff; color: #1c7ed6;
-  transition: background-color 0.2s ease, border-color 0.2s ease;
-  min-height: 190px; display: flex; flex-direction: column; justify-content: space-between; align-items: center;
-}
-.rst-display-screen.state-sprinting { background: #e7f5ff; border-color: #339af0; color: #1c7ed6; }
-.rst-display-screen.state-pause { background: #fff9db; border-color: #fcc419; color: #e67700; }
-.rst-display-screen.state-countdown { background: #fff0f6; border-color: #f783ac; color: #d6336c; }
-.rst-display-screen.state-finished { background: #d3f9d8; border-color: #51cf66; color: #2b8a3e; }
-
-.sprint-stage-badge { font-size: 1.1rem; font-weight: 900; text-transform: uppercase; letter-spacing: 0.03em; }
-.main-timer-display { font-size: 4.2rem; font-weight: 900; line-height: 1; margin: 4px 0; font-variant-numeric: tabular-nums; }
-
-/* Træner Banner med FAST 54px Højde */
-.trainer-callout-banner {
-  background: #ffffff; border: 2px solid #fcc419; border-radius: 10px; padding: 6px 12px;
-  margin: 4px 0 0 0; display: flex; align-items: center; justify-content: center; gap: 8px;
-  box-shadow: 0 4px 10px rgba(0,0,0,0.05); width: 100%;
-  height: 54px; min-height: 54px; box-sizing: border-box; flex-shrink: 0;
-}
-.trainer-icon { font-size: 1.2rem; flex-shrink: 0; }
-.trainer-command-text { font-size: 0.92rem; font-weight: 900; color: #d9480f; line-height: 1.25; text-anchor: center; }
-
-/* Knapper */
-.rst-controls { display: flex; gap: 10px; margin-bottom: 16px; }
-.btn--action { flex: 2; padding: 14px; font-size: 1.15rem; font-weight: 900; border-radius: 10px; border: none; cursor: pointer; color: white; background: #228be6; box-shadow: 0 4px 12px rgba(34, 139, 230, 0.3); transition: all 0.15s ease; }
-.btn--action.btn-sprinting { background: #12b886; box-shadow: 0 4px 12px rgba(18, 184, 134, 0.3); }
-.btn--action.btn-countdown { background: #e64980; opacity: 0.8; }
-.btn--action:disabled { opacity: 0.5; cursor: not-allowed; }
-
-.btn--warning { flex: 1; background: #fa5252; color: white; border: none; padding: 14px; border-radius: 10px; font-weight: 800; font-size: 1rem; cursor: pointer; }
-
-/* Datatabel I PRECISELY 100% BREDDE */
-.rst-log-wrapper { margin-top: 16px; text-align: left; border-top: 1px solid #e9ecef; padding-top: 12px; width: 100%; display: block; }
-.log-title { font-size: 0.88rem; font-weight: 800; margin: 0 0 8px 0; color: #343a40; }
-
-.rst-log-table { width: 100% !important; border-collapse: collapse; font-size: 0.80rem; table-layout: fixed; margin: 0; }
-.rst-log-table th { background: #f8f9fa; padding: 8px 4px; border-bottom: 2px solid #dee2e6; text-align: center; font-weight: 800; color: #495057; }
-.rst-log-table td { padding: 6px 4px; border-bottom: 1px solid #f1f3f5; text-align: center; word-break: break-word; vertical-align: middle; }
-
-.rst-log-table th:nth-child(1), .rst-log-table td:nth-child(1) { width: 20%; }
-.rst-log-table th:nth-child(2), .rst-log-table td:nth-child(2) { width: 22%; }
-.rst-log-table th:nth-child(3), .rst-log-table td:nth-child(3) { width: 33%; }
-.rst-log-table th:nth-child(4), .rst-log-table td:nth-child(4) { width: 25%; }
-
-/* Input felt i tabellen */
-.watt-input {
-  width: 100%; max-width: 90px; padding: 6px; border: 2px solid #ced4da; border-radius: 6px;
-  font-size: 0.90rem; font-weight: 900; text-align: center; color: #212529; outline: none; background: #ffffff;
-}
-.watt-input:focus { border-color: #228be6; background: #e7f5ff; }
-
-/* Results grid - Placeret UNDER tabellen */
-.rst-results-wrapper { margin-top: 18px; text-align: left; background: #f8f9fa; border: 1px solid #e9ecef; border-radius: 12px; padding: 12px; width: 100%; }
-.section-title { font-size: 0.88rem; font-weight: 800; margin: 0 0 10px 0; color: #343a40; }
-
-.rst-stats-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
-@media (max-width: 520px) {
-  .rst-stats-grid { grid-template-columns: repeat(2, 1fr); }
-}
-
-.stat-box { background: #ffffff; border: 1px solid #dee2e6; padding: 10px 6px; border-radius: 10px; display: flex; flex-direction: column; align-items: center; text-align: center; }
-.stat-box.highlight-box { background: #fff9db; border-color: #fcc419; }
-.stat-value { font-size: 1.2rem; font-weight: 900; color: #212529; line-height: 1.1; }
-.stat-label { font-size: 0.62rem; font-weight: 800; color: #868e96; margin-top: 4px; }
-.stat-sub { font-size: 0.70rem; font-weight: 800; color: #1c7ed6; margin-top: 2px; }
-
-/* Chart Section */
-.rst-chart-wrapper { margin-top: 18px; text-align: left; background: #f8f9fa; border: 1px solid #e9ecef; border-radius: 12px; padding: 12px; width: 100%; }
-.chart-title { font-size: 0.85rem; font-weight: 800; margin: 0 0 8px 0; color: #343a40; }
-.chart-container { background: #ffffff; border: 1px solid #dee2e6; border-radius: 8px; padding: 8px; width: 100%; }
-.chart-legend { display: flex; justify-content: space-around; margin-top: 8px; font-size: 0.70rem; font-weight: 700; color: #6c757d; }
-.legend-item { display: flex; align-items: center; gap: 4px; }
-.legend-dot { width: 10px; height: 10px; border-radius: 3px; }
-.legend-dot.peak { background: #2b8a3e; }
-.legend-dot.min { background: #fa5252; }
-.legend-dot.normal { background: #228be6; }
-
-/* History Log Table */
-.rst-history-wrapper { margin-top: 18px; text-align: left; border-top: 1px solid #e9ecef; padding-top: 12px; width: 100%; display: block; }
-.log-header-row { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; width: 100%; }
-.btn--clear-log { background: transparent; border: none; color: #fa5252; font-weight: 800; font-size: 0.75rem; cursor: pointer; }
-
-.rst-history-table { width: 100% !important; border-collapse: collapse; font-size: 0.80rem; table-layout: fixed; margin: 0; }
-.rst-history-table th { background: #f8f9fa; padding: 8px 4px; border-bottom: 2px solid #dee2e6; text-align: center; font-weight: 800; color: #495057; }
-.rst-history-table td { padding: 8px 4px; border-bottom: 1px solid #f1f3f5; text-align: center; }
-
-.rst-history-table th:nth-child(1), .rst-history-table td:nth-child(1) { width: 28%; }
-.rst-history-table th:nth-child(2), .rst-history-table td:nth-child(2) { width: 18%; }
-.rst-history-table th:nth-child(3), .rst-history-table td:nth-child(3) { width: 18%; }
-.rst-history-table th:nth-child(4), .rst-history-table td:nth-child(4) { width: 18%; font-weight: 900; }
-.rst-history-table th:nth-child(5), .rst-history-table td:nth-child(5) { width: 18%; font-weight: 900; }
-
-/* Billed knap */
-.rst-screenshot-wrapper { margin-top: 16px; width: 100%; }
-.btn--screenshot {
-  width: 100%; padding: 12px; font-size: 0.95rem; font-weight: 800; border-radius: 10px;
-  border: none; background: #228be6; color: #ffffff; cursor: pointer;
-  box-shadow: 0 4px 12px rgba(34, 139, 230, 0.25); transition: background 0.15s ease;
-}
-.btn--screenshot:hover { background: #1c7ed6; }
-</style>
 
 <script>
 document.addEventListener("DOMContentLoaded", function() {
@@ -401,27 +261,10 @@ document.addEventListener("DOMContentLoaded", function() {
   setupToggleGroup("sound-toggle", (val) => { selectedSound = val; });
 
   function playSound(type) {
-    if (selectedSound === 'off') return;
-    if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
-    if (audioCtx.state === 'suspended') audioCtx.resume();
-
-    const osc = audioCtx.createOscillator();
-    const gain = audioCtx.createGain();
-    osc.connect(gain); gain.connect(audioCtx.destination);
-    const now = audioCtx.currentTime;
-
-    if (type === 'pip') {
-      osc.frequency.value = 800;
-      gain.gain.setValueAtTime(0.2, now);
-      gain.gain.exponentialRampToValueAtTime(0.001, now + 0.15);
-      osc.start(now); osc.stop(now + 0.15);
-    } else if (type === 'go') {
-      osc.frequency.value = 1400;
-      gain.gain.setValueAtTime(0.4, now);
-      gain.gain.exponentialRampToValueAtTime(0.001, now + 0.4);
-      osc.start(now); osc.stop(now + 0.4);
+      if (selectedSound === 'off') return;
+      if (window.mpAudio) window.mpAudio.playCue(type);
+      else import('/assets/js/lib/audio.js').then((m) => m.playCue(type)).catch(() => {});
     }
-  }
 
   async function requestWakeLock() {
     if ('wakeLock' in navigator) {

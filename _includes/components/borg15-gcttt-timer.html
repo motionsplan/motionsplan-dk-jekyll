@@ -1,227 +1,5 @@
-<style>
-  /* ====== VANILLA CSS: BORG 15 & SNAKKETEST WIDGET ====== */
-  #borg-widget {
-    max-width: 720px;
-    margin: 0 auto;
-    font-family: inherit;
-    color: #1e293b;
-    background: #ffffff;
-    border: 1px solid #e2e8f0;
-    border-radius: 16px;
-    padding: 24px;
-    box-shadow: 0 4px 12px -2px rgba(0, 0, 0, 0.05);
-    box-sizing: border-box;
-    position: relative;
-    overflow: hidden;
-  }
-  #borg-widget * { box-sizing: border-box; }
-
-  /* Fjern spinner-pile i number inputs */
-  #borg-widget input[type=number]::-webkit-inner-spin-button,
-  #borg-widget input[type=number]::-webkit-outer-spin-button {
-    -webkit-appearance: none;
-    margin: 0;
-  }
-  #borg-widget input[type=number] {
-    -moz-appearance: textfield;
-  }
-
-  /* Utilities */
-  .borg-hidden { display: none !important; }
-  .borg-flex-between { display: flex; justify-content: space-between; align-items: center; }
-
-  /* Title Elements & Header Actions */
-  .borg-main-title { font-size: 1.25rem; font-weight: 800; display: flex; align-items: center; gap: 8px; color: #0f172a; margin: 0; }
-  .borg-section-title { font-size: 0.85rem; font-weight: 800; color: #1e40af; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 4px; text-align: center; }
-
-  .borg-header-actions { display: flex; gap: 8px; align-items: center; }
-  .borg-toggle-btn {
-    border: 1px solid #cbd5e1; background: #ffffff; color: #334155;
-    padding: 6px 12px; font-size: 0.82rem; font-weight: 700; border-radius: 8px;
-    cursor: pointer; transition: all 0.15s; display: inline-flex; align-items: center; gap: 4px;
-  }
-  .borg-toggle-btn.active { background: #eff6ff; color: #2563eb; border-color: #3b82f6; }
-  .borg-icon-btn {
-    border: 1px solid #cbd5e1; background: #ffffff; color: #334155;
-    width: 34px; height: 34px; border-radius: 8px; font-size: 1rem;
-    cursor: pointer; display: inline-flex; justify-content: center; align-items: center; transition: all 0.15s;
-  }
-  .borg-icon-btn:hover { background: #f1f5f9; color: #0f172a; }
-
-  /* Info Modal */
-  .borg-modal-overlay {
-    position: absolute; top: 0; left: 0; width: 100%; height: 100%;
-    background: rgba(15, 23, 42, 0.75); border-radius: 16px; z-index: 70;
-    display: flex; justify-content: center; align-items: center; padding: 20px;
-  }
-  .borg-modal-content {
-    background: #fff; padding: 24px; border-radius: 12px; max-width: 580px;
-    max-height: 90%; overflow-y: auto; font-size: 0.88rem; line-height: 1.5;
-  }
-  .borg-info-btn {
-    background: #0284c7; color: #fff; border: none; border-radius: 50%;
-    width: 22px; height: 22px; font-size: 0.8rem; font-weight: bold;
-    cursor: pointer; display: inline-flex; justify-content: center; align-items: center;
-  }
-
-  /* Header & Cards */
-  .borg-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px; }
-  .borg-card { background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 12px; padding: 14px 16px; margin-bottom: 14px; }
-  .borg-card-blue { background: #eff6ff; border-color: #bfdbfe; }
-
-  /* PRECIS STAMDATA GRID */
-  .borg-antrop-grid {
-    display: grid;
-    grid-template-columns: 1.2fr 1fr 1fr 1fr;
-    gap: 10px;
-    align-items: end;
-  }
-  @media (max-width: 540px) {
-    .borg-antrop-grid { grid-template-columns: 1fr 1fr; }
-  }
-
-  .borg-label { display: block; font-size: 0.78rem; font-weight: 700; color: #475569; margin-bottom: 5px; white-space: nowrap; }
-  .borg-input {
-    width: 100%; height: 38px; padding: 0 8px; border: 1px solid #cbd5e1; border-radius: 8px;
-    text-align: center; font-size: 0.95rem; font-weight: 700; background: #fff; line-height: 38px;
-  }
-  .borg-gender-group { display: flex; gap: 4px; height: 38px; }
-  .borg-gender-btn {
-    flex: 1; height: 38px; border: 1px solid #cbd5e1; background: #fff;
-    border-radius: 8px; font-weight: 700; font-size: 0.8rem; cursor: pointer; white-space: nowrap;
-    display: flex; align-items: center; justify-content: center;
-  }
-  .borg-gender-btn.active { background: #2563eb; color: #fff; border-color: #2563eb; }
-
-  /* Kompakt & Symmetrisk Timer Card */
-  .borg-timer-card {
-    position: relative; border-radius: 12px; padding: 14px 18px; border: 2px solid #2563eb;
-    background: #eff6ff; overflow: hidden; margin-bottom: 14px; text-align: center;
-  }
-  
-  .borg-timer-display-group {
-    display: grid; grid-template-columns: 1fr 2px 1fr; gap: 16px; align-items: center; margin: 2px 0;
-  }
-  .borg-timer-divider { width: 2px; height: 64px; background: #cbd5e1; margin: 0 auto; }
-
-  .borg-timer-col { display: flex; flex-direction: column; align-items: center; justify-content: center; }
-  .borg-timer-big-val { font-size: 3rem; font-weight: 900; color: #0f172a; line-height: 1; font-variant-numeric: tabular-nums; }
-  .borg-watt-big-val { font-size: 3rem; font-weight: 900; color: #2563eb; line-height: 1; font-variant-numeric: tabular-nums; }
-  
-  .borg-timer-subtext { font-size: 0.80rem; font-weight: 700; color: #64748b; margin-top: 4px; }
-  .borg-progress-bg { position: absolute; bottom: 0; left: 0; width: 100%; height: 5px; background: #cbd5e1; }
-  .borg-progress-fill { height: 100%; background: #2563eb; width: 0%; transition: width 0.25s linear; }
-
-  /* TOGGLE KNAPPER FOR MÅLEMETODE */
-  .borg-tab-btn {
-    flex: 1; border: 1px solid #cbd5e1; background: #fff; color: #475569;
-    padding: 8px 12px; font-size: 0.82rem; font-weight: 700; border-radius: 8px; cursor: pointer;
-    text-align: center; transition: all 0.15s;
-  }
-  .borg-tab-btn.active { background: #2563eb; color: #fff; border-color: #2563eb; }
-
-  /* Fuldt Overlay til Evaluering */
-  .borg-eval-overlay {
-    position: absolute; top: 0; left: 0; width: 100%; height: 100%; z-index: 50;
-    background: #ffffff; padding: 18px; display: flex; flex-direction: column;
-    overflow-y: auto; box-sizing: border-box;
-  }
-  .borg-mini-timer-bar {
-    background: #1e293b; color: #fff; padding: 8px 14px; border-radius: 8px;
-    display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px;
-    font-size: 0.8rem; font-weight: 700;
-  }
-  .borg-talk-feedback {
-    background: #eff6ff; border: 1px solid #bfdbfe; color: #1e40af;
-    padding: 8px 12px; border-radius: 6px; font-size: 0.82rem; font-weight: 700;
-    margin-top: 8px; text-align: center;
-  }
-
-  /* Vertikal Borg Skala Liste */
-  .borg-scale-vertical { display: flex; flex-direction: column; gap: 5px; margin-top: 6px; }
-  .borg-scale-row {
-    display: flex; align-items: center; justify-content: space-between; padding: 8px 12px;
-    border: 1px solid #cbd5e1; border-radius: 8px; background: #fff; cursor: pointer;
-    transition: all 0.15s; font-size: 0.85rem; font-weight: 700; color: #1e293b;
-  }
-  .borg-scale-row:hover { background: #f1f5f9; border-color: #2563eb; }
-  .borg-scale-row.stop-row { background: #fef2f2; border-color: #ef4444; color: #991b1b; }
-  .borg-scale-row.stop-row:hover { background: #fee2e2; }
-  .borg-scale-num-badge {
-    background: #e2e8f0; color: #0f172a; font-weight: 900; font-size: 0.9rem;
-    padding: 2px 8px; border-radius: 6px; min-width: 30px; text-align: center;
-  }
-  .borg-scale-row.stop-row .borg-scale-num-badge { background: #ef4444; color: #fff; }
-
-  /* Snakketest Knapper */
-  .borg-talk-eval-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; margin-top: 6px; }
-  .borg-eval-btn { padding: 9px 4px; border: none; border-radius: 8px; font-weight: 700; font-size: 0.76rem; cursor: pointer; color: #fff; text-align: center; }
-  .borg-eval-green { background: #10b981; } .borg-eval-green:hover { background: #059669; }
-  .borg-eval-yellow { background: #f59e0b; } .borg-eval-yellow:hover { background: #d97706; }
-  .borg-eval-red { background: #ef4444; } .borg-eval-red:hover { background: #dc2626; }
-
-  /* Knapper */
-  .borg-btn {
-    width: 100%; padding: 12px; border: none; border-radius: 10px; font-size: 1rem;
-    font-weight: 700; cursor: pointer; transition: background 0.2s; text-align: center;
-  }
-  .borg-btn-blue { background: #2563eb; color: #fff; } .borg-btn-blue:hover { background: #1d4ed8; }
-  .borg-btn-red { background: #ef4444; color: #fff; } .borg-btn-red:hover { background: #dc2626; }
-
-  /* RESULTAT GRID */
-  .borg-result-grid {
-    display: grid;
-    grid-template-columns: 1.35fr 1fr;
-    gap: 14px;
-    align-items: stretch;
-  }
-  @media (max-width: 580px) {
-    .borg-result-grid { grid-template-columns: 1fr; }
-  }
-
-  .borg-left-card {
-    background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 14px;
-    padding: 18px; display: flex; flex-direction: column; justify-content: space-between; text-align: center;
-  }
-  .borg-kondital-val { font-size: 4rem; font-weight: 900; color: #1e3a8a; line-height: 1; margin: 2px 0; }
-  
-  .borg-kondital-unit-line {
-    font-size: 0.88rem; font-weight: 800; color: #2563eb; margin-top: 2px;
-  }
-  .borg-see-inline { font-size: 0.80rem; font-weight: 700; color: #64748b; margin-left: 4px; }
-  
-  .borg-slider-container { position: relative; margin: 14px 0 4px 0; }
-  .borg-slider-track { display: flex; height: 10px; border-radius: 5px; overflow: hidden; }
-  .borg-slider-track div { flex: 1; }
-  .borg-slider-pointer {
-    position: absolute; top: -5px; width: 14px; height: 20px; background: #1e293b;
-    border: 2px solid #fff; border-radius: 4px; transform: translateX(-50%); transition: left 0.4s ease;
-    box-shadow: 0 2px 4px rgba(0,0,0,0.3);
-  }
-
-  .borg-right-stack { display: flex; flex-direction: column; gap: 10px; justify-content: space-between; }
-  .borg-subcard {
-    background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 12px;
-    padding: 14px; height: 100%; display: flex; flex-direction: column; justify-content: center;
-  }
-
-  /* Kompakt Level Knap */
-  .borg-level-btn {
-    background: #3b82f6; color: #fff; border: none; border-radius: 8px;
-    padding: 6px 16px; font-size: 0.85rem; font-weight: 800; cursor: pointer;
-    display: inline-flex; align-items: center; justify-content: center; gap: 6px;
-    box-shadow: 0 2px 4px rgba(37, 99, 235, 0.2); transition: transform 0.1s, background-color 0.2s; margin: 8px auto 0 auto; width: auto;
-  }
-  .borg-level-btn:hover { background: #2563eb; transform: translateY(-1px); }
-
-  .borg-table { width: 100%; border-collapse: collapse; font-size: 0.82rem; margin-top: 8px; }
-  .borg-table th, .borg-table td { padding: 8px 8px; text-align: left; border-bottom: 1px solid #e2e8f0; }
-  .borg-table th { background: #f1f5f9; color: #475569; font-weight: 700; }
-  .borg-table tr.highlight-row { background: #eff6ff; font-weight: bold; border-left: 4px solid #2563eb; }
-</style>
-
 <div class="full">
-<div id="borg-widget">
+<div id="borg-widget" class="mp-timer-app">
 
     <!-- INFO MODAL -->
     <div id="borg-modal" class="borg-modal-overlay borg-hidden">
@@ -291,7 +69,7 @@
 
             <!-- HØJRE: TRIN NAVN & TID -->
             <div class="borg-timer-col">
-                <span class="borg-label" style="text-transform:uppercase; letter-spacing:0.5px; color:#1d4ed8;" id="display-current-name">⚡ OPVARMNING</span>
+                <span class="borg-label" style="text-transform: uppercase; letter-spacing: 0.5px; color: var(--mp-primary-text);" id="display-current-name">⚡ OPVARMNING</span>
                 <div class="borg-timer-big-val" id="display-stage-countdown">02:00</div>
                 <div class="borg-timer-subtext">Samlet tid: <span id="display-total-time">00:00</span></div>
             </div>
@@ -306,7 +84,7 @@
     </div>
 
     <!-- INDTASTNING AF RESULTATER -->
-    <div class="borg-card" style="margin-bottom: 0; background: #fafafa;">
+    <div class="borg-card" style="margin-bottom: 0; background: var(--mc-surface, #f8fafc);">
         <div style="display:flex; gap:8px; margin-bottom: 10px;">
             <button id="btn-mode-single" type="button" class="borg-tab-btn active">En slutmåling</button>
             <button id="btn-mode-multi" type="button" class="borg-tab-btn">Flere målinger</button>
@@ -314,13 +92,13 @@
 
         <!-- SLUTMÅLING CONTAINER -->
         <div id="mode-single-container" class="borg-flex-between">
-            <span style="font-size:0.82rem; color:#475569; font-weight:600;">Opnået Watt ved Borg 15:</span>
+            <span style="font-size: 0.82rem; color: var(--mc-text-muted, #64748b); font-weight: 600;">Opnået Watt ved Borg 15:</span>
             <input type="number" id="manual-watt-input" class="borg-input" style="width:120px;" placeholder="Watt" value="">
         </div>
 
         <!-- FLERE MÅLINGER CONTAINER -->
         <div id="mode-multi-container" class="borg-hidden">
-            <table class="borg-table" style="margin-top:0; background:#fff; border:1px solid #cbd5e1; border-radius:8px; overflow:hidden;">
+            <table class="borg-table" style="margin-top: 0; background: var(--mc-surface-elevated, #ffffff); border: 1px solid var(--mc-border-strong, #cbd5e1); border-radius: 8px; overflow: hidden;">
                 <thead>
                     <tr>
                         <th style="width:20%; text-align:center;">Trin</th>
@@ -333,7 +111,7 @@
                 </tbody>
             </table>
             <div style="text-align:right; margin-top:8px;">
-                <button id="btn-add-rpe-row" type="button" style="border:1px solid #cbd5e1; background:#fff; padding:4px 10px; font-size:0.75rem; font-weight:700; border-radius:6px; cursor:pointer; color:#2563eb;">+ Tilføj trin</button>
+                <button id="btn-add-rpe-row" type="button" style="border: 1px solid var(--mc-border-strong, #cbd5e1); background: var(--mc-surface-elevated, #ffffff); padding: 4px 10px; font-size: 0.75rem; font-weight: 700; border-radius: 6px; cursor: pointer; color: var(--mp-primary-text);">+ Tilføj trin</button>
             </div>
         </div>
     </div>
@@ -353,15 +131,15 @@
             <div>
                 <div class="borg-slider-container">
                     <div class="borg-slider-track">
-                        <div style="background:#ef4444;"></div>
-                        <div style="background:#f97316;"></div>
-                        <div style="background:#facc15;"></div>
-                        <div style="background:#4ade80;"></div>
-                        <div style="background:#2563eb;"></div>
+                        <div style="background: #ef4444;"></div>
+                        <div style="background: #f97316;"></div>
+                        <div style="background: #facc15;"></div>
+                        <div style="background: #4ade80;"></div>
+                        <div style="background: var(--mp-primary);"></div>
                     </div>
                     <div id="res-slider-pointer" class="borg-slider-pointer" style="left: 0%;"></div>
                 </div>
-                <div class="borg-flex-between" style="font-size:0.7rem; font-weight:bold; color:#64748b;">
+                <div class="borg-flex-between" style="font-size: 0.7rem; font-weight: bold; color: var(--mc-text-muted, #64748b);">
                     <span>LAV</span><span>HØJ</span>
                 </div>
 
@@ -375,21 +153,21 @@
             <div class="borg-subcard">
                 <div class="borg-flex-between">
                     <div>
-                        <strong style="font-size:0.92rem; color:#1e293b; display:block;">Maksimal iltoptagelse</strong>
-                        <span style="font-size:0.75rem; color:#64748b;">VO2max (Estimeret)</span>
+                        <strong style="font-size: 0.92rem; color: var(--mc-heading, #0f172a); display: block;">Maksimal iltoptagelse</strong>
+                        <span style="font-size: 0.75rem; color: var(--mc-text-muted, #64748b);">VO2max (Estimeret)</span>
                     </div>
                     <div style="text-align:right;">
-                        <span id="res-vo2max" style="font-size:1.4rem; font-weight:900; color:#0f172a;">0.00</span>
-                        <span style="font-size:0.8rem; font-weight:bold; color:#64748b;"> L/min</span>
+                        <span id="res-vo2max" style="font-size: 1.4rem; font-weight: 900; color: var(--mc-heading, #0f172a);">0.00</span>
+                        <span style="font-size: 0.8rem; font-weight: bold; color: var(--mc-text-muted, #64748b);"> L/min</span>
                     </div>
                 </div>
             </div>
 
             <div class="borg-subcard">
-                <strong style="font-size:0.9rem; color:#1e293b; display:block; margin-bottom:4px;" id="res-formula-title">
+                <strong style="font-size: 0.9rem; color: var(--mc-heading, #0f172a); display: block; margin-bottom: 4px;" id="res-formula-title">
                     🏆 Okura & Tanaka (2001)
                 </strong>
-                <div style="font-size:0.78rem; color:#475569; line-height:1.4;" id="res-formula-desc">
+                <div style="font-size: 0.78rem; color: var(--mc-text-muted, #64748b); line-height: 1.4;" id="res-formula-desc">
                     Standardformel beregnet for raske voksne med BMI &lt; 30.
                 </div>
             </div>
@@ -398,10 +176,10 @@
     </div>
 
     <!-- NORM-TABEL -->
-    <div id="norm-table-container" class="borg-hidden" style="margin-top:14px; background:#eff6ff; border:1px solid #bfdbfe; border-radius:12px; padding:14px;">
+    <div id="norm-table-container" class="borg-hidden" style="margin-top: 14px; background: var(--mp-primary-soft); border: 1px solid var(--mp-primary-border); border-radius: 12px; padding: 14px;">
         <div class="borg-flex-between" style="margin-bottom:8px;">
-            <strong style="font-size:0.88rem; color:#1e3a8a;">📊 Konditalstabel (Normer for <span id="norm-gender-title">Mænd</span>)</strong>
-            <button id="btn-close-norm" style="border:none; background:none; color:#64748b; font-weight:bold; cursor:pointer;">✕</button>
+            <strong style="font-size: 0.88rem; color: var(--mp-primary-strong);">📊 Konditalstabel (Normer for <span id="norm-gender-title">Mænd</span>)</strong>
+            <button id="btn-close-norm" style="border: none; background: none; color: var(--mc-text-muted, #64748b); font-weight: bold; cursor: pointer;">✕</button>
         </div>
         <table class="borg-table" id="norm-table">
             <thead>
@@ -430,7 +208,7 @@
 
         <div style="margin-bottom: 12px;">
             <label class="borg-label" style="font-size:0.82rem;">1. Læs teksten højt og vurder taleevnen:</label>
-            <div id="talk-text-box" style="background:#f8fafc; border-left:4px solid #10b981; padding:8px 12px; font-style:italic; font-size:0.82rem; color:#334155; margin-bottom:6px; border-radius:4px;">
+            <div id="talk-text-box" style="background: var(--mc-surface, #f8fafc); border-left: 4px solid #10b981; padding: 8px 12px; font-style: italic; font-size: 0.82rem; color: var(--mc-text, #334155); margin-bottom: 6px; border-radius: 4px;">
                 "Solen skinner mildt over det grønne landskab. Det er en god dag til at mærke pulsen stige og lade kroppen arbejde."
             </div>
             <div class="borg-talk-eval-grid">
@@ -452,8 +230,8 @@
     <!-- LOCALSTORAGE HISTORIK -->
     <div style="margin-top: 20px;">
         <div class="borg-flex-between">
-            <strong style="font-size:0.85rem; color:#475569;">Gemte Testresultater</strong>
-            <button id="btn-clear-history" style="border:none; background:none; color:#ef4444; font-size:0.8rem; font-weight:bold; cursor:pointer;">🗑 Ryd log</button>
+            <strong style="font-size: 0.85rem; color: var(--mc-text-muted, #64748b);">Gemte Testresultater</strong>
+            <button id="btn-clear-history" style="border: none; background: none; color: #ef4444; font-size: 0.8rem; font-weight: bold; cursor: pointer;">🗑 Ryd log</button>
         </div>
         <table class="borg-table">
             <thead>
@@ -465,7 +243,7 @@
                 </tr>
             </thead>
             <tbody id="history-table-body">
-                <tr><td colspan="4" style="text-align:center; color:#94a3b8;">Ingen gemte tests endnu</td></tr>
+                <tr><td colspan="4" style="text-align: center; color: var(--mc-text-muted, #64748b);">Ingen gemte tests endnu</td></tr>
             </tbody>
         </table>
     </div>
@@ -827,15 +605,8 @@ document.addEventListener("DOMContentLoaded", function() {
 
     function playBeep(freq, duration) {
         if (!isSoundOn) return;
-        if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
-        if (audioCtx.state === 'suspended') audioCtx.resume();
-        const osc = audioCtx.createOscillator();
-        const gain = audioCtx.createGain();
-        osc.frequency.value = freq;
-        osc.connect(gain); gain.connect(audioCtx.destination);
-        osc.start();
-        gain.gain.exponentialRampToValueAtTime(0.00001, audioCtx.currentTime + duration);
-        setTimeout(() => osc.stop(), duration * 1000);
+        if (window.mpAudio) window.mpAudio.playTone(freq, duration);
+        else import('/assets/js/lib/audio.js').then((m) => m.playTone(freq, duration)).catch(() => {});
     }
 
     function fmtTime(sec) {
