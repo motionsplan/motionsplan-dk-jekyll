@@ -2,24 +2,25 @@
 layout: null
 permalink: /og-preview/
 sitemap: false
+search: false
 ---
 <!DOCTYPE html>
 <html lang="da">
 <head>
   <meta charset="utf-8">
+  <meta name="robots" content="noindex, follow">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800;900&display=swap" rel="stylesheet">
-  <meta name="robots" content="noindex, follow">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;700;800;900&display=block" rel="stylesheet">
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; }
-    
+
     html, body {
       width: 1200px;
       height: 630px;
       overflow: hidden;
       background: #ffffff;
-      font-family: 'Plus Jakarta Sans', -apple-system, sans-serif;
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
     }
 
     #og-container {
@@ -33,7 +34,7 @@ sitemap: false
       display: inline-flex;
       align-items: center;
       gap: 6px;
-      background: #10b981; /* Grøn for NY */
+      background: #10b981;
       color: #ffffff;
       font-size: 18px;
       font-weight: 800;
@@ -47,7 +48,7 @@ sitemap: false
     }
 
     .badge-pill.OPDATERET {
-      background: #2563eb; /* Blå for OPDATERET */
+      background: #2563eb;
       box-shadow: 0 2px 8px rgba(37, 99, 235, 0.3);
     }
 
@@ -62,7 +63,7 @@ sitemap: false
       flex-direction: column;
       justify-content: space-between;
       background-color: #fafbfd;
-      background-image: 
+      background-image:
         linear-gradient(to right, rgba(226, 232, 240, 0.8) 1px, transparent 1px),
         linear-gradient(to bottom, rgba(226, 232, 240, 0.8) 1px, transparent 1px);
       background-size: 32px 32px;
@@ -232,9 +233,17 @@ sitemap: false
 
     .layout-2 .right-image {
       flex: 1;
-      background-size: cover;
-      background-position: center;
+      position: relative;
+      overflow: hidden;
       z-index: 1;
+    }
+
+    .layout-2 .right-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
     }
 
     /* ============================================================
@@ -244,18 +253,28 @@ sitemap: false
       width: 1200px;
       height: 630px;
       padding: 70px;
-      background-size: cover;
-      background-position: center;
       position: relative;
+      overflow: hidden;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
+    }
+
+    .layout-3 .bg-img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      z-index: 0;
     }
 
     .layout-3::before {
       content: "";
       position: absolute;
       inset: 0;
+      z-index: 1;
       background: rgba(255, 255, 255, 0.4);
       backdrop-filter: blur(4px);
     }
@@ -312,18 +331,21 @@ sitemap: false
 
   <script>
     const params = new URLSearchParams(window.location.search);
-    
-    // Sikker dekodning af parametre (håndterer dobbelt-encoding)
+
+    // Sikker dekodning af evt. dobbelt-encodede parametre uden at bryde %3F/%26 inde i Cloudinary fetch-URL'er
     function safeDecode(val) {
       if (!val) return '';
       let decoded = val;
       try {
-        // Dekoder op til 2 gange hvis URL'en er dobbelt-encoded af 11ty
-        if (decoded.includes('%3A') || decoded.includes('%2F')) {
-          decoded = decodeURIComponent(decoded);
-        }
-        if (decoded.includes('%3A') || decoded.includes('%2F')) {
-          decoded = decodeURIComponent(decoded);
+        for (let i = 0; i < 2; i++) {
+          if (
+            !decoded.startsWith('http://') &&
+            !decoded.startsWith('https://') &&
+            !decoded.startsWith('/') &&
+            (decoded.includes('%3A') || decoded.includes('%2F'))
+          ) {
+            decoded = decodeURIComponent(decoded);
+          }
         }
       } catch (e) {
         console.error('Decode error', e);
@@ -331,26 +353,33 @@ sitemap: false
       return decoded;
     }
 
-    const title = safeDecode(params.get('title'));
-    const excerpt = safeDecode(params.get('excerpt'));
-    const authorName = safeDecode(params.get('author_name')) || 'Lars Olesen';
-    let authorImg = safeDecode(params.get('author_img'));
-    let postImg = safeDecode(params.get('post_img'));
-    let logo = safeDecode(params.get('logo')) || '/android-chrome-192x192.png';
-    const date = safeDecode(params.get('date'));
-    const badge = safeDecode(params.get('badge'));
+    function esc(str) {
+      return String(str || '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    }
+
+    const title = esc(safeDecode(params.get('title')));
+    const excerpt = esc(safeDecode(params.get('excerpt')));
+    const authorName = esc(safeDecode(params.get('author_name')) || 'Lars Olesen');
+    const authorImg = esc(safeDecode(params.get('author_img')));
+    const logo = esc(safeDecode(params.get('logo')) || '/android-chrome-192x192.png');
+    const rawPostImg = safeDecode(params.get('post_img')).trim();
+    const postImg = esc(rawPostImg || safeDecode(params.get('logo')) || '/android-chrome-192x192.png');
+    const date = esc(safeDecode(params.get('date')));
+    const rawBadge = safeDecode(params.get('badge'));
+    const badge = (rawBadge === 'NY' || rawBadge === 'OPDATERET') ? rawBadge : '';
     const layout = safeDecode(params.get('layout')) || '1';
 
-    // FALLBACK: Hvis postImg mangler/er tom, brug logoet i stedet for at lave en tom url('')
-    if (!postImg || postImg.trim() === '') {
-      postImg = logo;
+    let rawDomain = safeDecode(params.get('domain')) || 'motionsplan.dk';
+    rawDomain = rawDomain.replace(/^https?:\/\//, '').replace(/:[0-9]+/, '').replace(/\/$/, '');
+    if (rawDomain.includes('localhost') || rawDomain.includes('127.0.0.1')) {
+      rawDomain = 'motionsplan.dk';
     }
-
-    let domain = safeDecode(params.get('domain')) || 'motionsplan.dk';
-    domain = domain.replace(/^https?:\/\//, '').replace(/:[0-9]+/, '').replace(/\/$/, '');
-    if (domain.includes('localhost') || domain.includes('127.0.0.1')) {
-      domain = 'motionsplan.dk';
-    }
+    const domain = esc(rawDomain);
 
     const container = document.getElementById('og-container');
 
@@ -359,7 +388,7 @@ sitemap: false
         <div class="layout-2">
           <div class="left-panel">
             <div class="brand-header">
-              <img class="site-logo" src="${logo}" alt="" onerror="this.style.opacity='0'">
+              <img class="site-logo" src="${logo}" alt="" loading="eager" decoding="sync" onerror="this.style.opacity='0'">
               <span class="site-domain">${domain}</span>
             </div>
             <div class="middle-content">
@@ -367,23 +396,26 @@ sitemap: false
               <h1 class="title">${title}</h1>
             </div>
             <div class="author-box">
-              ${authorImg ? `<img class="avatar" src="${authorImg}" alt="" onerror="this.style.opacity='0'">` : ''}
+              ${authorImg ? `<img class="avatar" src="${authorImg}" alt="" loading="eager" decoding="sync" onerror="this.style.opacity='0'">` : ''}
               <span class="author-name">${authorName}</span>
             </div>
           </div>
-          <div class="right-image" style="background-image: url('${postImg}');"></div>
+          <div class="right-image">
+            <img src="${postImg}" alt="" loading="eager" decoding="sync" onerror="this.style.opacity='0'">
+          </div>
         </div>
       `;
     } else if (layout === '3') {
       container.innerHTML = `
-        <div class="layout-3" style="background-image: url('${postImg}');">
+        <div class="layout-3">
+          <img class="bg-img" src="${postImg}" alt="" loading="eager" decoding="sync" onerror="this.style.opacity='0'">
           <div class="content-top">
             ${badge ? `<div><span class="badge-pill ${badge}">🔥 ${badge}</span></div>` : ''}
             <h1 class="title"><span>${title}</span></h1>
           </div>
           <div class="footer-bar">
             <div class="badge">
-              <img src="${logo}" alt="" onerror="this.style.opacity='0'">
+              <img src="${logo}" alt="" loading="eager" decoding="sync" onerror="this.style.opacity='0'">
               <span>${domain}</span>
             </div>
             ${date ? `<div class="badge"><span>${date}</span></div>` : ''}
@@ -391,7 +423,6 @@ sitemap: false
         </div>
       `;
     } else {
-      // LAYOUT 1
       container.innerHTML = `
         <div class="layout-1">
           <div>
@@ -402,13 +433,13 @@ sitemap: false
           <div class="footer">
             <div class="author-box">
               <div class="avatar-wrapper">
-                <img class="avatar" src="${authorImg}" alt="" onerror="this.style.opacity='0'">
+                ${authorImg ? `<img class="avatar" src="${authorImg}" alt="" loading="eager" decoding="sync" onerror="this.style.opacity='0'">` : ''}
                 <div class="status-dot"></div>
               </div>
               <span class="author-name">${authorName}</span>
             </div>
             <div class="domain-box">
-              <img src="${logo}" alt="" onerror="this.style.opacity='0'">
+              <img src="${logo}" alt="" loading="eager" decoding="sync" onerror="this.style.opacity='0'">
               <span>${domain}</span>
             </div>
           </div>
