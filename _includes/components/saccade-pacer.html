@@ -1,12 +1,12 @@
 <!-- Digital Saccade Pacer Widget -->
-<div class="saccade-widget-container" id="saccade-container">
+<div class="saccade-widget-container mp-cog-app mp-timer-app" id="saccade-container">
   <!-- Fullscreen Ikon (Top Højre) -->
   <button id="btn-saccade-fullscreen" class="saccade-icon-btn" type="button" title="Fuld skærm" aria-label="Fuld skærm">
     <i class="fas fa-expand"></i>
   </button>
 
   <div class="saccade-header">
-    <h3>Digital Sakkade-Pacer <i class="fas fa-eye" style="margin-left:8px; color:#4fd1c5;"></i></h3>
+    <h3>Digital Sakkade-Pacer <i class="fas fa-eye" style="margin-left: 8px; color: #4fd1c5;"></i></h3>
     <p>Træn dine hurtige fokusskift. <strong>Regel nr. 1: Hold hovedet helt stille!</strong></p>
   </div>
 
@@ -75,214 +75,6 @@
   </div>
 </div>
 
-<style>
-.saccade-widget-container {
-  position: relative;
-  background: #ffffff;
-  border: 1px solid #e2e8f0;
-  border-radius: 12px;
-  padding: 1.5rem;
-  max-width: 640px;
-  margin: 2rem auto;
-  font-family: system-ui, -apple-system, sans-serif;
-  box-shadow: 0 10px 25px rgba(0,0,0,0.05);
-  box-sizing: border-box;
-}
-
-.saccade-icon-btn {
-  position: absolute;
-  top: 1.25rem;
-  right: 1.25rem;
-  background: transparent;
-  border: 1px solid #e2e8f0;
-  color: #718096;
-  width: 36px;
-  height: 36px;
-  border-radius: 8px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  cursor: pointer;
-  font-size: 1rem;
-  transition: all 0.2s ease;
-  z-index: 10;
-}
-
-.saccade-icon-btn:hover {
-  background: #edf2f7;
-  color: #2d3748;
-  border-color: #cbd5e0;
-}
-
-.saccade-header {
-  padding-right: 2.5rem;
-}
-
-.saccade-header h3 {
-  margin: 0 0 0.4rem 0 !important;
-  color: #1a202c;
-  font-size: 1.3rem;
-  display: flex;
-  align-items: center;
-}
-
-.saccade-header p {
-  font-size: 0.9rem;
-  color: #4a5568;
-  margin: 0 0 1.2rem 0 !important;
-}
-
-.saccade-controls {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
-  gap: 0.85rem;
-  align-items: end;
-  margin-bottom: 1.2rem;
-  background: #f7fafc;
-  padding: 1rem;
-  border-radius: 8px;
-  border: 1px solid #edf2f7;
-}
-
-.control-group {
-  display: flex;
-  flex-direction: column;
-  gap: 4px;
-}
-
-.control-group.btn-group {
-  grid-column: span 1;
-}
-
-.control-group label {
-  font-size: 0.75rem;
-  font-weight: 700;
-  color: #718096;
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
-}
-
-.saccade-select {
-  height: 40px;
-  padding: 0 8px;
-  border: 1px solid #cbd5e0;
-  border-radius: 6px;
-  background: #fff;
-  font-size: 0.85rem;
-  color: #2d3748;
-  cursor: pointer;
-  box-sizing: border-box;
-  width: 100%;
-}
-
-.saccade-select:focus {
-  outline: none;
-  border-color: #3182ce;
-  box-shadow: 0 0 0 2px rgba(49, 130, 206, 0.2);
-}
-
-.btn-saccade-start {
-  height: 40px;
-  width: 100%;
-  background: #3182ce;
-  color: white;
-  border: none;
-  border-radius: 6px;
-  font-weight: 700;
-  font-size: 0.9rem;
-  cursor: pointer;
-  transition: all 0.2s ease;
-  box-sizing: border-box;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
-.btn-saccade-start:hover {
-  background: #2b6cb0;
-}
-
-.btn-saccade-start.is-running {
-  background: #e53e3e;
-}
-.btn-saccade-start.is-running:hover {
-  background: #c53030;
-}
-
-.saccade-arena {
-  position: relative;
-  width: 100%;
-  height: 300px;
-  background: #1a202c;
-  border-radius: 8px;
-  overflow: hidden;
-  box-shadow: inset 0 4px 12px rgba(0,0,0,0.5);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
-.saccade-center-cross {
-  font-size: 2rem;
-  font-weight: 300;
-  color: rgba(255, 255, 255, 0.15);
-  user-select: none;
-  pointer-events: none;
-}
-
-.saccade-timer-badge {
-  position: absolute;
-  top: 12px;
-  right: 12px;
-  background: rgba(255, 255, 255, 0.1);
-  color: rgba(255, 255, 255, 0.7);
-  padding: 4px 10px;
-  border-radius: 20px;
-  font-size: 0.8rem;
-  font-weight: 700;
-  font-mono: monospace;
-  letter-spacing: 0.05em;
-  pointer-events: none;
-}
-
-.saccade-target {
-  position: absolute;
-  width: 30px;
-  height: 30px;
-  background: #4fd1c5;
-  border-radius: 50%;
-  transform: translate(-50%, -50%) scale(0);
-  opacity: 0;
-  transition: opacity 0.05s ease, transform 0.1s cubic-bezier(0.175, 0.885, 0.32, 1.275);
-  box-shadow: 0 0 18px rgba(79, 209, 197, 0.8);
-}
-
-.saccade-target.is-active {
-  transform: translate(-50%, -50%) scale(1);
-  opacity: 1;
-}
-
-.saccade-widget-container:fullscreen {
-  background: #0f172a;
-  max-width: 100vw;
-  width: 100vw;
-  height: 100vh;
-  padding: 2rem;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  border-radius: 0;
-  border: none;
-}
-
-.saccade-widget-container:fullscreen .saccade-header h3 { color: #f7fafc; }
-.saccade-widget-container:fullscreen .saccade-header p { color: #a0aec0; }
-.saccade-widget-container:fullscreen .saccade-controls { background: #1e293b; border-color: #334155; }
-.saccade-widget-container:fullscreen .control-group label { color: #94a3b8; }
-.saccade-widget-container:fullscreen .saccade-select { background: #0f172a; color: #f1f5f9; border-color: #475569; }
-.saccade-widget-container:fullscreen .saccade-icon-btn { background: #1e293b; border-color: #475569; color: #cbd5e1; }
-.saccade-widget-container:fullscreen .saccade-arena { flex: 1; height: auto; min-height: 300px; }
-</style>
 
 <script>
 document.addEventListener('DOMContentLoaded', function() {
@@ -315,22 +107,8 @@ document.addEventListener('DOMContentLoaded', function() {
 
   function playBeep() {
     if (soundSelect.value === 'off') return;
-    try {
-      if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
-      if (audioCtx.state === 'suspended') audioCtx.resume();
-      
-      const osc = audioCtx.createOscillator();
-      const gain = audioCtx.createGain();
-      osc.connect(gain);
-      gain.connect(audioCtx.destination);
-      
-      const now = audioCtx.currentTime;
-      osc.frequency.value = 800;
-      gain.gain.setValueAtTime(0.15, now);
-      gain.gain.exponentialRampToValueAtTime(0.001, now + 0.08);
-      osc.start(now);
-      osc.stop(now + 0.08);
-    } catch(e) {}
+    if (window.mpAudio) window.mpAudio.playTone(800, 0.08, { gain: 0.15 });
+    else import('/assets/js/lib/audio.js').then((m) => m.playTone(800, 0.08, { gain: 0.15 })).catch(() => {});
   }
 
   function clearTargets() {
