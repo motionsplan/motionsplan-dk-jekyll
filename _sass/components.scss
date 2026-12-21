@@ -77,13 +77,13 @@ $select-arrow-svg-dark: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http
   }
 
   .mp-table-wrapper,
-  .mp-results-container,
-  details.mp-details-table {
+  .mp-results-container
+ {
     width: 100%;
   }
 
-  table,
-  .mp-results-table {
+  table
+ {
     display: table;
     width: 100% !important;
     max-width: 100%;
@@ -112,21 +112,6 @@ $select-arrow-svg-dark: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http
     align-items: center;
     gap: 0.5rem;
     line-height: 1.2;
-  }
-
-  .mp-calc-badge {
-    display: inline-block;
-    padding: 0.25rem 0.75rem;
-    background: var(--mp-primary-soft);
-    color: var(--mp-primary-text);
-    border: 1px solid var(--mp-primary-border);
-    border-radius: var(--mc-radius-full, 9999px);
-    font-size: 0.78rem;
-    font-weight: 700;
-    margin: 0;
-    text-transform: uppercase;
-    letter-spacing: 0.05em;
-    white-space: nowrap;
   }
 
   .mp-calc-description {
@@ -158,44 +143,11 @@ $select-arrow-svg-dark: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http
   &.mp-grid-4 { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); }
 }
 
-.mp-grid-profile {
-  display: grid;
-  grid-template-columns: 2fr 1fr 1fr;
-  gap: 0.75rem;
-  margin-bottom: 0.75rem;
-
-  @media (max-width: 520px) {
-    grid-template-columns: 1fr;
-    gap: 0.5rem;
-  }
-}
-
-.mp-grid-profile-4 {
-  display: grid;
-  grid-template-columns: 1.6fr 1fr 1fr 1fr;
-  gap: 0.75rem;
-  margin-bottom: 1rem;
-  align-items: flex-end;
-
-  .mp-form-group label {
-    white-space: nowrap;
-  }
-
-  @media (max-width: 640px) {
-    grid-template-columns: 1fr 1fr;
-  }
-}
-
 .mp-full-width {
   width: 100%;
 }
 
 /* 4. FORMULAR-ELEMENTER & INPUTS */
-.mp-calc-form {
-  display: flex;
-  flex-direction: column;
-  gap: 0.85rem;
-}
 
 .mp-form-group {
   display: flex;
@@ -342,30 +294,6 @@ select.mp-form-control {
       > label {
         flex: 1 1 auto;
       }
-    }
-  }
-}
-
-.mp-toggle-stacked {
-  height: 80px !important;
-  padding: 4px !important;
-
-  .mp-toggle-btn-stacked {
-    display: flex !important;
-    flex-direction: column !important;
-    align-items: center !important;
-    justify-content: center !important;
-    gap: 4px !important;
-
-    .mp-toggle-icon {
-      font-size: 1.6rem !important;
-      line-height: 1 !important;
-    }
-
-    .mp-toggle-text {
-      font-size: 0.85rem !important;
-      font-weight: 800 !important;
-      letter-spacing: 0.02em !important;
     }
   }
 }
@@ -521,12 +449,6 @@ select.mp-form-control {
   &:hover {
     text-decoration: underline;
   }
-}
-
-.mp-btn-xs {
-  height: 28px !important;
-  font-size: 0.75rem !important;
-  padding: 0 0.5rem !important;
 }
 
 /* 7. RESULTAT-SEKTIONER & BOKSE */
@@ -791,71 +713,6 @@ select.mp-form-control {
   overflow-x: auto;
 }
 
-.mp-activity-table,
-.mp-results-table {
-  display: table;
-  width: 100%;
-  border-collapse: collapse;
-
-  th,
-  td {
-    padding: 0.45rem 0.6rem;
-    text-align: start;
-    vertical-align: middle;
-    border-bottom: 1px solid var(--mc-border, #e2e8f0);
-    font-size: 0.875rem;
-  }
-
-  th {
-    background: var(--mc-surface-muted, #f1f5f9);
-    color: var(--mc-heading, #334155);
-    font-weight: 700;
-    font-size: 0.8rem;
-    letter-spacing: 0.02em;
-  }
-
-  td {
-    color: var(--mc-text, #0f172a);
-  }
-
-  tbody tr:nth-child(even) {
-    background-color: var(--mc-surface, #f8fafc);
-  }
-
-  tbody tr:hover {
-    background-color: var(--mc-surface-muted, #f1f5f9);
-  }
-
-  .mp-input-sm {
-    height: 34px;
-    padding: 0 0.4rem;
-    font-weight: 600;
-    font-size: 0.85rem;
-    text-align: center;
-  }
-
-  .mp-input-readonly {
-    background-color: var(--mc-surface-muted, #f1f5f9);
-    color: var(--mc-text-muted, #334155);
-    border-color: var(--mc-border-strong, #cbd5e1);
-  }
-}
-
-.mp-details-table {
-  summary {
-    font-size: 0.85rem;
-    font-weight: 700;
-    color: var(--mp-primary-text);
-    cursor: pointer;
-    padding: 0.5rem 0;
-    user-select: none;
-
-    &:hover {
-      text-decoration: underline;
-    }
-  }
-}
-
 /* 10. VBT SPECIFIK STYLING (Velocity Based Training) */
 .vbt-premium-card {
   font-family: inherit;
@@ -868,19 +725,6 @@ select.mp-form-control {
     font-size: 1.35rem !important;
     font-weight: 900 !important;
     letter-spacing: -0.02em;
-  }
-}
-
-.vbt-top-grid {
-  display: grid;
-  grid-template-columns: 2.2fr 1fr;
-  gap: 1rem;
-  align-items: flex-end;
-  margin-bottom: 1.25rem;
-
-  @media (max-width: 580px) {
-    grid-template-columns: 1fr;
-    gap: 0.85rem;
   }
 }
 
@@ -1045,42 +889,6 @@ select.mp-form-control {
   }
 }
 
-.vbt-save-diskette-btn {
-  background: var(--mc-surface-muted, #f1f5f9);
-  border: 1px solid var(--mc-border, #e2e8f0);
-  color: var(--mp-primary);
-  border-radius: 8px;
-  width: 34px;
-  height: 34px;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  cursor: pointer;
-  transition: all 0.15s ease;
-  margin: 0 auto;
-
-  svg {
-    display: block;
-    width: 16px;
-    height: 16px;
-  }
-
-  &:hover {
-    background: var(--mp-primary);
-    color: #ffffff;
-    border-color: var(--mp-primary);
-    box-shadow: 0 2px 6px color-mix(in oklch, var(--mp-primary) 30%, transparent);
-  }
-
-  &:disabled {
-    opacity: 0.35;
-    cursor: not-allowed;
-    background: var(--mc-surface, #f8fafc);
-    border-color: var(--mc-border, #e2e8f0);
-    color: var(--mc-text-muted, #94a3b8);
-  }
-}
-
 /* VBT Actions & Timer */
 .vbt-action-bar {
   display: flex;
@@ -1128,36 +936,6 @@ select.mp-form-control {
   }
 }
 
-.vbt-inline-timer {
-  background: var(--mp-primary-soft);
-  border-bottom: 1px solid var(--mp-primary-border);
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: 0.45rem 0.85rem;
-  font-size: 0.825rem;
-  color: var(--mp-primary-strong);
-
-  strong {
-    font-size: 0.925rem;
-    font-weight: 900;
-    margin-inline-start: 0.2rem;
-  }
-}
-
-.vbt-btn-timer-close {
-  font-size: 0.75rem;
-  font-weight: 700;
-  color: var(--mc-text-muted, #64748b);
-  background: none;
-  border: none;
-  cursor: pointer;
-
-  &:hover {
-    color: var(--mc-heading, #0f172a);
-  }
-}
-
 /* VBT Guidance Boxes */
 .vbt-guidance-premium {
   padding: 0.75rem 1rem;
@@ -1197,124 +975,11 @@ select.mp-form-control {
     color: #166534;
   }
 
-  &.vbt-success-layout,
-  &.vbt-finished-layout {
-    justify-content: space-between;
-    align-items: center;
-    gap: 1rem;
-
-    @media (max-width: 520px) {
-      flex-direction: column;
-      align-items: stretch;
-    }
-  }
 }
 
 :root[data-theme="dark"] .vbt-guidance-premium {
   &.mp-guidance-warning { color: #fcd34d; }
   &.mp-guidance-success { color: #4ade80; }
-}
-
-.vbt-success-info {
-  display: flex;
-  align-items: center;
-  gap: 0.85rem;
-  flex: 1;
-}
-
-/* VBT Kvadratiske App-knapper */
-.vbt-square-btn-group {
-  display: flex !important;
-  gap: 0.65rem !important;
-  align-items: center !important;
-  flex-shrink: 0 !important;
-}
-
-.vbt-btn-square {
-  width: 76px !important;
-  height: 76px !important;
-  border-radius: 16px !important;
-  display: flex !important;
-  flex-direction: column !important;
-  align-items: center !important;
-  justify-content: space-between !important;
-  padding: 10px 4px 8px 4px !important;
-  cursor: pointer !important;
-  flex-shrink: 0 !important;
-  border: none !important;
-  margin: 0 !important;
-  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1) !important;
-  outline: none !important;
-  position: relative !important;
-
-  .vbt-square-icon {
-    position: static !important;
-    display: flex !important;
-    align-items: center !important;
-    justify-content: center !important;
-    margin: 0 !important;
-    padding: 0 !important;
-    line-height: 1 !important;
-    flex: 1 !important;
-
-    svg {
-      display: block !important;
-      width: 28px !important;
-      height: 28px !important;
-    }
-  }
-
-  .vbt-square-text {
-    position: static !important;
-    display: block !important;
-    font-size: 0.52rem !important;
-    font-weight: 800 !important;
-    text-transform: uppercase !important;
-    letter-spacing: 0.05em !important;
-    line-height: 1 !important;
-    margin: 0 !important;
-    padding: 0 !important;
-    white-space: nowrap !important;
-    text-align: center !important;
-  }
-
-  &.vbt-btn-finish {
-    background: #10b981 !important;
-    color: #ffffff !important;
-    box-shadow: 0 4px 12px rgba(16, 185, 129, 0.25) !important;
-
-    &:hover {
-      background: #059669 !important;
-      transform: translateY(-2px) !important;
-      box-shadow: 0 6px 16px rgba(16, 185, 129, 0.35) !important;
-    }
-  }
-
-  &.vbt-btn-download {
-    background: #2563eb !important;
-    color: #ffffff !important;
-    box-shadow: 0 4px 12px rgba(37, 99, 235, 0.25) !important;
-
-    &:hover {
-      background: #1d4ed8 !important;
-      transform: translateY(-2px) !important;
-      box-shadow: 0 6px 16px rgba(37, 99, 235, 0.35) !important;
-    }
-  }
-
-  &.vbt-btn-reopen {
-    background: var(--mc-surface-elevated, #ffffff) !important;
-    color: var(--mc-text, #334155) !important;
-    border: 1.5px solid var(--mc-border-strong, #cbd5e1) !important;
-    box-shadow: var(--mc-shadow-sm) !important;
-
-    &:hover {
-      background: var(--mc-surface-muted, #f1f5f9) !important;
-      border-color: var(--mc-accent, #0f766e) !important;
-      color: var(--mc-heading, #0f172a) !important;
-      transform: translateY(-2px) !important;
-    }
-  }
 }
 
 /* VBT Graf & 1RM Overlay */
@@ -1436,21 +1101,6 @@ select.mp-form-control {
   margin-top: 1.5rem;
   position: relative;
   text-align: start;
-
-  .mp-continuum-header {
-    display: flex;
-    justify-content: space-between;
-    align-items: baseline;
-    margin-bottom: 0.75rem;
-
-    .mp-continuum-title {
-      font-size: 0.75rem;
-      font-weight: 700;
-      color: var(--mc-text-muted, #475569);
-      text-transform: uppercase;
-      letter-spacing: 0.05em;
-    }
-  }
 
   .mp-continuum-bar-wrapper {
     position: relative;
@@ -2199,6 +1849,120 @@ select.mp-form-control {
 
 .recipe-ingredients {
   list-style-type: square;
+}
+
+/* --- Kompakt Maxpuls-beregner (_includes/calc/max-hr-inline.html) --- */
+.mp-maxpuls-compact {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.6rem 1.25rem;
+  background: var(--mc-surface, #f8fafc);
+  border: 1px solid var(--mc-border, #e2e8f0);
+  border-radius: 10px;
+  padding: 0.65rem 1rem;
+  margin: 1rem 0;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+.mp-maxpuls-compact__group {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  white-space: nowrap;
+
+  &--result {
+    gap: 0.85rem;
+  }
+}
+
+.mp-maxpuls-compact__icon {
+  font-size: 1.2rem;
+  line-height: 1;
+}
+
+.mp-maxpuls-compact__label {
+  font-size: 0.9rem;
+  font-weight: 800;
+  color: var(--mc-heading, #0f172a);
+  margin: 0;
+}
+
+.mp-maxpuls-compact__input {
+  width: 68px;
+  padding: 0.2rem 0.4rem;
+  text-align: center;
+  border: 1.5px solid var(--mc-border-strong, #cbd5e1);
+  border-radius: 8px;
+  font-weight: 900;
+  font-size: 1.15rem;
+  color: var(--mc-heading, #0f172a);
+  background: var(--mc-surface-elevated, #ffffff);
+  outline: none;
+  box-sizing: border-box;
+
+  &:focus {
+    border-color: var(--mp-primary);
+  }
+}
+
+.mp-maxpuls-compact__unit {
+  font-size: 0.85rem;
+  color: var(--mc-text-muted, #64748b);
+  font-weight: 600;
+}
+
+.mp-maxpuls-compact__note {
+  font-size: 0.75rem;
+  color: var(--mc-text-muted, #64748b);
+  font-weight: 500;
+  margin-left: 0.25rem;
+}
+
+.mp-maxpuls-compact__reading {
+  display: flex;
+  align-items: baseline;
+  gap: 0.35rem;
+}
+
+.mp-maxpuls-compact__meta {
+  font-size: 0.75rem;
+  font-weight: 800;
+  color: var(--mc-text-muted, #64748b);
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.mp-maxpuls-compact__value {
+  font-size: 1.15rem;
+  font-weight: 900;
+  color: var(--mp-primary-text);
+  line-height: 1;
+}
+
+.mp-maxpuls-compact__bpm {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--mp-primary-text);
+}
+
+.mp-maxpuls-compact__sep {
+  color: var(--mc-border-strong, #cbd5e1);
+  font-weight: 300;
+}
+
+.mp-maxpuls-compact__link {
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--mc-text-muted, #64748b);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  transition: color 0.15s ease;
+
+  &:hover {
+    color: var(--mp-primary);
+  }
 }
 
 /* Importerer automatisk de udtrukne beregner-specifikke moduler (0 ændringer i main.scss) */

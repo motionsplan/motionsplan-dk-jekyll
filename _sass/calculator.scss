@@ -122,11 +122,6 @@ meter {
   overflow: hidden;
 }
 
-.meter-overlay-text {
-  margin: auto;
-  text-align: center;
-  color: var(--mc-text, #1e293b);
-}
 
 meter::-webkit-meter-bar {
   height: 24px;

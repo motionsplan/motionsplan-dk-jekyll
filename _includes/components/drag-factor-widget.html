@@ -1,28 +1,28 @@
 <!-- _includes/calc/rowing-drag-factor.html -->
 
-<div class="mp-calc-card vbt-premium-card mp-u-mx-auto" data-calculator="rowing-drag-factor" style="max-width: 600px;">
+<div class="mp-calc-card vbt-premium-card" data-calculator="rowing-drag-factor" data-inline-init="true" style="max-width: 600px; margin: 0 auto;">
 
   <!-- Header -->
-  <div class="mp-calc-header mp-u-border-b-2 mp-u-mb-4 mp-u-flex mp-u-justify-between mp-u-items-start" style="padding-bottom: 0.75rem;">
+  <div class="mp-calc-header" style="border-bottom: 2px solid var(--mc-border, #e2e8f0); padding-bottom: 0.75rem; margin-bottom: 1rem; display: flex; justify-content: space-between; align-items: flex-start;">
     <div>
       <h3 class="mp-calc-title" style="margin: 0 0 2px 0;">💨 Drag Factor Anbefaler</h3>
-      <p class="mp-u-m-0 mp-u-text-sm mp-u-text-muted mp-u-font-medium">
+      <p style="margin: 0; font-size: 0.825rem; color: var(--mc-text-muted, #64748b); font-weight: 500;">
         Find din optimale modstand (Drag Factor) ud fra køn, vægtklasse og bådtype.
       </p>
     </div>
     <div data-html2canvas-ignore="true">
-      <img class="mp-u-w-36 mp-u-h-36 mp-u-obj-contain mp-u-rounded" src="/assets/images/logo-40x40.png" alt="Motionsplan.dk">
+      <img src="/assets/images/logo-40x40.png" alt="Motionsplan.dk" style="width: 36px; height: 36px; object-fit: contain; border-radius: 6px;">
     </div>
   </div>
 
   <!-- 1. INPUTS -->
-  <div class="mp-u-bg-surface mp-u-border mp-u-rounded-xl mp-u-mb-5" style="padding: 0.95rem;">
+  <div style="background: var(--mc-surface, #f8fafc); border: 1px solid var(--mc-border, #e2e8f0); border-radius: 12px; padding: 0.95rem; margin-bottom: 1.25rem;">
     <div class="mp-df-flex-grid">
       
       <!-- Køn -->
       <div class="mp-df-field">
-        <label class="mp-u-text-xs mp-u-font-extrabold mp-u-text-heading mp-u-block mp-u-mb-1">Køn</label>
-        <select class="mp-df-input js-df-gender mp-u-text-left" style="padding-left: 10px;">
+        <label style="font-size: 0.725rem; font-weight: 800; color: var(--mc-heading, #0f172a); display: block; margin-bottom: 0.25rem;">Køn</label>
+        <select class="mp-df-input js-df-gender" style="text-align: left; padding-left: 10px;">
           <option value="male" selected>Mand</option>
           <option value="female">Kvinde</option>
         </select>
@@ -30,14 +30,14 @@
 
       <!-- Vægt -->
       <div class="mp-df-field">
-        <label class="mp-u-text-xs mp-u-font-extrabold mp-u-text-heading mp-u-block mp-u-mb-1">Vægt (kg)</label>
+        <label style="font-size: 0.725rem; font-weight: 800; color: var(--mc-heading, #0f172a); display: block; margin-bottom: 0.25rem;">Vægt (kg)</label>
         <input type="number" class="mp-df-input js-df-weight" min="40" max="150" placeholder="75" value="75">
       </div>
 
       <!-- Bådtype / Mål -->
       <div class="mp-df-field" style="flex: 1 1 200px;">
-        <label class="mp-u-text-xs mp-u-font-extrabold mp-u-text-heading mp-u-block mp-u-mb-1">Træningsmål / Bådtype</label>
-        <select class="mp-df-input js-df-boat mp-u-text-left" style="padding-left: 10px;">
+        <label style="font-size: 0.725rem; font-weight: 800; color: var(--mc-heading, #0f172a); display: block; margin-bottom: 0.25rem;">Træningsmål / Bådtype</label>
+        <select class="mp-df-input js-df-boat" style="text-align: left; padding-left: 10px;">
           <option value="standard" selected>Standard (2k test / Allround)</option>
           <option value="heavy">Tung Båd (Single sculler / 1x)</option>
           <option value="light">Hurtig Båd (Otter / 8+)</option>
@@ -47,23 +47,23 @@
     </div>
 
     <!-- Info om vægtklasse -->
-    <div class="mp-u-mt-2 mp-u-text-xs-sm mp-u-font-bold mp-u-text-muted mp-u-text-right">
-      Vægtklasse: <span class="js-df-weight-class mp-u-text-primary">Sværvægt</span>
+    <div style="margin-top: 0.5rem; font-size: 0.7rem; font-weight: 700; color: var(--mc-text-muted, #64748b); text-align: right;">
+      Vægtklasse: <span class="js-df-weight-class" style="color: var(--mp-primary-text);">Sværvægt</span>
     </div>
   </div>
 
   <!-- 2. RESULTAT -->
-  <div class="mp-u-rounded-xl mp-u-text-center" style="background: var(--mp-primary-soft); border: 1.5px solid var(--mp-primary-border); padding: 1.25rem 1rem;">
-    <div class="mp-u-uppercase mp-u-tracking-wide mp-u-text-xs mp-u-text-primary mp-u-font-extrabold mp-u-mb-1">
+  <div style="background: var(--mp-primary-soft); border: 1.5px solid var(--mp-primary-border); border-radius: 12px; padding: 1.25rem 1rem; text-align: center;">
+    <div style="text-transform: uppercase; letter-spacing: 0.05em; font-size: 0.725rem; color: var(--mp-primary-text); font-weight: 800; margin-bottom: 0.25rem;">
       Din Anbefalede Drag Factor
     </div>
     
-    <div class="mp-u-flex mp-u-justify-center" style="align-items: baseline; gap: 0.3rem;">
-      <span class="js-df-result-range mp-u-font-black mp-u-text-primary-strong mp-u-leading-none" style="font-size: 3.5rem;">125 - 135</span>
+    <div style="display: flex; align-items: baseline; justify-content: center; gap: 0.3rem;">
+      <span class="js-df-result-range" style="font-size: 3.5rem; font-weight: 900; color: var(--mp-primary-strong); line-height: 1;">125 - 135</span>
     </div>
 
-    <div class="mp-u-text-sm-xs mp-u-font-bold mp-u-mt-1" style="color: #3b82f6;">
-      Svarer cirka til niveau <strong class="js-df-damper-est mp-u-text-heading">4 - 5</strong> på luftspjældet
+    <div style="font-size: 0.8rem; font-weight: 700; color: #3b82f6; margin-top: 4px;">
+      Svarer cirka til niveau <strong class="js-df-damper-est" style="color: var(--mc-heading, #0f172a);">4 - 5</strong> på luftspjældet
     </div>
 
     <!-- Visuel Damper Graf -->
@@ -82,16 +82,16 @@
       <div class="mp-df-damper-handle js-df-damper-handle" style="left: 40%;"></div>
     </div>
 
-    <div class="mp-u-text-2xs mp-u-text-muted mp-u-font-semibold">
+    <div style="font-size: 0.65rem; color: var(--mc-text-muted, #64748b); font-weight: 600;">
       *Bemærk: Den præcise indstilling (1-10) afhænger af, hvor støvet maskinens svinghjul er indvendigt, samt højden over havets overflade. Brug altid skærmen (PM5) til at ramme det rigtige tal.
     </div>
   </div>
 
   <!-- 3. GUIDE TIL PM5 -->
   <div class="mp-df-pm5-guide">
-    <div class="mp-u-flex mp-u-items-center mp-u-gap-2 mp-u-mb-1">
-      <span class="mp-u-text-xl">🖥️</span>
-      <strong class="mp-u-text-sm mp-u-uppercase">Sådan ser du Drag Factor på skærmen</strong>
+    <div style="display: flex; align-items: center; gap: 8px; margin-bottom: 4px;">
+      <span style="font-size: 1.2rem;">🖥️</span>
+      <strong style="font-size: 0.85rem; text-transform: uppercase;">Sådan ser du Drag Factor på skærmen</strong>
     </div>
     <ol>
       <li>Tryk på <strong>Menu</strong> for at tænde PM5-skærmen.</li>

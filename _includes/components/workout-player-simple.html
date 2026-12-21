@@ -84,9 +84,9 @@
         <span class="wp-counter">Slut</span>
       </div>
       <div class="wp-center-content">
-        <div class="mp-u-mb-15" style="font-size: 2.2em;">🎉</div>
+        <div style="font-size: 2.2em; margin-bottom: 6px;">🎉</div>
         <div class="wp-exercise-name" style="color: #4ade80;">Programmet gennemført!</div>
-        <div class="wp-status-msg mp-u-mt-2" style="color: #cbd5e1;">Godt gået! Du gennemførte hele programmet.</div>
+        <div class="wp-status-msg" style="color: #cbd5e1; margin-top: 8px;">Godt gået! Du gennemførte hele programmet.</div>
       </div>
       <div class="wp-next-preview">Klar til træning eller kamp!</div>
     </div>
@@ -536,7 +536,7 @@ const WorkoutPlayer_{{ program_key }} = (function() {
 
       if (item.cat !== lastCat) {
         lastCat = item.cat;
-        html += `<div style="font-weight: 800; color: ${theme.main}; margin-top: 12px; margin-bottom: 6px; font-size: 0.85em; text-transform: uppercase; letter-spacing: 0.5px;">${item.cat}</div>`;
+        html += `<div style="font-weight: 800; color: ${theme.main}; margin-top: 12px; margin-bottom: 6px; font-size: 0.85em; text-transform: uppercase; letter-spacing:0.5px;">${item.cat}</div>`;
       }
 
       const isActive = idx === currentIndex && playerState === 2;
@@ -580,7 +580,7 @@ const WorkoutPlayer_{{ program_key }} = (function() {
 </script>
 
 {% else %}
-<div class="mp-u-p-3 mp-u-rounded-md mp-u-text-base-sm" style="background: var(--mp-danger-soft); border: 1px solid var(--mp-danger-border); color: var(--mp-danger-text); margin: 15px 0;">
+<div style="background: var(--mp-danger-soft); border: 1px solid var(--mp-danger-border); color: var(--mp-danger-text); padding: 12px; border-radius: 8px; font-size: 0.9em; margin: 15px 0;">
   <strong>Fejl i opvarmningsafspiller:</strong> Kunne ikke finde træningsdata for <code>{{ program_key }}</code> i mappen <code>_data/workouts/{{ program_key }}.json</code>.
 </div>
 {% endif %}

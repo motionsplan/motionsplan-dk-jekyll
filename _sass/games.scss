@@ -2665,7 +2665,7 @@ body.mp-duel-active nav {
 }
 
 .mp-divider-close-btn {
-  background: color-mix(in oklch, var(--mc-surface-elevated, var(--mc-surface-elevated, #ffffff)) 94%, transparent);
+  background: color-mix(in oklch, var(--mc-surface-elevated, #ffffff) 94%, transparent);
   color: #e2e8f0;
   border: 1px solid rgba(255, 255, 255, 0.15);
   border-radius: 6px;
@@ -2784,7 +2784,7 @@ body.mp-duel-active nav {
 .mp-zone-overlay {
   position: absolute;
   inset: 0;
-  background: color-mix(in oklch, var(--mc-surface-elevated, var(--mc-surface-elevated, #ffffff)) 94%, transparent);
+  background: color-mix(in oklch, var(--mc-surface-elevated, #ffffff) 94%, transparent);
   z-index: 20;
   display: flex;
   flex-direction: column;

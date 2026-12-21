@@ -17,9 +17,9 @@
     <div id="bbs-items-area"></div>
 
     <!-- Wizard Navigation buttons -->
-    <div class="mp-u-flex mp-u-justify-between" id="bbs-wizard-nav" style="margin-top: 16px;">
+    <div id="bbs-wizard-nav" style="display: flex; justify-content: space-between; margin-top: 16px;">
       <button class="bbs-btn bbs-btn-outline" id="bbs-prev-btn" onclick="bbsPrevStep()">← Forrige</button>
-      <span class="mp-u-font-semibold" id="bbs-step-counter" style="align-self: center; color: var(--bbs-muted);"></span>
+      <span id="bbs-step-counter" style="align-self: center; font-weight: 600; color: var(--bbs-muted);"></span>
       <button class="bbs-btn bbs-btn-primary" id="bbs-next-btn" onclick="bbsNextStep()">Næste →</button>
     </div>
 
@@ -28,7 +28,7 @@
       <div>Samlet Bergs Balance Score:</div>
       <div class="bbs-score-val"><span id="bbs-total-score">0</span> / 56</div>
       <div id="bbs-risk-badge" class="bbs-badge badge-high">Besvaret: 0 / 14 opgaver</div>
-      <p class="mp-u-text-sm-lg" id="bbs-clinical-note" style="color: var(--bbs-muted); margin-top: 10px;"></p>
+      <p id="bbs-clinical-note" style="font-size: 0.88rem; color: var(--bbs-muted); margin-top: 10px;"></p>
 
       <div class="bbs-btn-group">
         <button class="bbs-btn bbs-btn-primary" onclick="bbsCopyText()">📋 Kopier til Journal</button>
@@ -52,7 +52,7 @@
         </tr>
       </thead>
       <tbody id="bbs-history-body">
-        <tr><td class="mp-u-text-center" colspan="4" style="color: var(--bbs-muted);">Ingen gemte målinger endnu.</td></tr>
+        <tr><td colspan="4" style="color: var(--bbs-muted); text-align: center;">Ingen gemte målinger endnu.</td></tr>
       </tbody>
     </table>
   </div>
@@ -301,7 +301,7 @@
         <td>${run.time}</td>
         <td><strong>${run.score} / 56</strong></td>
         <td>${status}</td>
-        <td><button class="bbs-btn bbs-btn-outline" style="padding: 4px 8px; font-size: 0.8rem;" onclick="bbsRecallRun(${run.id})">Genkald</button></td>
+        <td><button class="bbs-btn bbs-btn-outline" style="padding:4px 8px; font-size:0.8rem;" onclick="bbsRecallRun(${run.id})">Genkald</button></td>
       `;
       tbody.appendChild(tr);
     });

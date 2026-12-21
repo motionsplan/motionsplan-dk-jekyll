@@ -4,8 +4,7 @@
 
 .page__signup form,
 .page__signup fieldset,
-.page__signup #mc_embed_signup,
-.page__signup .mc_embed_signup_scroll {
+.page__signup #mc_embed_signup {
   background: transparent !important;
   border: none !important;
   padding: 0 !important;
@@ -85,4 +84,16 @@
     flex-direction: column;
     align-items: stretch;
   }
+}
+
+.page__signup .signup__sr-only,
+.page__signup .signup__honeypot {
+  position: absolute;
+  left: -5000px;
+}
+
+.sender-form-field {
+  display: flex;
+  justify-content: center;
+  text-align: left;
 }

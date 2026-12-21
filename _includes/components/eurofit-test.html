@@ -3,7 +3,7 @@
   <div class="euro-header"><h3 class="euro-main-title">Eurofit Testbatteri</h3></div>
 
   <div class="euro-setup-card">
-    <div class="mp-u-grid mp-u-gap-3" style="grid-template-columns: 1.2fr 1fr;">
+    <div style="display:grid; grid-template-columns: 1.2fr 1fr; gap:12px;">
       <div>
         <label class="euro-label">Køn</label>
         <div class="euro-toggle-group">
@@ -130,20 +130,20 @@
 
   <div class="euro-results-wrapper">
     <div class="euro-results-text">
-      <div class="mp-u-text-sm-xs mp-u-uppercase mp-u-font-bold mp-u-text-muted">Fysiologisk Profil</div>
-      <div class="mp-u-font-extrabold mp-u-mt-1" style="font-size: 1.15rem;" id="euro-summary-text">Udfyld testfelterne ovenfor</div>
+      <div style="font-size: 0.8rem; text-transform: uppercase; font-weight: 700; color: var(--mc-text-muted, #64748b);">Fysiologisk Profil</div>
+      <div style="font-size:1.15rem; font-weight:800; margin-top:4px;" id="euro-summary-text">Udfyld testfelterne ovenfor</div>
       <div class="euro-score-val" id="euro-score-count">0 / 9</div>
-      <div class="mp-u-text-xs mp-u-text-muted mp-u-mt-1">Gennemførte deltests</div>
+      <div style="font-size: 0.75rem; color: var(--mc-text-muted, #64748b); margin-top: 4px;">Gennemførte deltests</div>
       <button type="button" class="euro-clear-btn" onclick="clearAllData()">Ryd alle gemte data</button>
     </div>
     
-    <div class="mp-u-flex mp-u-flex-col mp-u-items-center mp-u-w-full" style="max-width: 320px;">
+    <div style="display:flex; flex-direction:column; align-items:center; width:100%; max-width:320px;">
       <div class="euro-radar-container">
         <svg id="radar-svg" viewBox="0 0 340 340"></svg>
       </div>
       <div class="euro-radar-legend">
-        <div class="euro-legend-item"><div class="euro-legend-color mp-u-bg-seg-red"></div> Din Profil</div>
-        <div class="euro-legend-item"><div class="euro-legend-color mp-u-bg-seg-emerald"></div> Eurofit Gennemsnit</div>
+        <div class="euro-legend-item"><div class="euro-legend-color" style="background: #ef4444;"></div> Din Profil</div>
+        <div class="euro-legend-item"><div class="euro-legend-color" style="background: #10b981;"></div> Eurofit Gennemsnit</div>
       </div>
     </div>
   </div>

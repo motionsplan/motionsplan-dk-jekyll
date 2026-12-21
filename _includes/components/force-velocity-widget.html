@@ -11,30 +11,30 @@
                 <div class="control-group">
                     <label>
                         <span>Maksimal Kraft ($F_0$ / 1RM)</span>
-                        <b id="val-f0" style="color: var(--force-color);">2000 N</b>
+                        <b id="val-f0" style="color:var(--force-color)">2000 N</b>
                     </label>
                     <input type="range" id="input-f0" min="800" max="4000" value="2000" step="50">
-                    <small class="mp-u-text-xs" style="color: var(--widget-muted);">Isometrisk max / tungeste løft (0 m/s)</small>
+                    <small style="color:var(--widget-muted); font-size:0.72rem;">Isometrisk max / tungeste løft (0 m/s)</small>
                 </div>
 
-                <div class="control-group mp-u-mt-3">
+                <div class="control-group" style="margin-top:12px;">
                     <label>
                         <span>Maksimal Hastighed ($V_0$)</span>
-                        <b id="val-v0" style="color: var(--force-color);">2.5 m/s</b>
+                        <b id="val-v0" style="color:var(--force-color)">2.5 m/s</b>
                     </label>
                     <input type="range" id="input-v0" min="1.0" max="5.0" value="2.5" step="0.1">
-                    <small class="mp-u-text-xs" style="color: var(--widget-muted);">Max sammentrækningsfart helt uden modstand (0 N)</small>
+                    <small style="color:var(--widget-muted); font-size:0.72rem;">Max sammentrækningsfart helt uden modstand (0 N)</small>
                 </div>
             </div>
 
             <div>
-                <label class="mp-u-text-sm mp-u-font-semibold mp-u-block mp-u-mb-15">Hurtig Vælg Atlet-type:</label>
+                <label style="font-size:0.85rem; font-weight:600; display:block; margin-bottom:6px;">Hurtig Vælg Atlet-type:</label>
                 <div class="preset-btns">
-                    <button class="btn-preset" onclick="setFVPreset(3200, 1.8)">🏋️ Stærk / Tung<br><small class="mp-u-font-normal" style="opacity: 0.8;">Høj $F_0$, lav $V_0$</small></button>
-                    <button class="btn-preset" onclick="setFVPreset(2000, 2.5)">⚖️ Balanceret<br><small class="mp-u-font-normal" style="opacity: 0.8;">Allround atlet</small></button>
-                    <button class="btn-preset" onclick="setFVPreset(1200, 4.2)">🏃 Hurtig / Sprint<br><small class="mp-u-font-normal" style="opacity: 0.8;">Lav $F_0$, høj $V_0$</small></button>
+                    <button class="btn-preset" onclick="setFVPreset(3200, 1.8)">🏋️ Stærk / Tung<br><small style="font-weight:normal; opacity:0.8;">Høj $F_0$, lav $V_0$</small></button>
+                    <button class="btn-preset" onclick="setFVPreset(2000, 2.5)">⚖️ Balanceret<br><small style="font-weight:normal; opacity:0.8;">Allround atlet</small></button>
+                    <button class="btn-preset" onclick="setFVPreset(1200, 4.2)">🏃 Hurtig / Sprint<br><small style="font-weight:normal; opacity:0.8;">Lav $F_0$, høj $V_0$</small></button>
                 </div>
-                <small class="mp-u-block mp-u-text-xs" style="margin-top: 10px; color: var(--widget-muted);">
+                <small style="display:block; margin-top:10px; color:var(--widget-muted); font-size:0.72rem;">
                     💡 Prøv at skifte mellem atlet-typerne og se, hvordan toppen for den orange power-kurve flytter sig!
                 </small>
             </div>
@@ -44,22 +44,22 @@
     <!-- 2. NØGLETAL OG FORKLARING -->
     <div class="card">
         <h2>2. Hvor Ligger Maksimal Effekt ($P_{max}$)?</h2>
-        <div class="stats-grid" style="margin-bottom: 14px;">
+        <div class="stats-grid" style="margin-bottom:14px;">
             <div class="stat-box">
                 <small>Max Effekt ($P_{max}$)</small>
-                <span id="stat-pmax" style="color: var(--power-color);">0 W</span>
+                <span id="stat-pmax" style="color:var(--power-color)">0 W</span>
             </div>
             <div class="stat-box">
                 <small>Optimal Belastning ($F_{opt}$)</small>
-                <span id="stat-fopt" style="color: var(--force-color);">0 N</span>
+                <span id="stat-fopt" style="color:var(--force-color)">0 N</span>
             </div>
             <div class="stat-box">
                 <small>% af Max Kraft ($F_0$)</small>
-                <span id="stat-fopt-pct" style="color: var(--accent-green);">~31%</span>
+                <span id="stat-fopt-pct" style="color:var(--accent-green)">~31%</span>
             </div>
             <div class="stat-box">
                 <small>Optimal Fart ($V_{opt}$)</small>
-                <span id="stat-vopt" style="color: var(--accent-green);">0 m/s</span>
+                <span id="stat-vopt" style="color:var(--accent-green)">0 m/s</span>
             </div>
         </div>
 

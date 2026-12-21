@@ -10,7 +10,7 @@
       <button class="modal-close-btn" type="button" aria-label="Luk modal">✖</button>
     </div>
     <div class="modal-body">
-      <p class="mp-u-text-sm mp-u-leading-normal mp-u-text-body">
+      <p style="font-size: 0.85rem; line-height: 1.5; color: var(--mc-text, #334155);">
         <strong>TESTENS OPBYGNING:</strong><br>
         1. Vælg <strong>Gang (max)</strong>, <strong>Gang (mod)</strong> eller <strong>Løb</strong>.<br>
         2. Hastigheden holdes helt fast under hele testen ($5{,}3 \text{ km/t}$ for gang, $8{,}0 \text{ km/t}$ for løb)[cite: 2].<br>
@@ -18,11 +18,11 @@
         4. <em>Modificeret Balke:</em> Submaksimal test, der afbrydes ved <strong>85 % af din maksimale hjertefrekvens</strong>[cite: 2].
       </p>
 
-      <div class="mp-u-text-sm-lg mp-u-font-extrabold mp-u-text-heading" style="margin: 14px 0 6px 0;">Beregningsformler</div>
-      <ul class="mp-u-text-body mp-u-bg-surface mp-u-rounded mp-u-border mp-u-m-0" style="font-size: 0.82rem; padding: 10px 10px 10px 25px;">
-        <li class="mp-u-mb-1"><strong>Gang (Mand):</strong> $\text{VO}_2\max = 14{,}99 + (1{,}444 \cdot T)$ <small>(Pollock et al. 1976)</small>[cite: 2]</li>
-        <li class="mp-u-mb-1"><strong>Gang (Kvinde):</strong> $\text{VO}_2\max = 5{,}22 + (1{,}38 \cdot T)$ <small>(Pollock et al. 1982)</small>[cite: 2]</li>
-        <li class="mp-u-mb-1"><strong>Gang (Modificeret 85%):</strong> Ekstrapoleret $T_{est} = \frac{T}{0{,}85}$ anvendt i Pollock-ligningen[cite: 2].</li>
+      <div style="font-size: 0.88rem; font-weight: 800; color: var(--mc-heading, #0f172a); margin: 14px 0 6px 0;">Beregningsformler</div>
+      <ul style="font-size: 0.82rem; color: var(--mc-text, #334155); background: var(--mc-surface, #f8fafc); padding: 10px 10px 10px 25px; border-radius: 6px; border: 1px solid var(--mc-border, #e2e8f0); margin: 0;">
+        <li style="margin-bottom: 4px;"><strong>Gang (Mand):</strong> $\text{VO}_2\max = 14{,}99 + (1{,}444 \cdot T)$ <small>(Pollock et al. 1976)</small>[cite: 2]</li>
+        <li style="margin-bottom: 4px;"><strong>Gang (Kvinde):</strong> $\text{VO}_2\max = 5{,}22 + (1{,}38 \cdot T)$ <small>(Pollock et al. 1982)</small>[cite: 2]</li>
+        <li style="margin-bottom: 4px;"><strong>Gang (Modificeret 85%):</strong> Ekstrapoleret $T_{est} = \frac{T}{0{,}85}$ anvendt i Pollock-ligningen[cite: 2].</li>
         <li><strong>Løb (8,0 km/t):</strong> $\text{VO}_2\max = 30{,}17 + (1{,}20 \cdot T)$ <small>(ACSM Running Ligning)</small>[cite: 2]</li>
       </ul>
     </div>
@@ -135,7 +135,7 @@
       </div>
 
       <div class="stage-progress-wrapper" title="Resttid på nuværende trin">
-        <div class="stage-progress-fill mp-u-w-full" id="current-stage-fill"></div>
+        <div class="stage-progress-fill" id="current-stage-fill" style="width: 100%;"></div>
       </div>
     </div>
 
@@ -159,7 +159,7 @@
       <div class="vo2-value-main" id="res-vo2max-val">-</div>
       <div class="vo2-unit">ml/kg/min</div>
       
-      <div class="mp-u-mt-1">
+      <div style="margin-top: 4px;">
         <span class="fitness-eval-badge" id="res-fitness-badge">Mangler data</span>
       </div>
 
@@ -195,7 +195,7 @@
         </tr>
       </thead>
       <tbody class="log-tbody">
-        <tr class="empty-row"><td class="mp-u-text-muted" colspan="5">Ingen gemte test endnu</td></tr>
+        <tr class="empty-row"><td colspan="5" style="color: var(--mc-text-muted, #64748b);">Ingen gemte test endnu</td></tr>
       </tbody>
     </table>
   </div>
@@ -719,10 +719,10 @@ document.addEventListener("DOMContentLoaded", function() {
       const tr = document.createElement("tr");
       tr.innerHTML = `
         <td>${item.date}</td>
-        <td><span style="font-weight: 700;">${item.type}</span></td>
+        <td><span style="font-weight:700;">${item.type}</span></td>
         <td><strong>${item.time}</strong></td>
-        <td><strong style="color: #16a34a;">${item.vo2}</strong></td>
-        <td><span style="color: #2563eb; font-weight: 800;">${item.load}</span></td>
+        <td><strong style="color:#16a34a;">${item.vo2}</strong></td>
+        <td><span style="color:#2563eb; font-weight:800;">${item.load}</span></td>
       `;
       logTbody.appendChild(tr);
     });

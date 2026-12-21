@@ -6,32 +6,27 @@
 {% assign button = site.signup.cta_class | default: "danger" %}
 
 {% if signup_url %}
-
 <!-- Begin Mailchimp Signup Form -->
 <aside class="page__signup">
     <form
         action="{{ signup_url | absolute_url }}"
         method="post" id="mc-embedded-subscribe-form" name="mc-embedded-subscribe-form" target="_blank">
         <fieldset>
-            {% comment %} 
-              Mailchimp-logoet er fjernet for at undgå banner-blindhed og reklamestøj.
-              Hvis du vil have dit eget motionsplan-logo eller billede ind senere, kan du gøre det her.
-            {% endcomment %}
             <div>
                 <p class="signup__title">{{ title }}</p>
                 <p>{{ excerpt }}</p>
                 <div class="form-inline">
-                    <label for="mce-EMAIL" style="position: absolute; left: -5000px;" aria-hidden="true">Email Address <span class="asterisk">*</span></label>
+                    <label for="mce-EMAIL" class="signup__sr-only" aria-hidden="true">Email Address <span class="asterisk">*</span></label>
                     <input type="email" placeholder="Indtast din e-mail" name="EMAIL" class="input-medium email" id="mce-EMAIL" required>
                     <input type="submit" value="{{ submit }}" name="subscribe" id="mc-embedded-subscribe" class="btn btn--{{ button }} btn--medium">
                 </div>
-                <p class="signup__microcopy mp-u-mt-2" style="font-size: 0.8em; opacity: 0.75;">
+                <p class="signup__microcopy">
                     🔒 100% spam-fri. Du kan altid afmelde dig igen.
                 </p>
             </div>
 
             <!-- real people should not fill this in and expect good things - do not remove this or risk form bot signups-->
-            <div style="position: absolute; left: -5000px;" aria-hidden="true">
+            <div class="signup__honeypot" aria-hidden="true">
                 <input type="text" name="{{ mailchimp_recaptcha }}" tabindex="-1" value="">
             </div>
         </fieldset>

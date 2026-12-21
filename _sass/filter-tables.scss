@@ -55,12 +55,6 @@ table#muscles .joint {
   gap: 12px;
 }
 
-#euro-norm-widget .euro-norm-title {
-  font-size: 1.1rem;
-  font-weight: 900;
-  margin: 0;
-  color: var(--mc-heading, #0f172a);
-}
 
 #euro-norm-widget .euro-norm-controls {
   display: flex;
@@ -625,4 +619,8 @@ table#muscles .joint {
   .test-table-widget .test-search-bar { flex-direction: column; }
   .test-table-widget .filter-category-select { width: 100%; }
   .test-table-widget .toggle-table-btn { width: 100%; justify-content: center; }
+}
+
+.met-table-search {
+  margin-bottom: 1rem;
 }

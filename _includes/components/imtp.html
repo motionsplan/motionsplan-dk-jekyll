@@ -10,7 +10,7 @@
       <button class="modal-close-btn" type="button" aria-label="Luk modal">✖</button>
     </div>
     <div class="modal-body">
-      <p class="mp-u-text-sm mp-u-leading-normal mp-u-text-body">
+      <p style="font-size: 0.85rem; line-height: 1.5; color: var(--mc-text, #334155);">
         <strong>SÅDAN BRUGER DU MODULET:</strong><br>
         1. Træk din <code>.acp</code> eller <code>.acp2</code> fil direkte ind et vilkårligt sted på widgetten.<br>
         2. Modulet udlæser automatisk kropsvægt fra filen eller profilen (eller du kan indtaste den manuelt).<br>
@@ -134,7 +134,7 @@
       <button type="button" class="btn btn--save-result" id="btn-save-imtp-test">Gem i log</button>
       <button type="button" class="btn btn--screenshot btn-take-screenshot">Tag et billede</button>
     </div>
-    <div class="save-status-msg" id="save-status-msg" style="display: none;"></div>
+    <div class="save-status-msg" id="save-status-msg" style="display:none;"></div>
 
   </div> <!-- SLUT PÅ INTERAKTIV ZONE -->
 
@@ -155,11 +155,11 @@
           <th>RFD 200ms</th>
           <th>Impuls 100ms</th>
           <th>Impuls 200ms</th>
-          <th class="mp-u-w-32"></th>
+          <th style="width: 32px;"></th>
         </tr>
       </thead>
       <tbody class="log-tbody">
-        <tr class="empty-row"><td class="mp-u-text-muted" colspan="9">Ingen gemte målinger endnu</td></tr>
+        <tr class="empty-row"><td colspan="9" style="color: var(--mc-text-muted, #64748b);">Ingen gemte målinger endnu</td></tr>
       </tbody>
     </table>
   </div>
@@ -615,7 +615,7 @@ const SA = StorageAdapterModule || window.StorageAdapter;
           <td><strong>${item.peakForce}</strong></td>
           <td>${item.relForce}</td>
           <td>${item.timeTo80}</td>
-          <td><span style="color: #1c7ed6; font-weight: 800;">${item.rfd100}</span></td>
+          <td><span style="color:#1c7ed6; font-weight:800;">${item.rfd100}</span></td>
           <td>${item.rfd200}</td>
           <td>${item.impulse100}</td>
           <td>${item.impulse200}</td>

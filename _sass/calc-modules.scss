@@ -1129,12 +1129,6 @@
   font-variant-numeric: tabular-nums;
 }
 
-.mp-absi-res-unit {
-  font-size: 0.8rem;
-  font-weight: 700;
-  color: var(--mp-primary-text);
-}
-
 .mp-absi-res-lbl,
 .mp-mm-res-lbl {
   font-size: 0.75rem;
@@ -3124,15 +3118,6 @@ details.mp-details-box summary:hover {
   color: var(--mc-heading, #0f172a);
 }
 
-.mcalc-wrap .mcalc-badge {
-  font-size: 0.7rem;
-  font-weight: 700;
-  padding: 2px 7px;
-  border-radius: 10px;
-  text-transform: uppercase;
-  white-space: nowrap;
-}
-
 .mcalc-wrap .badge-purple {
   background: var(--mp-purple-soft);
   color: var(--mp-purple-text);
@@ -3661,7 +3646,6 @@ details.mp-details-box summary:hover {
   box-sizing: border-box;
 }
 
-
 .mp-pace-card {
   background: var(--mc-surface-elevated, #ffffff);
   border: 1px solid var(--mc-border, #e2e8f0);
@@ -3928,6 +3912,53 @@ details.mp-details-box summary:hover {
   font-family: system-ui, -apple-system, sans-serif;
 }
 
+.sf-guide-card .sf-guide-title {
+  margin: 0;
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: var(--mc-heading, #0f172a);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.sf-guide-card .sf-guide-subtitle {
+  margin: 0.25rem 0 0 0;
+  font-size: 0.9rem;
+  color: var(--mc-text-muted, #64748b);
+  font-weight: 500;
+}
+
+.sf-guide-card .sf-radio-text small {
+  font-weight: 500;
+  color: var(--mc-text-muted, #64748b);
+}
+
+.sf-guide-card .sf-result-kicker {
+  font-size: 0.8rem;
+  font-weight: 800;
+  color: var(--mp-primary-text);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 0.5rem;
+}
+
+.sf-guide-card .sf-result-title {
+  display: block;
+  margin: 0 0 0.5rem 0;
+  font-size: 1.5rem;
+  font-weight: 900;
+  color: var(--mc-heading, #0f172a);
+}
+
+.sf-guide-card .sf-result-text {
+  margin: 0;
+  font-size: 0.95rem;
+  color: var(--mc-text-muted, #64748b);
+  line-height: 1.5;
+  font-weight: 500;
+}
+
 .sf-guide-card .sf-guide-header {
   background: var(--mc-surface, #f8fafc);
   padding: 1.25rem 1.5rem;
@@ -4118,7 +4149,6 @@ details.mp-details-box summary:hover {
   box-shadow: 0 10px 25px rgba(0,0,0,0.2);
   position: relative;
 }
-
 
 .mp-hero-grid {
   display: grid;

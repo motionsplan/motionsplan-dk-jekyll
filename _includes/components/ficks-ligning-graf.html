@@ -5,37 +5,37 @@
   <div class="fick-card fick-controls">
     <div class="fick-control-group">
       <label for="fick-profile">Vælg Atletprofil:</label>
-      <select class="mp-u-p-15 mp-u-rounded mp-u-border-strong mp-u-text-base-sm" id="fick-profile">
+      <select id="fick-profile" style="padding: 0.4rem; border-radius: 6px; border: 1px solid var(--mc-border-strong, #cbd5e1); font-size: 0.9rem;">
         <option value="untrained">Utrænet (Kondital ~38)</option>
         <option value="trained" selected>Veltrænet Motionist (Kondital ~54)</option>
         <option value="elite">Elite Udholdenhedsatlet (Kondital ~80)</option>
         <option value="custom">Custom (Juster selv nedenfor)</option>
       </select>
-      <small class="mp-u-text-muted mp-u-text-sm-xs">Skift profil for at se forskellen på organernes kapacitet</small>
+      <small style="color: var(--mc-text-muted, #64748b); font-size: 0.8rem;">Skift profil for at se forskellen på organernes kapacitet</small>
     </div>
 
     <div class="fick-control-group">
       <label for="fick-sv">Max Slagvolumen (SV): <span id="fick-val-sv">140</span> mL</label>
       <input type="range" id="fick-sv" min="70" max="220" value="140" step="5">
-      <small class="mp-u-text-muted mp-u-text-sm-xs">CENTRAL: Mængden af blod hjertet pumper pr. slag</small>
+      <small style="color: var(--mc-text-muted, #64748b); font-size: 0.8rem;">CENTRAL: Mængden af blod hjertet pumper pr. slag</small>
     </div>
 
     <div class="fick-control-group">
       <label for="fick-hr">Max Puls (HR): <span id="fick-val-hr">190</span> bpm</label>
       <input type="range" id="fick-hr" min="150" max="210" value="190" step="1">
-      <small class="mp-u-text-muted mp-u-text-sm-xs">CENTRAL: Hjertets maksimale slaghastighed</small>
+      <small style="color: var(--mc-text-muted, #64748b); font-size: 0.8rem;">CENTRAL: Hjertets maksimale slaghastighed</small>
     </div>
 
     <div class="fick-control-group">
       <label for="fick-diff">Max a-vO₂ diff: <span id="fick-val-diff">160</span> mL/L</label>
       <input type="range" id="fick-diff" min="110" max="185" value="160" step="5">
-      <small class="mp-u-text-muted mp-u-text-sm-xs">PERIFER: Musklernes evne til at udtømme ilt fra blodet</small>
+      <small style="color: var(--mc-text-muted, #64748b); font-size: 0.8rem;">PERIFER: Musklernes evne til at udtømme ilt fra blodet</small>
     </div>
 
     <div class="fick-control-group">
       <label for="fick-weight">Kropsvægt: <span id="fick-val-weight">75</span> kg</label>
       <input type="range" id="fick-weight" min="50" max="110" value="75" step="1">
-      <small class="mp-u-text-muted mp-u-text-sm-xs">Bruges til beregning af relativt kondital (mL/kg/min)</small>
+      <small style="color: var(--mc-text-muted, #64748b); font-size: 0.8rem;">Bruges til beregning af relativt kondital (mL/kg/min)</small>
     </div>
   </div>
 

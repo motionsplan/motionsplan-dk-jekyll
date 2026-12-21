@@ -1,7 +1,7 @@
 {% assign calc_title = include.title | default: "Somatotype & Kropstype" %}
 {% assign data_id = include.calc_id | default: "somatotype-dashboard" %}
 
-<div class="mp-calc-card vbt-premium-card" id="{{ data_id }}" data-calculator="{{ data_id }}" data-ui-module="somatotype-dashboard" style="box-sizing: border-box; clear: both;">
+<div class="mp-calc-card vbt-premium-card" id="{{ data_id }}" data-calculator="{{ data_id }}" data-inline-init="true" data-ui-module="somatotype-dashboard" style="box-sizing: border-box; clear: both;">
   
   <!-- HEADER -->
   <div class="mp-calc-header vbt-header-spacing mp-calc-header--divided">

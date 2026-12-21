@@ -32,7 +32,7 @@ if ("serviceWorker" in navigator) {
       import('/assets/js/lib/audio.js').catch(() => {});
     }
 
-    const calculators = [...document.querySelectorAll('[data-calculator]')];
+    const calculators = [...document.querySelectorAll('[data-calculator]:not([data-inline-init])')];
     if (!calculators.length) return;
 
     await Promise.allSettled(

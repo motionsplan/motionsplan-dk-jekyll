@@ -55,6 +55,9 @@ jobs:
       - name: 🔎 Build Pagefind search index
         run: npm run build:search
 
+      - name: 🧹 Clean NTFS Zone.Identifier artifacts
+        run: find _site -name '*:Zone.Identifier' -type f -delete
+
       - name: 📤 Upload built site
         uses: actions/upload-artifact@v4
         with:

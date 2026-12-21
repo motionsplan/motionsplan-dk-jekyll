@@ -279,7 +279,7 @@ export function initSkinfoldEngine(container, calcId, formula) {
       doExport();
     } else {
       const script = document.createElement('script');
-      script.src = 'https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js';
+      script.src = 'https://cdn.jsdelivr.net/npm/html2canvas-pro/dist/html2canvas-pro.min.js';
       script.onload = doExport;
       script.onerror = () => alert('Kunne ikke hente billed-generatoren.');
       document.head.appendChild(script);

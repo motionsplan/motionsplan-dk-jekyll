@@ -1,29 +1,27 @@
-<div class="mp-maxpuls-compact mp-u-flex mp-u-items-center mp-u-justify-between mp-u-flex-wrap mp-u-bg-surface mp-u-border mp-u-rounded-lg" style="gap: 0.6rem 1.25rem; padding: 0.65rem 1rem; margin: 1rem 0; font-family: system-ui, -apple-system, sans-serif;">
-  
+<div class="mp-maxpuls-compact">
   <!-- Venstre: Input & Formel -->
-  <div class="mp-u-flex mp-u-items-center mp-u-gap-2 mp-u-nowrap">
-    <span class="mp-u-text-xl mp-u-leading-none">💓</span>
-    <label class="mp-u-text-base-sm mp-u-font-extrabold mp-u-text-heading mp-u-m-0" for="mp-compact-age">Alder:</label>
-    <input type="number" id="mp-compact-age" class="js-mp-compact-age mp-u-text-center mp-u-border-strong-md mp-u-rounded-md mp-u-font-black mp-u-text-heading mp-u-bg-elevated mp-u-box-border" min="10" max="100" value="40" style="width: 68px; padding: 0.2rem 0.4rem; font-size: 1.15rem; outline: none;">
-    <span class="mp-u-text-sm mp-u-text-muted mp-u-font-semibold">år</span>
-    <span class="mp-u-text-xs mp-u-text-muted mp-u-font-medium" style="margin-left: 0.25rem;">(Tanaka)</span>
+  <div class="mp-maxpuls-compact__group">
+    <span class="mp-maxpuls-compact__icon" aria-hidden="true">💓</span>
+    <label for="mp-compact-age" class="mp-maxpuls-compact__label">Alder:</label>
+    <input type="number" id="mp-compact-age" class="mp-maxpuls-compact__input js-mp-compact-age" min="10" max="100" value="40">
+    <span class="mp-maxpuls-compact__unit">år</span>
+    <span class="mp-maxpuls-compact__note">(Tanaka)</span>
   </div>
 
   <!-- Højre: Resultat & Link -->
-  <div class="mp-u-flex mp-u-items-center mp-u-nowrap" style="gap: 0.85rem;">
-    <div class="mp-u-flex" style="align-items: baseline; gap: 0.35rem;">
-      <span class="mp-u-text-xs mp-u-font-extrabold mp-u-text-muted mp-u-uppercase" style="letter-spacing: 0.03em;">Maxpuls:</span>
-      <strong class="js-mp-compact-result mp-u-font-black mp-u-text-primary mp-u-leading-none" style="font-size: 1.15rem;">180</strong>
-      <span class="mp-u-text-xs mp-u-font-bold mp-u-text-primary">bpm</span>
+  <div class="mp-maxpuls-compact__group mp-maxpuls-compact__group--result">
+    <div class="mp-maxpuls-compact__reading">
+      <span class="mp-maxpuls-compact__meta">Maxpuls:</span>
+      <strong class="mp-maxpuls-compact__value js-mp-compact-result">180</strong>
+      <span class="mp-maxpuls-compact__bpm">bpm</span>
     </div>
 
-    <span style="color: #cbd5e1; font-weight: 300;">|</span>
+    <span class="mp-maxpuls-compact__sep" aria-hidden="true">|</span>
 
-    <a class="mp-u-text-xs mp-u-font-semibold mp-u-text-muted" href="/max-puls-beregner/#calculator" style="text-decoration: underline; text-underline-offset: 3px; transition: color 0.15s ease;" onmouseover="this.style.color='#2563eb'" onmouseout="this.style.color='#64748b'">
+    <a href="/max-puls-beregner/#calculator" class="mp-maxpuls-compact__link">
       Avanceret →
     </a>
   </div>
-
 </div>
 
 <script>

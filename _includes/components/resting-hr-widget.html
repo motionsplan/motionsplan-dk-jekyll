@@ -10,7 +10,7 @@
       <button class="modal-close-btn" type="button" aria-label="Luk modal">✖</button>
     </div>
     <div class="modal-body">
-      <p class="mp-u-text-sm mp-u-leading-normal mp-u-text-body">
+      <p style="font-size: 0.85rem; line-height: 1.5; color: var(--mc-text, #334155);">
         <strong>TESTPROTOKOL (4 FASERE):</strong><br>
         1. <strong>Liggende (5 min):</strong> Læg dig fladt på ryggen i et roligt rum. Mål pulsen efter 5 minutter (primær hvilepuls).<br>
         2. <strong>Siddende på stol (3 min):</strong> Sæt dig op på en stol med fødderne fladt på gulvet og slap af.<br>
@@ -18,8 +18,8 @@
         4. <strong>Stående (2 min - Stående Hvilepuls):</strong> Bliv stående i yderligere 90 sekunder (2 min i alt stående) for at måle den stabiliserede stående hvilepuls.
       </p>
 
-      <h5 class="mp-u-text-sm-lg mp-u-font-extrabold mp-u-text-heading" style="margin: 14px 0 6px 0;">Vurdering af Ortostatisk Respons</h5>
-      <ul class="mp-u-text-body mp-u-m-0" style="font-size: 0.82rem; padding-left: 18px;">
+      <h5 style="font-size: 0.88rem; font-weight: 800; color: var(--mc-heading, #0f172a); margin: 14px 0 6px 0;">Vurdering af Ortostatisk Respons</h5>
+      <ul style="font-size: 0.82rem; color: var(--mc-text, #334155); padding-left: 18px; margin: 0;">
         <li><strong>Normal stigning (10 – 25 bpm):</strong> Sund kardiovaskulær tilpasning.</li>
         <li><strong>Markant stigning (&gt; 25 – 30 bpm):</strong> Kan indikere akut fatigue, overtræning, væskemangel eller stress.</li>
         <li><strong>Høj stående hvilepuls (2 min):</strong> Viser vedvarende kardiovaskulær belastning i oprejst stilling.</li>
@@ -235,7 +235,7 @@
       <button type="button" class="btn btn--save-result" id="btn-save-rhr-test">💾 Gem i Log & Dashboard</button>
       <button type="button" class="btn btn--screenshot btn-take-screenshot">📸 Tag et billede</button>
     </div>
-    <div class="save-status-msg" id="save-status-msg" style="display: none;"></div>
+    <div class="save-status-msg" id="save-status-msg" style="display:none;"></div>
 
   </div> <!-- SLUT PÅ INTERAKTIV ZONE -->
 
@@ -254,11 +254,11 @@
           <th>Stående 30s</th>
           <th>Stående 2m</th>
           <th>Ortostatisk Peak</th>
-          <th class="mp-u-w-32"></th>
+          <th style="width: 32px;"></th>
         </tr>
       </thead>
       <tbody class="log-tbody">
-        <tr class="empty-row"><td class="mp-u-text-muted" colspan="7">Ingen gemte målinger endnu</td></tr>
+        <tr class="empty-row"><td colspan="7" style="color: var(--mc-text-muted, #64748b);">Ingen gemte målinger endnu</td></tr>
       </tbody>
     </table>
   </div>
@@ -720,7 +720,7 @@ const SA = StorageAdapterModule || window.StorageAdapter;
           <td>${item.seated}</td>
           <td>${item.standing30s}</td>
           <td>${item.standing2m}</td>
-          <td><span style="color: #f59f00; font-weight: 800;">${item.peakDelta}</span></td>
+          <td><span style="color:#f59f00; font-weight:800;">${item.peakDelta}</span></td>
           <td><button type="button" class="btn-delete-row" data-index="${index}" title="Slet denne post">🗑️</button></td>
         `;
         logTbody.appendChild(tr);

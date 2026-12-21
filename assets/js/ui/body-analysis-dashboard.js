@@ -16,6 +16,7 @@ export function initBodyAnalysisDashboard(container) {
   const resultsGrid = container.querySelector('.js-body-results-grid');
   const unlockedStatusEl = container.querySelector('.js-body-unlocked-status');
   const resetBtn = container.querySelector('.js-reset-btn');
+  const downloadBtn = container.querySelector('.js-download-btn');
 
   function updateGenderToggleUI(gender) {
     container.querySelectorAll('.js-body-gender-lbl').forEach(lbl => {
@@ -514,6 +515,33 @@ export function initBodyAnalysisDashboard(container) {
         state.heart = { hrRest: '', hrMax: '' };
         syncDOM();
         calculateAll();
+      }
+    });
+  }
+
+  if (downloadBtn) {
+    downloadBtn.addEventListener('click', async () => {
+      if (typeof window.html2canvas !== 'function') return;
+      const originalHtml = downloadBtn.innerHTML;
+      downloadBtn.disabled = true;
+      downloadBtn.innerHTML = '⏳';
+      try {
+        const bg = window.getComputedStyle(container).backgroundColor || '#ffffff';
+        const canvas = await window.html2canvas(container, {
+          scale: 2,
+          useCORS: true,
+          backgroundColor: bg === 'rgba(0, 0, 0, 0)' ? '#ffffff' : bg
+        });
+        const link = document.createElement('a');
+        link.download = 'motionsplan-kropsanalyse.png';
+        link.href = canvas.toDataURL('image/png');
+        link.click();
+      } catch (err) {
+        console.error('Fejl ved eksport af billede:', err);
+        alert('Kunne ikke oprette billedet. Prøv igen.');
+      } finally {
+        downloadBtn.disabled = false;
+        downloadBtn.innerHTML = originalHtml;
       }
     });
   }

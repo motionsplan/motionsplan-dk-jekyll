@@ -10,17 +10,17 @@
       <button class="modal-close-btn" type="button" aria-label="Luk modal">✖</button>
     </div>
     <div class="modal-body">
-      <p class="mp-u-text-sm mp-u-leading-normal mp-u-text-body">
+      <p style="font-size: 0.85rem; line-height: 1.5; color: var(--mc-text, #334155);">
         <strong>TESTENS OPBYGNING (8 MINUTTER I ALT):</strong><br>
         1. <strong>Fase 1 – Opvarmning (0:00 - 4:00 min ved 0% hældning):</strong> Vælg en fast gå-hastighed (mellem 3,2 og 7,2 km/t), hvor din puls ligger stabilt i zonen <strong>50–70 % af din makspuls</strong>.[cite: 3]<br>
         2. <strong>Fase 2 – Testfase (4:00 - 8:00 min ved 5,0% hældning):</strong> Farten holdes 100 % uændret, men løbebåndet skrues op til <strong>5,0 % hældning</strong>.[cite: 3]<br>
         3. <strong>Registrering:</strong> Notér din puls ved 6:45–7:00 min (min 3) og 7:45–8:00 min (min 4). Afviger de med under 5 bpm, er der opnået steady-state.[cite: 3]
       </p>
 
-      <h5 class="mp-u-text-sm-lg mp-u-font-extrabold mp-u-text-heading" style="margin: 14px 0 6px 0;">Ebbeling Ligningen (Ebbeling et al., 1991)</h5>
-      <p class="mp-u-text-body mp-u-bg-surface mp-u-p-25 mp-u-rounded mp-u-border mp-u-m-0" style="font-size: 0.82rem;">
+      <h5 style="font-size: 0.88rem; font-weight: 800; color: var(--mc-heading, #0f172a); margin: 14px 0 6px 0;">Ebbeling Ligningen (Ebbeling et al., 1991)</h5>
+      <p style="font-size: 0.82rem; color: var(--mc-text, #334155); background: var(--mc-surface, #f8fafc); padding: 10px; border-radius: 6px; border: 1px solid var(--mc-border, #e2e8f0); margin: 0;">
         $$\text{VO}_2\max = 15{,}1 + (21{,}8 \cdot S) - (0{,}327 \cdot HR) - (0{,}263 \cdot A) + (5{,}98 \cdot G)$$<br>
-        <small class="mp-u-text-muted">$S = \text{Hastighed i mph}$ ($\text{km/t} / 1{,}60934$), $HR = \text{Steady-State Puls (bpm)}$, $A = \text{Alder (år)}$, $G = \text{Køn (Mand = 1, Kvinde = 0)}$.</small>
+        <small style="color: var(--mc-text-muted, #64748b);">$S = \text{Hastighed i mph}$ ($\text{km/t} / 1{,}60934$), $HR = \text{Steady-State Puls (bpm)}$, $A = \text{Alder (år)}$, $G = \text{Køn (Mand = 1, Kvinde = 0)}$.</small>
       </p>
     </div>
   </div>
@@ -117,7 +117,7 @@
       </div>
 
       <div class="stage-progress-wrapper" title="Fremgang i nuværende fase">
-        <div class="stage-progress-fill mp-u-w-full" id="phase-progress-fill"></div>
+        <div class="stage-progress-fill" id="phase-progress-fill" style="width: 100%;"></div>
       </div>
     </div>
 
@@ -179,7 +179,7 @@
       <div class="vo2-value-main" id="res-vo2max-val">-</div>
       <div class="vo2-unit">ml/kg/min</div>
       
-      <div class="mp-u-mt-1">
+      <div style="margin-top: 4px;">
         <span class="fitness-eval-badge" id="res-fitness-badge">Mangler pulsmåling</span>
       </div>
 
@@ -215,7 +215,7 @@
         </tr>
       </thead>
       <tbody class="log-tbody">
-        <tr class="empty-row"><td class="mp-u-text-muted" colspan="5">Ingen gemte test endnu</td></tr>
+        <tr class="empty-row"><td colspan="5" style="color: var(--mc-text-muted, #64748b);">Ingen gemte test endnu</td></tr>
       </tbody>
     </table>
   </div>
@@ -722,10 +722,10 @@ document.addEventListener("DOMContentLoaded", function() {
       const tr = document.createElement("tr");
       tr.innerHTML = `
         <td>${item.date}</td>
-        <td><span style="font-weight: 700;">${item.speed}</span></td>
+        <td><span style="font-weight:700;">${item.speed}</span></td>
         <td>${item.hr}</td>
-        <td><strong style="color: #16a34a;">${item.vo2}</strong></td>
-        <td><span style="color: #2563eb; font-weight: 800;">${item.eval}</span></td>
+        <td><strong style="color:#16a34a;">${item.vo2}</strong></td>
+        <td><span style="color:#2563eb; font-weight:800;">${item.eval}</span></td>
       `;
       logTbody.appendChild(tr);
     });

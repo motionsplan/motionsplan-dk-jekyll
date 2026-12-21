@@ -11,7 +11,7 @@
       <button class="modal-close-btn" type="button" aria-label="Luk modal">✖</button>
     </div>
     <div class="modal-body">
-      <p class="mp-u-text-sm mp-u-leading-normal mp-u-text-body">
+      <p style="font-size: 0.85rem; line-height: 1.5; color: var(--mc-text, #334155);">
         <strong>SÅDAN BRUGER DU MODULET:</strong><br>
         1. Træk din <code>.acp</code> eller <code>.acp2</code> fil direkte ind i widgetten.<br>
         2. Modulet genkender automatisk, om der er tale om IMTP, CMJ eller Drop Jump, og låser til den korrekte analyse.<br>
@@ -70,7 +70,7 @@
 
     <!-- RESULTAT BEREGNINGER (3x3 GRID MED 9 STATS) -->
     <div class="imtp-stats-wrapper fd-stats-wrapper">
-      <div class="section-title">Testanalyse & Nøgletal <span class="mp-u-text-primary" id="current-test-label" style="font-size: 0.80rem; margin-left: 6px;"></span></div>
+      <div class="section-title">Testanalyse & Nøgletal <span id="current-test-label" style="color: var(--mp-primary-text); font-size: 0.80rem; margin-left: 6px;"></span></div>
       <div class="imtp-stats-grid fd-stats-grid" id="fd-stats-grid">
         <div class="stat-box highlight-box"><span class="stat-label">STATUS</span><span class="stat-value">Klar</span><span class="stat-sub">Venter på .acp fil</span></div>
         <div class="stat-box"><span class="stat-label">TESTTYPE</span><span class="stat-value">Auto</span><span class="stat-sub">Detekteres automatisk</span></div>
@@ -100,7 +100,7 @@
       <button type="button" class="btn btn--screenshot btn-take-screenshot">Tag et billede</button>
       <button type="button" class="btn btn--excel" id="btn-copy-excel">📋 Kopiér til Excel</button>
     </div>
-    <div class="save-status-msg" id="save-status-msg" style="display: none;"></div>
+    <div class="save-status-msg" id="save-status-msg" style="display:none;"></div>
 
   </div> <!-- SLUT PÅ INTERAKTIV ZONE -->
 
@@ -110,7 +110,7 @@
       <div class="log-title">Gemte testresultater</div>
       <button class="btn btn--clear-log btn-clear-log" type="button">Ryd log</button>
     </div>
-    <div class="mp-u-overflow-x-auto mp-u-w-full">
+    <div style="overflow-x: auto; width: 100%;">
       <table class="imtp-log-table fd-log-table">
         <thead>
           <tr>
@@ -122,11 +122,11 @@
             <th>Detalje 2</th>
             <th>Detalje 3</th>
             <th>Detalje 4</th>
-            <th class="mp-u-w-32"></th>
+            <th style="width: 32px;"></th>
           </tr>
         </thead>
         <tbody class="log-tbody">
-          <tr class="empty-row"><td class="mp-u-text-muted" colspan="9">Ingen gemte målinger endnu</td></tr>
+          <tr class="empty-row"><td colspan="9" style="color: var(--mc-text-muted, #64748b);">Ingen gemte målinger endnu</td></tr>
         </tbody>
       </table>
     </div>

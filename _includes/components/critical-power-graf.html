@@ -8,7 +8,7 @@
         Critical Power (CP): <span id="cp-val-watt">280</span> W
       </label>
       <input type="range" id="cp-watt" min="150" max="450" value="280" step="5">
-      <small class="mp-u-text-muted mp-u-text-sm-xs">Din aerobe tærskel i watt (uendelig kapacitet)</small>
+      <small style="color: var(--mc-text-muted, #64748b); font-size: 0.8rem;">Din aerobe tærskel i watt (uendelig kapacitet)</small>
     </div>
 
     <div class="cp-control-group">
@@ -16,20 +16,20 @@
         Anaerob Tank (W'): <span id="cp-val-wprime">20</span> kJ
       </label>
       <input type="range" id="cp-wprime" min="10" max="35" value="20" step="1">
-      <small class="mp-u-text-muted mp-u-text-sm-xs">Størrelsen på dit anaerobe batteri i kilojoule</small>
+      <small style="color: var(--mc-text-muted, #64748b); font-size: 0.8rem;">Størrelsen på dit anaerobe batteri i kilojoule</small>
     </div>
 
     <div class="cp-control-group">
       <label for="cp-scenario">
         Træningsscenario / Pas:
       </label>
-      <select class="mp-u-p-15 mp-u-rounded mp-u-border-strong mp-u-text-base-sm" id="cp-scenario">
+      <select id="cp-scenario" style="padding: 0.4rem; border-radius: 6px; border: 1px solid var(--mc-border-strong, #cbd5e1); font-size: 0.9rem;">
         <option value="vo2max_intervals">4x3 min VO₂max Intervaller (120% CP)</option>
         <option value="micro_intervals">30/30s Micro-intervaller (135% CP)</option>
         <option value="breakaway">Løbsryk / Udbrud (500W ryk + over-CP tempo)</option>
         <option value="steady_break">Enkeltstart over CP (108% CP til udmattelse)</option>
       </select>
-      <small class="mp-u-text-muted mp-u-text-sm-xs">Vælg en belastningsprofil for at teste batteriet</small>
+      <small style="color: var(--mc-text-muted, #64748b); font-size: 0.8rem;">Vælg en belastningsprofil for at teste batteriet</small>
     </div>
   </div>
 
