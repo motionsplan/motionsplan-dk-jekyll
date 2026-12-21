@@ -1,0 +1,1369 @@
+<!doctype html>
+<!--
+  Minimal Craft Jekyll Theme 1.0.0
+  Built on Minimal Mistakes by Michael Rose (MIT License)
+  https://github.com/mmistakes/minimal-mistakes
+-->
+
+<html lang="da"
+      class="no-js has-view-transitions"
+      data-skin="default"
+      dir="ltr">
+  <head>
+    <meta charset="utf-8">
+
+
+
+
+
+
+
+
+
+
+
+
+
+<title>Max-puls formler – Hvordan beregnes maksimal puls?</title>
+<meta name="description" content="Få indsigt i, hvordan max-puls estimeres med forskellige formler. Vi gennemgår de mest anvendte metoder og deres nøjagtighed.">
+
+
+  <meta name="author" content="Lars Olesen">
+
+
+<meta property="og:type" content="article">
+<meta property="og:locale" content="da">
+<meta property="og:site_name" content="Motionsplan">
+<meta property="og:title" content="Max-puls formler – Hvordan beregnes maksimal puls?">
+<meta property="og:url" content="https://www.motionsplan.dk/max-puls-formler/">
+<meta property="og:description" content="Få indsigt i, hvordan max-puls estimeres med forskellige formler. Vi gennemgår de mest anvendte metoder og deres nøjagtighed.">
+<meta property="og:image" content="https://v1.screenshot.11ty.dev/https%3A%2F%2Fwww.motionsplan.dk%2Fog-preview%2F%3Ftitle%3DMax-puls%2Bformler%2B%25E2%2580%2593%2BHvordan%2Bberegnes%2Bmaksimal%2Bpuls%253F%26author_name%3DLars%2BOlesen%26author_img%3Dhttps%253A%252F%252Fres.cloudinary.com%252Fnipuzl73%252Fimage%252Ffetch%252Fc_fill%252Cw_120%252Ch_120%252Cq_auto%252Cf_jpg%252Fhttps%253A%252F%252Fwww.motionsplan.dk%252Fassets%252Fimages%252Fauthors%252Flarsolesen.jpg%26post_img%3Dhttps%253A%252F%252Fres.cloudinary.com%252Fnipuzl73%252Fimage%252Ffetch%252Fc_fill%252Cw_680%252Ch_630%252Cq_auto%252Cf_jpg%252Fhttps%253A%252F%252Fwww.motionsplan.dk%252Fassets%252Fimages%252Funsplash%252Fphoto-1682706841281-f723c5bfcd83.jpg%26layout%3D2%26v%3D1740816854/opengraph/_timeout:9/">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Max-puls formler – Hvordan beregnes maksimal puls?">
+
+
+
+  
+
+  
+
+  <meta name="thumbnail" content="https://res.cloudinary.com/nipuzl73/image/fetch/c_fill,ar_1:1,g_west,w_500,q_auto,f_auto/https://www.motionsplan.dk/assets/images/unsplash/photo-1682706841281-f723c5bfcd83.jpg" />
+
+
+
+  <meta name="twitter:site" content="@motionsplan">
+  <meta name="twitter:title" content="Max-puls formler – Hvordan beregnes maksimal puls?">
+  <meta name="twitter:description" content="Få indsigt i, hvordan max-puls estimeres med forskellige formler. Vi gennemgår de mest anvendte metoder og deres nøjagtighed.">
+  <meta name="twitter:url" content="https://www.motionsplan.dk/max-puls-formler/">
+
+  <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://v1.screenshot.11ty.dev/https%3A%2F%2Fwww.motionsplan.dk%2Fog-preview%2F%3Ftitle%3DMax-puls%2Bformler%2B%25E2%2580%2593%2BHvordan%2Bberegnes%2Bmaksimal%2Bpuls%253F%26author_name%3DLars%2BOlesen%26author_img%3Dhttps%253A%252F%252Fres.cloudinary.com%252Fnipuzl73%252Fimage%252Ffetch%252Fc_fill%252Cw_120%252Ch_120%252Cq_auto%252Cf_jpg%252Fhttps%253A%252F%252Fwww.motionsplan.dk%252Fassets%252Fimages%252Fauthors%252Flarsolesen.jpg%26post_img%3Dhttps%253A%252F%252Fres.cloudinary.com%252Fnipuzl73%252Fimage%252Ffetch%252Fc_fill%252Cw_680%252Ch_630%252Cq_auto%252Cf_jpg%252Fhttps%253A%252F%252Fwww.motionsplan.dk%252Fassets%252Fimages%252Funsplash%252Fphoto-1682706841281-f723c5bfcd83.jpg%26layout%3D2%26v%3D1740816854/opengraph/_timeout:9/">
+  
+
+  
+
+
+<meta property="article:published_time" content="2020-06-02T00:00:00+02:00">
+
+
+<meta property="article:modified_time" content="2025-03-01T09:14:14+01:00">
+
+
+
+  <meta property="article:author" content="Lars Olesen">
+
+
+
+  
+    <meta property="article:publisher" content="https://www.facebook.com/motionsplan/">
+  
+
+  
+    <meta property="fb:app_id" content="145274118551">
+  
+
+
+<link rel="canonical" href="https://www.motionsplan.dk/max-puls-formler/" data-proofer-ignore>
+
+
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.motionsplan.dk/#publisher",
+      "name": "Motionsplan",
+      "url": "https://www.motionsplan.dk/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://www.motionsplan.dk/assets/images/logo-40x40.png"
+      },
+      "sameAs": ["https://www.facebook.com/motionsplan/","https://www.pinterest.dk/motionsplan/","https://www.instagram.com/motionsplan/"],
+      "publishingPrinciples": "https://www.motionsplan.dk/om/redaktionelle-proces/"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.motionsplan.dk/#website",
+      "url": "https://www.motionsplan.dk/",
+      "name": "Motionsplan",
+      "description": "Alt om test og træning til styrketræning, konditionstræning, cardio, yoga, løb og træning - med de videnskabelige briller. Samt et væld af træningsøvelser og træningsprogrammer.",
+      "inLanguage": "da",
+      "publisher": { "@id": "https://www.motionsplan.dk/#publisher" }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.motionsplan.dk/max-puls-formler/#webpage",
+      "url": "https://www.motionsplan.dk/max-puls-formler/",
+      "name": "Max-puls formler – Hvordan beregnes maksimal puls?",
+      "description": "Få indsigt i, hvordan max-puls estimeres med forskellige formler. Vi gennemgår de mest anvendte metoder og deres nøjagtighed.",
+      "isPartOf": { "@id": "https://www.motionsplan.dk/#website" },
+      "inLanguage": "da",
+      "datePublished": "2020-06-02T00:00:00+02:00",
+      "dateModified": "2025-03-01T09:14:14+01:00"
+    },{
+      "@type": "Article",
+      "@id": "https://www.motionsplan.dk/max-puls-formler/#article",
+      "mainEntityOfPage": { "@id": "https://www.motionsplan.dk/max-puls-formler/#webpage" },
+      "headline": "Max-puls formler – Find den bedste beregningsmetode for dig",
+      "description": "Få indsigt i, hvordan max-puls estimeres med forskellige formler. Vi gennemgår de mest anvendte metoder og deres nøjagtighed.",
+      "inLanguage": "da",
+      "isAccessibleForFree": true,
+      "datePublished": "2020-06-02T00:00:00+02:00",
+      "dateModified": "2025-03-01T09:14:14+01:00",
+      "keywords": "puls, løb, cykling, kondition",
+      "image": ["https://v1.screenshot.11ty.dev/https%3A%2F%2Fwww.motionsplan.dk%2Fog-preview%2F%3Ftitle%3DMax-puls%2Bformler%2B%25E2%2580%2593%2BHvordan%2Bberegnes%2Bmaksimal%2Bpuls%253F%26author_name%3DLars%2BOlesen%26author_img%3Dhttps%253A%252F%252Fres.cloudinary.com%252Fnipuzl73%252Fimage%252Ffetch%252Fc_fill%252Cw_120%252Ch_120%252Cq_auto%252Cf_jpg%252Fhttps%253A%252F%252Fwww.motionsplan.dk%252Fassets%252Fimages%252Fauthors%252Flarsolesen.jpg%26post_img%3Dhttps%253A%252F%252Fres.cloudinary.com%252Fnipuzl73%252Fimage%252Ffetch%252Fc_fill%252Cw_680%252Ch_630%252Cq_auto%252Cf_jpg%252Fhttps%253A%252F%252Fwww.motionsplan.dk%252Fassets%252Fimages%252Funsplash%252Fphoto-1682706841281-f723c5bfcd83.jpg%26layout%3D2%26v%3D1740816854/opengraph/_timeout:9/"],
+      "author": {
+        "@type": "Person",
+        "name": "Lars Olesen",
+        "url": "https://www.motionsplan.dk/om/lars-olesen/",
+        "description": "Lars er cand.scient. i Idræt og Sundhed fra Syddansk Universitet (SDU) og har siden 1999 arbejdet professionelt med formidling af træningsvidenskab. Som mangeårig underviser på Vejle Idrætshøjskole og ansvarlig for uddannelse af fitnessinstruktører hos Bevæg Dig For Livets Foreningsfitness, kombinerer han den nyeste fysiologiske forskning med praktisk erfaring for at gøre videnskabelig træningsviden tilgængelig og anvendelig for alle - uanset niveau.",
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.motionsplan.dk/assets/images/authors/larsolesen.jpg"
+        }
+      },
+      "publisher": { "@id": "https://www.motionsplan.dk/#publisher" }
+    },{
+      "@type": "FAQPage",
+      "@id": "https://www.motionsplan.dk/max-puls-formler/#faq",
+      "mainEntity": [{
+          "@type": "Question",
+          "name": "Hvad er en normal maxpuls?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "En normal maxpuls afhænger af din alder, men der er store individuelle variationer. Generelt falder maxpulsen med 0,5-1 slag pr. år. Du kan beregne en estimeret maxpuls med vores maxpuls-beregner."
+          }
+        },
+{
+          "@type": "Question",
+          "name": "Hvor meget falder maxpulsen med alderen?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Studier viser, at maxpulsen typisk falder med 0,5-1 slag pr. år. Der findes flere formler, der forsøger at estimere faldet mere præcist."
+          }
+        },
+{
+          "@type": "Question",
+          "name": "Hvad er forskellen på maxpuls for mænd og kvinder?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Både mænd og kvinder oplever et fald i maxpulsen med alderen. Dog kan der være små forskelle mellem kønnene i nogle formler. Du kan se din estimerede maxpuls ved at bruge vores beregner."
+          }
+        },
+{
+          "@type": "Question",
+          "name": "Hvor høj må pulsen være under træning?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Du kan træne op til din maxpuls, men det er meget krævende og kan kun opretholdes i kort tid. Derfor giver det mening at træne i forskellige intensitetszoner, fx ved pulstræning eller intervaltræning."
+          }
+        }
+]
+    }]
+}
+</script>
+
+
+
+<meta name="msvalidate.01" content="47BA759FF44194382E7F9A4BB31E8ABE">
+
+
+<meta name="yandex-verification" content="c7c90c6d780c629d">
+
+
+
+
+
+
+  <link href="/feed.xml" type="application/atom+xml" rel="alternate" title="Motionsplan Feed">
+
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="light dark">
+
+<script>
+  (function () {
+    var root = document.documentElement;
+    root.className = root.className.replace(/\bno-js\b/g, '') + ' js';
+    window.enable_copy_code_button = true;
+    try {
+      var stored = localStorage.getItem('mc-theme');
+      if (stored === 'dark' || stored === 'light') {
+        root.setAttribute('data-theme', stored);
+      } else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+        root.setAttribute('data-theme', 'dark');
+      }
+    } catch (e) {}
+  })();
+</script>
+
+<link rel="stylesheet" href="/assets/css/main.css">
+
+<link rel="preload" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6/css/all.min.css"></noscript>
+
+
+
+
+    
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+  'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+  })(window,document,'script','dataLayer','GTM-W7MDB7C');</script>
+<!-- End Google Tag Manager -->
+
+
+
+
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+<link rel="manifest" type="application/manifest+json" href="/manifest.json">
+<link rel="mask-icon" href="/safari-pinned-tab.svg" color="#5bbad5">
+<meta name="msapplication-TileColor" content="#da532c">
+<meta name="theme-color" content="#ffffff">
+
+
+<meta name="facebook-domain-verification" content="d4r75i83rydhrm07zl4uyloeeulq4m" />
+
+
+
+
+
+
+
+
+
+
+
+<script>
+  (function (s, e, n, d, er) {
+    s['Sender'] = er;
+    s[er] = s[er] || function () {
+      (s[er].q = s[er].q || []).push(arguments)
+    }, s[er].l = 1 * new Date();
+    s[er].on = function(event, callback) {
+      s[er].listeners = s[er].listeners || {};
+      (s[er].listeners[event] = s[er].listeners[event] || []).push(callback);
+    };
+    var a = e.createElement(n),
+        m = e.getElementsByTagName(n)[0];
+    a.async = 1;
+    a.src = d;
+    m.parentNode.insertBefore(a, m)
+  })(window, document, 'script', 'https://cdn.sender.net/accounts_resources/universal.js', 'sender');
+  sender('b7b3f25e1d2425')
+</script>
+
+
+
+  </head>
+
+  <body class="layout--single">
+    
+
+    
+<nav class="skip-links" aria-label="Skip links">
+  <ul>
+    <li><a href="#site-nav" class="screen-reader-shortcut">Gå til hovedmenuen</a></li>
+    <li><a href="#main" class="screen-reader-shortcut">Gå til indholdet</a></li>
+    <li><a href="#footer" class="screen-reader-shortcut">Gå til sidefoden</a></li>
+  </ul>
+</nav>
+
+    <header class="masthead sticky">
+  <div class="masthead__inner-wrap">
+    <div class="masthead__menu">
+      <nav id="site-nav" class="greedy-nav" aria-label="Primary">
+        
+          <a class="site-logo" href="/"><img src="/assets/images/logo-40x40.png" alt="Motionsplan"></a>
+        
+        <a class="site-title" href="/">
+          Motionsplan
+          <span class="site-subtitle">Alt om test og træning</span>
+        </a>
+        <ul class="visible-links"><li class="masthead__menu-item">
+              <a href="/tests/">Tests</a>
+            </li><li class="masthead__menu-item">
+              <a href="/traening/">Træning</a>
+            </li><li class="masthead__menu-item">
+              <a href="/traeningslaere/">Træningslære</a>
+            </li><li class="masthead__menu-item">
+              <a href="/kost-ernaering/">Kost & Ernæring</a>
+            </li><li class="masthead__menu-item">
+              <a href="/vaerktoejer/">Værktøjer</a>
+            </li><li class="masthead__menu-item">
+              <a href="/traeningsoevelser/">Øvelser</a>
+            </li><li class="masthead__menu-item">
+              <a href="/traeningsprogrammer/">Programmer</a>
+            </li></ul>
+        <div class="masthead__actions">
+          
+          <button class="search__toggle" type="button" aria-label="Søgning til/fra" title="Søgning til/fra (Ctrl+K)">
+            <svg class="mc-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+            <kbd class="search__kbd" aria-hidden="true">⌘K</kbd>
+          </button>
+          
+          
+          <button class="theme__toggle" type="button" aria-label="Skift lyst/mørkt tema" title="Skift lyst/mørkt tema">
+            <span class="theme__icon-sun"><svg class="mc-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg></span>
+            <span class="theme__icon-moon"><svg class="mc-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg></span>
+          </button>
+          
+          <button class="greedy-nav__toggle hidden" type="button" aria-expanded="false" aria-controls="mc-hidden-links" aria-label="Vis/skjul menu">
+            <span class="visually-hidden">Vis/skjul menu</span>
+            <div class="navicon"></div>
+          </button>
+        </div>
+        <ul id="mc-hidden-links" class="hidden-links hidden"></ul>
+      </nav>
+    </div>
+  </div>
+</header>
+
+
+    <div class="initial-content">
+      
+
+
+
+
+  
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+  <ol itemscope itemtype="https://schema.org/BreadcrumbList">
+    
+    <li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+      <a href="/" itemprop="item"><span itemprop="name"><i class='fas fa-home'></i> <span class='hidden'>Forsiden</span></span></a>
+      <meta itemprop="position" content="1" />
+    </li><li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+            <a href="/kondition/" itemprop="item"><span itemprop="name">Kondition</span></a>
+            <meta itemprop="position" content="2" />
+          </li><li class="current" aria-current="page">Max-puls formler – Find den bedste beregnings...</li>
+  </ol>
+</nav>
+
+  
+
+
+<div id="main" role="main">
+  
+
+
+
+  <article class="page h-entry" itemscope itemtype="https://schema.org/CreativeWork">
+    <meta itemprop="headline" content="Max-puls formler – Find den bedste beregningsmetode for dig">
+    <meta itemprop="description" content="Din max-puls kan estimeres ved hjælp af forskellige formler, men de giver ikke altid det samme resultat.">
+    <meta itemprop="datePublished" content="2020-06-02T00:00:00+02:00">
+    <meta itemprop="dateModified" content="2025-03-01T09:14:14+01:00">
+
+    <div class="page__inner-wrap">
+      
+        <header class="page__header">
+          <h1 id="page-title" class="page__title p-name" itemprop="headline">Max-puls formler – Find den bedste beregningsmetode for dig
+</h1>
+          <p class="page__meta"><span class="page__meta-author-wrap"><a href="/om/lars-olesen/" class="page__meta-avatar-link"><img src="/assets/images/authors/larsolesen.jpg" alt="Lars Olesen" class="u-photo page__meta-avatar" width="24" height="24" loading="lazy"></a><span class="page__meta-by">Af</span>
+          <span class="page__meta-author p-name" itemprop="name"><a class="u-url" rel="me" href="/om/lars-olesen/" itemprop="url">Lars Olesen</a></span>
+        </span><span class="page__meta-sep" aria-hidden="true"></span><span class="page__meta-date">
+        <svg class="mc-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 10h18"/></svg>
+<time datetime="2025-03-01T09:14:14+01:00">1. Mar, 2025</time>
+      </span><span class="page__meta-sep" aria-hidden="true"></span><span class="page__meta-readtime">
+        <svg class="mc-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+10 min læsning
+</span></p>
+        </header>
+      
+
+      <div class="page__body-grid has-toc">
+        <section class="page__content e-content" itemprop="text">
+          
+            <details class="collapsible-toc collapsible-toc--mobile-only">
+              <summary class="nav__title">
+                <svg class="mc-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="8" x2="21" y1="6" y2="6"/><line x1="8" x2="21" y1="12" y2="12"/><line x1="8" x2="21" y1="18" y2="18"/><line x1="3" x2="3.01" y1="6" y2="6"/><line x1="3" x2="3.01" y1="12" y2="12"/><line x1="3" x2="3.01" y1="18" y2="18"/></svg>
+                <span>På denne side</span>
+                <svg class="collapsible-toc__chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+              </summary>
+              <nav class="toc" aria-label="Table of contents">
+                <ul class="toc__menu"><li><a href="#hvad-er-max-pulsen">Hvad er max-pulsen?</a></li><li><a href="#hvorfor-bruge-en-formel-til-at-finde-max-pulsen">Hvorfor bruge en formel til at finde max-pulsen?</a></li><li><a href="#hvordan-udregner-jeg-min-max-puls">Hvordan udregner jeg min max-puls?</a></li><li><a href="#hvad-er-historien-bag-220-alder">Hvad er historien bag 220-alder?</a></li><li><a href="#formler-til-beregning-af-aldersbestemt-maxpuls">Formler til beregning af aldersbestemt maxpuls</a><ul><li><a href="#1-tanaka-monahan--seals-2001">1. Tanaka, Monahan &amp; Seals (2001)</a></li><li><a href="#2-inbar-1994">2. Inbar (1994)</a></li><li><a href="#3-whyte-et-al-2008">3. Whyte et al (2008)</a></li><li><a href="#4-fox-1971">4. Fox (1971)</a></li></ul></li><li><a href="#oversigt-over-formler-til-beregning-af-max-puls-baseret-på-alder">Oversigt over formler til beregning af max-puls baseret på alder</a></li><li><a href="#max-puls-skema-for-mænd-og-kvinder">Max puls skema for mænd og kvinder</a></li><li><a href="#er-der-forskel-på-mænds-og-kvinders-max-puls">Er der forskel på mænds og kvinders max puls?</a></li><li><a href="#er-sammenhængen-mellem-alder-og-maxpuls-lineær">Er sammenhængen mellem alder og maxpuls lineær?</a></li><li><a href="#hvilke-andre-faktorer-påvirker-max-pulsen">Hvilke andre faktorer påvirker max-pulsen?</a></li><li><a href="#ulemper-ved-udregning-af-max-puls">Ulemper ved udregning af max puls</a></li><li><a href="#hvad-kan-jeg-bruge-max-pulsen-til">Hvad kan jeg bruge max-pulsen til?</a></li><li><a href="#konklusion">Konklusion</a></li><li><a href="#ofte-stillede-spørgsmål">Ofte stillede spørgsmål</a></li><li><a href="#references">Referencer</a></li></ul>
+              </nav>
+            </details>
+          
+
+          <p>Din max-puls kan estimeres ved hjælp af forskellige formler, men de giver ikke altid det samme resultat.</p>
+
+<p>På denne side forklarer vi, hvordan formlerne er udviklet, og hvad du skal være opmærksom på, når du bruger dem til at estimere din max-puls.</p>
+
+<p>Vi vurderer de forskellige formlers præcision, så du kan vælge den bedste maxpuls-formel for dig.</p>
+
+<p>Hvis du ikke er interesseret i teorien, så kan du gå direkte til vores <a href="/max-puls-beregner/">interaktive beregner af maxpuls</a>.</p>
+
+<blockquote>
+  <p>🛠️ <strong>Vil du hellere bare have beregnet dit tal med det samme?</strong>
+Du behøver ikke regne efter i hånden. Du kan indtaste din alder og vælge mellem de mest anerkendte formler direkte i vores <strong><a href="/max-puls-beregner/">interaktive maxpuls-beregner</a></strong>.</p>
+</blockquote>
+
+<figure class="">
+  <img src="https://res.cloudinary.com/nipuzl73/image/fetch/f_auto,q_auto:eco,w_800/https://images.unsplash.com/photo-1486218119243-13883505764c?ixlib=rb-1.2.1&amp;ixid=eyJhcHBfaWQiOjEyMDd9&amp;auto=format&amp;fit=crop&amp;w=600&amp;q=60" srcset="https://res.cloudinary.com/nipuzl73/image/fetch/f_auto,q_auto:eco,w_800/https://images.unsplash.com/photo-1486218119243-13883505764c?ixlib=rb-1.2.1&amp;ixid=eyJhcHBfaWQiOjEyMDd9&amp;auto=format&amp;fit=crop&amp;w=600&amp;q=60 800w, https://res.cloudinary.com/nipuzl73/image/fetch/f_auto,q_auto:eco,w_1600/https://images.unsplash.com/photo-1486218119243-13883505764c?ixlib=rb-1.2.1&amp;ixid=eyJhcHBfaWQiOjEyMDd9&amp;auto=format&amp;fit=crop&amp;w=600&amp;q=60 1600w" sizes="(max-width: 800px) 100vw, 800px" alt="maxpuls og maksimale puls" loading="lazy" decoding="async" /><figcaption>Max-puls formler – Find den bedste beregningsmetode for dig
+</figcaption></figure>
+
+<h2 id="hvad-er-max-pulsen">Hvad er max-pulsen?</h2>
+
+<p>Max-pulsen er det maksimale antal slag, hjertet kan slå på et minut. Hjertet når kun maxpuls under ekstremt anstrengende arbejde. Tjek vores <a href="/test-max-puls/">guide til max-pulsen</a>.</p>
+
+<h2 id="hvorfor-bruge-en-formel-til-at-finde-max-pulsen">Hvorfor bruge en formel til at finde max-pulsen?</h2>
+
+<p>Det er mere præcist at teste din max-puls direkte i en test. Men det er også virkelig hårdt. Derfor kan det være lettere at bruge en af de videnskabelige formler til at beregne max-pulsen.</p>
+
+<p><strong>Prøv</strong>: <a href="/test-max-puls/">Prøv vores max-puls beregner</a></p>
+
+<h2 id="hvordan-udregner-jeg-min-max-puls">Hvordan udregner jeg min max-puls?</h2>
+
+<p>Du kan beregne max-pulsen med mange forskellige formler.</p>
+
+<p>Den mest anerkendte formel er lavet af Tanaka et al (2001). De lavede en meta-analyse på 351 tidligere studier (i alt 18.712 forsøgsdeltagere) og samtidig undersøgte de selv 512 nye forsøgspersoner. Deres studier gav en ret <strong>enkel formel som du kan bruge til at beregne din max-puls</strong>.</p>
+
+<ul>
+  <li>HR<sub>max</sub> = 208 - 0,7 x alder</li>
+</ul>
+
+<p>Et eksempel med at finde maxpuls for en kvinde på 30 år giver følgende resultat.</p>
+
+<ul>
+  <li>HR<sub>max</sub> = 208 - 0,7 x 30 = 187 slag / min</li>
+</ul>
+
+<p>Tanaka et al (2001) konkluderer også, at den maksimalt opnåelige puls ikke er påvirket af det daglige aktivitetsniveau eller køn. <strong>Max pulsen er altså ikke afhængig af, om man er kvinde eller mand</strong>.</p>
+
+<p>Traditionelt har man brugt følgende enkle formel til at beregne den maksimale puls.</p>
+
+<ul>
+  <li>HR<sub>max</sub> = 220 - alder</li>
+</ul>
+
+<p>Med en oprindelige formel ville kvindens maxpuls blive estimeret til 190. Hvis vi lader som om, at jeg stadig er 40 år, så vil du hurtigt kunne regne ud, at jeg får det samme resultat med begge formler.</p>
+
+<p>Lidt overraskende så er der faktisk ikke noget videnskabeligt belæg for den mest gængse formel, som er blevet præsenteret af flere førende forskere, fx Karvonen og Aastrand.</p>
+
+<p>Den interessante historie om <em>220 minus alder</em>-sammenhængen kan du læse lidt mere om i næste afsnit.</p>
+
+<h2 id="hvad-er-historien-bag-220-alder">Hvad er historien bag 220-alder?</h2>
+
+<p>Formlen <em>220 minus alder</em> til at estimere max-pulsen bliver citeret i rigtig mange bøger om træningsfysiologi uden nærmere referencer. <a href="https://www.asep.org/asep/asep/Robergs2.pdf">Robergs og Landwehr (2002)</a> har skrevet en artikel om den interessante historie bag formlen. For den stammer faktisk <strong>ikke</strong> fra original forskning, men som en samling af observationer i 11 studier.</p>
+
+<p>Man har siden slutningen af 1930’erne forsøgt at finde en formel for max-pulsen. Men det er ikke lykkes at finde en rigtig god formel. De fleste formler til at forudsige max-pulsen har en standardafvigelse på mere end 10 slag/min.</p>
+
+<p>Hvis du skal lave pulstræning, så er viden om max-pulsen vigtig. <strong>Robinson (1938)</strong> lavede tilsyneladende den første formel til at estimere max-puls. Den så sådan her ud:</p>
+
+<ul>
+  <li>HR<sub>max</sub> = 212 - 0,77 * alder</li>
+</ul>
+
+<p>Men hvorfra kommer formlen 220 - alder så?</p>
+
+<p>Det ser ud til, at Fox et al (1971) baserede det på observationer fra nogle tidligere studier. Her konkluderede forskerne, at datapunkterne fra mange andre studier nogenlunde kunne beskrives af forklares af denne ligning.</p>
+
+<p>Men Robergs og Landwehr (2002) brugte de samme data og endte med en regressionslinje, som faktisk så sådan her ud:</p>
+
+<ul>
+  <li>HR<sub>max</sub> = 215,4 - 0,9147 * alder</li>
+</ul>
+
+<p>Med andre ord er der altså <strong>ingen videnskabelig baggrund</strong> for den mest brugte formel til at estimere max-pulsen.</p>
+
+<p>Hvis vi så sammenligner formlen med den mest anerkendte formel i øjeblikket fra <strong>Tanaka et al (2001)</strong>, så bliver 220 - alder meget misvisende særligt i yderområderne.</p>
+
+<iframe width="600" height="371" seamless="" frameborder="0" scrolling="no" src="https://docs.google.com/spreadsheets/d/e/2PACX-1vSXkWjvQyNPy64nqBi6DIdxcAaZNTMbuWaxtzLcfLVlRdgXSXxfhzqgEuKjgjUaddC88fSFdp1QYyYt/pubchart?oid=698993655&amp;format=image"></iframe>
+
+<p>Forskningen har fundet nye og bedre aldersbestemte sammenhænge mellem alder og max-puls, som giver lidt bedre estimater for mange mennesker.</p>
+
+<p>Du skal dog stadig være opmærksom på, at standardafvigelserne i alle formler er næsten &gt;10 slag i minuttet, hvilket er rigtig højt, hvis du gerne vil bruge formlerne som baggrund for din træning.</p>
+
+<h2 id="formler-til-beregning-af-aldersbestemt-maxpuls">Formler til beregning af aldersbestemt maxpuls</h2>
+
+<p>Vores beregner giver mulighed for at bruge mange forskellige formler. Her får du en kort forklaring til nogle af formlerne, men vi har inkluderet endnu flere formler i beregneren.</p>
+
+<p>Alle formlerne har desværre en høj standardafvigelse. Det kunne være acceptabelt med en standardafvigelse på ~3 slag/min, men det er der ingen af formlerne der lever op til.</p>
+
+<h3 id="1-tanaka-monahan--seals-2001">1. Tanaka, Monahan &amp; Seals (2001)</h3>
+
+<p>Tanaka, Monahan &amp; Seals (2001) leverer som skrevet lige nu den mest anerkendte formel. Formlen kan bruges for både mænd og kvinder og har et stort og solidt datagrundlag.</p>
+
+<h3 id="2-inbar-1994">2. Inbar (1994)</h3>
+
+<p>En gennemgang af de 30 mest populærere formler fra <a href="https://www.asep.org/asep/asep/Robergs2.pdf">Robergs og Landwehr (2002)</a> konkluderer, at formlen fra Inbar (1994) er den mest pålidelige formel. Studiet konkluderer imidlertid også, at ingen af formlerne er tilstrækkelig gode til at kunne blive brugt på individniveau. Her ser standardafvigelsen ud til at være ~6,4 slag/min.</p>
+
+<ul>
+  <li>HR<sub>max</sub> = 205,8 - (0,685 * alder)</li>
+</ul>
+
+<h3 id="3-whyte-et-al-2008">3. Whyte et al (2008)</h3>
+
+<p>Whyte et al (2008) konkluderer, at man med fordel kan bruge forskellige formler for mandlige og kvindelige atleter.</p>
+
+<p>Whytes formler ser sådan her ud:</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>-</th>
+      <th>Mænd</th>
+      <th>Kvinder</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>HR<sub>max</sub></td>
+      <td>202 - (0,55 * alder)</td>
+      <td>216 - (1,09 * alder)</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>Whyte et al (2008) konkluderer også, at det ser ud til at den <strong>maksimale puls er lavere for atleter end for folk, der ikke træner, ved den samme alder</strong>.</p>
+
+<h3 id="4-fox-1971">4. Fox (1971)</h3>
+
+<p>Fox (1971) præsenterede formlen: 220 - alder. Vi har gennemgået den lidt overraskende historie bag formlen, men faktisk fandt <a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7523886/">Shookster et al (2020)</a>, at den alligevel var bedre til at forklare data end Tanaka et al (2001), Gellish, Arena, Aastrand, Nes og Fairbarn.</p>
+
+<p>Man kan i hvert fald konkludere, at ingen i øjeblikket er enige om, hvordan det er bedst at beregne max-pulsen.</p>
+
+<h2 id="oversigt-over-formler-til-beregning-af-max-puls-baseret-på-alder">Oversigt over formler til beregning af max-puls baseret på alder</h2>
+
+<p>Her er en oversigt over en del af de populære formler til at udregne max-pulsen baseret på alderen. Juster alderen, og du får en udregning, der passer til den alder, du er interesseret i at kende max-pulsen for.</p>
+
+<form class="calculator wide">
+  <fieldset>
+    <label>
+        Alder (år)
+        <input type="number" min="0" max="200" name="table_maxhr_age" id="table_maxhr_age" value="40" />
+    </label>
+  </fieldset>
+  <fieldset class="results">
+<table class="table" id="maxhr_table">
+    <thead>
+      <tr>
+        <th>Forfatter</th>
+        <th>Formel</th>
+        <th>Maxpuls</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Tanaka (2001)</td>
+        <td>208 - 0,7 * alder</td>
+        <td id="maxhr_tanaka">180</td>
+      </tr>
+      <tr>
+        <td>Aastrand og Ryhming (1954)</td>
+        <td>216,6 - 0,84 * alder</td>
+        <td id="maxhr_aastrand">183</td>
+      </tr>
+      <tr>
+        <td>Arena (2016)</td>
+        <td>209,3 - 0,72 * alder</td>
+        <td id="maxhr_arena">181</td>
+      </tr>
+      <tr>
+        <td>Nes (2013)</td>
+        <td>211 - 0,64 * alder</td>
+        <td id="maxhr_nes">185</td>
+      </tr>
+      <tr>
+        <td>Fox (1971)</td>
+        <td>220 - alder</td>
+        <td id="maxhr_fox">180</td>
+      </tr>
+      <tr>
+        <td>Gellish et al (2007)</td>
+        <td>207 - 0,7 * alder</td>
+        <td id="maxhr_gellish_linear">179</td>
+      </tr>
+      <tr>
+        <td>Gellish et al (2007)</td>
+        <td>192 - 0,007 * alder<sup>2</sup></td>
+        <td id="maxhr_gellish">181</td>
+      </tr>
+      <tr>
+        <td>Londeree and Moeschberger (1982)</td>
+        <td>206,3 - 0,711 * alder</td>
+        <td id="maxhr_londeree_moeschberger">178</td>
+      </tr>
+      <tr>
+        <td>Inbar (1994)</td>
+        <td>205,8 - 0,685 * alder</td>
+        <td id="maxhr_inbar">178</td>
+      </tr>
+    </tbody>
+    <tfoot>
+      <tr>
+        <td><strong>Gennemsnit</strong></td>
+        <td></td>
+        <td id="maxhr_average">180</td>
+      </tr>
+    </tfoot>
+  </table>
+</fieldset>
+</form>
+
+<p>Du kan finde mange flere formler hos <a href="https://www.asep.org/asep/asep/Robergs2.pdf">Robergs og Landwehr (2002)</a>. I tabellen har jeg udvalgt de mest populære.</p>
+
+<p>Når man taster formlerne ind i et regneark og laver et diagram, så bliver det meget tydeligt, at der er udbredt uenighed om, hvordan man bedst udregner maxpulsen på individniveau.</p>
+
+<iframe width="600" height="371" seamless="" frameborder="0" scrolling="no" src="https://docs.google.com/spreadsheets/d/e/2PACX-1vSXkWjvQyNPy64nqBi6DIdxcAaZNTMbuWaxtzLcfLVlRdgXSXxfhzqgEuKjgjUaddC88fSFdp1QYyYt/pubchart?oid=390085639&amp;format=image"></iframe>
+
+<h2 id="max-puls-skema-for-mænd-og-kvinder">Max puls skema for mænd og kvinder</h2>
+
+<p>Der er dog også en del forskere, som har udledt forskellige formler for mænd og kvinder til at estimere hjertets maksimale antal pulsslag. I denne tabel kan du finde nogle eksempler. Juster alderen, og du får en udregning, der passer til dig.</p>
+
+<form class="calculator full">
+  <fieldset>
+  <label>
+    Alder
+    <input type="number" min="0" max="200" name="maxhr_age_men_women" id="maxhr_age_men_women" value="40" />
+  </label>
+  </fieldset>
+  <fieldset class="results">
+  <table class="table" id="maxhr_table_men_women">
+    <thead>
+      <tr>
+        <th>Forfatter</th>
+        <th>Formel mænd</th>
+        <th>Maxpuls mænd</th>
+        <th>Formel kvinder</th>
+        <th>Maxpuls kvinder</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Fairbarn (1994)</td>
+        <td>208 - 0,8 * alder</td>
+        <td id="maxhr_fairbarn_male">176</td>
+        <td>201 - 0,63 * alder</td>
+        <td id="maxhr_fairbarn_female">176</td>
+      </tr>
+      <tr>
+        <td>Whyte (2008)</td>
+        <td>202 - 0,55 * alder</td>
+        <td id="maxhr_whyte_male">180</td>
+        <td>216 - 1,09 * alder</td>
+        <td id="maxhr_whyte_female">172</td>
+      </tr>
+    </tbody>
+  </table>
+</fieldset>
+</form>
+
+<h2 id="er-der-forskel-på-mænds-og-kvinders-max-puls">Er der forskel på mænds og kvinders max puls?</h2>
+
+<p>Nogle studier viser små forskelle, men Tanaka et al. (2001) fandt ingen signifikant forskel. Derfor bruger man ofte de samme formler til at finde max puls for kvinder og mænd.</p>
+
+<h2 id="er-sammenhængen-mellem-alder-og-maxpuls-lineær">Er sammenhængen mellem alder og maxpuls lineær?</h2>
+
+<p>De fleste af de aldersbestemte formler har en lineær sammenhæng mellem alderen og den maksimale puls. Det er også mere enkelt at regne med. Gellish (2007) konkluderede, at den ikke-linære formel var marginalt bedre end den lineære sammenhæng. Forskerne endte dog med at anbefale den linære sammenhæng, fordi formlen var mere enkel.</p>
+
+<h2 id="hvilke-andre-faktorer-påvirker-max-pulsen">Hvilke andre faktorer påvirker max-pulsen?</h2>
+
+<p>Londeree and Moeschberger (1982) studerede nationale elitesportsudøvere og fandt en række forskellige formler til at estimere pulsen. De lavede nogle multivariate formler, hvor bl.a. konditionsniveau, køn og andre variable var en del af formlerne. <strong>Londeree and Moeschberger (1982) fandt, at max-pulsen faldt med træningen for både mænd og kvinder</strong>.</p>
+
+<p>Whyte (2008) konkluderer også, at det ser ud til at sportsudøvere har en lavere maksimal puls end mere inaktive personer. Maxpulsen er ikke trænérbar, men måske falder den lidt, hvis man er i bedre form.</p>
+
+<h2 id="ulemper-ved-udregning-af-max-puls">Ulemper ved udregning af max puls</h2>
+
+<p>Der er virkelig mange forskellige formler i litteraturen til at estimere max-pulsen. Nogle formler ser ud til at virke bedre for nogle aldersgrupper eller på tværs af køn, men fælles for alle studierne er, at de ikke er så pålidelige for den enkelte.</p>
+
+<p><a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7523886/">Shookster et al (2020)</a> fandt fx, at ingen af de aldersspecifikke formler var præcise nok i forhold til en generel befolkningsgruppe og deres individuelle målinger af max-pulsen.</p>
+
+<p>Formlen fra Tanaka et al (2001) for udregning af max-puls ser ud til at være den mest udbredte. Det er også den formel <em>American College of Sports Medicine</em> anbefaler, men som alle andre aldersspecfikkke formler til udregning af maxpuls har den også en relativt høj standardafvigelse.</p>
+
+<blockquote>
+  <p>“The heart rate tolerance is specific to each individual and is best determined by experience.</p>
+
+  <p>— <cite><a href="https://www.runnersworld.com/health-injuries/a20791648/max-heart-rate/">William O. Roberts</a>, professor i Department of Family Medicine and Community Health på University of Minnesota</cite></p>
+</blockquote>
+
+<p>Udregningerne af max-puls tager naturligvis ikke hensyn til individuelle forskelle. At bestemme en persons max-puls ud fra alder har en usikkerhed, der statistisk set kan betyde, at hver tyvende person får vurderet sin max-puls 20 slag forkert ifølge <a href="https://vorespuls.dk/kost-sundhed/artikler/find-din-max-puls-og-hvilepuls">vorespuls.dk</a>. Det betyder jo rigtig meget, hvis pulsen bliver udgangspunktet for din træningsplanlægning.</p>
+
+<p>Du skal være opmærksom på usikkerhederne ved at udregne max-pulsen, hvis du agter at bruge resultatet til at udregne dine pulszoner.</p>
+
+<p>Derfor er det bedre at teste maxpulsen direkte. Det kan du enten gøre selv eller i et laboratorium, hvis du vil bruge pulsen til <a href="/pulstraening/">pulstræning</a>.</p>
+
+<p>Resultaterne fra en udregning kan være med til at identificere, hvis man har talt forkert i pulsmålingerne, eller at pulsbæltet og pulsuret har målt et uforklarligt <em>spike</em> i pulsen.</p>
+
+<blockquote>
+  <p>🏃 <strong>Tag næste skridt:</strong> Da alle aldersbestemte formler har en høj standardafvigelse, anbefaler vi altid at udføre en <strong><a href="/test-max-puls/">fysisk maxpuls-test</a></strong>, hvis du planlægger din træning efter pulszoner.</p>
+</blockquote>
+
+<h2 id="hvad-kan-jeg-bruge-max-pulsen-til">Hvad kan jeg bruge max-pulsen til?</h2>
+
+<p>Hvis du vil planlægge pulstræning, så skal du kende din max-puls. Max-pulsen er udgangspunktet for at udregne dine pulszoner. Du bør måle den med en maxtest, hvis du vil have et pålideligt tal, da ingen kendte formler har en acceptabel standardafvigelse.</p>
+
+<p>Jeg har skrevet mere om, hvordan du kan <a href="/pulszoner-beregner/">udregne dine intensitetszoner fra pulsen</a>. Du kan også bruge din max-puls sammen med din <a href="/hvilepuls/">hvilepuls</a> til at <a href="/kondital-fra-puls/">estimere dit kondital ud fra puls</a> med vores enkle beregner.</p>
+
+<h2 id="konklusion">Konklusion</h2>
+
+<p>Der ser ikke ud til at være forskel på maxpulsen for mænd og kvinder. De fleste formler viser imidlertid, at den afhænger den tilsyneladende af din alder.</p>
+
+<p>Baseret på forskning anbefales typisk formlen publiceret af Tanaka et al. (2001), men usikkerheden er stadig stor, så hvis du skal bruge max-pulsen til noget vigtigt, så test den ved en direkte test.</p>
+
+<p class="notice">Læs: <a href="/puls/">Normal puls - sådan virker hjertet</a></p>
+
+<h2 id="ofte-stillede-spørgsmål">Ofte stillede spørgsmål</h2>
+
+<details class="faq">
+<summary><h3>Hvad er en normal maxpuls?</h3></summary>
+<p>En normal maxpuls afhænger af din alder, men der er store individuelle variationer. Generelt falder maxpulsen med 0,5-1 slag pr. år. Du kan beregne en estimeret maxpuls med <a href="/max-puls-beregner/">vores maxpuls-beregner</a>.</p>
+
+</details>
+
+<details class="faq">
+<summary><h3>Hvor meget falder maxpulsen med alderen?</h3></summary>
+<p>Studier viser, at maxpulsen typisk falder med 0,5-1 slag pr. år. Der findes flere formler, der forsøger at estimere faldet mere præcist.</p>
+
+</details>
+
+<details class="faq">
+<summary><h3>Hvad er forskellen på maxpuls for mænd og kvinder?</h3></summary>
+<p>Både mænd og kvinder oplever et fald i maxpulsen med alderen. Dog kan der være små forskelle mellem kønnene i nogle formler. Du kan se din estimerede maxpuls ved at bruge vores beregner.</p>
+
+</details>
+
+<details class="faq">
+<summary><h3>Hvor høj må pulsen være under træning?</h3></summary>
+<p>Du kan træne op til din maxpuls, men det er meget krævende og kan kun opretholdes i kort tid. Derfor giver det mening at træne i forskellige intensitetszoner, fx ved pulstræning eller intervaltræning.</p>
+
+</details>
+
+<script type="application/ld+json">
+    {
+        "@context":"https://schema.org",
+        "@type":"FAQPage",
+        "mainEntity":
+            [{"@type":"Question","name":"Hvad er en normal maxpuls?","acceptedAnswer":{"@type":"Answer","text":"En normal maxpuls afhænger af din alder, men der er store individuelle variationer. Generelt falder maxpulsen med 0,5-1 slag pr. år. Du kan beregne en estimeret maxpuls med <a href='/max-puls-beregner/'>vores maxpuls-beregner</a>.\n"}},{"@type":"Question","name":"Hvor meget falder maxpulsen med alderen?","acceptedAnswer":{"@type":"Answer","text":"Studier viser, at maxpulsen typisk falder med 0,5-1 slag pr. år. Der findes flere formler, der forsøger at estimere faldet mere præcist.\n"}},{"@type":"Question","name":"Hvad er forskellen på maxpuls for mænd og kvinder?","acceptedAnswer":{"@type":"Answer","text":"Både mænd og kvinder oplever et fald i maxpulsen med alderen. Dog kan der være små forskelle mellem kønnene i nogle formler. Du kan se din estimerede maxpuls ved at bruge vores beregner.\n"}},{"@type":"Question","name":"Hvor høj må pulsen være under træning?","acceptedAnswer":{"@type":"Answer","text":"Du kan træne op til din maxpuls, men det er meget krævende og kan kun opretholdes i kort tid. Derfor giver det mening at træne i forskellige intensitetszoner, fx ved pulstræning eller intervaltræning.\n"}}]
+    }
+</script>
+
+<details class="references">
+  <summary><h2 id="references">Referencer</h2></summary>
+
+  <ul>
+    <li>Tanaka, Hirofumi, Kevin Monahan, og Douglas Seals. 2001. “Age-Predicted Maximal Heart Rate Revisited”. Journal of the American College of Cardiology 37 (februar): 153–56. <a href="https://doi.org/10.1016/S0735-1097(00)01054-8">https://doi.org/10.1016/S0735-1097(00)01054-8</a>.</li>
+    <li>GELLISH, RONALD L.; GOSLIN, BRIAN R.; OLSON, RONALD E.; McDONALD, AUDRY; RUSSI, GARY D.; MOUDGIL, VIRINDER K. Longitudinal Modeling of the Relationship between Age and Maximal Heart Rate, Medicine &amp; Science in Sports &amp; Exercise: May 2007 - Volume 39 - Issue 5 - p 822-829
+doi: 10.1097/mss.0b013e31803349c6 - <a href="https://journals.lww.com/acsm-msse/Fulltext/2007/05000/Longitudinal_Modeling_of_the_Relationship_between.11.aspx">Artikel</a></li>
+    <li><a href="https://shapeamerica.tandfonline.com/doi/abs/10.1080/02701367.1982.10605252">Effect of Age and Other Factors on Maximal Heart Rate</a> (Londeree &amp; Moeschberger)</li>
+    <li><a href="https://www.asep.org/asep/asep/Robergs2.pdf">The Surprising History of the “HRmax=220-age” Equation</a> (PDF of the Journal of Exercise Physiology that includes details of Inbar and other formulas)</li>
+    <li><a href="https://www.ncbi.nlm.nih.gov/pubmed/17960504">Training induced changes in maximum heart rate</a> (Whyte et al., 2008)</li>
+  </ul>
+</details>
+
+
+          
+
+          
+
+
+
+
+
+
+
+
+<!-- Begin Mailchimp Signup Form -->
+<aside class="page__signup">
+    <form
+        action="https://motionsplan.us2.list-manage.com/subscribe/post?u=c17bb696b7624b69cbd0acaff&amp;id=90126d39b0&amp;f_id=004c40e0f0"
+        method="post" id="mc-embedded-subscribe-form" name="mc-embedded-subscribe-form" target="_blank">
+        <fieldset>
+            <div>
+                <p class="signup__title">Få nye træningsprogrammer & beregnere</p>
+                <p>Modtag de nyeste guides, øvelser og redskaber direkte i din indbakke.</p>
+                <div class="form-inline">
+                    <label for="mce-EMAIL" class="signup__sr-only" aria-hidden="true">Email Address <span class="asterisk">*</span></label>
+                    <input type="email" placeholder="Indtast din e-mail" name="EMAIL" class="input-medium email" id="mce-EMAIL" required>
+                    <input type="submit" value="Tilmeld nu" name="subscribe" id="mc-embedded-subscribe" class="btn btn--danger btn--medium">
+                </div>
+                <p class="signup__microcopy">
+                    🔒 100% spam-fri. Du kan altid afmelde dig igen.
+                </p>
+            </div>
+
+            <!-- real people should not fill this in and expect good things - do not remove this or risk form bot signups-->
+            <div class="signup__honeypot" aria-hidden="true">
+                <input type="text" name="b_c17bb696b7624b69cbd0acaff_90126d39b0" tabindex="-1" value="">
+            </div>
+        </fieldset>
+    </form>
+</aside>
+
+
+
+
+  
+  
+  
+
+
+          
+            <aside class="mc-author-card profile-card" itemscope itemtype="https://schema.org/Person"><div class="mc-author-card__media"><a href="/om/lars-olesen/"><img src="/assets/images/authors/larsolesen.jpg" alt="Lars Olesen" itemprop="image" loading="lazy" decoding="async"></a></div><div class="mc-author-card__body">
+    <p class="mc-author-card__name" itemprop="name"><a href="/om/lars-olesen/" itemprop="url">Lars Olesen</a></p><p class="mc-author-card__role" itemprop="jobTitle">Cand. scient. i idræt og idrætshøjskolelærer</p><div class="mc-author-card__bio" itemprop="description"><p>Lars er cand.scient. i Idræt og Sundhed fra Syddansk Universitet (SDU) og har siden 1999 arbejdet professionelt med formidling af træningsvidenskab. Som mangeårig underviser på Vejle Idrætshøjskole og ansvarlig for uddannelse af fitnessinstruktører hos Bevæg Dig For Livets Foreningsfitness, kombinerer han den nyeste fysiologiske forskning med praktisk erfaring for at gøre videnskabelig træningsviden tilgængelig og anvendelig for alle - uanset niveau.</p>
+</div><div class="mc-author-card__links"><a href="/om/lars-olesen/">Se profil</a><a href="/om/redaktionelle-proces/">Redaktionel proces</a></div></div>
+</aside>
+          
+        </section>
+
+        
+          
+            <aside class="sidebar__right">
+              <nav class="toc" aria-label="Table of contents">
+                <header><h4 class="nav__title"><svg class="mc-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="8" x2="21" y1="6" y2="6"/><line x1="8" x2="21" y1="12" y2="12"/><line x1="8" x2="21" y1="18" y2="18"/><line x1="3" x2="3.01" y1="6" y2="6"/><line x1="3" x2="3.01" y1="12" y2="12"/><line x1="3" x2="3.01" y1="18" y2="18"/></svg> På denne side</h4></header>
+                <ul class="toc__menu"><li><a href="#hvad-er-max-pulsen">Hvad er max-pulsen?</a></li><li><a href="#hvorfor-bruge-en-formel-til-at-finde-max-pulsen">Hvorfor bruge en formel til at finde max-pulsen?</a></li><li><a href="#hvordan-udregner-jeg-min-max-puls">Hvordan udregner jeg min max-puls?</a></li><li><a href="#hvad-er-historien-bag-220-alder">Hvad er historien bag 220-alder?</a></li><li><a href="#formler-til-beregning-af-aldersbestemt-maxpuls">Formler til beregning af aldersbestemt maxpuls</a><ul><li><a href="#1-tanaka-monahan--seals-2001">1. Tanaka, Monahan &amp; Seals (2001)</a></li><li><a href="#2-inbar-1994">2. Inbar (1994)</a></li><li><a href="#3-whyte-et-al-2008">3. Whyte et al (2008)</a></li><li><a href="#4-fox-1971">4. Fox (1971)</a></li></ul></li><li><a href="#oversigt-over-formler-til-beregning-af-max-puls-baseret-på-alder">Oversigt over formler til beregning af max-puls baseret på alder</a></li><li><a href="#max-puls-skema-for-mænd-og-kvinder">Max puls skema for mænd og kvinder</a></li><li><a href="#er-der-forskel-på-mænds-og-kvinders-max-puls">Er der forskel på mænds og kvinders max puls?</a></li><li><a href="#er-sammenhængen-mellem-alder-og-maxpuls-lineær">Er sammenhængen mellem alder og maxpuls lineær?</a></li><li><a href="#hvilke-andre-faktorer-påvirker-max-pulsen">Hvilke andre faktorer påvirker max-pulsen?</a></li><li><a href="#ulemper-ved-udregning-af-max-puls">Ulemper ved udregning af max puls</a></li><li><a href="#hvad-kan-jeg-bruge-max-pulsen-til">Hvad kan jeg bruge max-pulsen til?</a></li><li><a href="#konklusion">Konklusion</a></li><li><a href="#ofte-stillede-spørgsmål">Ofte stillede spørgsmål</a></li><li><a href="#references">Referencer</a></li></ul>
+              </nav>
+            </aside>
+          
+        
+      </div>
+
+      <footer class="page__meta page__footer-meta">
+        
+        
+
+  
+    
+  
+  <p class="page__taxonomy">
+    <strong class="page__taxonomy-label"><svg class="mc-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.586 2.586A2 2 0 0 0 11.172 2H4a2 2 0 0 0-2 2v7.172a2 2 0 0 0 .586 1.414l8.704 8.704a2.426 2.426 0 0 0 3.42 0l6.58-6.58a2.426 2.426 0 0 0 0-3.42z"/><circle cx="7.5" cy="7.5" r=".5" fill="currentColor"/></svg> Nøgleord:</strong>
+    <span itemprop="keywords" class="page__taxonomy-chips">
+    
+      
+      
+      <a href="/tags/#cykling" class="page__taxonomy-item p-category" rel="tag">cykling</a>
+    
+      
+      
+      <a href="/tags/#kondition" class="page__taxonomy-item p-category" rel="tag">kondition</a>
+    
+      
+      
+      <a href="/tags/#l%C3%B8b" class="page__taxonomy-item p-category" rel="tag">løb</a>
+    
+      
+      
+      <a href="/tags/#puls" class="page__taxonomy-item p-category" rel="tag">puls</a>
+    
+    </span>
+  </p>
+  
+
+  
+    
+  
+  <p class="page__taxonomy">
+    <strong class="page__taxonomy-label"><svg class="mc-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z"/></svg> Kategorier:</strong>
+    <span itemprop="keywords" class="page__taxonomy-chips">
+    
+      
+      
+      <a href="/categories/#kondition" class="page__taxonomy-item p-category" rel="tag">Kondition</a>
+    
+    </span>
+  </p>
+  
+
+
+        <p class="page__date"><strong><svg class="mc-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 10h18"/></svg> Opdateret:</strong> <time class="dt-updated" datetime="2025-03-01">1. Mar, 2025</time></p>
+      </footer>
+
+      
+
+      
+
+  <nav class="pagination" aria-label="Post pagination">
+    
+      <a href="/max-puls-beregner/" class="pagination--pager" title="Beregn din maksimale puls (Beregner)">Forrige</a>
+    
+    
+      <a href="/test-max-puls/" class="pagination--pager" title="Max puls - Sådan tester du din maksimale puls">Næste</a>
+    
+  </nav>
+
+
+    </div>
+
+    
+  </article>
+
+</div>
+
+
+<div class="page__related-wrap">
+  <section class="page__related" aria-label="Måske kan du også lide">
+  
+  <h2 class="page__related-title">Måske kan du også lide</h2>
+  <div class="grid__wrapper"><div class="grid__item">
+  <article class="archive__item h-entry" itemscope itemtype="https://schema.org/CreativeWork">
+    
+      
+      
+      <div class="archive__item-teaser">
+        <a href="/ekblom-bak-test/" tabindex="-1" aria-hidden="true">
+          <img src="https://res.cloudinary.com/nipuzl73/image/fetch/f_auto,q_auto:eco,w_500/https://www.gih.se/images/18.17a7a9a197a1d649fd91fdc/1752134580415/GIH_ekblom_bak_testet.jpg"
+               
+               srcset="https://res.cloudinary.com/nipuzl73/image/fetch/f_auto,q_auto:eco,w_500/https://www.gih.se/images/18.17a7a9a197a1d649fd91fdc/1752134580415/GIH_ekblom_bak_testet.jpg 500w, https://res.cloudinary.com/nipuzl73/image/fetch/f_auto,q_auto:eco,w_900/https://www.gih.se/images/18.17a7a9a197a1d649fd91fdc/1752134580415/GIH_ekblom_bak_testet.jpg 900w"
+               sizes="(max-width: 768px) 100vw, 400px"
+               
+               alt="Ekblom-Bak Cykeltest – Submaksimal testen med lav fejlmargin
+"
+               loading="lazy"
+               decoding="async">
+        </a><div class="archive__item-badge" title="Test"><i class="fas fa-stopwatch" aria-hidden="true"></i></div></div>
+    
+
+    <div class="archive__item-content">
+      
+      
+        <p class="archive__item-category p-category" itemprop="category">Kondition</p>
+      
+
+      <h2 class="archive__item-title no_toc" itemprop="headline">
+        
+          <a class="u-url p-name" href="/ekblom-bak-test/" rel="permalink">Ekblom-Bak Cykeltest – Submaksimal testen med lav fejlmargin
+</a>
+        
+      </h2>
+
+      
+      <p class="page__meta"><span class="page__meta-date">
+        <svg class="mc-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 10h18"/></svg>
+<time datetime="2026-09-13T22:00:00+02:00">13. Sep, 2026</time>
+      </span><span class="page__meta-sep" aria-hidden="true"></span><span class="page__meta-readtime">
+        <svg class="mc-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+3 min læsning
+</span></p>
+
+      
+        <p class="archive__item-excerpt p-summary" itemprop="description">Ekblom-Bak cykeltesten er en moderne submaksimal konditionstest på ergometercykel. Omgår usikkerheden ved maxpuls ved at bruge to trin.
+</p>
+      
+    </div>
+  </article>
+</div>
+
+<div class="grid__item">
+  <article class="archive__item h-entry" itemscope itemtype="https://schema.org/CreativeWork">
+    
+      
+      
+      <div class="archive__item-teaser">
+        <a href="/ebbeling-test/" tabindex="-1" aria-hidden="true">
+          <img src="https://res.cloudinary.com/nipuzl73/image/fetch/f_auto,q_auto:eco,w_500/https://images.unsplash.com/photo-1580977345188-0f9997ed457f?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+               
+               srcset="https://res.cloudinary.com/nipuzl73/image/fetch/f_auto,q_auto:eco,w_500/https://images.unsplash.com/photo-1580977345188-0f9997ed457f?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D 500w, https://res.cloudinary.com/nipuzl73/image/fetch/f_auto,q_auto:eco,w_900/https://images.unsplash.com/photo-1580977345188-0f9997ed457f?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D 900w"
+               sizes="(max-width: 768px) 100vw, 400px"
+               
+               alt="Ebbeling-testen: Submaksimal løbebåndstest til kondital
+"
+               loading="lazy"
+               decoding="async">
+        </a></div>
+    
+
+    <div class="archive__item-content">
+      
+      
+        <p class="archive__item-category p-category" itemprop="category">Kondition</p>
+      
+
+      <h2 class="archive__item-title no_toc" itemprop="headline">
+        
+          <a class="u-url p-name" href="/ebbeling-test/" rel="permalink">Ebbeling-testen: Submaksimal løbebåndstest til kondital
+</a>
+        
+      </h2>
+
+      
+      <p class="page__meta"><span class="page__meta-date">
+        <svg class="mc-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 10h18"/></svg>
+<time datetime="2026-08-29T12:00:00+02:00">29. Aug, 2026</time>
+      </span><span class="page__meta-sep" aria-hidden="true"></span><span class="page__meta-readtime">
+        <svg class="mc-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+3 min læsning
+</span></p>
+
+      
+        <p class="archive__item-excerpt p-summary" itemprop="description">Ebbeling-testen er en anerkendt single-stage submaksimal gå-test på løbebånd. Lær protokollen, formlen og brug vores interaktive timer.
+</p>
+      
+    </div>
+  </article>
+</div>
+
+<div class="grid__item">
+  <article class="archive__item h-entry" itemscope itemtype="https://schema.org/CreativeWork">
+    
+      
+      
+      <div class="archive__item-teaser">
+        <a href="/balke-test/" tabindex="-1" aria-hidden="true">
+          <img src="https://res.cloudinary.com/nipuzl73/image/fetch/f_auto,q_auto:eco,w_500/https://images.unsplash.com/photo-1729184648149-f907ee5f3d9a?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+               
+               srcset="https://res.cloudinary.com/nipuzl73/image/fetch/f_auto,q_auto:eco,w_500/https://images.unsplash.com/photo-1729184648149-f907ee5f3d9a?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D 500w, https://res.cloudinary.com/nipuzl73/image/fetch/f_auto,q_auto:eco,w_900/https://images.unsplash.com/photo-1729184648149-f907ee5f3d9a?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D 900w"
+               sizes="(max-width: 768px) 100vw, 400px"
+               
+               alt="Balke-testen: Løbebåndstest og 15-minutters felt-test
+"
+               loading="lazy"
+               decoding="async">
+        </a></div>
+    
+
+    <div class="archive__item-content">
+      
+      
+        <p class="archive__item-category p-category" itemprop="category">Kondition</p>
+      
+
+      <h2 class="archive__item-title no_toc" itemprop="headline">
+        
+          <a class="u-url p-name" href="/balke-test/" rel="permalink">Balke-testen: Løbebåndstest og 15-minutters felt-test
+</a>
+        
+      </h2>
+
+      
+      <p class="page__meta"><span class="page__meta-date">
+        <svg class="mc-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 10h18"/></svg>
+<time datetime="2026-08-29T12:00:00+02:00">29. Aug, 2026</time>
+      </span><span class="page__meta-sep" aria-hidden="true"></span><span class="page__meta-readtime">
+        <svg class="mc-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+7 min læsning
+</span></p>
+
+      
+        <p class="archive__item-excerpt p-summary" itemprop="description">Balke-testen er en klassisk gradueret konditionstest udviklet af fysiologen Bruno Balke. Lær hvordan du tester dit kondital på løbebånd eller atletikbane.
+</p>
+      
+    </div>
+  </article>
+</div>
+
+<div class="grid__item">
+  <article class="archive__item h-entry" itemscope itemtype="https://schema.org/CreativeWork">
+    
+      
+      
+      <div class="archive__item-teaser">
+        <a href="/snakketest/" tabindex="-1" aria-hidden="true">
+          <img src="https://res.cloudinary.com/nipuzl73/image/fetch/f_auto,q_auto:eco,w_500/https://images.unsplash.com/photo-1683194381604-b0f7ee52584a?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+               
+               srcset="https://res.cloudinary.com/nipuzl73/image/fetch/f_auto,q_auto:eco,w_500/https://images.unsplash.com/photo-1683194381604-b0f7ee52584a?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D 500w, https://res.cloudinary.com/nipuzl73/image/fetch/f_auto,q_auto:eco,w_900/https://images.unsplash.com/photo-1683194381604-b0f7ee52584a?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D 900w"
+               sizes="(max-width: 768px) 100vw, 400px"
+               
+               alt="Snakketest (Talk Test): Guide til protokol, tekst og tærskler 🗣️
+"
+               loading="lazy"
+               decoding="async">
+        </a></div>
+    
+
+    <div class="archive__item-content">
+      
+      
+        <p class="archive__item-category p-category" itemprop="category">Kondition</p>
+      
+
+      <h2 class="archive__item-title no_toc" itemprop="headline">
+        
+          <a class="u-url p-name" href="/snakketest/" rel="permalink">Snakketest (Talk Test): Guide til protokol, tekst og tærskler 🗣️
+</a>
+        
+      </h2>
+
+      
+      <p class="page__meta"><span class="page__meta-date">
+        <svg class="mc-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 10h18"/></svg>
+<time datetime="2026-08-28T14:00:00+02:00">28. Aug, 2026</time>
+      </span><span class="page__meta-sep" aria-hidden="true"></span><span class="page__meta-readtime">
+        <svg class="mc-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+4 min læsning
+</span></p>
+
+      
+        <p class="archive__item-excerpt p-summary" itemprop="description">Lær hvordan du udfører snakketesten (Talk Test) i praksis med validerede læsetekster, ventilatoriske tærskler og Foster et al.’s officielle protokol.
+</p>
+      
+    </div>
+  </article>
+</div>
+
+</div>
+</section>
+
+</div>
+
+
+      
+    </div>
+
+    
+      <div class="search-content" role="dialog" aria-modal="true" aria-label="Søgning til/fra" aria-hidden="true">
+        <div class="search-content__inner-wrap">
+  <div class="search-content__header">
+    <span class="search-content__title">Søgning til/fra</span>
+    <button type="button" class="search__close" aria-label="Close search"><span>&times;</span> <kbd>Esc</kbd></button>
+  </div><div id="mc-pagefind-search"></div></div>
+
+      </div>
+    
+
+    <div id="footer" class="page__footer">
+      <footer>
+        
+<script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", function () {
+    var rootUrl = "/";
+    var expectedScope = new URL(rootUrl, window.location.origin).href;
+
+    navigator.serviceWorker
+      .register("/pwabuilder-sw.js", { scope: rootUrl })
+      .then(function () {
+        return navigator.serviceWorker.getRegistrations();
+      })
+      .then(function (registrations) {
+        registrations.forEach(function (reg) {
+          if (reg.scope !== expectedScope) {
+            reg.unregister();
+          }
+        });
+      })
+      .catch(function (err) {
+        console.error("[Motionsplan] Service worker fejl:", err);
+      });
+  });
+}
+</script>
+
+
+
+<script type="module">
+  document.addEventListener('DOMContentLoaded', async () => {
+    if (document.querySelector('.mp-timer-app')) {
+      import('/assets/js/lib/audio.js').catch(() => {});
+    }
+
+    const calculators = [...document.querySelectorAll('[data-calculator]:not([data-inline-init])')];
+    if (!calculators.length) return;
+
+    await Promise.allSettled(
+      calculators.map(async (calc) => {
+        const calcType = calc.dataset.calculator;
+        const uiModule = calc.dataset.uiModule || `${calcType}-ui`;
+        try {
+          const mod = await import(`/assets/js/ui/${uiModule}.js`);
+          mod.initCalculator?.(calc);
+        } catch (err) {
+          console.error(`Fejl ved indlæsning af beregner [${calcType}] via [${uiModule}]:`, err);
+        }
+      })
+    );
+  });
+</script>
+
+
+<script>
+(function () {
+  var CDN_URL = 'https://cdn.jsdelivr.net/npm/html2canvas-pro/dist/html2canvas-pro.min.js';
+  var loadPromise = null;
+
+  function loadHtml2Canvas() {
+    if (loadPromise) return loadPromise;
+    loadPromise = new Promise(function (resolve, reject) {
+      var s = document.createElement('script');
+      s.src = CDN_URL;
+      s.async = true;
+      s.onload = function () {
+        if (typeof window.html2canvas === 'function' && window.html2canvas !== lazyProxy) {
+          resolve(window.html2canvas);
+        } else {
+          reject(new Error('html2canvas blev indlæst, men registrerede ikke window.html2canvas'));
+        }
+      };
+      s.onerror = function () {
+        loadPromise = null;
+        reject(new Error('Kunne ikke hente html2canvas fra CDN'));
+      };
+      document.head.appendChild(s);
+    });
+    return loadPromise;
+  }
+
+  function lazyProxy() {
+    var args = arguments;
+    return loadHtml2Canvas().then(function (realFn) {
+      return realFn.apply(window, args);
+    });
+  }
+
+  if (typeof window.html2canvas !== 'function') {
+    window.html2canvas = lazyProxy;
+  }
+})();
+</script>
+
+
+<script>
+(function () {
+  var LEGACY_SELECTOR = 'form.calculator, map, #idealweight, #steps, #steps_to_km';
+
+  function loadScript(src) {
+    return new Promise(function (resolve, reject) {
+      var s = document.createElement('script');
+      s.src = src;
+      s.async = false;
+      s.onload = resolve;
+      s.onerror = reject;
+      document.body.appendChild(s);
+    });
+  }
+
+  document.addEventListener('DOMContentLoaded', function () {
+    if (!document.querySelector(LEGACY_SELECTOR)) return;
+
+    loadScript('https://cdn.jsdelivr.net/npm/jquery@3.7.1/dist/jquery.min.js')
+      .then(function () {
+        return loadScript('/assets/js/bundle.js');
+      })
+      .catch(function (err) {
+        console.error('Fejl ved indlæsning af legacy bundle:', err);
+      });
+  });
+})();
+</script>
+        
+<div class="page__footer-follow">
+  <ul class="social-icons">
+    
+      <li><strong>Følg:</strong></li>
+    
+    
+      
+        
+          <li><a href="/blog/" rel="nofollow noopener noreferrer"><i class="fas fa-fw fa-newspaper" aria-hidden="true"></i> Artikler</a></li>
+        
+      
+        
+          <li><a href="https://facebook.com/motionsplan" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-facebook-square" aria-hidden="true"></i> Facebook</a></li>
+        
+      
+        
+          <li><a href="https://www.pinterest.dk/motionsplan/" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-pinterest" aria-hidden="true"></i> Pinterest</a></li>
+        
+      
+        
+          <li><a href="https://www.instagram.com/motionsplan/" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-instagram" aria-hidden="true"></i> Instagram</a></li>
+        
+      
+        
+          <li><a href="https://www.buymeacoffee.com/lsolesen" rel="nofollow noopener noreferrer"><i class="fas fa-fw fa-mug-hot" aria-hidden="true"></i> Støt sitet</a></li>
+        
+      
+        
+          <li><a href="/privatlivspolitik/" rel="nofollow noopener noreferrer"><i class="fas fa-fw fa-exclamation-triangle" aria-hidden="true"></i> Privatlivspolitik</a></li>
+        
+      
+        
+          <li><a href="/om/" rel="nofollow noopener noreferrer"><i class="fas fa-fw fa-info-circle" aria-hidden="true"></i> Om</a></li>
+        
+      
+    
+    
+      <li><a href="/feed.xml"><svg class="mc-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11a9 9 0 0 1 9 9"/><path d="M4 4a16 16 0 0 1 16 16"/><circle cx="5" cy="19" r="1"/></svg> Feed</a></li>
+    
+  </ul>
+</div>
+
+
+<div class="page__footer-copyright">
+  &copy; 2026
+  <a href="https://www.motionsplan.dk">Motionsplan</a>.
+  Drives af
+  <a href="https://jekyllrb.com" rel="nofollow">Jekyll</a> &amp;
+  <a href="https://github.com/mmistakes/minimal-mistakes" rel="nofollow">Minimal Craft</a>.
+</div>
+
+      </footer>
+    </div>
+
+    
+  <script src="/assets/js/main.min.js" defer></script>
+
+
+
+<link rel="stylesheet" href="/pagefind/pagefind-ui.css">
+<script src="/pagefind/pagefind-ui.js" defer></script>
+<script>
+  window.addEventListener('DOMContentLoaded', function () {
+    var initPagefind = function () {
+      var target = document.getElementById('mc-pagefind-search');
+      if (!target || target.dataset.initialized || typeof PagefindUI === 'undefined') return;
+      target.dataset.initialized = 'true';
+      new PagefindUI({
+        element: '#mc-pagefind-search',
+        showSubResults: true,
+        showImages: false
+      });
+    };
+    initPagefind();
+    document.addEventListener('mc:search-open', initPagefind);
+  });
+</script>
+
+
+
+
+<script>
+  window.MathJax = {
+    tex: {
+      inlineMath: [['$', '$'], ['\\(', '\\)']],
+      displayMath: [['$$', '$$'], ['\\[', '\\]']]
+    },
+    svg: { fontCache: 'global' }
+  };
+</script>
+<script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+
+
+
+
+
+
+
+
+
+  </body>
+</html>

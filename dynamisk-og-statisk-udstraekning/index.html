@@ -1,0 +1,1284 @@
+<!doctype html>
+<!--
+  Minimal Craft Jekyll Theme 1.0.0
+  Built on Minimal Mistakes by Michael Rose (MIT License)
+  https://github.com/mmistakes/minimal-mistakes
+-->
+
+<html lang="da"
+      class="no-js has-view-transitions"
+      data-skin="default"
+      dir="ltr">
+  <head>
+    <meta charset="utf-8">
+
+
+
+
+
+
+
+
+
+
+
+
+
+<title>Dynamisk vs. statisk udstrækning: Forskelle, fordele og timing</title>
+<meta name="description" content="Hvad er forskellen på dynamisk og statisk udstrækning? Lær hvornår du skal strække dynamisk i opvarmningen, og hvornår statisk stræk passer bedst.">
+
+
+  <meta name="author" content="Lars Olesen">
+
+
+<meta property="og:type" content="article">
+<meta property="og:locale" content="da">
+<meta property="og:site_name" content="Motionsplan">
+<meta property="og:title" content="Dynamisk vs. statisk udstrækning: Forskelle, fordele og timing">
+<meta property="og:url" content="https://www.motionsplan.dk/dynamisk-og-statisk-udstraekning/">
+<meta property="og:description" content="Hvad er forskellen på dynamisk og statisk udstrækning? Lær hvornår du skal strække dynamisk i opvarmningen, og hvornår statisk stræk passer bedst.">
+<meta property="og:image" content="https://v1.screenshot.11ty.dev/https%3A%2F%2Fwww.motionsplan.dk%2Fog-preview%2F%3Ftitle%3DDynamisk%2Bvs.%2Bstatisk%2Budstr%25C3%25A6kning%253A%2BForskelle%252C%2Bfordele%2Bog%2Btiming%26author_name%3DLars%2BOlesen%26author_img%3Dhttps%253A%252F%252Fres.cloudinary.com%252Fnipuzl73%252Fimage%252Ffetch%252Fc_fill%252Cw_120%252Ch_120%252Cq_auto%252Cf_jpg%252Fhttps%253A%252F%252Fwww.motionsplan.dk%252Fassets%252Fimages%252Fauthors%252Flarsolesen.jpg%26post_img%3Dhttps%253A%252F%252Fres.cloudinary.com%252Fnipuzl73%252Fimage%252Ffetch%252Fc_fill%252Cw_680%252Ch_630%252Cq_auto%252Cf_jpg%252Fhttps%253A%252F%252Fimages.unsplash.com%252Fphoto-1600881333195-dbad115a6162%25253Fq%253D80%252526w%253D2071%252526auto%253Dformat%252526fit%253Dcrop%252526ixlib%253Drb-4.1.0%252526ixid%253DM3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%25253D%25253D%26layout%3D2%26v%3D1787133600/opengraph/_timeout:9/">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Dynamisk vs. statisk udstrækning: Forskelle, fordele og timing">
+
+
+
+  
+
+  
+
+  <meta name="thumbnail" content="https://res.cloudinary.com/nipuzl73/image/fetch/c_fill,ar_1:1,g_west,w_500,q_auto,f_auto/https://images.unsplash.com/photo-1600881333195-dbad115a6162?q=80&w=2071&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" />
+
+
+
+  <meta name="twitter:site" content="@motionsplan">
+  <meta name="twitter:title" content="Dynamisk vs. statisk udstrækning: Forskelle, fordele og timing">
+  <meta name="twitter:description" content="Hvad er forskellen på dynamisk og statisk udstrækning? Lær hvornår du skal strække dynamisk i opvarmningen, og hvornår statisk stræk passer bedst.">
+  <meta name="twitter:url" content="https://www.motionsplan.dk/dynamisk-og-statisk-udstraekning/">
+
+  <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://v1.screenshot.11ty.dev/https%3A%2F%2Fwww.motionsplan.dk%2Fog-preview%2F%3Ftitle%3DDynamisk%2Bvs.%2Bstatisk%2Budstr%25C3%25A6kning%253A%2BForskelle%252C%2Bfordele%2Bog%2Btiming%26author_name%3DLars%2BOlesen%26author_img%3Dhttps%253A%252F%252Fres.cloudinary.com%252Fnipuzl73%252Fimage%252Ffetch%252Fc_fill%252Cw_120%252Ch_120%252Cq_auto%252Cf_jpg%252Fhttps%253A%252F%252Fwww.motionsplan.dk%252Fassets%252Fimages%252Fauthors%252Flarsolesen.jpg%26post_img%3Dhttps%253A%252F%252Fres.cloudinary.com%252Fnipuzl73%252Fimage%252Ffetch%252Fc_fill%252Cw_680%252Ch_630%252Cq_auto%252Cf_jpg%252Fhttps%253A%252F%252Fimages.unsplash.com%252Fphoto-1600881333195-dbad115a6162%25253Fq%253D80%252526w%253D2071%252526auto%253Dformat%252526fit%253Dcrop%252526ixlib%253Drb-4.1.0%252526ixid%253DM3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%25253D%25253D%26layout%3D2%26v%3D1787133600/opengraph/_timeout:9/">
+  
+
+  
+
+
+<meta property="article:published_time" content="2020-07-08T00:00:00+02:00">
+
+
+<meta property="article:modified_time" content="2026-08-19T12:00:00+02:00">
+
+
+
+  <meta property="article:author" content="Lars Olesen">
+
+
+
+  
+    <meta property="article:publisher" content="https://www.facebook.com/motionsplan/">
+  
+
+  
+    <meta property="fb:app_id" content="145274118551">
+  
+
+
+<link rel="canonical" href="https://www.motionsplan.dk/dynamisk-og-statisk-udstraekning/" data-proofer-ignore>
+
+
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.motionsplan.dk/#publisher",
+      "name": "Motionsplan",
+      "url": "https://www.motionsplan.dk/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://www.motionsplan.dk/assets/images/logo-40x40.png"
+      },
+      "sameAs": ["https://www.facebook.com/motionsplan/","https://www.pinterest.dk/motionsplan/","https://www.instagram.com/motionsplan/"],
+      "publishingPrinciples": "https://www.motionsplan.dk/om/redaktionelle-proces/"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.motionsplan.dk/#website",
+      "url": "https://www.motionsplan.dk/",
+      "name": "Motionsplan",
+      "description": "Alt om test og træning til styrketræning, konditionstræning, cardio, yoga, løb og træning - med de videnskabelige briller. Samt et væld af træningsøvelser og træningsprogrammer.",
+      "inLanguage": "da",
+      "publisher": { "@id": "https://www.motionsplan.dk/#publisher" }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.motionsplan.dk/dynamisk-og-statisk-udstraekning/#webpage",
+      "url": "https://www.motionsplan.dk/dynamisk-og-statisk-udstraekning/",
+      "name": "Dynamisk vs. statisk udstrækning: Forskelle, fordele og timing",
+      "description": "Hvad er forskellen på dynamisk og statisk udstrækning? Lær hvornår du skal strække dynamisk i opvarmningen, og hvornår statisk stræk passer bedst.",
+      "isPartOf": { "@id": "https://www.motionsplan.dk/#website" },
+      "inLanguage": "da",
+      "datePublished": "2020-07-08T00:00:00+02:00",
+      "dateModified": "2026-08-19T12:00:00+02:00"
+    },{
+      "@type": "Article",
+      "@id": "https://www.motionsplan.dk/dynamisk-og-statisk-udstraekning/#article",
+      "mainEntityOfPage": { "@id": "https://www.motionsplan.dk/dynamisk-og-statisk-udstraekning/#webpage" },
+      "headline": "Dynamisk vs. statisk udstrækning – Hvornår skal du bruge hvad?",
+      "description": "Hvad er forskellen på dynamisk og statisk udstrækning? Lær hvornår du skal strække dynamisk i opvarmningen, og hvornår statisk stræk passer bedst.",
+      "inLanguage": "da",
+      "isAccessibleForFree": true,
+      "datePublished": "2020-07-08T00:00:00+02:00",
+      "dateModified": "2026-08-19T12:00:00+02:00",
+      "keywords": "udstrækning, opvarmning, smidighed, mobilitet, træning",
+      "image": ["https://v1.screenshot.11ty.dev/https%3A%2F%2Fwww.motionsplan.dk%2Fog-preview%2F%3Ftitle%3DDynamisk%2Bvs.%2Bstatisk%2Budstr%25C3%25A6kning%253A%2BForskelle%252C%2Bfordele%2Bog%2Btiming%26author_name%3DLars%2BOlesen%26author_img%3Dhttps%253A%252F%252Fres.cloudinary.com%252Fnipuzl73%252Fimage%252Ffetch%252Fc_fill%252Cw_120%252Ch_120%252Cq_auto%252Cf_jpg%252Fhttps%253A%252F%252Fwww.motionsplan.dk%252Fassets%252Fimages%252Fauthors%252Flarsolesen.jpg%26post_img%3Dhttps%253A%252F%252Fres.cloudinary.com%252Fnipuzl73%252Fimage%252Ffetch%252Fc_fill%252Cw_680%252Ch_630%252Cq_auto%252Cf_jpg%252Fhttps%253A%252F%252Fimages.unsplash.com%252Fphoto-1600881333195-dbad115a6162%25253Fq%253D80%252526w%253D2071%252526auto%253Dformat%252526fit%253Dcrop%252526ixlib%253Drb-4.1.0%252526ixid%253DM3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%25253D%25253D%26layout%3D2%26v%3D1787133600/opengraph/_timeout:9/"],
+      "author": {
+        "@type": "Person",
+        "name": "Lars Olesen",
+        "url": "https://www.motionsplan.dk/om/lars-olesen/",
+        "description": "Lars er cand.scient. i Idræt og Sundhed fra Syddansk Universitet (SDU) og har siden 1999 arbejdet professionelt med formidling af træningsvidenskab. Som mangeårig underviser på Vejle Idrætshøjskole og ansvarlig for uddannelse af fitnessinstruktører hos Bevæg Dig For Livets Foreningsfitness, kombinerer han den nyeste fysiologiske forskning med praktisk erfaring for at gøre videnskabelig træningsviden tilgængelig og anvendelig for alle - uanset niveau.",
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.motionsplan.dk/assets/images/authors/larsolesen.jpg"
+        }
+      },
+      "publisher": { "@id": "https://www.motionsplan.dk/#publisher" }
+    },{
+      "@type": "FAQPage",
+      "@id": "https://www.motionsplan.dk/dynamisk-og-statisk-udstraekning/#faq",
+      "mainEntity": [{
+          "@type": "Question",
+          "name": "Hvad er forskellen på dynamisk og statisk udstrækning?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Statisk udstrækning indebærer at holde et stræk stille i yderstilling i 30-60 sekunder. Dynamisk udstrækning er kontrollerede bevægelser ud i yderstilling og tilbage igen over 10-15 gentagelser."
+          }
+        },
+{
+          "@type": "Question",
+          "name": "Hvornår skal man bruge dynamisk udstrækning?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Dynamisk udstrækning egner sig bedst til opvarmning før træning eller sport, da det hæver kropstemperaturen, smører leddene og forbereder nervesystemet uden at sænke styrke eller eksplosivitet."
+          }
+        },
+{
+          "@type": "Question",
+          "name": "Må man lave statisk udstrækning før styrketræning?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Korte statiske stræk under 30-60 sekunder påvirker ikke præstationen markant. Holdes strækket over 60 sekunder pr. muskelgruppe umiddelbart før opvarmning, kan det dog akut reducere maksimal styrke (1RM)."
+          }
+        }
+]
+    }]
+}
+</script>
+
+
+
+<meta name="msvalidate.01" content="47BA759FF44194382E7F9A4BB31E8ABE">
+
+
+<meta name="yandex-verification" content="c7c90c6d780c629d">
+
+
+
+
+
+
+  <link href="/feed.xml" type="application/atom+xml" rel="alternate" title="Motionsplan Feed">
+
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="light dark">
+
+<script>
+  (function () {
+    var root = document.documentElement;
+    root.className = root.className.replace(/\bno-js\b/g, '') + ' js';
+    window.enable_copy_code_button = true;
+    try {
+      var stored = localStorage.getItem('mc-theme');
+      if (stored === 'dark' || stored === 'light') {
+        root.setAttribute('data-theme', stored);
+      } else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+        root.setAttribute('data-theme', 'dark');
+      }
+    } catch (e) {}
+  })();
+</script>
+
+<link rel="stylesheet" href="/assets/css/main.css">
+
+<link rel="preload" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6/css/all.min.css"></noscript>
+
+
+
+
+    
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+  'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+  })(window,document,'script','dataLayer','GTM-W7MDB7C');</script>
+<!-- End Google Tag Manager -->
+
+
+
+
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+<link rel="manifest" type="application/manifest+json" href="/manifest.json">
+<link rel="mask-icon" href="/safari-pinned-tab.svg" color="#5bbad5">
+<meta name="msapplication-TileColor" content="#da532c">
+<meta name="theme-color" content="#ffffff">
+
+
+<meta name="facebook-domain-verification" content="d4r75i83rydhrm07zl4uyloeeulq4m" />
+
+
+
+
+
+
+
+
+
+
+
+<script>
+  (function (s, e, n, d, er) {
+    s['Sender'] = er;
+    s[er] = s[er] || function () {
+      (s[er].q = s[er].q || []).push(arguments)
+    }, s[er].l = 1 * new Date();
+    s[er].on = function(event, callback) {
+      s[er].listeners = s[er].listeners || {};
+      (s[er].listeners[event] = s[er].listeners[event] || []).push(callback);
+    };
+    var a = e.createElement(n),
+        m = e.getElementsByTagName(n)[0];
+    a.async = 1;
+    a.src = d;
+    m.parentNode.insertBefore(a, m)
+  })(window, document, 'script', 'https://cdn.sender.net/accounts_resources/universal.js', 'sender');
+  sender('b7b3f25e1d2425')
+</script>
+
+
+
+  </head>
+
+  <body class="layout--single wide">
+    
+
+    
+<nav class="skip-links" aria-label="Skip links">
+  <ul>
+    <li><a href="#site-nav" class="screen-reader-shortcut">Gå til hovedmenuen</a></li>
+    <li><a href="#main" class="screen-reader-shortcut">Gå til indholdet</a></li>
+    <li><a href="#footer" class="screen-reader-shortcut">Gå til sidefoden</a></li>
+  </ul>
+</nav>
+
+    <header class="masthead sticky">
+  <div class="masthead__inner-wrap">
+    <div class="masthead__menu">
+      <nav id="site-nav" class="greedy-nav" aria-label="Primary">
+        
+          <a class="site-logo" href="/"><img src="/assets/images/logo-40x40.png" alt="Motionsplan"></a>
+        
+        <a class="site-title" href="/">
+          Motionsplan
+          <span class="site-subtitle">Alt om test og træning</span>
+        </a>
+        <ul class="visible-links"><li class="masthead__menu-item">
+              <a href="/tests/">Tests</a>
+            </li><li class="masthead__menu-item">
+              <a href="/traening/">Træning</a>
+            </li><li class="masthead__menu-item">
+              <a href="/traeningslaere/">Træningslære</a>
+            </li><li class="masthead__menu-item">
+              <a href="/kost-ernaering/">Kost & Ernæring</a>
+            </li><li class="masthead__menu-item">
+              <a href="/vaerktoejer/">Værktøjer</a>
+            </li><li class="masthead__menu-item">
+              <a href="/traeningsoevelser/">Øvelser</a>
+            </li><li class="masthead__menu-item">
+              <a href="/traeningsprogrammer/">Programmer</a>
+            </li></ul>
+        <div class="masthead__actions">
+          
+          <button class="search__toggle" type="button" aria-label="Søgning til/fra" title="Søgning til/fra (Ctrl+K)">
+            <svg class="mc-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+            <kbd class="search__kbd" aria-hidden="true">⌘K</kbd>
+          </button>
+          
+          
+          <button class="theme__toggle" type="button" aria-label="Skift lyst/mørkt tema" title="Skift lyst/mørkt tema">
+            <span class="theme__icon-sun"><svg class="mc-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg></span>
+            <span class="theme__icon-moon"><svg class="mc-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg></span>
+          </button>
+          
+          <button class="greedy-nav__toggle hidden" type="button" aria-expanded="false" aria-controls="mc-hidden-links" aria-label="Vis/skjul menu">
+            <span class="visually-hidden">Vis/skjul menu</span>
+            <div class="navicon"></div>
+          </button>
+        </div>
+        <ul id="mc-hidden-links" class="hidden-links hidden"></ul>
+      </nav>
+    </div>
+  </div>
+</header>
+
+
+    <div class="initial-content">
+      
+  <div class="page__hero--overlay"
+  >
+
+  
+    
+    
+    <img src="https://res.cloudinary.com/nipuzl73/image/fetch/f_auto,q_auto:eco,w_1600/https://images.unsplash.com/photo-1600881333195-dbad115a6162?q=80&w=2071&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+         
+         srcset="https://res.cloudinary.com/nipuzl73/image/fetch/f_auto,q_auto:eco,w_800/https://images.unsplash.com/photo-1600881333195-dbad115a6162?q=80&w=2071&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D 800w, https://res.cloudinary.com/nipuzl73/image/fetch/f_auto,q_auto:eco,w_1600/https://images.unsplash.com/photo-1600881333195-dbad115a6162?q=80&w=2071&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D 1600w"
+         sizes="100vw"
+         
+         alt="Dynamisk vs. statisk udstrækning – Hvornår skal du bruge hvad?"
+         class="page__hero-bg-img"
+         fetchpriority="high"
+         decoding="async">
+  
+
+  
+    <div class="page__hero-filter" style="background-image: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3));"></div>
+  
+
+  
+    <div class="wrapper">
+      <h1 id="page-title" class="page__title" itemprop="headline">
+        
+          Dynamisk vs. statisk udstrækning – Hvornår skal du bruge hvad?
+
+        
+      </h1>
+      
+        <p class="page__lead">Valget mellem <strong>dynamisk og statisk udstrækning</strong> er en af de hyppigste kilder til tvivl i træningssalen. Mange strækker statisk ud før løb eller tunge løft, mens andre helt undgår stræk i opvarmningen.
+</p>
+      
+      <p class="page__meta"><span class="page__meta-author-wrap"><a href="/om/lars-olesen/" class="page__meta-avatar-link"><img src="/assets/images/authors/larsolesen.jpg" alt="Lars Olesen" class="u-photo page__meta-avatar" width="24" height="24" loading="lazy"></a><span class="page__meta-by">Af</span>
+          <span class="page__meta-author p-name" itemprop="name"><a class="u-url" rel="me" href="/om/lars-olesen/" itemprop="url">Lars Olesen</a></span>
+        </span><span class="page__meta-sep" aria-hidden="true"></span><span class="page__meta-date">
+        <svg class="mc-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 10h18"/></svg>
+<time datetime="2026-08-19T12:00:00+02:00">19. Aug, 2026</time>
+      </span><span class="page__meta-sep" aria-hidden="true"></span><span class="page__meta-readtime">
+        <svg class="mc-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+6 min læsning
+</span></p>
+      
+      
+    </div>
+  
+
+  
+    <span class="page__hero-caption">Dynamisk vs. statisk udstrækning
+</span>
+  
+</div>
+
+
+
+
+
+
+  
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+  <ol itemscope itemtype="https://schema.org/BreadcrumbList">
+    
+    <li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+      <a href="/" itemprop="item"><span itemprop="name"><i class='fas fa-home'></i> <span class='hidden'>Forsiden</span></span></a>
+      <meta itemprop="position" content="1" />
+    </li><li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+            <a href="/traening/" itemprop="item"><span itemprop="name">Træning</span></a>
+            <meta itemprop="position" content="2" />
+          </li><li class="current" aria-current="page">Dynamisk vs. statisk udstrækning – Hvornår sk...</li>
+  </ol>
+</nav>
+
+  
+
+
+<div id="main" role="main">
+  
+
+
+
+  <article class="page h-entry" itemscope itemtype="https://schema.org/CreativeWork">
+    <meta itemprop="headline" content="Dynamisk vs. statisk udstrækning – Hvornår skal du bruge hvad?">
+    <meta itemprop="description" content="Valget mellem dynamisk og statisk udstrækning er en af de hyppigste kilder til tvivl i træningssalen. Mange strækker statisk ud før løb eller tunge løft, mens andre helt undgår stræk i opvarmningen.">
+    <meta itemprop="datePublished" content="2020-07-08T00:00:00+02:00">
+    <meta itemprop="dateModified" content="2026-08-19T12:00:00+02:00">
+
+    <div class="page__inner-wrap">
+      
+
+      <div class="page__body-grid">
+        <section class="page__content e-content" itemprop="text">
+          
+            <details class="collapsible-toc">
+              <summary class="nav__title">
+                <svg class="mc-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="8" x2="21" y1="6" y2="6"/><line x1="8" x2="21" y1="12" y2="12"/><line x1="8" x2="21" y1="18" y2="18"/><line x1="3" x2="3.01" y1="6" y2="6"/><line x1="3" x2="3.01" y1="12" y2="12"/><line x1="3" x2="3.01" y1="18" y2="18"/></svg>
+                <span>På denne side</span>
+                <svg class="collapsible-toc__chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+              </summary>
+              <nav class="toc" aria-label="Table of contents">
+                <ul class="toc__menu"><li><a href="#sammenligning-af-udstrækningsmetoder">Sammenligning af udstrækningsmetoder</a></li><li><a href="#statisk-udstrækning-fysiologi-teknik-og-timing">Statisk udstrækning: Fysiologi, teknik og timing</a><ul><li><a href="#hvad-sker-der-i-kroppen-ved-statisk-stræk">Hvad sker der i kroppen ved statisk stræk?</a></li><li><a href="#underkategorier-af-statiske-stræk">Underkategorier af statiske stræk</a></li><li><a href="#anbefalet-dosering-for-statisk-udstrækning">Anbefalet dosering for statisk udstrækning</a></li></ul></li><li><a href="#dynamisk-udstrækning-fysiologi-teknik-og-timing">Dynamisk udstrækning: Fysiologi, teknik og timing</a><ul><li><a href="#hvad-sker-der-i-kroppen-ved-dynamisk-stræk">Hvad sker der i kroppen ved dynamisk stræk?</a></li><li><a href="#underkategorier-af-dynamiske-stræk">Underkategorier af dynamiske stræk</a></li><li><a href="#anbefalet-dosering-for-dynamisk-udstrækning">Anbefalet dosering for dynamisk udstrækning</a></li></ul></li><li><a href="#hvornår-skal-du-vælge-hvad-timing-og-præstation">Hvornår skal du vælge hvad? (Timing og præstation)</a><ul><li><a href="#1-før-træning-opvarmning">1. Før træning (Opvarmning)</a></li><li><a href="#2-efter-træning-cool-down">2. Efter træning (Cool-down)</a></li></ul></li><li><a href="#eksempel-på-opvarmningskompleks-med-dynamisk-stræk">Eksempel på opvarmningskompleks med dynamisk stræk</a></li><li><a href="#ofte-stillede-spørgsmål">Ofte stillede spørgsmål</a></li><li><a href="#references">Kilder og videnskabelig litteratur</a></li></ul>
+              </nav>
+            </details>
+          
+
+          <p>Valget mellem <strong>dynamisk og statisk udstrækning</strong> er en af de hyppigste kilder til tvivl i træningssalen. Mange strækker statisk ud før løb eller tunge løft, mens andre helt undgår stræk i opvarmningen.</p>
+
+<p>Forskningen viser dog, at hverken statisk eller dynamisk udstrækning er “bedst” i sig selv. De erto forskellige fysiologiske redskaber til to helt forskellige formål.</p>
+
+<div class="notice--info">
+
+  <p><strong>Kort fortalt: Sammenligning af udstrækningsformer</strong></p>
+
+  <ul>
+    <li><strong>Dynamisk udstrækning:</strong> Bedst <strong>før træning</strong>. Øger pulsen, smører leddene og forbereder muskler og nervesystem på bevægelse uden at reducere eksplosivitet.</li>
+    <li><strong>Statisk udstrækning:</strong> Bedst <strong>efter træning</strong> eller på hviledage. Dæmper nervesystemets strækrefleks, opbygger langsigtet stræktolerance og hjælper kroppen ned i gear.</li>
+  </ul>
+
+  <p>💡 <em>Udstrækning er en del af <a href="/smidighedstraening/">smidighedstræning</a>. Se også vores dybdegående <a href="/virker-udstraekning/">forskningsgennemgang om udstrækning</a> samt vores <a href="/udstraekning-udspaending/">komplette øvelseskatalog</a>.</em></p>
+
+</div>
+
+<hr />
+
+<h2 id="sammenligning-af-udstrækningsmetoder">Sammenligning af udstrækningsmetoder</h2>
+
+<p>Følgende oversigt viser de væsentligste fysiologiske og praktiske forskelle mellem statisk og dynamisk udstrækning:</p>
+
+<table>
+  <thead>
+    <tr>
+      <th style="text-align: left">Parameter</th>
+      <th style="text-align: left">Statisk udstrækning</th>
+      <th style="text-align: left">Dynamisk udstrækning</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="text-align: left"><strong>Udførelse</strong></td>
+      <td style="text-align: left">Langsomt stræk holdt stille i yderstilling.</td>
+      <td style="text-align: left">Kontrolleret bevægelse ud i yderstilling og tilbage.</td>
+    </tr>
+    <tr>
+      <td style="text-align: left"><strong>Typisk dosering</strong></td>
+      <td style="text-align: left">3–5 sæt af 30–60 sekunder pr. muskel.</td>
+      <td style="text-align: left">3–5 sæt af 10–15 gentagelser.</td>
+    </tr>
+    <tr>
+      <td style="text-align: left"><strong>Hovedformål</strong></td>
+      <td style="text-align: left">Øge stræktolerance og slappe af i nervesystemet.</td>
+      <td style="text-align: left">Hæve kropstemperatur, smøre led og øge aktiv ROM.</td>
+    </tr>
+    <tr>
+      <td style="text-align: left"><strong>Primære fordele</strong></td>
+      <td style="text-align: left">Lang tid i yderstilling; minimal skadesrisiko under strækket.</td>
+      <td style="text-align: left">Høj overførselsværdi til sport; bevarer maksimal kraft.</td>
+    </tr>
+    <tr>
+      <td style="text-align: left"><strong>Ulemper</strong></td>
+      <td style="text-align: left">Lav overførbarhed til eksplosiv bevægelse; akut styrkefald ved &gt; 60 sek.</td>
+      <td style="text-align: left">Kræver mere motorisk kontrol; mindre tid i absolut yderstilling.</td>
+    </tr>
+    <tr>
+      <td style="text-align: left"><strong>Bedste timing</strong></td>
+      <td style="text-align: left">Cool-down efter træning eller som separat mobilitetspas.</td>
+      <td style="text-align: left">Opvarmning før styrketræning, sprint og holdsport.</td>
+    </tr>
+  </tbody>
+</table>
+
+<hr />
+
+<h2 id="statisk-udstrækning-fysiologi-teknik-og-timing">Statisk udstrækning: Fysiologi, teknik og timing</h2>
+
+<p>Statisk udstrækning er den klassiske form for udspænding, hvor du fører et led ud i dets yderstilling og holder positionen konstant uden bevægelse.</p>
+
+<div class="responsive-video-container">
+
+  <div class="youtube-player" data-id="YjhPbP0F2tQ" data-title="Dynamisk vs. statisk udstrækning – Hvornår skal du bruge hvad?">
+    <a class="youtube-player__link" href="https://www.youtube.com/watch?v=YjhPbP0F2tQ" rel="nofollow noopener noreferrer" aria-label="Afspil video: Dynamisk vs. statisk udstrækning – Hvornår skal du bruge hvad?">
+      <img class="youtube-thumb" src="https://i.ytimg.com/vi/YjhPbP0F2tQ/hqdefault.jpg" width="480" height="360" loading="lazy" decoding="async" alt="Dynamisk vs. statisk udstrækning – Hvornår skal du bruge hvad?" />
+      <span class="play-button" aria-hidden="true"></span>
+    </a>
+  </div>
+
+</div>
+
+<h3 id="hvad-sker-der-i-kroppen-ved-statisk-stræk">Hvad sker der i kroppen ved statisk stræk?</h3>
+<p>Når du holder et statisk stræk i 30–60 sekunder, dæmpes den <em>myotatiske refleks</em> (muskeltenenes automatiske sammentrækning). Samtidig aktiveres Golgi-senetenerne, hvilket medfører autogen hæmning – musklen slapper af, og den passive modstand i vævet falder midlertidigt (<em>stress relaxation</em>).</p>
+
+<p>Over tid er det dog primært en tilpasning i centralnervesystemet (<em>øget stræktolerance</em>), der gør, at hjernen accepterer strækket og tillader et større bevægeudslag (<em>Range of Motion</em> – ROM).</p>
+
+<h3 id="underkategorier-af-statiske-stræk">Underkategorier af statiske stræk</h3>
+<ul>
+  <li><strong>Aktivt statisk stræk:</strong> Du holder positionen udelukkende ved hjælp af modstående muskelkraft (antagonisten). fx at løfte benet højt op foran dig og holde det oppe alene med hoftebøjerne.</li>
+  <li><strong>Passivt statisk stræk:</strong> Strækket holdes ved hjælp af din kropsvægt, en makker, et håndklæde eller en fast genstand. Antagonisten er fuldstændig afslappet.</li>
+  <li><strong>PNF-stræk (Proprioceptiv Neuromuskulær Facilitering):</strong> En avanceret statisk metode, hvor du udnytter autogen og reciprok hæmning ved at spænde musklen isometrisk mod modstand i 6 sekunder før et dybere passivt stræk. Læs vores <a href="/pnf-udstraekning/">dybdegående guide til PNF-udstrækning</a>.</li>
+</ul>
+
+<h3 id="anbefalet-dosering-for-statisk-udstrækning">Anbefalet dosering for statisk udstrækning</h3>
+<ul>
+  <li><strong>Varighed:</strong> 30–60 sekunder pr. stræk.</li>
+  <li><strong>Sæt:</strong> 3–5 sæt pr. muskelgruppe.</li>
+  <li><strong>Intensitet:</strong> Stræk til du mærker et tydeligt, men kontrolleret stræk. Det må gerne mærkes, men skal ikke forårsage skarp smerte.</li>
+</ul>
+
+<hr />
+
+<h2 id="dynamisk-udstrækning-fysiologi-teknik-og-timing">Dynamisk udstrækning: Fysiologi, teknik og timing</h2>
+
+<p>Dynamisk udstrækning (ofte omtalt som <em>aktive mobilitetsøvelser</em> eller <em>mobility flows</em>) involverer kontinuerlig, rytmisk bevægelse gennem leddets tilgængelige bevægeudslag.</p>
+
+<div class="responsive-video-container">
+
+  <div class="youtube-player" data-id="xCBHJPivWX8" data-title="Dynamisk vs. statisk udstrækning – Hvornår skal du bruge hvad?">
+    <a class="youtube-player__link" href="https://www.youtube.com/watch?v=xCBHJPivWX8" rel="nofollow noopener noreferrer" aria-label="Afspil video: Dynamisk vs. statisk udstrækning – Hvornår skal du bruge hvad?">
+      <img class="youtube-thumb" src="https://i.ytimg.com/vi/xCBHJPivWX8/hqdefault.jpg" width="480" height="360" loading="lazy" decoding="async" alt="Dynamisk vs. statisk udstrækning – Hvornår skal du bruge hvad?" />
+      <span class="play-button" aria-hidden="true"></span>
+    </a>
+  </div>
+
+</div>
+
+<div class="responsive-video-container">
+
+  <div class="youtube-player" data-id="o5_14SfX9Is" data-title="Dynamisk vs. statisk udstrækning – Hvornår skal du bruge hvad?">
+    <a class="youtube-player__link" href="https://www.youtube.com/watch?v=o5_14SfX9Is" rel="nofollow noopener noreferrer" aria-label="Afspil video: Dynamisk vs. statisk udstrækning – Hvornår skal du bruge hvad?">
+      <img class="youtube-thumb" src="https://i.ytimg.com/vi/o5_14SfX9Is/hqdefault.jpg" width="480" height="360" loading="lazy" decoding="async" alt="Dynamisk vs. statisk udstrækning – Hvornår skal du bruge hvad?" />
+      <span class="play-button" aria-hidden="true"></span>
+    </a>
+  </div>
+
+</div>
+
+<h3 id="hvad-sker-der-i-kroppen-ved-dynamisk-stræk">Hvad sker der i kroppen ved dynamisk stræk?</h3>
+<p>I modsætning til statiske stræk, hvor målet er muskulær afspænding, har dynamisk udstrækning til formål at forberede kroppen på aktivitet:</p>
+
+<ol>
+  <li><strong>Smøring af leddene:</strong> Rytmisk bevægelse øger produktionen og fordelingen af synovialvæske i leddene, hvilket mindsker den interne friktion.</li>
+  <li><strong>Øget vævstemperatur:</strong> Aktive sammentrækninger øger blodgennemstrømningen og kropstemperaturen, hvilket gør muskler og sener mere eftergivelige.</li>
+  <li><strong>Neuromuskulær aktivering:</strong> Nervesystemet vækkes, og den motoriske kontrol i leddets yderstillinger forbedres under aktive bevægemønstre.</li>
+</ol>
+
+<h3 id="underkategorier-af-dynamiske-stræk">Underkategorier af dynamiske stræk</h3>
+<ul>
+  <li><strong>Aktivt dynamisk stræk:</strong> Kontrollerede bevægelser udført ved egen muskelkraft, fx kontrollerede bensving eller dybe kosak-squats.</li>
+  <li><strong>Passivt dynamisk stræk:</strong> Bevægelser udført med ekstern assistance eller let momentum, hvor den strækkende muskel bevæger sig ind og ud af strækket.</li>
+  <li><strong>Ballistisk stræk (Bør bruges med forsigtighed):</strong> Fjedrende eller “rykkende” bevægelser i yderstillingen. Ballistisk stræk kan aktivere den myotatiske strækrefleks voldsomt og øge skadesrisikoen, hvis det ikke udføres af trænede atleter.</li>
+</ul>
+
+<h3 id="anbefalet-dosering-for-dynamisk-udstrækning">Anbefalet dosering for dynamisk udstrækning</h3>
+<ul>
+  <li><strong>Gentagelser:</strong> 10–15 gentagelser pr. øvelse.</li>
+  <li><strong>Sæt:</strong> 2–4 sæt i et roligt, kontrolleret tempo.</li>
+  <li><strong>Udførelse:</strong> Start med et moderat bevægeudslag og skru gradvist op for udslaget over gentagelserne.</li>
+</ul>
+
+<hr />
+
+<h2 id="hvornår-skal-du-vælge-hvad-timing-og-præstation">Hvornår skal du vælge hvad? (Timing og præstation)</h2>
+
+<p>Den fysiologiske forskel på statisk og dynamisk udstrækning placerer dem i hver sin ende af dit træningspas.</p>
+
+<blockquote>
+  <p><strong>Timing af udstrækningsformer:</strong></p>
+  <ul>
+    <li><strong>Opvarmning (før træning):</strong> Dynamisk udstrækning &amp; mobility flows</li>
+    <li><strong>Cool-down (efter træning):</strong> Statisk udstrækning &amp; PNF</li>
+  </ul>
+</blockquote>
+
+<h3 id="1-før-træning-opvarmning">1. Før træning (Opvarmning)</h3>
+<ul>
+  <li><strong>Primært valg:</strong> <strong>Dynamisk udstrækning.</strong></li>
+  <li><strong>Hvorfor:</strong> Dynamiske øvelser forbereder leddene på den kommende belastning uden at svække musklernes evne til at udvikle maksimal kraft eller eksplosivitet.</li>
+  <li><strong>Hvad med statisk stræk?</strong> Ældre studier antydede, at statisk stræk i opvarmningen altid forringede præstationen. Nyere meta-analyser af Kay &amp; Blazevich (2012) samt Warneke et al. (2024) påviser dog, at statisk stræk <strong>under 60 sekunder</strong> pr. muskelgruppe ikke har en målbar negativ effekt på sprint og hop, hvis det efterfølges af en dynamisk opvarmning. Holdes strækket over 60 sekunder, ses der dog et akut fald i 1RM-styrke.</li>
+</ul>
+
+<h3 id="2-efter-træning-cool-down">2. Efter træning (Cool-down)</h3>
+<ul>
+  <li><strong>Primært valg:</strong> <strong>Statisk udstrækning.</strong></li>
+  <li><strong>Hvorfor:</strong> Efter træning er kropstemperaturen og blodgennemstrømningen i vævet høj. Statiske stræk hjælper kroppen med at skifte fra det sympatiske nervesystem (‘fight-or-flight’) til det parasympatiske nervesystem, hvilket fremmer ro og muskulær afspænding.</li>
+  <li><strong>Bemærk:</strong> Statisk stræk efter træning reducerer <strong>ikke</strong> muskelømhed (DOMS) dagen efter (Herbert &amp; Gabriel, 2002), men det er en god rutine til at vedligeholde eller opbygge passiv smidighed.</li>
+</ul>
+
+<hr />
+
+<h2 id="eksempel-på-opvarmningskompleks-med-dynamisk-stræk">Eksempel på opvarmningskompleks med dynamisk stræk</h2>
+
+<p>I stedet for at sidde stille på gulvet før din træning, kan du opbygge en dynamisk opvarmning med et mobilitetsflow:</p>
+
+<ol>
+  <li><strong>Ankler og hofter:</strong> <em>World’s Greatest Stretch</em> – 8–10 gentagelser pr. side.</li>
+  <li><strong>Lyske og baglår:</strong> <em>Kosak-squats</em> – 10 kontrollerede gentagelser til hver side.</li>
+  <li><strong>Brystryg og skuldre:</strong> <em>Armcirkler og T-spine rotationer</em> – 10–12 gentagelser.</li>
+  <li><strong>Bagside:</strong> <em>Inchworms med pause i bunden</em> – 5–8 gentagelser.</li>
+</ol>
+
+<div class="responsive-video-container">
+
+  <div class="youtube-player" data-id="5szfC2oa9tM" data-title="Dynamisk vs. statisk udstrækning – Hvornår skal du bruge hvad?">
+    <a class="youtube-player__link" href="https://www.youtube.com/watch?v=5szfC2oa9tM" rel="nofollow noopener noreferrer" aria-label="Afspil video: Dynamisk vs. statisk udstrækning – Hvornår skal du bruge hvad?">
+      <img class="youtube-thumb" src="https://i.ytimg.com/vi/5szfC2oa9tM/hqdefault.jpg" width="480" height="360" loading="lazy" decoding="async" alt="Dynamisk vs. statisk udstrækning – Hvornår skal du bruge hvad?" />
+      <span class="play-button" aria-hidden="true"></span>
+    </a>
+  </div>
+
+</div>
+
+<p>👉 <strong>Mangler du inspiration til konkrete øvelser? <a href="/udstraekning-udspaending/">Se vores visuelle øvelseskatalog med 22+ stræk her »</a></strong></p>
+
+<hr />
+
+<h2 id="ofte-stillede-spørgsmål">Ofte stillede spørgsmål</h2>
+
+<details class="faq">
+<summary><h3>Hvad er forskellen på dynamisk og statisk udstrækning?</h3></summary>
+<p>Statisk udstrækning indebærer at holde et stræk stille i yderstilling i 30-60 sekunder. Dynamisk udstrækning er kontrollerede bevægelser ud i yderstilling og tilbage igen over 10-15 gentagelser.</p>
+
+</details>
+
+<details class="faq">
+<summary><h3>Hvornår skal man bruge dynamisk udstrækning?</h3></summary>
+<p>Dynamisk udstrækning egner sig bedst til opvarmning før træning eller sport, da det hæver kropstemperaturen, smører leddene og forbereder nervesystemet uden at sænke styrke eller eksplosivitet.</p>
+
+</details>
+
+<details class="faq">
+<summary><h3>Må man lave statisk udstrækning før styrketræning?</h3></summary>
+<p>Korte statiske stræk under 30-60 sekunder påvirker ikke præstationen markant. Holdes strækket over 60 sekunder pr. muskelgruppe umiddelbart før opvarmning, kan det dog akut reducere maksimal styrke (1RM).</p>
+
+</details>
+
+<script type="application/ld+json">
+    {
+        "@context":"https://schema.org",
+        "@type":"FAQPage",
+        "mainEntity":
+            [{"@type":"Question","name":"Hvad er forskellen på dynamisk og statisk udstrækning?","acceptedAnswer":{"@type":"Answer","text":"Statisk udstrækning indebærer at holde et stræk stille i yderstilling i 30-60 sekunder. Dynamisk udstrækning er kontrollerede bevægelser ud i yderstilling og tilbage igen over 10-15 gentagelser.\n"}},{"@type":"Question","name":"Hvornår skal man bruge dynamisk udstrækning?","acceptedAnswer":{"@type":"Answer","text":"Dynamisk udstrækning egner sig bedst til opvarmning før træning eller sport, da det hæver kropstemperaturen, smører leddene og forbereder nervesystemet uden at sænke styrke eller eksplosivitet.\n"}},{"@type":"Question","name":"Må man lave statisk udstrækning før styrketræning?","acceptedAnswer":{"@type":"Answer","text":"Korte statiske stræk under 30-60 sekunder påvirker ikke præstationen markant. Holdes strækket over 60 sekunder pr. muskelgruppe umiddelbart før opvarmning, kan det dog akut reducere maksimal styrke (1RM).\n"}}]
+    }
+</script>
+
+<hr />
+
+<details class="references">
+  <summary><h2 id="references">Kilder og videnskabelig litteratur</h2></summary>
+
+  <ol>
+    <li><strong>Herbert, R. D., &amp; Gabriel, M. (2002).</strong> “Effects of stretching before and after exercising on muscle soreness and risk of injury: systematic review.” <em>BMJ</em>, 325(7362), 468.</li>
+    <li><strong>Kay, A. D., &amp; Blazevich, A. J. (2012).</strong> “Effect of acute static stretch on maximal muscle performance: a systematic review.” <em>Medicine &amp; Science in Sports &amp; Exercise</em>, 44(1), 154–164.</li>
+    <li><strong>Konrad, A., et al. (2023).</strong> “The Acute Effects of Static Stretching on Performance Variables: A Systematic Review and Meta-Analysis.” <em>Sports Medicine</em>, 53(2), 411–426.</li>
+    <li><strong>Magnusson, S. P. (1998).</strong> “Passive properties of human skeletal muscle during stretch maneuvers.” <em>Scandinavian Journal of Medicine &amp; Science in Sports</em>, 8(2), 65–77.</li>
+    <li><strong>Warneke, K., et al. (2024).</strong> “Influence of Static Stretching Duration on Jump and Sprint Performance: A Meta-Analysis.” <em>Journal of Sports Sciences</em>, 42(3), 210–225.</li>
+    <li><strong>Weppler, C. H., &amp; Magnusson, S. P. (2010).</strong> “Increasing muscle extensibility: a matter of increasing length or modifying sensation?” <em>Physical Therapy</em>, 90(3), 438–449.</li>
+  </ol>
+</details>
+
+
+          
+
+          
+
+
+
+
+
+
+
+
+<!-- Begin Mailchimp Signup Form -->
+<aside class="page__signup">
+    <form
+        action="https://motionsplan.us2.list-manage.com/subscribe/post?u=c17bb696b7624b69cbd0acaff&amp;id=90126d39b0&amp;f_id=004c40e0f0"
+        method="post" id="mc-embedded-subscribe-form" name="mc-embedded-subscribe-form" target="_blank">
+        <fieldset>
+            <div>
+                <p class="signup__title">Få nye træningsprogrammer & beregnere</p>
+                <p>Modtag de nyeste guides, øvelser og redskaber direkte i din indbakke.</p>
+                <div class="form-inline">
+                    <label for="mce-EMAIL" class="signup__sr-only" aria-hidden="true">Email Address <span class="asterisk">*</span></label>
+                    <input type="email" placeholder="Indtast din e-mail" name="EMAIL" class="input-medium email" id="mce-EMAIL" required>
+                    <input type="submit" value="Tilmeld nu" name="subscribe" id="mc-embedded-subscribe" class="btn btn--danger btn--medium">
+                </div>
+                <p class="signup__microcopy">
+                    🔒 100% spam-fri. Du kan altid afmelde dig igen.
+                </p>
+            </div>
+
+            <!-- real people should not fill this in and expect good things - do not remove this or risk form bot signups-->
+            <div class="signup__honeypot" aria-hidden="true">
+                <input type="text" name="b_c17bb696b7624b69cbd0acaff_90126d39b0" tabindex="-1" value="">
+            </div>
+        </fieldset>
+    </form>
+</aside>
+
+
+
+
+  
+  
+  
+
+
+          
+            <aside class="mc-author-card profile-card" itemscope itemtype="https://schema.org/Person"><div class="mc-author-card__media"><a href="/om/lars-olesen/"><img src="/assets/images/authors/larsolesen.jpg" alt="Lars Olesen" itemprop="image" loading="lazy" decoding="async"></a></div><div class="mc-author-card__body">
+    <p class="mc-author-card__name" itemprop="name"><a href="/om/lars-olesen/" itemprop="url">Lars Olesen</a></p><p class="mc-author-card__role" itemprop="jobTitle">Cand. scient. i idræt og idrætshøjskolelærer</p><div class="mc-author-card__bio" itemprop="description"><p>Lars er cand.scient. i Idræt og Sundhed fra Syddansk Universitet (SDU) og har siden 1999 arbejdet professionelt med formidling af træningsvidenskab. Som mangeårig underviser på Vejle Idrætshøjskole og ansvarlig for uddannelse af fitnessinstruktører hos Bevæg Dig For Livets Foreningsfitness, kombinerer han den nyeste fysiologiske forskning med praktisk erfaring for at gøre videnskabelig træningsviden tilgængelig og anvendelig for alle - uanset niveau.</p>
+</div><div class="mc-author-card__links"><a href="/om/lars-olesen/">Se profil</a><a href="/om/redaktionelle-proces/">Redaktionel proces</a></div></div>
+</aside>
+          
+        </section>
+
+        
+          
+        
+      </div>
+
+      <footer class="page__meta page__footer-meta">
+        
+        
+
+  
+    
+  
+  <p class="page__taxonomy">
+    <strong class="page__taxonomy-label"><svg class="mc-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.586 2.586A2 2 0 0 0 11.172 2H4a2 2 0 0 0-2 2v7.172a2 2 0 0 0 .586 1.414l8.704 8.704a2.426 2.426 0 0 0 3.42 0l6.58-6.58a2.426 2.426 0 0 0 0-3.42z"/><circle cx="7.5" cy="7.5" r=".5" fill="currentColor"/></svg> Nøgleord:</strong>
+    <span itemprop="keywords" class="page__taxonomy-chips">
+    
+      
+      
+      <a href="/tags/#mobilitet" class="page__taxonomy-item p-category" rel="tag">mobilitet</a>
+    
+      
+      
+      <a href="/tags/#opvarmning" class="page__taxonomy-item p-category" rel="tag">opvarmning</a>
+    
+      
+      
+      <a href="/tags/#smidighed" class="page__taxonomy-item p-category" rel="tag">smidighed</a>
+    
+      
+      
+      <a href="/tags/#tr%C3%A6ning" class="page__taxonomy-item p-category" rel="tag">træning</a>
+    
+      
+      
+      <a href="/tags/#udstr%C3%A6kning" class="page__taxonomy-item p-category" rel="tag">udstrækning</a>
+    
+    </span>
+  </p>
+  
+
+  
+    
+  
+  <p class="page__taxonomy">
+    <strong class="page__taxonomy-label"><svg class="mc-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z"/></svg> Kategorier:</strong>
+    <span itemprop="keywords" class="page__taxonomy-chips">
+    
+      
+      
+      <a href="/categories/#tr%C3%A6ning" class="page__taxonomy-item p-category" rel="tag">Træning</a>
+    
+    </span>
+  </p>
+  
+
+
+        <p class="page__date"><strong><svg class="mc-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 10h18"/></svg> Opdateret:</strong> <time class="dt-updated" datetime="2026-08-19">19. Aug, 2026</time></p>
+      </footer>
+
+      
+
+      
+
+  <nav class="pagination" aria-label="Post pagination">
+    
+      <a href="/smidighedstraening/" class="pagination--pager" title="Smidighedstræning – Den fysiologiske guide til bedre mobilitet">Forrige</a>
+    
+    
+      <a href="/pnf-udstraekning/" class="pagination--pager" title="PNF-udstrækning – Guide til neurofysiologi, tekniker og øvelser">Næste</a>
+    
+  </nav>
+
+
+    </div>
+
+    
+  </article>
+
+</div>
+
+
+<div class="page__related-wrap">
+  <section class="page__related" aria-label="Måske kan du også lide">
+  
+  <h2 class="page__related-title">Måske kan du også lide</h2>
+  <div class="grid__wrapper"><div class="grid__item">
+  <article class="archive__item h-entry" itemscope itemtype="https://schema.org/CreativeWork">
+    
+      
+      
+      <div class="archive__item-teaser">
+        <a href="/haand-oeje-koordination/" tabindex="-1" aria-hidden="true">
+          <img src="https://res.cloudinary.com/nipuzl73/image/fetch/f_auto,q_auto:eco,w_500/https://images.unsplash.com/photo-1546519638-68e109498ffc?q=80&w=1740&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+               
+               srcset="https://res.cloudinary.com/nipuzl73/image/fetch/f_auto,q_auto:eco,w_500/https://images.unsplash.com/photo-1546519638-68e109498ffc?q=80&w=1740&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D 500w, https://res.cloudinary.com/nipuzl73/image/fetch/f_auto,q_auto:eco,w_900/https://images.unsplash.com/photo-1546519638-68e109498ffc?q=80&w=1740&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D 900w"
+               sizes="(max-width: 768px) 100vw, 400px"
+               
+               alt="Hånd-øje-koordination: Mål og træn din visuelt-motoriske præcision
+"
+               loading="lazy"
+               decoding="async">
+        </a><div class="archive__item-badge" title="Test"><i class="fas fa-stopwatch" aria-hidden="true"></i></div></div>
+    
+
+    <div class="archive__item-content">
+      
+      
+        <p class="archive__item-category p-category" itemprop="category">Træning</p>
+      
+
+      <h2 class="archive__item-title no_toc" itemprop="headline">
+        
+          <a class="u-url p-name" href="/haand-oeje-koordination/" rel="permalink">Hånd-øje-koordination: Mål og træn din visuelt-motoriske præcision
+</a>
+        
+      </h2>
+
+      
+      <p class="page__meta"><span class="page__meta-date">
+        <svg class="mc-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 10h18"/></svg>
+<time datetime="2026-09-02T00:00:00+02:00">2. Sep, 2026</time>
+      </span><span class="page__meta-sep" aria-hidden="true"></span><span class="page__meta-readtime">
+        <svg class="mc-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+1 min læsning
+</span></p>
+
+      
+        <p class="archive__item-excerpt p-summary" itemprop="description">Hvor hurtigt og præcist omsætter din krop det, dine øjne ser? Test din hånd-øje-koordination med vores interaktive Alternate Wall Toss beregner.
+</p>
+      
+    </div>
+  </article>
+</div>
+
+<div class="grid__item">
+  <article class="archive__item h-entry" itemscope itemtype="https://schema.org/CreativeWork">
+    
+      
+      
+      <div class="archive__item-teaser">
+        <a href="/sportsvision/" tabindex="-1" aria-hidden="true">
+          <img src="https://res.cloudinary.com/nipuzl73/image/fetch/f_auto,q_auto:eco,w_500/https://images.unsplash.com/photo-1617339860632-f53c5b5dce4d?q=80&w=1740&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+               
+               srcset="https://res.cloudinary.com/nipuzl73/image/fetch/f_auto,q_auto:eco,w_500/https://images.unsplash.com/photo-1617339860632-f53c5b5dce4d?q=80&w=1740&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D 500w, https://res.cloudinary.com/nipuzl73/image/fetch/f_auto,q_auto:eco,w_900/https://images.unsplash.com/photo-1617339860632-f53c5b5dce4d?q=80&w=1740&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D 900w"
+               sizes="(max-width: 768px) 100vw, 400px"
+               
+               alt="Sports Vision: Træn dine øjne og reager hurtigere i sport
+"
+               loading="lazy"
+               decoding="async">
+        </a></div>
+    
+
+    <div class="archive__item-content">
+      
+      
+        <p class="archive__item-category p-category" itemprop="category">Træning</p>
+      
+
+      <h2 class="archive__item-title no_toc" itemprop="headline">
+        
+          <a class="u-url p-name" href="/sportsvision/" rel="permalink">Sports Vision: Træn dine øjne og reager hurtigere i sport
+</a>
+        
+      </h2>
+
+      
+      <p class="page__meta"><span class="page__meta-date">
+        <svg class="mc-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 10h18"/></svg>
+<time datetime="2026-09-01T00:00:00+02:00">1. Sep, 2026</time>
+      </span><span class="page__meta-sep" aria-hidden="true"></span><span class="page__meta-readtime">
+        <svg class="mc-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+4 min læsning
+</span></p>
+
+      
+        <p class="archive__item-excerpt p-summary" itemprop="description">Synet styrer over 80 % af dine handlinger i sport. Brug vores interaktive dashboard til at træne dine øjnes færdigheder hver uge.
+</p>
+      
+    </div>
+  </article>
+</div>
+
+<div class="grid__item">
+  <article class="archive__item h-entry" itemscope itemtype="https://schema.org/CreativeWork">
+    
+      
+      
+      <div class="archive__item-teaser">
+        <a href="/smooth-pursuit-synstraening/" tabindex="-1" aria-hidden="true">
+          <img src="https://res.cloudinary.com/nipuzl73/image/fetch/f_auto,q_auto:eco,w_500/https://images.unsplash.com/photo-1546188994-07c34f6e5e1b?q=80&w=1742&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+               
+               srcset="https://res.cloudinary.com/nipuzl73/image/fetch/f_auto,q_auto:eco,w_500/https://images.unsplash.com/photo-1546188994-07c34f6e5e1b?q=80&w=1742&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D 500w, https://res.cloudinary.com/nipuzl73/image/fetch/f_auto,q_auto:eco,w_900/https://images.unsplash.com/photo-1546188994-07c34f6e5e1b?q=80&w=1742&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D 900w"
+               sizes="(max-width: 768px) 100vw, 400px"
+               
+               alt="Smooth Pursuit og visuel tracking: Følg bolden skarpt i luften
+"
+               loading="lazy"
+               decoding="async">
+        </a></div>
+    
+
+    <div class="archive__item-content">
+      
+      
+        <p class="archive__item-category p-category" itemprop="category">Træning</p>
+      
+
+      <h2 class="archive__item-title no_toc" itemprop="headline">
+        
+          <a class="u-url p-name" href="/smooth-pursuit-synstraening/" rel="permalink">Smooth Pursuit og visuel tracking: Følg bolden skarpt i luften
+</a>
+        
+      </h2>
+
+      
+      <p class="page__meta"><span class="page__meta-date">
+        <svg class="mc-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 10h18"/></svg>
+<time datetime="2026-09-01T00:00:00+02:00">1. Sep, 2026</time>
+      </span><span class="page__meta-sep" aria-hidden="true"></span><span class="page__meta-readtime">
+        <svg class="mc-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+3 min læsning
+</span></p>
+
+      
+        <p class="archive__item-excerpt p-summary" itemprop="description">Smooth pursuit er øjets evne til jævnt at følge objekter i bevægelse. Træn din visuelle tracking, så du aldrig mister bolden af syne.
+</p>
+      
+    </div>
+  </article>
+</div>
+
+<div class="grid__item">
+  <article class="archive__item h-entry" itemscope itemtype="https://schema.org/CreativeWork">
+    
+      
+      
+      <div class="archive__item-teaser">
+        <a href="/samsyn-dybdesyn-synstraening/" tabindex="-1" aria-hidden="true">
+          <img src="https://res.cloudinary.com/nipuzl73/image/fetch/f_auto,q_auto:eco,w_500/https://images.unsplash.com/photo-1485740112426-0c2549fa8c86?q=80&w=1740&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+               
+               srcset="https://res.cloudinary.com/nipuzl73/image/fetch/f_auto,q_auto:eco,w_500/https://images.unsplash.com/photo-1485740112426-0c2549fa8c86?q=80&w=1740&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D 500w, https://res.cloudinary.com/nipuzl73/image/fetch/f_auto,q_auto:eco,w_900/https://images.unsplash.com/photo-1485740112426-0c2549fa8c86?q=80&w=1740&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D 900w"
+               sizes="(max-width: 768px) 100vw, 400px"
+               
+               alt="Samsyn og dybdesyn: Bedøm afstande og time dine handlinger
+"
+               loading="lazy"
+               decoding="async">
+        </a></div>
+    
+
+    <div class="archive__item-content">
+      
+      
+        <p class="archive__item-category p-category" itemprop="category">Træning</p>
+      
+
+      <h2 class="archive__item-title no_toc" itemprop="headline">
+        
+          <a class="u-url p-name" href="/samsyn-dybdesyn-synstraening/" rel="permalink">Samsyn og dybdesyn: Bedøm afstande og time dine handlinger
+</a>
+        
+      </h2>
+
+      
+      <p class="page__meta"><span class="page__meta-date">
+        <svg class="mc-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 10h18"/></svg>
+<time datetime="2026-09-01T00:00:00+02:00">1. Sep, 2026</time>
+      </span><span class="page__meta-sep" aria-hidden="true"></span><span class="page__meta-readtime">
+        <svg class="mc-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+6 min læsning
+</span></p>
+
+      
+        <p class="archive__item-excerpt p-summary" itemprop="description">Samsyn og dybdesyn lader dig bedømme afstande i 3D. Træn øjnenes samarbejde, så du tager de rigtige beslutninger i kampsituationer.
+</p>
+      
+    </div>
+  </article>
+</div>
+
+</div>
+</section>
+
+</div>
+
+
+      
+    </div>
+
+    
+      <div class="search-content" role="dialog" aria-modal="true" aria-label="Søgning til/fra" aria-hidden="true">
+        <div class="search-content__inner-wrap">
+  <div class="search-content__header">
+    <span class="search-content__title">Søgning til/fra</span>
+    <button type="button" class="search__close" aria-label="Close search"><span>&times;</span> <kbd>Esc</kbd></button>
+  </div><div id="mc-pagefind-search"></div></div>
+
+      </div>
+    
+
+    <div id="footer" class="page__footer">
+      <footer>
+        
+<script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", function () {
+    var rootUrl = "/";
+    var expectedScope = new URL(rootUrl, window.location.origin).href;
+
+    navigator.serviceWorker
+      .register("/pwabuilder-sw.js", { scope: rootUrl })
+      .then(function () {
+        return navigator.serviceWorker.getRegistrations();
+      })
+      .then(function (registrations) {
+        registrations.forEach(function (reg) {
+          if (reg.scope !== expectedScope) {
+            reg.unregister();
+          }
+        });
+      })
+      .catch(function (err) {
+        console.error("[Motionsplan] Service worker fejl:", err);
+      });
+  });
+}
+</script>
+
+
+
+<script type="module">
+  document.addEventListener('DOMContentLoaded', async () => {
+    if (document.querySelector('.mp-timer-app')) {
+      import('/assets/js/lib/audio.js').catch(() => {});
+    }
+
+    const calculators = [...document.querySelectorAll('[data-calculator]:not([data-inline-init])')];
+    if (!calculators.length) return;
+
+    await Promise.allSettled(
+      calculators.map(async (calc) => {
+        const calcType = calc.dataset.calculator;
+        const uiModule = calc.dataset.uiModule || `${calcType}-ui`;
+        try {
+          const mod = await import(`/assets/js/ui/${uiModule}.js`);
+          mod.initCalculator?.(calc);
+        } catch (err) {
+          console.error(`Fejl ved indlæsning af beregner [${calcType}] via [${uiModule}]:`, err);
+        }
+      })
+    );
+  });
+</script>
+
+
+<script>
+(function () {
+  var CDN_URL = 'https://cdn.jsdelivr.net/npm/html2canvas-pro/dist/html2canvas-pro.min.js';
+  var loadPromise = null;
+
+  function loadHtml2Canvas() {
+    if (loadPromise) return loadPromise;
+    loadPromise = new Promise(function (resolve, reject) {
+      var s = document.createElement('script');
+      s.src = CDN_URL;
+      s.async = true;
+      s.onload = function () {
+        if (typeof window.html2canvas === 'function' && window.html2canvas !== lazyProxy) {
+          resolve(window.html2canvas);
+        } else {
+          reject(new Error('html2canvas blev indlæst, men registrerede ikke window.html2canvas'));
+        }
+      };
+      s.onerror = function () {
+        loadPromise = null;
+        reject(new Error('Kunne ikke hente html2canvas fra CDN'));
+      };
+      document.head.appendChild(s);
+    });
+    return loadPromise;
+  }
+
+  function lazyProxy() {
+    var args = arguments;
+    return loadHtml2Canvas().then(function (realFn) {
+      return realFn.apply(window, args);
+    });
+  }
+
+  if (typeof window.html2canvas !== 'function') {
+    window.html2canvas = lazyProxy;
+  }
+})();
+</script>
+
+
+<script>
+(function () {
+  var LEGACY_SELECTOR = 'form.calculator, map, #idealweight, #steps, #steps_to_km';
+
+  function loadScript(src) {
+    return new Promise(function (resolve, reject) {
+      var s = document.createElement('script');
+      s.src = src;
+      s.async = false;
+      s.onload = resolve;
+      s.onerror = reject;
+      document.body.appendChild(s);
+    });
+  }
+
+  document.addEventListener('DOMContentLoaded', function () {
+    if (!document.querySelector(LEGACY_SELECTOR)) return;
+
+    loadScript('https://cdn.jsdelivr.net/npm/jquery@3.7.1/dist/jquery.min.js')
+      .then(function () {
+        return loadScript('/assets/js/bundle.js');
+      })
+      .catch(function (err) {
+        console.error('Fejl ved indlæsning af legacy bundle:', err);
+      });
+  });
+})();
+</script>
+        
+<div class="page__footer-follow">
+  <ul class="social-icons">
+    
+      <li><strong>Følg:</strong></li>
+    
+    
+      
+        
+          <li><a href="/blog/" rel="nofollow noopener noreferrer"><i class="fas fa-fw fa-newspaper" aria-hidden="true"></i> Artikler</a></li>
+        
+      
+        
+          <li><a href="https://facebook.com/motionsplan" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-facebook-square" aria-hidden="true"></i> Facebook</a></li>
+        
+      
+        
+          <li><a href="https://www.pinterest.dk/motionsplan/" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-pinterest" aria-hidden="true"></i> Pinterest</a></li>
+        
+      
+        
+          <li><a href="https://www.instagram.com/motionsplan/" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-instagram" aria-hidden="true"></i> Instagram</a></li>
+        
+      
+        
+          <li><a href="https://www.buymeacoffee.com/lsolesen" rel="nofollow noopener noreferrer"><i class="fas fa-fw fa-mug-hot" aria-hidden="true"></i> Støt sitet</a></li>
+        
+      
+        
+          <li><a href="/privatlivspolitik/" rel="nofollow noopener noreferrer"><i class="fas fa-fw fa-exclamation-triangle" aria-hidden="true"></i> Privatlivspolitik</a></li>
+        
+      
+        
+          <li><a href="/om/" rel="nofollow noopener noreferrer"><i class="fas fa-fw fa-info-circle" aria-hidden="true"></i> Om</a></li>
+        
+      
+    
+    
+      <li><a href="/feed.xml"><svg class="mc-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11a9 9 0 0 1 9 9"/><path d="M4 4a16 16 0 0 1 16 16"/><circle cx="5" cy="19" r="1"/></svg> Feed</a></li>
+    
+  </ul>
+</div>
+
+
+<div class="page__footer-copyright">
+  &copy; 2026
+  <a href="https://www.motionsplan.dk">Motionsplan</a>.
+  Drives af
+  <a href="https://jekyllrb.com" rel="nofollow">Jekyll</a> &amp;
+  <a href="https://github.com/mmistakes/minimal-mistakes" rel="nofollow">Minimal Craft</a>.
+</div>
+
+      </footer>
+    </div>
+
+    
+  <script src="/assets/js/main.min.js" defer></script>
+
+
+
+<link rel="stylesheet" href="/pagefind/pagefind-ui.css">
+<script src="/pagefind/pagefind-ui.js" defer></script>
+<script>
+  window.addEventListener('DOMContentLoaded', function () {
+    var initPagefind = function () {
+      var target = document.getElementById('mc-pagefind-search');
+      if (!target || target.dataset.initialized || typeof PagefindUI === 'undefined') return;
+      target.dataset.initialized = 'true';
+      new PagefindUI({
+        element: '#mc-pagefind-search',
+        showSubResults: true,
+        showImages: false
+      });
+    };
+    initPagefind();
+    document.addEventListener('mc:search-open', initPagefind);
+  });
+</script>
+
+
+
+
+<script>
+  window.MathJax = {
+    tex: {
+      inlineMath: [['$', '$'], ['\\(', '\\)']],
+      displayMath: [['$$', '$$'], ['\\[', '\\]']]
+    },
+    svg: { fontCache: 'global' }
+  };
+</script>
+<script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+
+
+
+
+
+
+
+
+
+  </body>
+</html>

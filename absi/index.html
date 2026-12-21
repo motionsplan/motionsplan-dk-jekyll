@@ -1,0 +1,1434 @@
+<!doctype html>
+<!--
+  Minimal Craft Jekyll Theme 1.0.0
+  Built on Minimal Mistakes by Michael Rose (MIT License)
+  https://github.com/mmistakes/minimal-mistakes
+-->
+
+<html lang="da"
+      class="no-js has-view-transitions"
+      data-skin="default"
+      dir="ltr">
+  <head>
+    <meta charset="utf-8">
+
+
+
+
+
+
+
+
+
+
+
+
+
+<title>ABSI Beregner: Udregn dit Body Shape Index og z-score</title>
+<meta name="description" content="Beregn dit Body Shape Index (ABSI) og z-score. Lær hvordan ABSI kombinerer taljemål, BMI og højde for at give et mere præcist billede af din kardiometaboliske risiko end BMI alene.">
+
+
+  <meta name="author" content="Lars Olesen">
+
+
+<meta property="og:type" content="article">
+<meta property="og:locale" content="da">
+<meta property="og:site_name" content="Motionsplan">
+<meta property="og:title" content="ABSI Beregner: Udregn dit Body Shape Index og z-score">
+<meta property="og:url" content="https://www.motionsplan.dk/absi/">
+<meta property="og:description" content="Beregn dit Body Shape Index (ABSI) og z-score. Lær hvordan ABSI kombinerer taljemål, BMI og højde for at give et mere præcist billede af din kardiometaboliske risiko end BMI alene.">
+<meta property="og:image" content="https://v1.screenshot.11ty.dev/https%3A%2F%2Fwww.motionsplan.dk%2Fog-preview%2F%3Ftitle%3DABSI%2BBeregner%253A%2BUdregn%2Bdit%2BBody%2BShape%2BIndex%2Bog%2Bz-score%26author_name%3DLars%2BOlesen%26author_img%3Dhttps%253A%252F%252Fres.cloudinary.com%252Fnipuzl73%252Fimage%252Ffetch%252Fc_fill%252Cw_120%252Ch_120%252Cq_auto%252Cf_jpg%252Fhttps%253A%252F%252Fwww.motionsplan.dk%252Fassets%252Fimages%252Fauthors%252Flarsolesen.jpg%26post_img%3Dhttps%253A%252F%252Fres.cloudinary.com%252Fnipuzl73%252Fimage%252Ffetch%252Fc_fill%252Cw_680%252Ch_630%252Cq_auto%252Cf_jpg%252Fhttps%253A%252F%252Fwww.motionsplan.dk%252Fassets%252Fimages%252Funsplash%252Fphoto-1600493033157-eed3fbe95d96.jpg%26layout%3D2%26v%3D1787086800/opengraph/_timeout:9/">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="ABSI Beregner: Udregn dit Body Shape Index og z-score">
+
+
+
+  
+
+  
+
+  <meta name="thumbnail" content="https://res.cloudinary.com/nipuzl73/image/fetch/c_fill,ar_1:1,g_west,w_500,q_auto,f_auto/https://www.motionsplan.dk/assets/images/unsplash/photo-1600493033157-eed3fbe95d96.jpg" />
+
+
+
+  <meta name="twitter:site" content="@motionsplan">
+  <meta name="twitter:title" content="ABSI Beregner: Udregn dit Body Shape Index og z-score">
+  <meta name="twitter:description" content="Beregn dit Body Shape Index (ABSI) og z-score. Lær hvordan ABSI kombinerer taljemål, BMI og højde for at give et mere præcist billede af din kardiometaboliske risiko end BMI alene.">
+  <meta name="twitter:url" content="https://www.motionsplan.dk/absi/">
+
+  <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://v1.screenshot.11ty.dev/https%3A%2F%2Fwww.motionsplan.dk%2Fog-preview%2F%3Ftitle%3DABSI%2BBeregner%253A%2BUdregn%2Bdit%2BBody%2BShape%2BIndex%2Bog%2Bz-score%26author_name%3DLars%2BOlesen%26author_img%3Dhttps%253A%252F%252Fres.cloudinary.com%252Fnipuzl73%252Fimage%252Ffetch%252Fc_fill%252Cw_120%252Ch_120%252Cq_auto%252Cf_jpg%252Fhttps%253A%252F%252Fwww.motionsplan.dk%252Fassets%252Fimages%252Fauthors%252Flarsolesen.jpg%26post_img%3Dhttps%253A%252F%252Fres.cloudinary.com%252Fnipuzl73%252Fimage%252Ffetch%252Fc_fill%252Cw_680%252Ch_630%252Cq_auto%252Cf_jpg%252Fhttps%253A%252F%252Fwww.motionsplan.dk%252Fassets%252Fimages%252Funsplash%252Fphoto-1600493033157-eed3fbe95d96.jpg%26layout%3D2%26v%3D1787086800/opengraph/_timeout:9/">
+  
+
+  
+
+
+<meta property="article:published_time" content="2022-02-20T00:00:00+01:00">
+
+
+<meta property="article:modified_time" content="2026-08-18T23:00:00+02:00">
+
+
+
+  <meta property="article:author" content="Lars Olesen">
+
+
+
+  
+    <meta property="article:publisher" content="https://www.facebook.com/motionsplan/">
+  
+
+  
+    <meta property="fb:app_id" content="145274118551">
+  
+
+
+<link rel="canonical" href="https://www.motionsplan.dk/absi/" data-proofer-ignore>
+
+
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.motionsplan.dk/#publisher",
+      "name": "Motionsplan",
+      "url": "https://www.motionsplan.dk/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://www.motionsplan.dk/assets/images/logo-40x40.png"
+      },
+      "sameAs": ["https://www.facebook.com/motionsplan/","https://www.pinterest.dk/motionsplan/","https://www.instagram.com/motionsplan/"],
+      "publishingPrinciples": "https://www.motionsplan.dk/om/redaktionelle-proces/"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.motionsplan.dk/#website",
+      "url": "https://www.motionsplan.dk/",
+      "name": "Motionsplan",
+      "description": "Alt om test og træning til styrketræning, konditionstræning, cardio, yoga, løb og træning - med de videnskabelige briller. Samt et væld af træningsøvelser og træningsprogrammer.",
+      "inLanguage": "da",
+      "publisher": { "@id": "https://www.motionsplan.dk/#publisher" }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.motionsplan.dk/absi/#webpage",
+      "url": "https://www.motionsplan.dk/absi/",
+      "name": "ABSI Beregner: Udregn dit Body Shape Index og z-score",
+      "description": "Beregn dit Body Shape Index (ABSI) og z-score. Lær hvordan ABSI kombinerer taljemål, BMI og højde for at give et mere præcist billede af din kardiometaboliske risiko end BMI alene.",
+      "isPartOf": { "@id": "https://www.motionsplan.dk/#website" },
+      "inLanguage": "da",
+      "datePublished": "2022-02-20T00:00:00+01:00",
+      "dateModified": "2026-08-18T23:00:00+02:00"
+    },{
+      "@type": "Article",
+      "@id": "https://www.motionsplan.dk/absi/#article",
+      "mainEntityOfPage": { "@id": "https://www.motionsplan.dk/absi/#webpage" },
+      "headline": "ABSI Beregner: Body Shape Index og risiko for dødelighed",
+      "description": "Beregn dit Body Shape Index (ABSI) og z-score. Lær hvordan ABSI kombinerer taljemål, BMI og højde for at give et mere præcist billede af din kardiometaboliske risiko end BMI alene.",
+      "inLanguage": "da",
+      "isAccessibleForFree": true,
+      "datePublished": "2022-02-20T00:00:00+01:00",
+      "dateModified": "2026-08-18T23:00:00+02:00",
+      "keywords": "beregner, kropskomposition, antropometri, absi",
+      "image": ["https://v1.screenshot.11ty.dev/https%3A%2F%2Fwww.motionsplan.dk%2Fog-preview%2F%3Ftitle%3DABSI%2BBeregner%253A%2BUdregn%2Bdit%2BBody%2BShape%2BIndex%2Bog%2Bz-score%26author_name%3DLars%2BOlesen%26author_img%3Dhttps%253A%252F%252Fres.cloudinary.com%252Fnipuzl73%252Fimage%252Ffetch%252Fc_fill%252Cw_120%252Ch_120%252Cq_auto%252Cf_jpg%252Fhttps%253A%252F%252Fwww.motionsplan.dk%252Fassets%252Fimages%252Fauthors%252Flarsolesen.jpg%26post_img%3Dhttps%253A%252F%252Fres.cloudinary.com%252Fnipuzl73%252Fimage%252Ffetch%252Fc_fill%252Cw_680%252Ch_630%252Cq_auto%252Cf_jpg%252Fhttps%253A%252F%252Fwww.motionsplan.dk%252Fassets%252Fimages%252Funsplash%252Fphoto-1600493033157-eed3fbe95d96.jpg%26layout%3D2%26v%3D1787086800/opengraph/_timeout:9/"],
+      "author": {
+        "@type": "Person",
+        "name": "Lars Olesen",
+        "url": "https://www.motionsplan.dk/om/lars-olesen/",
+        "description": "Lars er cand.scient. i Idræt og Sundhed fra Syddansk Universitet (SDU) og har siden 1999 arbejdet professionelt med formidling af træningsvidenskab. Som mangeårig underviser på Vejle Idrætshøjskole og ansvarlig for uddannelse af fitnessinstruktører hos Bevæg Dig For Livets Foreningsfitness, kombinerer han den nyeste fysiologiske forskning med praktisk erfaring for at gøre videnskabelig træningsviden tilgængelig og anvendelig for alle - uanset niveau.",
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.motionsplan.dk/assets/images/authors/larsolesen.jpg"
+        }
+      },
+      "publisher": { "@id": "https://www.motionsplan.dk/#publisher" }
+    },{
+      "@type": "FAQPage",
+      "@id": "https://www.motionsplan.dk/absi/#faq",
+      "mainEntity": [{
+          "@type": "Question",
+          "name": "Hvad er et normalt ABSI-tal?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Et råt ABSI-tal ligger for de fleste voksne typisk mellem 0,070 og 0,090. Da råtallet stiger naturligt med alderen og varierer mellem køn, vurderes ABSI i praksis altid ud fra din ABSI z-score."
+          }
+        },
+{
+          "@type": "Question",
+          "name": "Hvad er forskellen på BMI og ABSI?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Almindeligt BMI tager kun højde for samlet kropsvægt og højde, hvilket gør, at muskuløse personer ofte fejlagtigt klassificeres som overvægtige. ABSI tager højde for taljeomkredsen, hvilket isolerer mængden af det farlige viscerale mavefedt omkring organerne."
+          }
+        },
+{
+          "@type": "Question",
+          "name": "Hvad er en god ABSI z-score?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "En ABSI z-score omkring 0 (eller lavere) indikerer gennemsnitlig til meget lav risikoprofil. En z-score over +0,229 peger på øget mængde mavefedt og forhøjet kardiometabolisk risiko."
+          }
+        },
+{
+          "@type": "Question",
+          "name": "Hvorfor er taljemålet vigtigere end den samlede vægt?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Mavefedt (visceral fedtvæv) producerer inflammatoriske stoffer og hormoner, som øger risikoen for hjerte-kar-sygdomme, type 2-diabetes og tidlig dødelighed. Fedt placeret på hofter og lår har ikke samme skadelige virkning."
+          }
+        }
+]
+    },{
+        "@type": "WebApplication",
+        "@id": "https://www.motionsplan.dk/absi/#absi-beregner-a-body-shape-index",
+        "name": "ABSI Beregner (A Body Shape Index)",
+        "description": "Interaktiv beregner til udregning af dit Body Shape Index (ABSI) og z-score for relativ sundheds- og dødelighedsrisiko baseret på taljemål, højde, vægt og alder.",
+        "applicationCategory": ["Kropskomposition","Beregnere"],
+        "operatingSystem": "Web browser",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "DKK"
+        },
+        "isPartOf": { "@id": "https://www.motionsplan.dk/absi/#webpage" }
+      }]
+}
+</script>
+
+
+
+<meta name="msvalidate.01" content="47BA759FF44194382E7F9A4BB31E8ABE">
+
+
+<meta name="yandex-verification" content="c7c90c6d780c629d">
+
+
+
+
+
+
+  <link href="/feed.xml" type="application/atom+xml" rel="alternate" title="Motionsplan Feed">
+
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="light dark">
+
+<script>
+  (function () {
+    var root = document.documentElement;
+    root.className = root.className.replace(/\bno-js\b/g, '') + ' js';
+    window.enable_copy_code_button = true;
+    try {
+      var stored = localStorage.getItem('mc-theme');
+      if (stored === 'dark' || stored === 'light') {
+        root.setAttribute('data-theme', stored);
+      } else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+        root.setAttribute('data-theme', 'dark');
+      }
+    } catch (e) {}
+  })();
+</script>
+
+<link rel="stylesheet" href="/assets/css/main.css">
+
+<link rel="preload" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6/css/all.min.css"></noscript>
+
+
+
+
+    
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+  'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+  })(window,document,'script','dataLayer','GTM-W7MDB7C');</script>
+<!-- End Google Tag Manager -->
+
+
+
+
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+<link rel="manifest" type="application/manifest+json" href="/manifest.json">
+<link rel="mask-icon" href="/safari-pinned-tab.svg" color="#5bbad5">
+<meta name="msapplication-TileColor" content="#da532c">
+<meta name="theme-color" content="#ffffff">
+
+
+<meta name="facebook-domain-verification" content="d4r75i83rydhrm07zl4uyloeeulq4m" />
+
+
+
+
+
+
+
+
+
+
+
+<script>
+  (function (s, e, n, d, er) {
+    s['Sender'] = er;
+    s[er] = s[er] || function () {
+      (s[er].q = s[er].q || []).push(arguments)
+    }, s[er].l = 1 * new Date();
+    s[er].on = function(event, callback) {
+      s[er].listeners = s[er].listeners || {};
+      (s[er].listeners[event] = s[er].listeners[event] || []).push(callback);
+    };
+    var a = e.createElement(n),
+        m = e.getElementsByTagName(n)[0];
+    a.async = 1;
+    a.src = d;
+    m.parentNode.insertBefore(a, m)
+  })(window, document, 'script', 'https://cdn.sender.net/accounts_resources/universal.js', 'sender');
+  sender('b7b3f25e1d2425')
+</script>
+
+
+
+  </head>
+
+  <body class="layout--single">
+    
+
+    
+<nav class="skip-links" aria-label="Skip links">
+  <ul>
+    <li><a href="#site-nav" class="screen-reader-shortcut">Gå til hovedmenuen</a></li>
+    <li><a href="#main" class="screen-reader-shortcut">Gå til indholdet</a></li>
+    <li><a href="#footer" class="screen-reader-shortcut">Gå til sidefoden</a></li>
+  </ul>
+</nav>
+
+    <header class="masthead sticky">
+  <div class="masthead__inner-wrap">
+    <div class="masthead__menu">
+      <nav id="site-nav" class="greedy-nav" aria-label="Primary">
+        
+          <a class="site-logo" href="/"><img src="/assets/images/logo-40x40.png" alt="Motionsplan"></a>
+        
+        <a class="site-title" href="/">
+          Motionsplan
+          <span class="site-subtitle">Alt om test og træning</span>
+        </a>
+        <ul class="visible-links"><li class="masthead__menu-item">
+              <a href="/tests/">Tests</a>
+            </li><li class="masthead__menu-item">
+              <a href="/traening/">Træning</a>
+            </li><li class="masthead__menu-item">
+              <a href="/traeningslaere/">Træningslære</a>
+            </li><li class="masthead__menu-item">
+              <a href="/kost-ernaering/">Kost & Ernæring</a>
+            </li><li class="masthead__menu-item">
+              <a href="/vaerktoejer/">Værktøjer</a>
+            </li><li class="masthead__menu-item">
+              <a href="/traeningsoevelser/">Øvelser</a>
+            </li><li class="masthead__menu-item">
+              <a href="/traeningsprogrammer/">Programmer</a>
+            </li></ul>
+        <div class="masthead__actions">
+          
+          <button class="search__toggle" type="button" aria-label="Søgning til/fra" title="Søgning til/fra (Ctrl+K)">
+            <svg class="mc-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+            <kbd class="search__kbd" aria-hidden="true">⌘K</kbd>
+          </button>
+          
+          
+          <button class="theme__toggle" type="button" aria-label="Skift lyst/mørkt tema" title="Skift lyst/mørkt tema">
+            <span class="theme__icon-sun"><svg class="mc-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg></span>
+            <span class="theme__icon-moon"><svg class="mc-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg></span>
+          </button>
+          
+          <button class="greedy-nav__toggle hidden" type="button" aria-expanded="false" aria-controls="mc-hidden-links" aria-label="Vis/skjul menu">
+            <span class="visually-hidden">Vis/skjul menu</span>
+            <div class="navicon"></div>
+          </button>
+        </div>
+        <ul id="mc-hidden-links" class="hidden-links hidden"></ul>
+      </nav>
+    </div>
+  </div>
+</header>
+
+
+    <div class="initial-content">
+      
+
+
+
+
+  
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+  <ol itemscope itemtype="https://schema.org/BreadcrumbList">
+    
+    <li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+      <a href="/" itemprop="item"><span itemprop="name"><i class='fas fa-home'></i> <span class='hidden'>Forsiden</span></span></a>
+      <meta itemprop="position" content="1" />
+    </li><li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+            <a href="/beregnere/" itemprop="item"><span itemprop="name">Beregnere</span></a>
+            <meta itemprop="position" content="2" />
+          </li><li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+            <a href="/kropskomposition/" itemprop="item"><span itemprop="name">Kropskomposition</span></a>
+            <meta itemprop="position" content="3" />
+          </li><li class="current" aria-current="page">ABSI Beregner: Body Shape Index og risiko for...</li>
+  </ol>
+</nav>
+
+  
+
+
+<div id="main" role="main">
+  
+
+
+
+  <article class="page h-entry" itemscope itemtype="https://schema.org/CreativeWork">
+    <meta itemprop="headline" content="ABSI Beregner: Body Shape Index og risiko for dødelighed">
+    <meta itemprop="description" content="A Body Shape Index (ABSI) er et moderne antropometrisk indeks, der er udviklet som et mere præcist alternativ til traditionelle BMI-målinger og isolerede taljemål.">
+    <meta itemprop="datePublished" content="2022-02-20T00:00:00+01:00">
+    <meta itemprop="dateModified" content="2026-08-18T23:00:00+02:00">
+
+    <div class="page__inner-wrap">
+      
+        <header class="page__header">
+          <h1 id="page-title" class="page__title p-name" itemprop="headline">ABSI Beregner: Body Shape Index og risiko for dødelighed
+</h1>
+          <p class="page__meta"><span class="page__meta-author-wrap"><a href="/om/lars-olesen/" class="page__meta-avatar-link"><img src="/assets/images/authors/larsolesen.jpg" alt="Lars Olesen" class="u-photo page__meta-avatar" width="24" height="24" loading="lazy"></a><span class="page__meta-by">Af</span>
+          <span class="page__meta-author p-name" itemprop="name"><a class="u-url" rel="me" href="/om/lars-olesen/" itemprop="url">Lars Olesen</a></span>
+        </span><span class="page__meta-sep" aria-hidden="true"></span><span class="page__meta-date">
+        <svg class="mc-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 10h18"/></svg>
+<time datetime="2026-08-18T23:00:00+02:00">18. Aug, 2026</time>
+      </span><span class="page__meta-sep" aria-hidden="true"></span><span class="page__meta-readtime">
+        <svg class="mc-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+4 min læsning
+</span></p>
+        </header>
+      
+
+      <div class="page__body-grid has-toc">
+        <section class="page__content e-content" itemprop="text">
+          
+            <details class="collapsible-toc collapsible-toc--mobile-only">
+              <summary class="nav__title">
+                <svg class="mc-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="8" x2="21" y1="6" y2="6"/><line x1="8" x2="21" y1="12" y2="12"/><line x1="8" x2="21" y1="18" y2="18"/><line x1="3" x2="3.01" y1="6" y2="6"/><line x1="3" x2="3.01" y1="12" y2="12"/><line x1="3" x2="3.01" y1="18" y2="18"/></svg>
+                <span>På denne side</span>
+                <svg class="collapsible-toc__chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+              </summary>
+              <nav class="toc" aria-label="Table of contents">
+                <ul class="toc__menu"><li><a href="#absi-beregner">ABSI Beregner</a></li><li><a href="#hvordan-udregnes-absi-formlen">Hvordan udregnes ABSI? (Formlen)</a></li><li><a href="#hvad-betyder-din-absi-z-score-for-din-sundhed">Hvad betyder din ABSI z-score for din sundhed?</a></li><li><a href="#sådan-måler-du-dit-taljemål-korrekt">Sådan måler du dit taljemål korrekt</a></li><li><a href="#fordele-og-ulemper-ved-absi">Fordele og ulemper ved ABSI</a><ul><li><a href="#fordele">Fordele:</a></li><li><a href="#ulemper">Ulemper:</a></li></ul></li><li><a href="#ofte-stillede-spørgsmål-om-absi">Ofte stillede spørgsmål om ABSI</a></li><li><a href="#references">Referencer</a></li></ul>
+              </nav>
+            </details>
+          
+
+          <p><strong>A Body Shape Index (ABSI)</strong> er et moderne antropometrisk indeks, der er udviklet som et mere præcist alternativ til traditionelle <a href="/bmi/">BMI-målinger</a> og isolerede <a href="/taljemaal/">taljemål</a>.</p>
+
+<p>Mens et almindeligt BMI kun kigger på din samlede kropsvægt i forhold til din højde, medtager ABSI også din <strong>taljeomkreds, dit køn og din alder</strong>. Dermed tager indekset højde for, hvor fedtet er placeret på kroppen – hvilket er afgørende, da fedt omkring de indre organer (visceralt fedt) øger risikoen for livsstilssygdomme og tidlig dødelighed.</p>
+
+<hr />
+
+<h2 id="absi-beregner">ABSI Beregner</h2>
+
+<p>Brug beregneren herunder til at udregne dit Body Shape Index og din relative risikoprofil ud fra køn, alder, højde, vægt og taljemål:</p>
+
+<!-- _includes/calculator/calculate-absi.html -->
+
+<div class="mp-absi-card" data-tool="absi-calculator" id="absi-beregner">
+  <div class="mp-absi-header">
+    <h3 class="mp-absi-title">📐 ABSI Beregner (A Body Shape Index)</h3>
+    <p class="mp-absi-subtitle">Beregn dit ABSI og ABSI z-score for at vurdere din sundhedsrisiko baseret på kropsform.</p>
+  </div>
+
+  <form id="mp-absi-form" onsubmit="return false;">
+    <div class="mp-absi-grid">
+      
+      <!-- KØN SWITCH -->
+      <div class="mp-absi-group full-width">
+        <label class="mp-absi-label">Køn</label>
+        <div class="mp-absi-switch-group" id="absi-sex-switch">
+          <button type="button" class="mp-absi-switch-btn active" data-value="male">Mand</button>
+          <button type="button" class="mp-absi-switch-btn" data-value="female">Kvinde</button>
+        </div>
+      </div>
+
+      <!-- INPUTS -->
+      <div class="mp-absi-group">
+        <label class="mp-absi-label" for="absi-age">Alder (år)</label>
+        <input class="mp-absi-input" type="number" id="absi-age" min="18" max="99" value="35" placeholder="fx 35" required="" />
+      </div>
+
+      <div class="mp-absi-group">
+        <label class="mp-absi-label" for="absi-weight">Vægt (kg)</label>
+        <input class="mp-absi-input" type="number" step="0.1" id="absi-weight" min="30" max="250" value="80" placeholder="fx 80" required="" />
+      </div>
+
+      <div class="mp-absi-group">
+        <label class="mp-absi-label" for="absi-height">Højde (cm)</label>
+        <input class="mp-absi-input" type="number" id="absi-height" min="100" max="230" value="180" placeholder="fx 180" required="" />
+      </div>
+
+      <div class="mp-absi-group">
+        <label class="mp-absi-label" for="absi-waist">Taljemål (cm)</label>
+        <input class="mp-absi-input" type="number" step="0.5" id="absi-waist" min="40" max="200" value="88" placeholder="fx 88" required="" />
+      </div>
+
+    </div>
+  </form>
+
+  <div class="mp-absi-results">
+    <div class="mp-absi-res-grid">
+      <div class="mp-absi-res-box">
+        <div>
+          <span class="mp-absi-res-val" id="absi-res-score">0.0000</span>
+        </div>
+        <div class="mp-absi-res-lbl">ABSI Score</div>
+      </div>
+      <div class="mp-absi-res-box">
+        <div>
+          <span class="mp-absi-res-val" id="absi-res-zscore">0.00</span>
+        </div>
+        <div class="mp-absi-res-lbl">ABSI z-Score</div>
+      </div>
+    </div>
+
+    <!-- Vurdering -->
+    <div class="mp-absi-eval-box" id="absi-eval-box">
+      <div class="mp-absi-eval-title" id="absi-eval-title">Beregner...</div>
+      <p class="mp-absi-eval-desc" id="absi-eval-desc">Indtast dine målinger ovenfor for at få en fysiologisk vurdering.</p>
+    </div>
+  </div>
+</div>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  const container = document.querySelector('[data-tool="absi-calculator"]');
+  if (!container) return;
+
+  const STORAGE_KEY = 'mp_absi_calc_v1';
+
+  // State
+  let sex = 'male';
+
+  // DOM Elements
+  const ageInput = container.querySelector('#absi-age');
+  const weightInput = container.querySelector('#absi-weight');
+  const heightInput = container.querySelector('#absi-height');
+  const waistInput = container.querySelector('#absi-waist');
+
+  const resScore = container.querySelector('#absi-res-score');
+  const resZScore = container.querySelector('#absi-res-zscore');
+  const evalBox = container.querySelector('#absi-eval-box');
+  const evalTitle = container.querySelector('#absi-eval-title');
+  const evalDesc = container.querySelector('#absi-eval-desc');
+
+  const sexBtns = container.querySelectorAll('#absi-sex-switch .mp-absi-switch-btn');
+
+  // --- LOCALSTORAGE LOGIC ---
+  function loadSavedData() {
+    try {
+      const saved = JSON.parse(localStorage.getItem(STORAGE_KEY));
+      if (saved) {
+        if (saved.sex) {
+          sex = saved.sex;
+          sexBtns.forEach(b => {
+            b.classList.toggle('active', b.getAttribute('data-value') === sex);
+          });
+        }
+        if (saved.age) ageInput.value = saved.age;
+        if (saved.weight) weightInput.value = saved.weight;
+        if (saved.height) heightInput.value = saved.height;
+        if (saved.waist) waistInput.value = saved.waist;
+      }
+    } catch (e) {}
+  }
+
+  function saveData() {
+    try {
+      const data = {
+        sex: sex,
+        age: ageInput.value,
+        weight: weightInput.value,
+        height: heightInput.value,
+        waist: waistInput.value
+      };
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(data));
+    } catch (e) {}
+  }
+
+  // --- SWITCH LOGIC ---
+  sexBtns.forEach(btn => {
+    btn.addEventListener('click', function() {
+      sexBtns.forEach(b => b.classList.remove('active'));
+      this.classList.add('active');
+      sex = this.getAttribute('data-value');
+      calculate();
+    });
+  });
+
+  // Event listeners til real-time opdatering
+  [ageInput, weightInput, heightInput, waistInput].forEach(input => {
+    input.addEventListener('input', calculate);
+  });
+
+  // --- BEREGNINGSFUNKTION (Krakauer & Krakauer, 2012) ---
+  function calculate() {
+    const age = parseFloat(ageInput.value);
+    const weight = parseFloat(weightInput.value);
+    const heightCm = parseFloat(heightInput.value);
+    const waistCm = parseFloat(waistInput.value);
+
+    if (!age || !weight || !heightCm || !waistCm || weight <= 0 || heightCm <= 0 || waistCm <= 0) {
+      resScore.textContent = '0.0000';
+      resZScore.textContent = '0.00';
+      return;
+    }
+
+    // Omregninger til MKS enheder
+    const heightM = heightCm / 100;
+    const waistM = waistCm / 100;
+
+    // 1. BMI Beregning
+    const bmi = weight / (heightM * heightM);
+
+    // 2. ABSI Formel: WC / (BMI^(2/3) * height^(1/2))
+    const absi = waistM / (Math.pow(bmi, 2/3) * Math.pow(heightM, 1/2));
+
+    // 3. Normtal for ABSI Mean og SD baseret på NHANES datasæt (Krakauer 2012 / 2014)
+    // Mean og SD afhænger af køn og alder
+    let meanABSI = 0;
+    let sdABSI = 0;
+
+    if (sex === 'male') {
+      meanABSI = 0.0789 + (0.000085 * age);
+      sdABSI = 0.0038 + (0.00001 * age);
+    } else {
+      meanABSI = 0.0770 + (0.000100 * age);
+      sdABSI = 0.0037 + (0.00001 * age);
+    }
+
+    // 4. ABSI z-Score = (ABSI - Mean) / SD
+    const absiZScore = (absi - meanABSI) / sdABSI;
+
+    // Opdater tal i DOM
+    resScore.textContent = absi.toFixed(4);
+    resZScore.textContent = (absiZScore > 0 ? '+' : '') + absiZScore.toFixed(2);
+
+    // 5. Vurdering og Farvekodning baseret på z-score (Krakauer risikoklasser)
+    updateEvaluation(absiZScore);
+
+    saveData();
+  }
+
+  function updateEvaluation(z) {
+    let title = '';
+    let desc = '';
+    let borderColor = '#cbd5e1';
+    let titleColor = '#475569';
+
+    if (z <= -0.868) {
+      title = 'Meget lav risiko';
+      desc = 'Din kropsform viser en lavere andel af abdominalt fedt i forhold til din BMI end gennemsnittet. Dette er forbundet med en meget lav kardiometabolisk risiko.';
+      borderColor = '#16a34a'; // Grøn
+      titleColor = '#15803d';
+    } else if (z > -0.868 && z <= -0.272) {
+      title = 'Lav risiko';
+      desc = 'Dine antropometriske målinger ligger i den gunstige ende af gennemsnittet. Din risiko for livsstilssygdomme er lavere end gennemsnittet.';
+      borderColor = '#22c55e'; // Lys grøn
+      titleColor = '#166534';
+    } else if (z > -0.272 && z <= 0.229) {
+      title = 'Gennemsnitlig risiko';
+      desc = 'Din kropsform og fedtfordeling svarer til gennemsnittet for din alder og køn. Din kardiometaboliske risiko er normal.';
+      borderColor = '#3b82f6'; // Blå
+      titleColor = '#1e40af';
+    } else if (z > 0.229 && z <= 0.825) {
+      title = 'Forhøjet risiko';
+      desc = 'Din ABSI z-score er over gennemsnittet, hvilket indikerer en højere mængde visceralt fedt omkring maveregionen relativt til din samlede BMI.';
+      borderColor = '#eab308'; // Gul/Orange
+      titleColor = '#a16207';
+    } else {
+      title = 'Høj / Meget høj risiko';
+      desc = 'Din kropsform viser en markant overvægt af maveregionsfedt i forhold til din kropsstørrelse. Det anbefales at fokusere på kropskomposition og fysisk aktivitet.';
+      borderColor = '#dc2626'; // Rød
+      titleColor = '#991b1b';
+    }
+
+    evalBox.style.borderLeftColor = borderColor;
+    evalTitle.textContent = title;
+    evalTitle.style.color = titleColor;
+    evalDesc.textContent = desc;
+  }
+
+  // Init
+  loadSavedData();
+  calculate();
+});
+</script>
+
+<hr />
+
+<h2 id="hvordan-udregnes-absi-formlen">Hvordan udregnes ABSI? (Formlen)</h2>
+
+<p>ABSI-modellen blev opfundet af forskerne Nir Y. Krakauer og Jesse C. Krakauer i 2012 på baggrund af befolkningsdata fra det store amerikanske <em>NHANES</em>-studie (National Health and Nutrition Examination Survey).</p>
+
+<p>Matematisk opstilles formlen for råt ABSI således:</p>
+
+\[ABSI = \frac{WC}{BMI^{2/3} \cdot height^{1/2}}\]
+
+<p>Hvor variablerne angives i MKS-enheder:</p>
+<ul>
+  <li><strong>$WC$ (Waist Circumference):</strong> Taljemålet målt i meter (fx 0,88 m).</li>
+  <li><strong>$BMI$:</strong> Dit Body Mass Index udtrykt som $\text{kg/m}^2$.</li>
+  <li><strong>$height$:</strong> Din højde målt i meter (fx 1,80 m).</li>
+</ul>
+
+<p>Formlen er designet således, at et højt ABSI-tal indikerer, at din taljeomkreds er større end forventet for en person med din specifikke højde og vægt.</p>
+
+<hr />
+
+<h2 id="hvad-betyder-din-absi-z-score-for-din-sundhed">Hvad betyder din ABSI z-score for din sundhed?</h2>
+
+<p>Et råt ABSI-tal (som typisk ligger omkring 0,070–0,090) fortæller dig ikke meget i sig selv, da taljemålet naturligt stiger med alderen. For at fortolke dit resultat omregnes tallet til en <strong>ABSI z-score</strong>, som sammenligner dit resultat direkte med normtal for din alder og dit køn:</p>
+
+\[ABSI\text{ z-score} = \frac{ABSI - ABSI_{\text{gennemsnit}}}{ABSI_{SD}}\]
+
+<p>Ud fra din z-score kan din statistiske risiko for tidlig dødelighed vurderes ud fra følgende kliniske intervaller:</p>
+
+<table>
+  <thead>
+    <tr>
+      <th style="text-align: left">ABSI z-score</th>
+      <th style="text-align: left">Risiko for dødelighed</th>
+      <th style="text-align: left">Forklaring</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="text-align: left"><strong>&lt; -0,868</strong></td>
+      <td style="text-align: left"><strong>Meget lav</strong></td>
+      <td style="text-align: left">Din taljeomkreds er markant mindre end gennemsnittet for din vægt, alder og køn.</td>
+    </tr>
+    <tr>
+      <td style="text-align: left"><strong>-0,868 til -0,272</strong></td>
+      <td style="text-align: left"><strong>Lav</strong></td>
+      <td style="text-align: left">Under gennemsnitlig kardiometabolisk risiko.</td>
+    </tr>
+    <tr>
+      <td style="text-align: left"><strong>-0,272 til +0,229</strong></td>
+      <td style="text-align: left"><strong>Gennemsnitlig</strong></td>
+      <td style="text-align: left">Normal kropsformsrelateret risikoprofil.</td>
+    </tr>
+    <tr>
+      <td style="text-align: left"><strong>+0,229 til +0,825</strong></td>
+      <td style="text-align: left"><strong>Høj</strong></td>
+      <td style="text-align: left">Øget mængde fedt omkring maveregionen i forhold til din kropsbygning.</td>
+    </tr>
+    <tr>
+      <td style="text-align: left"><strong>&gt; +0,825</strong></td>
+      <td style="text-align: left"><strong>Meget høj</strong></td>
+      <td style="text-align: left">Betydeligt øget taljemål og forhøjet risiko for hjerte-kar-sygdomme og type 2-diabetes.</td>
+    </tr>
+  </tbody>
+</table>
+
+<hr />
+
+<h2 id="sådan-måler-du-dit-taljemål-korrekt">Sådan måler du dit taljemål korrekt</h2>
+
+<p>For at få en præcis udregning er det afgørende, at du måler din talje ensartet:</p>
+
+<ol>
+  <li>Stå oprejst og slap af i maveregionen (hold ikke vejret eller sug maven ind).</li>
+  <li>Placer et blødt målebånd <strong>midt mellem det nederste ribben og den øverste kant af hoftekammen</strong> (typisk 1-2 cm over navlen).</li>
+  <li>Aflæs målet i centimeter ved udånding.</li>
+</ol>
+
+<hr />
+
+<h2 id="fordele-og-ulemper-ved-absi">Fordele og ulemper ved ABSI</h2>
+
+<h3 id="fordele">Fordele:</h3>
+<ul>
+  <li><strong>Fokuserer på det viscerale mavefedt:</strong> Hvor et almindeligt BMI ikke skelner mellem muskler og fedt, opfanger ABSI den sundhedsskadelige ophobning af mavefedt.</li>
+  <li><strong>Egnet til muskuløse personer:</strong> Da muskelmasse fordeler sig anderledes på kroppen end mavefedt, rammes atletiske personer i langt mindre grad af fejlklassificering end ved BMI.</li>
+  <li><strong>Integrerer køn og alder:</strong> z-scoren korrigerer for den naturlige ændring i kropsbygning over livsspændet.</li>
+</ul>
+
+<h3 id="ulemper">Ulemper:</h3>
+<ul>
+  <li><strong>Generelt populationsskøn:</strong> ABSI er et statistisk risikomål. Det tager ikke højde for øvrige livsstilsfaktorer som rygning, blodtryk, kostvaner eller kondition.</li>
+  <li><strong>Følsomt over for målefejl:</strong> En usikkerhed på blot et par centimeter med målebåndet kan rykke din z-score mærkbart.</li>
+</ul>
+
+<p>Vil du have et endnu mere komplet billede af din kropssammensætning? Læs vores dybdegående guide til <a href="/fedtprocent-normer/#metoder">fedtprocent-måling</a>, <a href="/artikel/udregning-af-fedtprocent/">udregning af fedtprocent</a> eller prøv vores <a href="/taljemaal/">talje-hofte-ratio beregner</a>.</p>
+
+<hr />
+
+<h2 id="ofte-stillede-spørgsmål-om-absi">Ofte stillede spørgsmål om ABSI</h2>
+
+<details class="faq">
+<summary><h3>Hvad er et normalt ABSI-tal?</h3></summary>
+<p>Et råt ABSI-tal ligger for de fleste voksne typisk mellem 0,070 og 0,090. Da råtallet stiger naturligt med alderen og varierer mellem køn, vurderes ABSI i praksis altid ud fra din ABSI z-score.</p>
+
+</details>
+
+<details class="faq">
+<summary><h3>Hvad er forskellen på BMI og ABSI?</h3></summary>
+<p>Almindeligt BMI tager kun højde for samlet kropsvægt og højde, hvilket gør, at muskuløse personer ofte fejlagtigt klassificeres som overvægtige. ABSI tager højde for taljeomkredsen, hvilket isolerer mængden af det farlige viscerale mavefedt omkring organerne.</p>
+
+</details>
+
+<details class="faq">
+<summary><h3>Hvad er en god ABSI z-score?</h3></summary>
+<p>En ABSI z-score omkring 0 (eller lavere) indikerer gennemsnitlig til meget lav risikoprofil. En z-score over +0,229 peger på øget mængde mavefedt og forhøjet kardiometabolisk risiko.</p>
+
+</details>
+
+<details class="faq">
+<summary><h3>Hvorfor er taljemålet vigtigere end den samlede vægt?</h3></summary>
+<p>Mavefedt (visceral fedtvæv) producerer inflammatoriske stoffer og hormoner, som øger risikoen for hjerte-kar-sygdomme, type 2-diabetes og tidlig dødelighed. Fedt placeret på hofter og lår har ikke samme skadelige virkning.</p>
+
+</details>
+
+<script type="application/ld+json">
+    {
+        "@context":"https://schema.org",
+        "@type":"FAQPage",
+        "mainEntity":
+            [{"@type":"Question","name":"Hvad er et normalt ABSI-tal?","acceptedAnswer":{"@type":"Answer","text":"Et råt ABSI-tal ligger for de fleste voksne typisk mellem 0,070 og 0,090. Da råtallet stiger naturligt med alderen og varierer mellem køn, vurderes ABSI i praksis altid ud fra din ABSI z-score.\n"}},{"@type":"Question","name":"Hvad er forskellen på BMI og ABSI?","acceptedAnswer":{"@type":"Answer","text":"Almindeligt BMI tager kun højde for samlet kropsvægt og højde, hvilket gør, at muskuløse personer ofte fejlagtigt klassificeres som overvægtige. ABSI tager højde for taljeomkredsen, hvilket isolerer mængden af det farlige viscerale mavefedt omkring organerne.\n"}},{"@type":"Question","name":"Hvad er en god ABSI z-score?","acceptedAnswer":{"@type":"Answer","text":"En ABSI z-score omkring 0 (eller lavere) indikerer gennemsnitlig til meget lav risikoprofil. En z-score over +0,229 peger på øget mængde mavefedt og forhøjet kardiometabolisk risiko.\n"}},{"@type":"Question","name":"Hvorfor er taljemålet vigtigere end den samlede vægt?","acceptedAnswer":{"@type":"Answer","text":"Mavefedt (visceral fedtvæv) producerer inflammatoriske stoffer og hormoner, som øger risikoen for hjerte-kar-sygdomme, type 2-diabetes og tidlig dødelighed. Fedt placeret på hofter og lår har ikke samme skadelige virkning.\n"}}]
+    }
+</script>
+
+<hr />
+
+<details class="references">
+  <summary><h2 id="references">Referencer</h2></summary>
+
+  <ul>
+    <li>Krakauer, N. Y., &amp; Krakauer, J. C. (2012). <em>A new body shape index predicts mortality hazard independently of body mass index</em>. PLoS ONE, 7(7), e39504.</li>
+    <li>Krakauer, N. Y., &amp; Krakauer, J. C. (2014). <em>An ABSI (A Body Shape Index) z-score predicts mortality in a large-scale US cohort</em>. International Journal of Biology, 6(3), 16-25.</li>
+    <li>World Health Organization. (2008). <em>Waist Circumference and Waist-Hip Ratio: Report of a WHO Expert Consultation</em>. Geneva: World Health Organization.</li>
+  </ul>
+
+</details>
+
+
+          
+
+          
+
+
+
+
+
+
+
+
+<!-- Begin Mailchimp Signup Form -->
+<aside class="page__signup">
+    <form
+        action="https://motionsplan.us2.list-manage.com/subscribe/post?u=c17bb696b7624b69cbd0acaff&amp;id=90126d39b0&amp;f_id=004c40e0f0"
+        method="post" id="mc-embedded-subscribe-form" name="mc-embedded-subscribe-form" target="_blank">
+        <fieldset>
+            <div>
+                <p class="signup__title">Få nye træningsprogrammer & beregnere</p>
+                <p>Modtag de nyeste guides, øvelser og redskaber direkte i din indbakke.</p>
+                <div class="form-inline">
+                    <label for="mce-EMAIL" class="signup__sr-only" aria-hidden="true">Email Address <span class="asterisk">*</span></label>
+                    <input type="email" placeholder="Indtast din e-mail" name="EMAIL" class="input-medium email" id="mce-EMAIL" required>
+                    <input type="submit" value="Tilmeld nu" name="subscribe" id="mc-embedded-subscribe" class="btn btn--danger btn--medium">
+                </div>
+                <p class="signup__microcopy">
+                    🔒 100% spam-fri. Du kan altid afmelde dig igen.
+                </p>
+            </div>
+
+            <!-- real people should not fill this in and expect good things - do not remove this or risk form bot signups-->
+            <div class="signup__honeypot" aria-hidden="true">
+                <input type="text" name="b_c17bb696b7624b69cbd0acaff_90126d39b0" tabindex="-1" value="">
+            </div>
+        </fieldset>
+    </form>
+</aside>
+
+
+
+
+  
+  
+  
+    
+
+
+
+
+
+
+
+
+
+
+<figure class=" hidden">
+  <img src="/assets/images/pinterest-hide-mini-image.png"
+       alt="ABSI Beregner: Body Shape Index og risiko for dødelighed"
+       data-pin-media="https://www.motionsplan.dk/assets/images/pinterest/generated/absi.jpg"
+       data-pin-description="Beregn dit Body Shape Index (ABSI) og z-score. Lær hvordan ABSI kombinerer taljemål, BMI og højde for at give et mere præcist billede af din kardiometaboliske risiko end BMI alene. #beregner #kropskomposition #antropometri #absi"
+        loading="lazy">
+  
+</figure>
+
+  
+
+
+          
+            <aside class="mc-author-card profile-card" itemscope itemtype="https://schema.org/Person"><div class="mc-author-card__media"><a href="/om/lars-olesen/"><img src="/assets/images/authors/larsolesen.jpg" alt="Lars Olesen" itemprop="image" loading="lazy" decoding="async"></a></div><div class="mc-author-card__body">
+    <p class="mc-author-card__name" itemprop="name"><a href="/om/lars-olesen/" itemprop="url">Lars Olesen</a></p><p class="mc-author-card__role" itemprop="jobTitle">Cand. scient. i idræt og idrætshøjskolelærer</p><div class="mc-author-card__bio" itemprop="description"><p>Lars er cand.scient. i Idræt og Sundhed fra Syddansk Universitet (SDU) og har siden 1999 arbejdet professionelt med formidling af træningsvidenskab. Som mangeårig underviser på Vejle Idrætshøjskole og ansvarlig for uddannelse af fitnessinstruktører hos Bevæg Dig For Livets Foreningsfitness, kombinerer han den nyeste fysiologiske forskning med praktisk erfaring for at gøre videnskabelig træningsviden tilgængelig og anvendelig for alle - uanset niveau.</p>
+</div><div class="mc-author-card__links"><a href="/om/lars-olesen/">Se profil</a><a href="/om/redaktionelle-proces/">Redaktionel proces</a></div></div>
+</aside>
+          
+        </section>
+
+        
+          
+            <aside class="sidebar__right">
+              <nav class="toc" aria-label="Table of contents">
+                <header><h4 class="nav__title"><svg class="mc-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="8" x2="21" y1="6" y2="6"/><line x1="8" x2="21" y1="12" y2="12"/><line x1="8" x2="21" y1="18" y2="18"/><line x1="3" x2="3.01" y1="6" y2="6"/><line x1="3" x2="3.01" y1="12" y2="12"/><line x1="3" x2="3.01" y1="18" y2="18"/></svg> På denne side</h4></header>
+                <ul class="toc__menu"><li><a href="#absi-beregner">ABSI Beregner</a></li><li><a href="#hvordan-udregnes-absi-formlen">Hvordan udregnes ABSI? (Formlen)</a></li><li><a href="#hvad-betyder-din-absi-z-score-for-din-sundhed">Hvad betyder din ABSI z-score for din sundhed?</a></li><li><a href="#sådan-måler-du-dit-taljemål-korrekt">Sådan måler du dit taljemål korrekt</a></li><li><a href="#fordele-og-ulemper-ved-absi">Fordele og ulemper ved ABSI</a><ul><li><a href="#fordele">Fordele:</a></li><li><a href="#ulemper">Ulemper:</a></li></ul></li><li><a href="#ofte-stillede-spørgsmål-om-absi">Ofte stillede spørgsmål om ABSI</a></li><li><a href="#references">Referencer</a></li></ul>
+              </nav>
+            </aside>
+          
+        
+      </div>
+
+      <footer class="page__meta page__footer-meta">
+        
+        
+
+  
+    
+  
+  <p class="page__taxonomy">
+    <strong class="page__taxonomy-label"><svg class="mc-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.586 2.586A2 2 0 0 0 11.172 2H4a2 2 0 0 0-2 2v7.172a2 2 0 0 0 .586 1.414l8.704 8.704a2.426 2.426 0 0 0 3.42 0l6.58-6.58a2.426 2.426 0 0 0 0-3.42z"/><circle cx="7.5" cy="7.5" r=".5" fill="currentColor"/></svg> Nøgleord:</strong>
+    <span itemprop="keywords" class="page__taxonomy-chips">
+    
+      
+      
+      <a href="/tags/#absi" class="page__taxonomy-item p-category" rel="tag">absi</a>
+    
+      
+      
+      <a href="/tags/#antropometri" class="page__taxonomy-item p-category" rel="tag">antropometri</a>
+    
+      
+      
+      <a href="/tags/#beregner" class="page__taxonomy-item p-category" rel="tag">beregner</a>
+    
+      
+      
+      <a href="/tags/#kropskomposition" class="page__taxonomy-item p-category" rel="tag">kropskomposition</a>
+    
+    </span>
+  </p>
+  
+
+  
+    
+  
+  <p class="page__taxonomy">
+    <strong class="page__taxonomy-label"><svg class="mc-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z"/></svg> Kategorier:</strong>
+    <span itemprop="keywords" class="page__taxonomy-chips">
+    
+      
+      
+      <a href="/categories/#beregnere" class="page__taxonomy-item p-category" rel="tag">Beregnere</a>
+    
+      
+      
+      <a href="/categories/#kropskomposition" class="page__taxonomy-item p-category" rel="tag">Kropskomposition</a>
+    
+    </span>
+  </p>
+  
+
+
+        <p class="page__date"><strong><svg class="mc-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 10h18"/></svg> Opdateret:</strong> <time class="dt-updated" datetime="2026-08-18">18. Aug, 2026</time></p>
+      </footer>
+
+      
+
+      
+
+  <nav class="pagination" aria-label="Post pagination">
+    
+      <a href="/rouvy/" class="pagination--pager" title="Rouvy cykling på hometrainer: Komplet guide til begyndere 🚴‍♂️">Forrige</a>
+    
+    
+      <a href="/muskelmasse-beregner/" class="pagination--pager" title="Muskelmasse beregner: Beregn din muskelmasse i procent og kg">Næste</a>
+    
+  </nav>
+
+
+    </div>
+
+    
+  </article>
+
+</div>
+
+
+<div class="page__related-wrap">
+  <section class="page__related" aria-label="Måske kan du også lide">
+  
+  <h2 class="page__related-title">Måske kan du også lide</h2>
+  <div class="grid__wrapper"><div class="grid__item">
+  <article class="archive__item h-entry" itemscope itemtype="https://schema.org/CreativeWork">
+    
+      
+      
+      <div class="archive__item-teaser">
+        <a href="/sports-bh-beregner/" tabindex="-1" aria-hidden="true">
+          <img src="https://res.cloudinary.com/nipuzl73/image/fetch/f_auto,q_auto:eco,w_500/https://images.unsplash.com/photo-1494698852314-652666555934?q=80&w=2071&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+               
+               srcset="https://res.cloudinary.com/nipuzl73/image/fetch/f_auto,q_auto:eco,w_500/https://images.unsplash.com/photo-1494698852314-652666555934?q=80&w=2071&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D 500w, https://res.cloudinary.com/nipuzl73/image/fetch/f_auto,q_auto:eco,w_900/https://images.unsplash.com/photo-1494698852314-652666555934?q=80&w=2071&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D 900w"
+               sizes="(max-width: 768px) 100vw, 400px"
+               
+               alt="Sports-BH Impact &amp;amp; Størrelsesberegner – Find den rette støtte til din træning
+"
+               loading="lazy"
+               decoding="async">
+        </a><div class="archive__item-badge" title="Beregner"><i class="fas fa-calculator" aria-hidden="true"></i></div></div>
+    
+
+    <div class="archive__item-content">
+      
+      
+        <p class="archive__item-category p-category" itemprop="category">Beregnere</p>
+      
+
+      <h2 class="archive__item-title no_toc" itemprop="headline">
+        
+          <a class="u-url p-name" href="/sports-bh-beregner/" rel="permalink">Sports-BH Impact &amp; Størrelsesberegner – Find den rette støtte til din træning
+</a>
+        
+      </h2>
+
+      
+      <p class="page__meta"><span class="page__meta-date">
+        <svg class="mc-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 10h18"/></svg>
+<time datetime="2026-08-17T01:00:00+02:00">16. Aug, 2026</time>
+      </span><span class="page__meta-sep" aria-hidden="true"></span><span class="page__meta-readtime">
+        <svg class="mc-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+3 min læsning
+</span></p>
+
+      
+        <p class="archive__item-excerpt p-summary" itemprop="description">Utilstrækkelig bryststøtte koster præstationsevne, ændrer din løbeøkonomi og belaster kropsholdningen. Find din rette BH-størrelse og støtteprofil her.
+</p>
+      
+    </div>
+  </article>
+</div>
+
+<div class="grid__item">
+  <article class="archive__item h-entry" itemscope itemtype="https://schema.org/CreativeWork">
+    
+      
+      
+      <div class="archive__item-teaser">
+        <a href="/kj-kcal-omregner/" tabindex="-1" aria-hidden="true">
+          <img src="https://res.cloudinary.com/nipuzl73/image/fetch/f_auto,q_auto:eco,w_500/https://www.motionsplan.dk/assets/images/unsplash/photo-1611077544695-c7942e060c4d.jpg"
+               
+               srcset="https://res.cloudinary.com/nipuzl73/image/fetch/f_auto,q_auto:eco,w_500/https://www.motionsplan.dk/assets/images/unsplash/photo-1611077544695-c7942e060c4d.jpg 500w, https://res.cloudinary.com/nipuzl73/image/fetch/f_auto,q_auto:eco,w_900/https://www.motionsplan.dk/assets/images/unsplash/photo-1611077544695-c7942e060c4d.jpg 900w"
+               sizes="(max-width: 768px) 100vw, 400px"
+               
+               alt="Omregner fra kJ til kcal og kcal til kJ
+"
+               loading="lazy"
+               decoding="async">
+        </a><div class="archive__item-badge" title="Beregner"><i class="fas fa-calculator" aria-hidden="true"></i></div></div>
+    
+
+    <div class="archive__item-content">
+      
+      
+        <p class="archive__item-category p-category" itemprop="category">Beregnere</p>
+      
+
+      <h2 class="archive__item-title no_toc" itemprop="headline">
+        
+          <a class="u-url p-name" href="/kj-kcal-omregner/" rel="permalink">Omregner fra kJ til kcal og kcal til kJ
+</a>
+        
+      </h2>
+
+      
+      <p class="page__meta"><span class="page__meta-date">
+        <svg class="mc-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 10h18"/></svg>
+<time datetime="2026-07-25T20:00:00+02:00">25. Jul, 2026</time>
+      </span><span class="page__meta-sep" aria-hidden="true"></span><span class="page__meta-readtime">
+        <svg class="mc-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+2 min læsning
+</span></p>
+
+      
+        <p class="archive__item-excerpt p-summary" itemprop="description">Omregn nemt mellem kilojoule (kJ) og kilokalorier (kcal). Brug vores gratis omregner og se den præcise formel og omregningstabel her!
+</p>
+      
+    </div>
+  </article>
+</div>
+
+<div class="grid__item">
+  <article class="archive__item h-entry" itemscope itemtype="https://schema.org/CreativeWork">
+    
+      
+      
+      <div class="archive__item-teaser">
+        <a href="/omregn-motion-aktivitet-sport-til-skridt/" tabindex="-1" aria-hidden="true">
+          <img src="https://res.cloudinary.com/nipuzl73/image/fetch/f_auto,q_auto:eco,w_500/https://www.motionsplan.dk/assets/images/unsplash/photo-1453342664588-b702c83fc822.jpg"
+               
+               srcset="https://res.cloudinary.com/nipuzl73/image/fetch/f_auto,q_auto:eco,w_500/https://www.motionsplan.dk/assets/images/unsplash/photo-1453342664588-b702c83fc822.jpg 500w, https://res.cloudinary.com/nipuzl73/image/fetch/f_auto,q_auto:eco,w_900/https://www.motionsplan.dk/assets/images/unsplash/photo-1453342664588-b702c83fc822.jpg 900w"
+               sizes="(max-width: 768px) 100vw, 400px"
+               
+               alt="Motionsomregner: Omregn aktivitet og sport til skridt 🚴‍♀️ ⇒ 🚶‍♀️
+"
+               loading="lazy"
+               decoding="async">
+        </a><div class="archive__item-badge" title="Beregner"><i class="fas fa-calculator" aria-hidden="true"></i></div></div>
+    
+
+    <div class="archive__item-content">
+      
+      
+        <p class="archive__item-category p-category" itemprop="category">Beregnere</p>
+      
+
+      <h2 class="archive__item-title no_toc" itemprop="headline">
+        
+          <a class="u-url p-name" href="/omregn-motion-aktivitet-sport-til-skridt/" rel="permalink">Motionsomregner: Omregn aktivitet og sport til skridt 🚴‍♀️ ⇒ 🚶‍♀️
+</a>
+        
+      </h2>
+
+      
+      <p class="page__meta"><span class="page__meta-date">
+        <svg class="mc-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 10h18"/></svg>
+<time datetime="2026-11-15T15:30:00+01:00">15. Nov, 2026</time>
+      </span><span class="page__meta-sep" aria-hidden="true"></span><span class="page__meta-readtime">
+        <svg class="mc-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+9 min læsning
+</span></p>
+
+      
+        <p class="archive__item-excerpt p-summary" itemprop="description">Omregn cykling, svømning, styrketræning og anden motion til ækvivalente skridt med vores gratis motionsomregner – baseret på videnskabelige MET-værdier.
+</p>
+      
+    </div>
+  </article>
+</div>
+
+<div class="grid__item">
+  <article class="archive__item h-entry" itemscope itemtype="https://schema.org/CreativeWork">
+    
+      
+      
+      <div class="archive__item-teaser">
+        <a href="/hastighed/pace-tabeller/" tabindex="-1" aria-hidden="true">
+          <img src="https://res.cloudinary.com/nipuzl73/image/fetch/f_auto,q_auto:eco,w_500/https://www.motionsplan.dk/assets/images/unsplash/photo-1720804274286-eb479df0388a.jpg"
+               
+               srcset="https://res.cloudinary.com/nipuzl73/image/fetch/f_auto,q_auto:eco,w_500/https://www.motionsplan.dk/assets/images/unsplash/photo-1720804274286-eb479df0388a.jpg 500w, https://res.cloudinary.com/nipuzl73/image/fetch/f_auto,q_auto:eco,w_900/https://www.motionsplan.dk/assets/images/unsplash/photo-1720804274286-eb479df0388a.jpg 900w"
+               sizes="(max-width: 768px) 100vw, 400px"
+               
+               alt="Pacetabel: Se tempo, tid og hastighed for distancer
+"
+               loading="lazy"
+               decoding="async">
+        </a></div>
+    
+
+    <div class="archive__item-content">
+      
+      
+        <p class="archive__item-category p-category" itemprop="category">Beregnere</p>
+      
+
+      <h2 class="archive__item-title no_toc" itemprop="headline">
+        
+          <a class="u-url p-name" href="/hastighed/pace-tabeller/" rel="permalink">Pacetabel: Se tempo, tid og hastighed for distancer
+</a>
+        
+      </h2>
+
+      
+      <p class="page__meta"><span class="page__meta-date">
+        <svg class="mc-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 10h18"/></svg>
+<time datetime="2026-07-24T02:00:00+02:00">24. Jul, 2026</time>
+      </span><span class="page__meta-sep" aria-hidden="true"></span><span class="page__meta-readtime">
+        <svg class="mc-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+8 min læsning
+</span></p>
+
+      
+        <p class="archive__item-excerpt p-summary" itemprop="description">Brug denne pacetabel til at finde din løbehastighed (km/t), tempo (min/km) og estimeret tid for distancer fra 1 km til maraton.
+</p>
+      
+    </div>
+  </article>
+</div>
+
+</div>
+</section>
+
+</div>
+
+
+      
+    </div>
+
+    
+      <div class="search-content" role="dialog" aria-modal="true" aria-label="Søgning til/fra" aria-hidden="true">
+        <div class="search-content__inner-wrap">
+  <div class="search-content__header">
+    <span class="search-content__title">Søgning til/fra</span>
+    <button type="button" class="search__close" aria-label="Close search"><span>&times;</span> <kbd>Esc</kbd></button>
+  </div><div id="mc-pagefind-search"></div></div>
+
+      </div>
+    
+
+    <div id="footer" class="page__footer">
+      <footer>
+        
+<script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", function () {
+    var rootUrl = "/";
+    var expectedScope = new URL(rootUrl, window.location.origin).href;
+
+    navigator.serviceWorker
+      .register("/pwabuilder-sw.js", { scope: rootUrl })
+      .then(function () {
+        return navigator.serviceWorker.getRegistrations();
+      })
+      .then(function (registrations) {
+        registrations.forEach(function (reg) {
+          if (reg.scope !== expectedScope) {
+            reg.unregister();
+          }
+        });
+      })
+      .catch(function (err) {
+        console.error("[Motionsplan] Service worker fejl:", err);
+      });
+  });
+}
+</script>
+
+
+
+<script type="module">
+  document.addEventListener('DOMContentLoaded', async () => {
+    if (document.querySelector('.mp-timer-app')) {
+      import('/assets/js/lib/audio.js').catch(() => {});
+    }
+
+    const calculators = [...document.querySelectorAll('[data-calculator]:not([data-inline-init])')];
+    if (!calculators.length) return;
+
+    await Promise.allSettled(
+      calculators.map(async (calc) => {
+        const calcType = calc.dataset.calculator;
+        const uiModule = calc.dataset.uiModule || `${calcType}-ui`;
+        try {
+          const mod = await import(`/assets/js/ui/${uiModule}.js`);
+          mod.initCalculator?.(calc);
+        } catch (err) {
+          console.error(`Fejl ved indlæsning af beregner [${calcType}] via [${uiModule}]:`, err);
+        }
+      })
+    );
+  });
+</script>
+
+
+<script>
+(function () {
+  var CDN_URL = 'https://cdn.jsdelivr.net/npm/html2canvas-pro/dist/html2canvas-pro.min.js';
+  var loadPromise = null;
+
+  function loadHtml2Canvas() {
+    if (loadPromise) return loadPromise;
+    loadPromise = new Promise(function (resolve, reject) {
+      var s = document.createElement('script');
+      s.src = CDN_URL;
+      s.async = true;
+      s.onload = function () {
+        if (typeof window.html2canvas === 'function' && window.html2canvas !== lazyProxy) {
+          resolve(window.html2canvas);
+        } else {
+          reject(new Error('html2canvas blev indlæst, men registrerede ikke window.html2canvas'));
+        }
+      };
+      s.onerror = function () {
+        loadPromise = null;
+        reject(new Error('Kunne ikke hente html2canvas fra CDN'));
+      };
+      document.head.appendChild(s);
+    });
+    return loadPromise;
+  }
+
+  function lazyProxy() {
+    var args = arguments;
+    return loadHtml2Canvas().then(function (realFn) {
+      return realFn.apply(window, args);
+    });
+  }
+
+  if (typeof window.html2canvas !== 'function') {
+    window.html2canvas = lazyProxy;
+  }
+})();
+</script>
+
+
+<script>
+(function () {
+  var LEGACY_SELECTOR = 'form.calculator, map, #idealweight, #steps, #steps_to_km';
+
+  function loadScript(src) {
+    return new Promise(function (resolve, reject) {
+      var s = document.createElement('script');
+      s.src = src;
+      s.async = false;
+      s.onload = resolve;
+      s.onerror = reject;
+      document.body.appendChild(s);
+    });
+  }
+
+  document.addEventListener('DOMContentLoaded', function () {
+    if (!document.querySelector(LEGACY_SELECTOR)) return;
+
+    loadScript('https://cdn.jsdelivr.net/npm/jquery@3.7.1/dist/jquery.min.js')
+      .then(function () {
+        return loadScript('/assets/js/bundle.js');
+      })
+      .catch(function (err) {
+        console.error('Fejl ved indlæsning af legacy bundle:', err);
+      });
+  });
+})();
+</script>
+        
+<div class="page__footer-follow">
+  <ul class="social-icons">
+    
+      <li><strong>Følg:</strong></li>
+    
+    
+      
+        
+          <li><a href="/blog/" rel="nofollow noopener noreferrer"><i class="fas fa-fw fa-newspaper" aria-hidden="true"></i> Artikler</a></li>
+        
+      
+        
+          <li><a href="https://facebook.com/motionsplan" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-facebook-square" aria-hidden="true"></i> Facebook</a></li>
+        
+      
+        
+          <li><a href="https://www.pinterest.dk/motionsplan/" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-pinterest" aria-hidden="true"></i> Pinterest</a></li>
+        
+      
+        
+          <li><a href="https://www.instagram.com/motionsplan/" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-instagram" aria-hidden="true"></i> Instagram</a></li>
+        
+      
+        
+          <li><a href="https://www.buymeacoffee.com/lsolesen" rel="nofollow noopener noreferrer"><i class="fas fa-fw fa-mug-hot" aria-hidden="true"></i> Støt sitet</a></li>
+        
+      
+        
+          <li><a href="/privatlivspolitik/" rel="nofollow noopener noreferrer"><i class="fas fa-fw fa-exclamation-triangle" aria-hidden="true"></i> Privatlivspolitik</a></li>
+        
+      
+        
+          <li><a href="/om/" rel="nofollow noopener noreferrer"><i class="fas fa-fw fa-info-circle" aria-hidden="true"></i> Om</a></li>
+        
+      
+    
+    
+      <li><a href="/feed.xml"><svg class="mc-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11a9 9 0 0 1 9 9"/><path d="M4 4a16 16 0 0 1 16 16"/><circle cx="5" cy="19" r="1"/></svg> Feed</a></li>
+    
+  </ul>
+</div>
+
+
+<div class="page__footer-copyright">
+  &copy; 2026
+  <a href="https://www.motionsplan.dk">Motionsplan</a>.
+  Drives af
+  <a href="https://jekyllrb.com" rel="nofollow">Jekyll</a> &amp;
+  <a href="https://github.com/mmistakes/minimal-mistakes" rel="nofollow">Minimal Craft</a>.
+</div>
+
+      </footer>
+    </div>
+
+    
+  <script src="/assets/js/main.min.js" defer></script>
+
+
+
+<link rel="stylesheet" href="/pagefind/pagefind-ui.css">
+<script src="/pagefind/pagefind-ui.js" defer></script>
+<script>
+  window.addEventListener('DOMContentLoaded', function () {
+    var initPagefind = function () {
+      var target = document.getElementById('mc-pagefind-search');
+      if (!target || target.dataset.initialized || typeof PagefindUI === 'undefined') return;
+      target.dataset.initialized = 'true';
+      new PagefindUI({
+        element: '#mc-pagefind-search',
+        showSubResults: true,
+        showImages: false
+      });
+    };
+    initPagefind();
+    document.addEventListener('mc:search-open', initPagefind);
+  });
+</script>
+
+
+
+
+<script>
+  window.MathJax = {
+    tex: {
+      inlineMath: [['$', '$'], ['\\(', '\\)']],
+      displayMath: [['$$', '$$'], ['\\[', '\\]']]
+    },
+    svg: { fontCache: 'global' }
+  };
+</script>
+<script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+
+
+
+
+
+
+
+
+
+  </body>
+</html>

@@ -1,0 +1,1384 @@
+<!doctype html>
+<!--
+  Minimal Craft Jekyll Theme 1.0.0
+  Built on Minimal Mistakes by Michael Rose (MIT License)
+  https://github.com/mmistakes/minimal-mistakes
+-->
+
+<html lang="da"
+      class="no-js has-view-transitions"
+      data-skin="default"
+      dir="ltr">
+  <head>
+    <meta charset="utf-8">
+
+
+
+
+
+
+
+
+
+
+
+
+
+<title>Billat-intervaller: Træn med vVO2-max og tlimvVO2-max</title>
+<meta name="description" content="Denne løbeberegner er baseret på Billat et al (1999), som har vist at løbetræning i 4 uger kan forbedre den anaerobe tærskel, den maksimale iltoptagelse og løbeøkonomien. Løbsberegneren introducerer to vVO₂max og tlimvVO₂max som centrale træningsparametre, så dem beskriver jeg først.">
+
+
+  <meta name="author" content="Lars Olesen">
+
+
+<meta property="og:type" content="article">
+<meta property="og:locale" content="da">
+<meta property="og:site_name" content="Motionsplan">
+<meta property="og:title" content="Billat-intervaller: Træn med vVO2-max og tlimvVO2-max">
+<meta property="og:url" content="https://www.motionsplan.dk/billat-vvovmax-tlimvo2max/">
+<meta property="og:description" content="Denne løbeberegner er baseret på Billat et al (1999), som har vist at løbetræning i 4 uger kan forbedre den anaerobe tærskel, den maksimale iltoptagelse og løbeøkonomien. Løbsberegneren introducerer to vVO₂max og tlimvVO₂max som centrale træningsparametre, så dem beskriver jeg først.">
+<meta property="og:image" content="https://v1.screenshot.11ty.dev/https%3A%2F%2Fwww.motionsplan.dk%2Fog-preview%2F%3Ftitle%3DBillat-intervaller%253A%2BTr%25C3%25A6n%2Bmed%2BvVO2-max%2Bog%2BtlimvVO2-max%26author_name%3DLars%2BOlesen%26author_img%3Dhttps%253A%252F%252Fres.cloudinary.com%252Fnipuzl73%252Fimage%252Ffetch%252Fc_fill%252Cw_120%252Ch_120%252Cq_auto%252Cf_jpg%252Fhttps%253A%252F%252Fwww.motionsplan.dk%252Fassets%252Fimages%252Fauthors%252Flarsolesen.jpg%26post_img%3Dhttps%253A%252F%252Fres.cloudinary.com%252Fnipuzl73%252Fimage%252Ffetch%252Fc_fill%252Cw_680%252Ch_630%252Cq_auto%252Cf_jpg%252Fhttps%253A%252F%252Fwww.motionsplan.dk%252Fassets%252Fimages%252Funsplash%252Fphoto-1517895223695-f378b0bebe28.jpg%26layout%3D2%26v%3D1784886069/opengraph/_timeout:9/">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Billat-intervaller: Træn med vVO2-max og tlimvVO2-max">
+
+
+
+  
+
+  
+
+  <meta name="thumbnail" content="https://res.cloudinary.com/nipuzl73/image/fetch/c_fill,ar_1:1,g_west,w_500,q_auto,f_auto/https://www.motionsplan.dk/assets/images/unsplash/photo-1517895223695-f378b0bebe28.jpg" />
+
+
+
+  <meta name="twitter:site" content="@motionsplan">
+  <meta name="twitter:title" content="Billat-intervaller: Træn med vVO2-max og tlimvVO2-max">
+  <meta name="twitter:description" content="Denne løbeberegner er baseret på Billat et al (1999), som har vist at løbetræning i 4 uger kan forbedre den anaerobe tærskel, den maksimale iltoptagelse og løbeøkonomien. Løbsberegneren introducerer to vVO₂max og tlimvVO₂max som centrale træningsparametre, så dem beskriver jeg først.">
+  <meta name="twitter:url" content="https://www.motionsplan.dk/billat-vvovmax-tlimvo2max/">
+
+  <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://v1.screenshot.11ty.dev/https%3A%2F%2Fwww.motionsplan.dk%2Fog-preview%2F%3Ftitle%3DBillat-intervaller%253A%2BTr%25C3%25A6n%2Bmed%2BvVO2-max%2Bog%2BtlimvVO2-max%26author_name%3DLars%2BOlesen%26author_img%3Dhttps%253A%252F%252Fres.cloudinary.com%252Fnipuzl73%252Fimage%252Ffetch%252Fc_fill%252Cw_120%252Ch_120%252Cq_auto%252Cf_jpg%252Fhttps%253A%252F%252Fwww.motionsplan.dk%252Fassets%252Fimages%252Fauthors%252Flarsolesen.jpg%26post_img%3Dhttps%253A%252F%252Fres.cloudinary.com%252Fnipuzl73%252Fimage%252Ffetch%252Fc_fill%252Cw_680%252Ch_630%252Cq_auto%252Cf_jpg%252Fhttps%253A%252F%252Fwww.motionsplan.dk%252Fassets%252Fimages%252Funsplash%252Fphoto-1517895223695-f378b0bebe28.jpg%26layout%3D2%26v%3D1784886069/opengraph/_timeout:9/">
+  
+
+  
+
+
+<meta property="article:published_time" content="2020-08-08T00:00:00+02:00">
+
+
+<meta property="article:modified_time" content="2026-07-24T11:41:09+02:00">
+
+
+
+  <meta property="article:author" content="Lars Olesen">
+
+
+
+  
+    <meta property="article:publisher" content="https://www.facebook.com/motionsplan/">
+  
+
+  
+    <meta property="fb:app_id" content="145274118551">
+  
+
+
+<link rel="canonical" href="https://www.motionsplan.dk/billat-vvovmax-tlimvo2max/" data-proofer-ignore>
+
+
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.motionsplan.dk/#publisher",
+      "name": "Motionsplan",
+      "url": "https://www.motionsplan.dk/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://www.motionsplan.dk/assets/images/logo-40x40.png"
+      },
+      "sameAs": ["https://www.facebook.com/motionsplan/","https://www.pinterest.dk/motionsplan/","https://www.instagram.com/motionsplan/"],
+      "publishingPrinciples": "https://www.motionsplan.dk/om/redaktionelle-proces/"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.motionsplan.dk/#website",
+      "url": "https://www.motionsplan.dk/",
+      "name": "Motionsplan",
+      "description": "Alt om test og træning til styrketræning, konditionstræning, cardio, yoga, løb og træning - med de videnskabelige briller. Samt et væld af træningsøvelser og træningsprogrammer.",
+      "inLanguage": "da",
+      "publisher": { "@id": "https://www.motionsplan.dk/#publisher" }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.motionsplan.dk/billat-vvovmax-tlimvo2max/#webpage",
+      "url": "https://www.motionsplan.dk/billat-vvovmax-tlimvo2max/",
+      "name": "Billat-intervaller: Træn med vVO2-max og tlimvVO2-max",
+      "description": "Denne løbeberegner er baseret på Billat et al (1999), som har vist at løbetræning i 4 uger kan forbedre den anaerobe tærskel, den maksimale iltoptagelse og løbeøkonomien. Løbsberegneren introducerer to vVO₂max og tlimvVO₂max som centrale træningsparametre, så dem beskriver jeg først.",
+      "isPartOf": { "@id": "https://www.motionsplan.dk/#website" },
+      "inLanguage": "da",
+      "datePublished": "2020-08-08T00:00:00+02:00",
+      "dateModified": "2026-07-24T11:41:09+02:00"
+    },{
+      "@type": "Article",
+      "@id": "https://www.motionsplan.dk/billat-vvovmax-tlimvo2max/#article",
+      "mainEntityOfPage": { "@id": "https://www.motionsplan.dk/billat-vvovmax-tlimvo2max/#webpage" },
+      "headline": "Billat: Træn efter vVO₂max og tlimvVO₂max og løb hurtigere",
+      "description": "Denne løbeberegner er baseret på Billat et al (1999), som har vist at løbetræning i 4 uger kan forbedre den anaerobe tærskel, den maksimale iltoptagelse og løbeøkonomien. Løbsberegneren introducerer to vVO₂max og tlimvVO₂max som centrale træningsparametre, så dem beskriver jeg først.",
+      "inLanguage": "da",
+      "isAccessibleForFree": true,
+      "datePublished": "2020-08-08T00:00:00+02:00",
+      "dateModified": "2026-07-24T11:41:09+02:00",
+      "keywords": "test, kondition, testberegner, intervaltræning, løb, løbetest",
+      "image": ["https://v1.screenshot.11ty.dev/https%3A%2F%2Fwww.motionsplan.dk%2Fog-preview%2F%3Ftitle%3DBillat-intervaller%253A%2BTr%25C3%25A6n%2Bmed%2BvVO2-max%2Bog%2BtlimvVO2-max%26author_name%3DLars%2BOlesen%26author_img%3Dhttps%253A%252F%252Fres.cloudinary.com%252Fnipuzl73%252Fimage%252Ffetch%252Fc_fill%252Cw_120%252Ch_120%252Cq_auto%252Cf_jpg%252Fhttps%253A%252F%252Fwww.motionsplan.dk%252Fassets%252Fimages%252Fauthors%252Flarsolesen.jpg%26post_img%3Dhttps%253A%252F%252Fres.cloudinary.com%252Fnipuzl73%252Fimage%252Ffetch%252Fc_fill%252Cw_680%252Ch_630%252Cq_auto%252Cf_jpg%252Fhttps%253A%252F%252Fwww.motionsplan.dk%252Fassets%252Fimages%252Funsplash%252Fphoto-1517895223695-f378b0bebe28.jpg%26layout%3D2%26v%3D1784886069/opengraph/_timeout:9/"],
+      "author": {
+        "@type": "Person",
+        "name": "Lars Olesen",
+        "url": "https://www.motionsplan.dk/om/lars-olesen/",
+        "description": "Lars er cand.scient. i Idræt og Sundhed fra Syddansk Universitet (SDU) og har siden 1999 arbejdet professionelt med formidling af træningsvidenskab. Som mangeårig underviser på Vejle Idrætshøjskole og ansvarlig for uddannelse af fitnessinstruktører hos Bevæg Dig For Livets Foreningsfitness, kombinerer han den nyeste fysiologiske forskning med praktisk erfaring for at gøre videnskabelig træningsviden tilgængelig og anvendelig for alle - uanset niveau.",
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://www.motionsplan.dk/assets/images/authors/larsolesen.jpg"
+        }
+      },
+      "publisher": { "@id": "https://www.motionsplan.dk/#publisher" }
+    },{
+        "@type": "WebApplication",
+        "@id": "https://www.motionsplan.dk/billat-vvovmax-tlimvo2max/#billat-vvo2max-interval-beregner",
+        "name": "Billat vVO2max & Interval Beregner",
+        "description": "Beregn din minimale løbehastighed ved VO2max (vVO2max) ud fra din 6-minutters test og få præcise distancer til 30-30, 60-60 og 3-3 intervaller.",
+        "applicationCategory": ["Løb"],
+        "operatingSystem": "Web browser",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "DKK"
+        },
+        "isPartOf": { "@id": "https://www.motionsplan.dk/billat-vvovmax-tlimvo2max/#webpage" }
+      }]
+}
+</script>
+
+
+
+<meta name="msvalidate.01" content="47BA759FF44194382E7F9A4BB31E8ABE">
+
+
+<meta name="yandex-verification" content="c7c90c6d780c629d">
+
+
+
+
+
+
+  <link href="/feed.xml" type="application/atom+xml" rel="alternate" title="Motionsplan Feed">
+
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="light dark">
+
+<script>
+  (function () {
+    var root = document.documentElement;
+    root.className = root.className.replace(/\bno-js\b/g, '') + ' js';
+    window.enable_copy_code_button = true;
+    try {
+      var stored = localStorage.getItem('mc-theme');
+      if (stored === 'dark' || stored === 'light') {
+        root.setAttribute('data-theme', stored);
+      } else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+        root.setAttribute('data-theme', 'dark');
+      }
+    } catch (e) {}
+  })();
+</script>
+
+<link rel="stylesheet" href="/assets/css/main.css">
+
+<link rel="preload" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6/css/all.min.css"></noscript>
+
+
+
+
+    
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+  'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+  })(window,document,'script','dataLayer','GTM-W7MDB7C');</script>
+<!-- End Google Tag Manager -->
+
+
+
+
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+<link rel="manifest" type="application/manifest+json" href="/manifest.json">
+<link rel="mask-icon" href="/safari-pinned-tab.svg" color="#5bbad5">
+<meta name="msapplication-TileColor" content="#da532c">
+<meta name="theme-color" content="#ffffff">
+
+
+<meta name="facebook-domain-verification" content="d4r75i83rydhrm07zl4uyloeeulq4m" />
+
+
+
+
+
+
+
+
+
+
+
+<script>
+  (function (s, e, n, d, er) {
+    s['Sender'] = er;
+    s[er] = s[er] || function () {
+      (s[er].q = s[er].q || []).push(arguments)
+    }, s[er].l = 1 * new Date();
+    s[er].on = function(event, callback) {
+      s[er].listeners = s[er].listeners || {};
+      (s[er].listeners[event] = s[er].listeners[event] || []).push(callback);
+    };
+    var a = e.createElement(n),
+        m = e.getElementsByTagName(n)[0];
+    a.async = 1;
+    a.src = d;
+    m.parentNode.insertBefore(a, m)
+  })(window, document, 'script', 'https://cdn.sender.net/accounts_resources/universal.js', 'sender');
+  sender('b7b3f25e1d2425')
+</script>
+
+
+
+  </head>
+
+  <body class="layout--single">
+    
+
+    
+<nav class="skip-links" aria-label="Skip links">
+  <ul>
+    <li><a href="#site-nav" class="screen-reader-shortcut">Gå til hovedmenuen</a></li>
+    <li><a href="#main" class="screen-reader-shortcut">Gå til indholdet</a></li>
+    <li><a href="#footer" class="screen-reader-shortcut">Gå til sidefoden</a></li>
+  </ul>
+</nav>
+
+    <header class="masthead sticky">
+  <div class="masthead__inner-wrap">
+    <div class="masthead__menu">
+      <nav id="site-nav" class="greedy-nav" aria-label="Primary">
+        
+          <a class="site-logo" href="/"><img src="/assets/images/logo-40x40.png" alt="Motionsplan"></a>
+        
+        <a class="site-title" href="/">
+          Motionsplan
+          <span class="site-subtitle">Alt om test og træning</span>
+        </a>
+        <ul class="visible-links"><li class="masthead__menu-item">
+              <a href="/tests/">Tests</a>
+            </li><li class="masthead__menu-item">
+              <a href="/traening/">Træning</a>
+            </li><li class="masthead__menu-item">
+              <a href="/traeningslaere/">Træningslære</a>
+            </li><li class="masthead__menu-item">
+              <a href="/kost-ernaering/">Kost & Ernæring</a>
+            </li><li class="masthead__menu-item">
+              <a href="/vaerktoejer/">Værktøjer</a>
+            </li><li class="masthead__menu-item">
+              <a href="/traeningsoevelser/">Øvelser</a>
+            </li><li class="masthead__menu-item">
+              <a href="/traeningsprogrammer/">Programmer</a>
+            </li></ul>
+        <div class="masthead__actions">
+          
+          <button class="search__toggle" type="button" aria-label="Søgning til/fra" title="Søgning til/fra (Ctrl+K)">
+            <svg class="mc-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+            <kbd class="search__kbd" aria-hidden="true">⌘K</kbd>
+          </button>
+          
+          
+          <button class="theme__toggle" type="button" aria-label="Skift lyst/mørkt tema" title="Skift lyst/mørkt tema">
+            <span class="theme__icon-sun"><svg class="mc-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg></span>
+            <span class="theme__icon-moon"><svg class="mc-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg></span>
+          </button>
+          
+          <button class="greedy-nav__toggle hidden" type="button" aria-expanded="false" aria-controls="mc-hidden-links" aria-label="Vis/skjul menu">
+            <span class="visually-hidden">Vis/skjul menu</span>
+            <div class="navicon"></div>
+          </button>
+        </div>
+        <ul id="mc-hidden-links" class="hidden-links hidden"></ul>
+      </nav>
+    </div>
+  </div>
+</header>
+
+
+    <div class="initial-content">
+      
+  <div class="page__hero--overlay"
+  >
+
+  
+    
+    
+    <img src="https://res.cloudinary.com/nipuzl73/image/fetch/f_auto,q_auto:eco,w_1600/https://www.motionsplan.dk/assets/images/unsplash/photo-1517895223695-f378b0bebe28.jpg"
+         
+         srcset="https://res.cloudinary.com/nipuzl73/image/fetch/f_auto,q_auto:eco,w_800/https://www.motionsplan.dk/assets/images/unsplash/photo-1517895223695-f378b0bebe28.jpg 800w, https://res.cloudinary.com/nipuzl73/image/fetch/f_auto,q_auto:eco,w_1600/https://www.motionsplan.dk/assets/images/unsplash/photo-1517895223695-f378b0bebe28.jpg 1600w"
+         sizes="100vw"
+         
+         alt="Billat: Træn efter vVO₂max og tlimvVO₂max og løb hurtigere"
+         class="page__hero-bg-img"
+         fetchpriority="high"
+         decoding="async">
+  
+
+  
+    <div class="page__hero-filter" style="background-image: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3));"></div>
+  
+
+  
+    <div class="wrapper">
+      <h1 id="page-title" class="page__title" itemprop="headline">
+        
+          Billat: Træn efter vVO₂max og tlimvVO₂max og løb hurtigere
+
+        
+      </h1>
+      
+        <p class="page__lead">Denne løbeberegner er baseret på Billat et al (1999), som har vist at løbetræning i 4 uger kan forbedre den anaerobe tærskel, den <a href="/maksimale-iltoptagelse-vo2max/">maksimale iltoptagelse</a> og løbeøkonomien. Løbsberegneren introducerer to vVO₂max og tlimvVO₂max som centrale træningsparametre, så dem beskriver jeg først.
+</p>
+      
+      <p class="page__meta"><span class="page__meta-author-wrap"><a href="/om/lars-olesen/" class="page__meta-avatar-link"><img src="/assets/images/authors/larsolesen.jpg" alt="Lars Olesen" class="u-photo page__meta-avatar" width="24" height="24" loading="lazy"></a><span class="page__meta-by">Af</span>
+          <span class="page__meta-author p-name" itemprop="name"><a class="u-url" rel="me" href="/om/lars-olesen/" itemprop="url">Lars Olesen</a></span>
+        </span><span class="page__meta-sep" aria-hidden="true"></span><span class="page__meta-date">
+        <svg class="mc-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 10h18"/></svg>
+<time datetime="2026-07-24T11:41:09+02:00">24. Jul, 2026</time>
+      </span><span class="page__meta-sep" aria-hidden="true"></span><span class="page__meta-readtime">
+        <svg class="mc-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+6 min læsning
+</span></p>
+      
+      
+    </div>
+  
+
+  
+    <span class="page__hero-caption">Billat: Træn efter vVOvmax og tlimvVO2max og løb hurtigere
+</span>
+  
+</div>
+
+
+
+
+
+
+  
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+  <ol itemscope itemtype="https://schema.org/BreadcrumbList">
+    
+    <li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+      <a href="/" itemprop="item"><span itemprop="name"><i class='fas fa-home'></i> <span class='hidden'>Forsiden</span></span></a>
+      <meta itemprop="position" content="1" />
+    </li><li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+            <a href="/loebesiden/" itemprop="item"><span itemprop="name">Løb</span></a>
+            <meta itemprop="position" content="2" />
+          </li><li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+            <a href="/tests/loeb/" itemprop="item"><span itemprop="name">Løbetests</span></a>
+            <meta itemprop="position" content="3" />
+          </li><li class="current" aria-current="page">Billat: Træn efter vVO₂max og tlimvVO₂max og ...</li>
+  </ol>
+</nav>
+
+  
+
+
+<div id="main" role="main">
+  
+
+  <div class="sidebar sticky">
+  
+  
+    
+      
+      
+      
+      
+    
+    
+      
+<nav class="nav__list">
+  
+  <input id="ac-toc" name="accordion-toc" type="checkbox" />
+  <label for="ac-toc">Vis/skjul menu</label>
+  <ul class="nav__items">
+    
+      
+      
+        <li>
+          
+            <a href="/styrketraening/"><span class="nav__sub-title">Styrketræning</span></a>
+          
+
+          
+          <ul>
+            
+              <li><a href="/styrketraening/clusters/">Clusters</a></li>
+            
+              <li><a href="/styrketraening/compound-sets/">Compound set</a></li>
+            
+              <li><a href="/styrketraening/dropset/">Dropsæt</a></li>
+            
+              <li><a href="/styrketraening/mekanisk-dropset/">Mekaniske dropsæt</a></li>
+            
+              <li><a href="/styrketraening/excentrisk-fokus/">Excentrisk fokus</a></li>
+            
+              <li><a href="/styrketraening/escalating-density/">Escalating density (EDT)</a></li>
+            
+              <li><a href="/styrketraening/forced-reps/">Forced reps</a></li>
+            
+              <li><a href="/styrketraening/giantset/">Giantset</a></li>
+            
+              <li><a href="/styrketraening/gvt/">German Volume Training (GVT)</a></li>
+            
+              <li><a href="/styrketraening/isometrisk-traening/">Isometrisk træning</a></li>
+            
+              <li><a href="/styrketraening/okklusion/">Okklusion</a></li>
+            
+              <li><a href="/styrketraening/range-of-motion/">Partial reps</a></li>
+            
+              <li><a href="/styrketraening/pyramide/">Pyramide</a></li>
+            
+              <li><a href="/styrketraening/myoreps/">Myoreps</a></li>
+            
+              <li><a href="/styrketraening/rest-pause/">Rest-pause</a></li>
+            
+              <li><a href="/styrketraening/stage-system/">Stage System</a></li>
+            
+              <li><a href="/styrketraening/tempo-method/">Tempo Method</a></li>
+            
+              <li><a href="/styrketraening/triset/">Triset</a></li>
+            
+              <li><a href="/styrketraening/tempo-contrast/">Tempo Contrast</a></li>
+            
+          </ul>
+          
+        </li>
+      
+        <li>
+          
+            <a href="/maksimal-styrke/"><span class="nav__sub-title">Maksimal styrke</span></a>
+          
+
+          
+          <ul>
+            
+              <li><a href="/styrketraening/backoff-sets/">Backoff sæt</a></li>
+            
+              <li><a href="/styrketraening/contrast-training/">Contrast training</a></li>
+            
+              <li><a href="/styrketraening/waves/">Waves</a></li>
+            
+          </ul>
+          
+        </li>
+      
+        <li>
+          
+            <a href="/kondition/"><span class="nav__sub-title">Kondition</span></a>
+          
+
+          
+          <ul>
+            
+              <li><a href="/metode/udholdenhed/">Udholdenhed</a></li>
+            
+              <li><a href="/metode/threshold/">Threshold Method - Tærskelmetode</a></li>
+            
+              <li><a href="/hiit/">VO2-max-intervaller</a></li>
+            
+              <li><a href="/billat-vvovmax-tlimvo2max/" class="active">Billat-intervaller</a></li>
+            
+              <li><a href="/metode/hastighedhedsteknik/">Hastighedsteknik</a></li>
+            
+              <li><a href="/metode/cardiac-power-intervals/">Cardiac Power Intervals</a></li>
+            
+              <li><a href="/metode/tempo-intervaller/">Tempo-intervaller</a></li>
+            
+              <li><a href="/metode/explosive-repeat/">Explosive Repeat Method</a></li>
+            
+              <li><a href="/metode/aerobic-plyometrics/">Aerob plyometri</a></li>
+            
+              <li><a href="/metode/hict/">High Intensity Continuous Training (HICT)</a></li>
+            
+              <li><a href="/hiit/">Fartlek</a></li>
+            
+              <li><a href="/artikel/sprint-8-intervaltraening-der-virker/">Sprint 8</a></li>
+            
+              <li><a href="/metode/10-20-30/">10-20-30</a></li>
+            
+              <li><a href="/metode/pyramide/">Pyramide</a></li>
+            
+          </ul>
+          
+        </li>
+      
+        <li>
+          
+            <a href="/anaerob-traening/"><span class="nav__sub-title">Anaerob træning</span></a>
+          
+
+          
+          <ul>
+            
+              <li><a href="/metode/alactic-intervals/">Alactacide intervaller</a></li>
+            
+              <li><a href="/metode/lactic-intervals/">Anaerob kapacitet</a></li>
+            
+              <li><a href="/metode/lactic-intervals/">Anaerob power</a></li>
+            
+              <li><a href="/metode/lactic-intervals/">Lactacide intervaller</a></li>
+            
+              <li><a href="/metode/high-resistance-intervals/">High Resistance Intervals (HRI)</a></li>
+            
+              <li><a href="/artikel/tabata-traening-intervaller/">Tabata-intervaller</a></li>
+            
+          </ul>
+          
+        </li>
+      
+    
+  </ul>
+</nav>
+
+    
+  
+  
+  </div>
+
+
+
+  <article class="page h-entry" itemscope itemtype="https://schema.org/CreativeWork">
+    <meta itemprop="headline" content="Billat: Træn efter vVO₂max og tlimvVO₂max og løb hurtigere">
+    <meta itemprop="description" content="Denne løbeberegner er baseret på Billat et al (1999), som har vist at løbetræning i 4 uger kan forbedre den anaerobe tærskel, den maksimale iltoptagelse og løbeøkonomien. Løbsberegneren introducerer to vVO₂max og tlimvVO₂max som centrale træningsparametre, så dem beskriver jeg først.">
+    <meta itemprop="datePublished" content="2020-08-08T00:00:00+02:00">
+    <meta itemprop="dateModified" content="2026-07-24T11:41:09+02:00">
+
+    <div class="page__inner-wrap">
+      
+
+      <div class="page__body-grid has-toc">
+        <section class="page__content e-content" itemprop="text">
+          
+            <details class="collapsible-toc collapsible-toc--mobile-only">
+              <summary class="nav__title">
+                <svg class="mc-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="8" x2="21" y1="6" y2="6"/><line x1="8" x2="21" y1="12" y2="12"/><line x1="8" x2="21" y1="18" y2="18"/><line x1="3" x2="3.01" y1="6" y2="6"/><line x1="3" x2="3.01" y1="12" y2="12"/><line x1="3" x2="3.01" y1="18" y2="18"/></svg>
+                <span>På denne side</span>
+                <svg class="collapsible-toc__chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+              </summary>
+              <nav class="toc" aria-label="Table of contents">
+                <ul class="toc__menu"><li><a href="#hvorfor-virker-billats-intervaller">Hvorfor virker Billats intervaller?</a></li><li><a href="#hvad-er-vvomax-og-tlimvvomax">Hvad er “vVO₂max” og “tlimvVO₂max”?</a></li><li><a href="#hvordan-finder-du-vvo2max">Hvordan finder du vVO2max?</a></li><li><a href="#hvordan-skal-du-træne">Hvordan skal du træne?</a><ul><li><a href="#30-30-session">30-30 session</a></li><li><a href="#60-60-session">60-60 session</a></li><li><a href="#3-3-session">3-3 session</a></li></ul></li><li><a href="#hvilke-typer-skal-du-bruge-i-træning">Hvilke typer skal du bruge i træning?</a></li><li><a href="#calculator">vVO₂ max beregner</a></li><li><a href="#konklusion">Konklusion</a></li><li><a href="#references">Referencer</a></li></ul>
+              </nav>
+            </details>
+          
+
+          <p>Denne løbeberegner er baseret på Billat et al (1999), som har vist at løbetræning i 4 uger kan forbedre den anaerobe tærskel, den <a href="/maksimale-iltoptagelse-vo2max/">maksimale iltoptagelse</a> og løbeøkonomien. Løbsberegneren introducerer to vVO₂max og tlimvVO₂max som centrale træningsparametre, så dem beskriver jeg først.</p>
+
+<p>Der er flere måder at parametre i sine løbeprogrammer på. <a href="/loebesiden-jack-daniels-loebeberegner/">Jack Daniels løbsberegner</a> er meget brugt. Fordelen ved denne beregner med udgangspunkt i Billat et al (1999) er, at du samtidig får et fire ugers træningsprogram til løb, som du ved virker, fordi det har indgået i et studium.</p>
+
+<blockquote class="notice--info">
+  <p>💡 <strong>Synes du en 6-minutters all-out test er for hård?</strong><br />
+Du kan også finde din $vVO_2max$ med en <a href="/submaximal-6min-vvo2max-test/">submaksimal 6-minutters løbetest (Olher et al.)</a>, hvor du kun løber med moderat puls.</p>
+</blockquote>
+
+<p><a href="#calculator" class="btn btn--success btn--jump"><i class="fas fa-calculator"></i> Hop til beregneren</a></p>
+
+<p><a href="https://www.peakendurancesport.com/endurance-training/high-intensity-training/billat-intervals-magic-bullet-next-pb/">Peak Performance</a> kalder Billats intervaller for ‘magic bullet’, så det er bare at komme i gang med <a href="/intervaltraening/">intervaltræningen</a>.</p>
+
+<p>Når man løber, så er den maksimale iltoptagelse i sig selv egentlig ikke så interessant. Den maksimale iltoptagelse giver naturligvis en indikation for potentialet for den enkelte løber, men det er også i allerhøjeste grad interessant, hvilken hastighed (vVO₂) og hvor længe (tlimvVO₂max) løberen kan løbe omkring den maksimale iltoptagelse.</p>
+
+<p>Den viden giver en god indikation af løberens samlede præstation. Hastigheden ved VO2max og hvor længe løberen kan løbe med den hastighed afhænger bl.a. af <a href="/lobeokonomi/">løbeøkonomien og løbeteknikken</a> og evnen til at bruge næringsstofferne effektivt.</p>
+
+<p>Billat et al (1999) lavede et studium over fire uger, hvor deltagerne trænede 6 gange om ugen. Løberne havde fire lette træningspas om ugen, en vVO₂max træning og en træning ved den <a href="/anaerobe-taerskel/">anaerobe tærskel</a>.</p>
+
+<p>Ved slutningen af studiet havde løberne forbedret deres vVO₂max med 3% og løbeøkonomien var steget med 6%. Det er fine forbedringer, men du skal være opmærksom på, at der kun var 8 løbere med i studiet.</p>
+
+<h2 id="hvorfor-virker-billats-intervaller">Hvorfor virker Billats intervaller?</h2>
+
+<p>Når man løber omkring vVO₂max så forbedres muskelstyrken og kraften, og en forbedret styrke er med til at forbedre økonomien i kroppen, da stærkere muskler betyder, at der ikke skal rekrutteres så mange muskelfibre.</p>
+
+<p>Når man løber omkring vVO₂max, så får man neuromusklære tilpasninger, som kan være med til at reducere energiforbruget ved løb. Jeg har skrevet et andet indlæg om <a href="/tilpasning-konditionstraening/">tilpasninger ved konditionstræning</a>.</p>
+
+<h2 id="hvad-er-vvomax-og-tlimvvomax">Hvad er “vVO₂max” og “tlimvVO₂max”?</h2>
+
+<dl>
+  <dt>vVO₂ max</dt>
+  <dd>vVO₂ max er den minimale løbehastighed, hvor du løber med VO₂max. Det er altså den minimale løbehastighed, som får dit energisystem til at udnytte ilt med den højest mulige hastighed.</dd>
+  <dt>tlimvVO₂ max</dt>
+  <dd>tlimvVO₂ max er den maksimale tid, hvor en løber kan blive ved med at løbe med vVO2 max. Billat (1999) fandt i hans studium at tlimvVO₂max i gennemsnit var omkring 6 minutter.</dd>
+</dl>
+
+<p>Billat et al (1999) fandt også at den bedste parameter til at forudsige tlimVO₂max var hastigheden ved den anaerobe tærskel. Desto højere hastigheden løberne kunne holde ved den anaerobe tærskel, desto længere ville tlimVO₂max være.</p>
+
+<h2 id="hvordan-finder-du-vvo2max">Hvordan finder du vVO2max?</h2>
+
+<p>For at finde vVO₂max skal du gennemføre en modificeret <a href="/cooper-test/">Cooper-test</a>, hvor du løber så langt som muligt på 6 minutter (360 sekunder). Du skriver den tilbagelagte distance ned.</p>
+
+<p>Når du har omregnet din hastighed til meter per sekund, så har du estimeret din vVO₂max. Du kan bruge vores <a href="/hastighed/">hastighedsberegner</a>, hvis ikke du vil udregne det i hovedet.</p>
+
+<p>Et eksempel er hvis du løber 1800 meter på de 360 sekunder, så løber du med 5 meter / sekund. For at få det bedst mulige resultat, så anbefales det at løbe testen to gange med 48 timers forskel og så bruge det højeste tempo til udregningerne.</p>
+
+<p>Hvis du bruger denne måde at strukturere din træning på, så skal du huske at træne din vVO₂max hver 4-6 uger, for hele formålet med træningen er jo at forbedre denne parameter, og derfor skal træningen naturligvis også tilpasse sig.</p>
+
+<h2 id="hvordan-skal-du-træne">Hvordan skal du træne?</h2>
+
+<p>Der er mange forskellige måder at lave <a href="/intervallob-intervaltraening/">intervalløb og intervaller til løb</a> på. Men i denne protokol skal du have kendskab til disse tre typer:</p>
+
+<ul>
+  <li>30-30 session</li>
+  <li>60-60 session</li>
+  <li>3-3 session</li>
+</ul>
+
+<h3 id="30-30-session">30-30 session</h3>
+
+<p>Her skal du løbe på følgende måde:</p>
+
+<ul>
+  <li>30 sekunder på 100% af vVO₂ max</li>
+  <li>30 sekunder aktiv restitution med 50% of vVO₂ max</li>
+</ul>
+
+<p>Du løber så længe at du stadig kan fastholde tempoet på 100% af vVO₂ max.</p>
+
+<p>Hvis vi tager eksemplet med 1800 meter på din 6 minutters test, så skal du løbe 150 meter på 30 sekunder. Derfor bliver træningen, at du løber 150 meter med vVO₂max og laver aktiv restitution med 75 meter på 30 sekunder. Det fortsætter du indtil du ikke længere kan løbe 150 meter på 30 sekunder.</p>
+
+<p>Det er naturligvis vigtigt at de 30 sekunder løbes på 100% af vVO₂max, for det er den løbeparameter vi forsøger at forbedre.</p>
+
+<h3 id="60-60-session">60-60 session</h3>
+
+<p>Her løber du på følgende måde:</p>
+
+<ul>
+  <li>60 sekunder på 100% af vVO₂ max</li>
+  <li>60 sekunder med aktiv restitution på 50% af vVO₂ max</li>
+</ul>
+
+<p>Du laver denne cyklus så længe du kan holde 60 sekunder med 100% med din vVO₂max-hastighed.</p>
+
+<p>Som eksemplet med at du løb 1800 meter på 6 minutters testen, så skal du altså løbe 300 meter på 1 minut, og 150 meter i den aktive restitution. Du fortsætter indtil du ikke længere kan løbe langt nok på intervallerne.</p>
+
+<h3 id="3-3-session">3-3 session</h3>
+
+<p>Her løber du på følgende måde:</p>
+
+<ul>
+  <li>3 minutter på 100% af vVO₂ max</li>
+  <li>3 minutter aktiv restitution</li>
+</ul>
+
+<p>Du fortsætter også denne træning så længe du kan holde hastigheden på 100% af vVO₂max eller indtil du har gennemført fem gentagelser.</p>
+
+<p>Med eksemplet med 1800 meter på 6-minutterstesten, så skal du på 3 minutter løbe 900 meter. Du løber altså 900 meter på 3 minutter og har aktiv restitution på 450 meter i hvileperioden. Du løber indtil du ikke længere kan holde hastigheden eller du har løbet 5 gentagelser.</p>
+
+<h2 id="hvilke-typer-skal-du-bruge-i-træning">Hvilke typer skal du bruge i træning?</h2>
+
+<p>Billat et al (1999) anbefaler at du bruger 30-30 sessionen tidligt i sæsonen som en fremragende måde at forbedre vVO₂ max på, som du samtidig relativt let kan <a href="/restitution/">restituere fra igen</a>.</p>
+
+<p>Når du kommer tættere på konkurrencer så kan 3-3 sessionen være rigtig god at introducere en gang om ugen.</p>
+
+<h2 id="calculator">vVO₂ max beregner</h2>
+
+<p>Den følgende beregner udregner din vVO₂max baseret på den distance, du løber på 6-minutterstesten og foreslår hastigheder til 30-30, 60-60 og 3-3 sessionerne.</p>
+
+<p>Bemærk at 3-3 intervallerne godt kan tage lidt længere tid end 3 minutter, da beregneren runder distancen af til et tal, der er deleligt med 100 meter.</p>
+
+<form id="calculator_billat" class="calculator">
+    <fieldset>
+        <legend>Distance løbet på 6 minutters test</legend>
+        <label>Distance (meter) <input name="distance" type="text" placeholder="meter" required="" /></label>
+        <input type="submit" value="Beregn" />
+    </fieldset>
+    <fieldset class="results">
+        <label>vVO₂ max (meter/sekund) <input name="speed" id="speed" type="text" disabled="" /></label>
+    </fieldset>
+    <fieldset class="results">
+        <legend>30-30 Session - Maksimal intensitet</legend>
+        <label>Distance i arbejdsperioden (meter på 30 sek) <input name="d30" id="d30" type="text" disabled="" /></label>
+        <label>Distance i aktiv restitution (meter på 30 sek) <input name="r30" id="r30" type="text" disabled="" /></label>
+    </fieldset>
+    <fieldset class="results">
+        <legend>60-60 Session - Maksimal intensitet</legend>
+        <label>Distance i arbejdsperiode (meter på 60 sek) <input name="d60" id="d60" type="text" disabled="" /></label>
+        <label>Distance i aktiv restitution (meter på 60 sek) <input name="r60" id="r60" type="text" disabled="" /></label>
+    </fieldset>
+    <fieldset class="results">
+        <legend>3-3 session - 5 gentagelser</legend>
+        <label>Distance (meter) <input name="session" id="session" type="text" disabled="" /></label>
+        <div class="form-group">
+            <label>Arbejdsperiode i tid (mm:ss)</label>
+            <input name="mins" id="mins" type="text" class="input-mini" disabled="" />
+            <input name="secs" id="secs" type="text" class="input-mini" disabled="" />
+        </div>
+        <label>Omgangshastighed på løbebane (sek/400 meter)
+            <input name="secs400" id="secs400" type="text" disabled="" />
+        </label>
+    </fieldset>
+    <div style="margin-top: 1em;" class="text-center align-center">
+    
+
+<a href="https://www.buymeacoffee.com/lsolesen" class="btn btn--large btn--bmc" rel="nofollow noopener"><img src="https://bmc-cdn.nyc3.digitaloceanspaces.com/BMC-button-images/BMC-btn-logo.svg" loading="lazy" alt="Køb mig en kaffe" /> Køb mig en kaffe</a>
+
+</div>
+
+</form>
+
+<h2 id="konklusion">Konklusion</h2>
+
+<p>Løbetræningsprogrammet fra Billat et al (1999) er relativt enkelt at gå til. Hvis du har brug for at kende din hastighed på den anaerobe tærskel, så kan du løbe en <a href="/artikel/det-mest-effektive-loebeprogram-til-forbedre-din-praestation/">hurtig 5 kilometer</a>.</p>
+
+<p>Husk at intervallerne til at forbedre vVO₂max i Billats løbeprogram kun bliver løbet en gang om ugen, mens der en anden gang om ugen bliver arbejdet på hastigheden ved den anaerobe tærskel. De andre gange i træningen er træningen med lavere intensitet. Du kan læse lidt mere om forskellige <a href="/guide-til-loebeprogram/">træningsformer til løbeprogrammer</a>.</p>
+
+<p>Hvis du gerne vil læse mere om løb, så tjek <a href="/loebesiden/">Løbesiden</a>.</p>
+
+<details class="references">
+  <summary><h2 id="references">Referencer</h2></summary>
+
+  <ul>
+    <li>Billat, L. V., og J. P. Koralsztein. 1996. “Significance of the Velocity at VO2max and Time to Exhaustion at This Velocity”. Sports Medicine (Auckland, N.Z.) 22 (2): 90–108. <a href="https://doi.org/10.2165/00007256-199622020-00004">https://doi.org/10.2165/00007256-199622020-00004</a>.</li>
+    <li>Billat, V. L., B. Flechet, B. Petit, G. Muriaux, og J. P. Koralsztein. 1999. “Interval Training at VO2max: Effects on Aerobic Performance and Overtraining Markers”. Medicine and Science in Sports and Exercise 31 (1): 156–63. <a href="https://doi.org/10.1097/00005768-199901000-00024">https://doi.org/10.1097/00005768-199901000-00024</a>.</li>
+    <li>Billat, V., Slawinski, J., Bocquet, V. et al (2000). Intermittent runs at the velocity associated with maximal oxygen uptake enables subjects to remain at maximal oxygen uptake for a longer time than intense but submaximal runs. Eur J Appl Physiol; 81: 188. <a href="https://doi.org/10.1007/s004210050029">https://doi.org/10.1007/s004210050029</a></li>
+    <li>Billat et al (1999) Interval training at VO2max: Effects on Aerobic Performance and overtraining markers. Medicine and Science in Sports and Exercise, 31 (1), pp. 156-163. <a href="https://pubmed.ncbi.nlm.nih.gov/9927024/">https://pubmed.ncbi.nlm.nih.gov/9927024/</a></li>
+    <li>MACKENZIE, B. (2000) <a href="https://www.brianmac.co.uk/vvo2max.htm">vVO2 max and tlimvVO2 max</a></li>
+  </ul>
+</details>
+
+
+          
+
+          
+
+
+
+
+
+
+
+
+<!-- Begin Mailchimp Signup Form -->
+<aside class="page__signup">
+    <form
+        action="https://motionsplan.us2.list-manage.com/subscribe/post?u=c17bb696b7624b69cbd0acaff&amp;id=90126d39b0&amp;f_id=004c40e0f0"
+        method="post" id="mc-embedded-subscribe-form" name="mc-embedded-subscribe-form" target="_blank">
+        <fieldset>
+            <div>
+                <p class="signup__title">Få nye træningsprogrammer & beregnere</p>
+                <p>Modtag de nyeste guides, øvelser og redskaber direkte i din indbakke.</p>
+                <div class="form-inline">
+                    <label for="mce-EMAIL" class="signup__sr-only" aria-hidden="true">Email Address <span class="asterisk">*</span></label>
+                    <input type="email" placeholder="Indtast din e-mail" name="EMAIL" class="input-medium email" id="mce-EMAIL" required>
+                    <input type="submit" value="Tilmeld nu" name="subscribe" id="mc-embedded-subscribe" class="btn btn--danger btn--medium">
+                </div>
+                <p class="signup__microcopy">
+                    🔒 100% spam-fri. Du kan altid afmelde dig igen.
+                </p>
+            </div>
+
+            <!-- real people should not fill this in and expect good things - do not remove this or risk form bot signups-->
+            <div class="signup__honeypot" aria-hidden="true">
+                <input type="text" name="b_c17bb696b7624b69cbd0acaff_90126d39b0" tabindex="-1" value="">
+            </div>
+        </fieldset>
+    </form>
+</aside>
+
+
+
+
+  
+  
+  
+    
+
+
+
+
+
+
+
+
+
+
+<figure class=" hidden">
+  <img src="/assets/images/pinterest-hide-mini-image.png"
+       alt="Billat: Træn efter vVO₂max og tlimvVO₂max og løb hurtigere"
+       data-pin-media="https://www.motionsplan.dk/assets/images/pinterest/generated/billat-vvovmax-tlimvo2max.jpg"
+       data-pin-description="Denne løbeberegner er baseret på Billat et al (1999), som har vist at løbetræning i 4 uger kan forbedre den anaerobe tærskel, den maksimale iltoptagelse og løbeøkonomien. Løbsberegneren introducerer to vVO₂max og tlimvVO₂max som centrale træningsparametre, så dem beskriver jeg først. #test #kondition #testberegner #intervaltræning #løb #løbetest"
+        loading="lazy">
+  
+</figure>
+
+  
+
+
+          
+            <aside class="mc-author-card profile-card" itemscope itemtype="https://schema.org/Person"><div class="mc-author-card__media"><a href="/om/lars-olesen/"><img src="/assets/images/authors/larsolesen.jpg" alt="Lars Olesen" itemprop="image" loading="lazy" decoding="async"></a></div><div class="mc-author-card__body">
+    <p class="mc-author-card__name" itemprop="name"><a href="/om/lars-olesen/" itemprop="url">Lars Olesen</a></p><p class="mc-author-card__role" itemprop="jobTitle">Cand. scient. i idræt og idrætshøjskolelærer</p><div class="mc-author-card__bio" itemprop="description"><p>Lars er cand.scient. i Idræt og Sundhed fra Syddansk Universitet (SDU) og har siden 1999 arbejdet professionelt med formidling af træningsvidenskab. Som mangeårig underviser på Vejle Idrætshøjskole og ansvarlig for uddannelse af fitnessinstruktører hos Bevæg Dig For Livets Foreningsfitness, kombinerer han den nyeste fysiologiske forskning med praktisk erfaring for at gøre videnskabelig træningsviden tilgængelig og anvendelig for alle - uanset niveau.</p>
+</div><div class="mc-author-card__links"><a href="/om/lars-olesen/">Se profil</a><a href="/om/redaktionelle-proces/">Redaktionel proces</a></div></div>
+</aside>
+          
+        </section>
+
+        
+          
+            <aside class="sidebar__right">
+              <nav class="toc" aria-label="Table of contents">
+                <header><h4 class="nav__title"><svg class="mc-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="8" x2="21" y1="6" y2="6"/><line x1="8" x2="21" y1="12" y2="12"/><line x1="8" x2="21" y1="18" y2="18"/><line x1="3" x2="3.01" y1="6" y2="6"/><line x1="3" x2="3.01" y1="12" y2="12"/><line x1="3" x2="3.01" y1="18" y2="18"/></svg> På denne side</h4></header>
+                <ul class="toc__menu"><li><a href="#hvorfor-virker-billats-intervaller">Hvorfor virker Billats intervaller?</a></li><li><a href="#hvad-er-vvomax-og-tlimvvomax">Hvad er “vVO₂max” og “tlimvVO₂max”?</a></li><li><a href="#hvordan-finder-du-vvo2max">Hvordan finder du vVO2max?</a></li><li><a href="#hvordan-skal-du-træne">Hvordan skal du træne?</a><ul><li><a href="#30-30-session">30-30 session</a></li><li><a href="#60-60-session">60-60 session</a></li><li><a href="#3-3-session">3-3 session</a></li></ul></li><li><a href="#hvilke-typer-skal-du-bruge-i-træning">Hvilke typer skal du bruge i træning?</a></li><li><a href="#calculator">vVO₂ max beregner</a></li><li><a href="#konklusion">Konklusion</a></li><li><a href="#references">Referencer</a></li></ul>
+              </nav>
+            </aside>
+          
+        
+      </div>
+
+      <footer class="page__meta page__footer-meta">
+        
+        
+
+  
+    
+  
+  <p class="page__taxonomy">
+    <strong class="page__taxonomy-label"><svg class="mc-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.586 2.586A2 2 0 0 0 11.172 2H4a2 2 0 0 0-2 2v7.172a2 2 0 0 0 .586 1.414l8.704 8.704a2.426 2.426 0 0 0 3.42 0l6.58-6.58a2.426 2.426 0 0 0 0-3.42z"/><circle cx="7.5" cy="7.5" r=".5" fill="currentColor"/></svg> Nøgleord:</strong>
+    <span itemprop="keywords" class="page__taxonomy-chips">
+    
+      
+      
+      <a href="/tags/#intervaltr%C3%A6ning" class="page__taxonomy-item p-category" rel="tag">intervaltræning</a>
+    
+      
+      
+      <a href="/tags/#kondition" class="page__taxonomy-item p-category" rel="tag">kondition</a>
+    
+      
+      
+      <a href="/tags/#l%C3%B8betest" class="page__taxonomy-item p-category" rel="tag">løbetest</a>
+    
+      
+      
+      <a href="/tags/#l%C3%B8b" class="page__taxonomy-item p-category" rel="tag">løb</a>
+    
+      
+      
+      <a href="/tags/#testberegner" class="page__taxonomy-item p-category" rel="tag">testberegner</a>
+    
+      
+      
+      <a href="/tags/#test" class="page__taxonomy-item p-category" rel="tag">test</a>
+    
+    </span>
+  </p>
+  
+
+  
+    
+  
+  <p class="page__taxonomy">
+    <strong class="page__taxonomy-label"><svg class="mc-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z"/></svg> Kategorier:</strong>
+    <span itemprop="keywords" class="page__taxonomy-chips">
+    
+      
+      
+      <a href="/categories/#l%C3%B8betests" class="page__taxonomy-item p-category" rel="tag">Løbetests</a>
+    
+      
+      
+      <a href="/categories/#l%C3%B8b" class="page__taxonomy-item p-category" rel="tag">Løb</a>
+    
+    </span>
+  </p>
+  
+
+
+        <p class="page__date"><strong><svg class="mc-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 10h18"/></svg> Opdateret:</strong> <time class="dt-updated" datetime="2026-07-24">24. Jul, 2026</time></p>
+      </footer>
+
+      
+
+      
+
+  <nav class="pagination" aria-label="Post pagination">
+    
+      <a href="/superkompensation/" class="pagination--pager" title="Superkompensation: Hvornår er jeg klar til at træne igen?">Forrige</a>
+    
+    
+      <a href="/respiratoriske-metaboliske-udvekslingskvotient/" class="pagination--pager" title="RQ og RER: Hvad er den respiratoriske kvotient?">Næste</a>
+    
+  </nav>
+
+
+    </div>
+
+    
+  </article>
+
+</div>
+
+
+<div class="page__related-wrap">
+  <section class="page__related" aria-label="Måske kan du også lide">
+  
+  <h2 class="page__related-title">Måske kan du også lide</h2>
+  <div class="grid__wrapper"><div class="grid__item">
+  <article class="archive__item h-entry" itemscope itemtype="https://schema.org/CreativeWork">
+    
+      
+      
+      <div class="archive__item-teaser">
+        <a href="/norsk-taerskeltraening/" tabindex="-1" aria-hidden="true">
+          <img src="https://res.cloudinary.com/nipuzl73/image/fetch/f_auto,q_auto:eco,w_500/https://plus.unsplash.com/premium_photo-1669021454415-1e4d4d55af33?q=80&w=2700&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+               
+               srcset="https://res.cloudinary.com/nipuzl73/image/fetch/f_auto,q_auto:eco,w_500/https://plus.unsplash.com/premium_photo-1669021454415-1e4d4d55af33?q=80&w=2700&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D 500w, https://res.cloudinary.com/nipuzl73/image/fetch/f_auto,q_auto:eco,w_900/https://plus.unsplash.com/premium_photo-1669021454415-1e4d4d55af33?q=80&w=2700&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D 900w"
+               sizes="(max-width: 768px) 100vw, 400px"
+               
+               alt="Norsk tærskeltræning – Fysiologien bag verdens bedste udholdenhedsatleter
+"
+               loading="lazy"
+               decoding="async">
+        </a></div>
+    
+
+    <div class="archive__item-content">
+      
+      
+        <p class="archive__item-category p-category" itemprop="category">Kondition</p>
+      
+
+      <h2 class="archive__item-title no_toc" itemprop="headline">
+        
+          <a class="u-url p-name" href="/norsk-taerskeltraening/" rel="permalink">Norsk tærskeltræning – Fysiologien bag verdens bedste udholdenhedsatleter
+</a>
+        
+      </h2>
+
+      
+      <p class="page__meta"><span class="page__meta-date">
+        <svg class="mc-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 10h18"/></svg>
+<time datetime="2026-08-18T23:15:00+02:00">18. Aug, 2026</time>
+      </span><span class="page__meta-sep" aria-hidden="true"></span><span class="page__meta-readtime">
+        <svg class="mc-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+5 min læsning
+</span></p>
+
+      
+        <p class="archive__item-excerpt p-summary" itemprop="description">Norge har i de senere år overtaget den globale udholdenhedsverden. Fra mellemdistanceløberen Jakob Ingebrigtsen og hans brødre til triatleterne Kristian Blum...</p>
+      
+    </div>
+  </article>
+</div>
+
+<div class="grid__item">
+  <article class="archive__item h-entry" itemscope itemtype="https://schema.org/CreativeWork">
+    
+      
+      
+      <div class="archive__item-teaser">
+        <a href="/pro-agility-5-10-5-test/" tabindex="-1" aria-hidden="true">
+          <img src="https://res.cloudinary.com/nipuzl73/image/fetch/f_auto,q_auto:eco,w_500/https://images.unsplash.com/photo-1783997316933-afa75e408496?q=80&w=1740&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+               
+               srcset="https://res.cloudinary.com/nipuzl73/image/fetch/f_auto,q_auto:eco,w_500/https://images.unsplash.com/photo-1783997316933-afa75e408496?q=80&w=1740&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D 500w, https://res.cloudinary.com/nipuzl73/image/fetch/f_auto,q_auto:eco,w_900/https://images.unsplash.com/photo-1783997316933-afa75e408496?q=80&w=1740&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D 900w"
+               sizes="(max-width: 768px) 100vw, 400px"
+               
+               alt="5-10-5 Pro Agility Test (20-Yard Shuttle): Protokol, Normer &amp;amp; Agility
+"
+               loading="lazy"
+               decoding="async">
+        </a><div class="archive__item-badge" title="Test"><i class="fas fa-stopwatch" aria-hidden="true"></i></div></div>
+    
+
+    <div class="archive__item-content">
+      
+      
+        <p class="archive__item-category p-category" itemprop="category">Løb</p>
+      
+
+      <h2 class="archive__item-title no_toc" itemprop="headline">
+        
+          <a class="u-url p-name" href="/pro-agility-5-10-5-test/" rel="permalink">5-10-5 Pro Agility Test (20-Yard Shuttle): Protokol, Normer &amp; Agility
+</a>
+        
+      </h2>
+
+      
+      <p class="page__meta"><span class="page__meta-date">
+        <svg class="mc-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 10h18"/></svg>
+<time datetime="2026-08-16T20:00:00+02:00">16. Aug, 2026</time>
+      </span><span class="page__meta-sep" aria-hidden="true"></span><span class="page__meta-readtime">
+        <svg class="mc-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+5 min læsning
+</span></p>
+
+      
+        <p class="archive__item-excerpt p-summary" itemprop="description">Komplet guide til 5-10-5 Pro Agility Test (20-Yard Shuttle). Lær om testprotokol, baneopstilling i yards vs. meter, teknik til retningsskift og normtal.
+</p>
+      
+    </div>
+  </article>
+</div>
+
+<div class="grid__item">
+  <article class="archive__item h-entry" itemscope itemtype="https://schema.org/CreativeWork">
+    
+      
+      
+      <div class="archive__item-teaser">
+        <a href="/vam-eval-test/" tabindex="-1" aria-hidden="true">
+          <img src="https://res.cloudinary.com/nipuzl73/image/fetch/f_auto,q_auto:eco,w_500/https://images.unsplash.com/photo-1730251446354-bc3570752717?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+               
+               srcset="https://res.cloudinary.com/nipuzl73/image/fetch/f_auto,q_auto:eco,w_500/https://images.unsplash.com/photo-1730251446354-bc3570752717?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D 500w, https://res.cloudinary.com/nipuzl73/image/fetch/f_auto,q_auto:eco,w_900/https://images.unsplash.com/photo-1730251446354-bc3570752717?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D 900w"
+               sizes="(max-width: 768px) 100vw, 400px"
+               
+               alt="VAM-eval Test: Protokol, Beregning af MAS &amp;amp; Træningszoner
+"
+               loading="lazy"
+               decoding="async">
+        </a><div class="archive__item-badge" title="Test"><i class="fas fa-stopwatch" aria-hidden="true"></i></div></div>
+    
+
+    <div class="archive__item-content">
+      
+      
+        <p class="archive__item-category p-category" itemprop="category">Løb</p>
+      
+
+      <h2 class="archive__item-title no_toc" itemprop="headline">
+        
+          <a class="u-url p-name" href="/vam-eval-test/" rel="permalink">VAM-eval Test: Protokol, Beregning af MAS &amp; Træningszoner
+</a>
+        
+      </h2>
+
+      
+      <p class="page__meta"><span class="page__meta-date">
+        <svg class="mc-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 10h18"/></svg>
+<time datetime="2026-08-06T09:55:00+02:00">6. Aug, 2026</time>
+      </span><span class="page__meta-sep" aria-hidden="true"></span><span class="page__meta-readtime">
+        <svg class="mc-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+5 min læsning
+</span></p>
+
+      
+        <p class="archive__item-excerpt p-summary" itemprop="description">Lær alt om VAM-eval testen – en videreudvikling af Montreal Track Test. Se testprotokollen, beregn MAS (Maksimal Aerob Hastighed) og VO2max, og brug resultat...</p>
+      
+    </div>
+  </article>
+</div>
+
+<div class="grid__item">
+  <article class="archive__item h-entry" itemscope itemtype="https://schema.org/CreativeWork">
+    
+      
+      
+      <div class="archive__item-teaser">
+        <a href="/30-15-intermittent-fitness-test/" tabindex="-1" aria-hidden="true">
+          <img src="https://res.cloudinary.com/nipuzl73/image/fetch/f_auto,q_auto:eco,w_500/https://images.unsplash.com/photo-1569242595722-23f071ac6991?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+               
+               srcset="https://res.cloudinary.com/nipuzl73/image/fetch/f_auto,q_auto:eco,w_500/https://images.unsplash.com/photo-1569242595722-23f071ac6991?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D 500w, https://res.cloudinary.com/nipuzl73/image/fetch/f_auto,q_auto:eco,w_900/https://images.unsplash.com/photo-1569242595722-23f071ac6991?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D 900w"
+               sizes="(max-width: 768px) 100vw, 400px"
+               
+               alt="30-15 Intermittent Fitness Test (30-15 IFT): Guide, protokol og træningsapplikation
+"
+               loading="lazy"
+               decoding="async">
+        </a><div class="archive__item-badge" title="Test"><i class="fas fa-stopwatch" aria-hidden="true"></i></div></div>
+    
+
+    <div class="archive__item-content">
+      
+      
+        <p class="archive__item-category p-category" itemprop="category">Løb</p>
+      
+
+      <h2 class="archive__item-title no_toc" itemprop="headline">
+        
+          <a class="u-url p-name" href="/30-15-intermittent-fitness-test/" rel="permalink">30-15 Intermittent Fitness Test (30-15 IFT): Guide, protokol og træningsapplikation
+</a>
+        
+      </h2>
+
+      
+      <p class="page__meta"><span class="page__meta-date">
+        <svg class="mc-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 10h18"/></svg>
+<time datetime="2026-08-05T12:00:00+02:00">5. Aug, 2026</time>
+      </span><span class="page__meta-sep" aria-hidden="true"></span><span class="page__meta-readtime">
+        <svg class="mc-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+6 min læsning
+</span></p>
+
+      
+        <p class="archive__item-excerpt p-summary" itemprop="description">Lær alt om Martin Buchheits 30-15 Intermittent Fitness Test (30-15 IFT). Se protokollen, hvordan du bruger $V_{	ext{IFT}}$ til at styre intervaltræning, og h...</p>
+      
+    </div>
+  </article>
+</div>
+
+</div>
+</section>
+
+</div>
+
+
+      
+    </div>
+
+    
+      <div class="search-content" role="dialog" aria-modal="true" aria-label="Søgning til/fra" aria-hidden="true">
+        <div class="search-content__inner-wrap">
+  <div class="search-content__header">
+    <span class="search-content__title">Søgning til/fra</span>
+    <button type="button" class="search__close" aria-label="Close search"><span>&times;</span> <kbd>Esc</kbd></button>
+  </div><div id="mc-pagefind-search"></div></div>
+
+      </div>
+    
+
+    <div id="footer" class="page__footer">
+      <footer>
+        
+<script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", function () {
+    var rootUrl = "/";
+    var expectedScope = new URL(rootUrl, window.location.origin).href;
+
+    navigator.serviceWorker
+      .register("/pwabuilder-sw.js", { scope: rootUrl })
+      .then(function () {
+        return navigator.serviceWorker.getRegistrations();
+      })
+      .then(function (registrations) {
+        registrations.forEach(function (reg) {
+          if (reg.scope !== expectedScope) {
+            reg.unregister();
+          }
+        });
+      })
+      .catch(function (err) {
+        console.error("[Motionsplan] Service worker fejl:", err);
+      });
+  });
+}
+</script>
+
+
+
+<script type="module">
+  document.addEventListener('DOMContentLoaded', async () => {
+    if (document.querySelector('.mp-timer-app')) {
+      import('/assets/js/lib/audio.js').catch(() => {});
+    }
+
+    const calculators = [...document.querySelectorAll('[data-calculator]:not([data-inline-init])')];
+    if (!calculators.length) return;
+
+    await Promise.allSettled(
+      calculators.map(async (calc) => {
+        const calcType = calc.dataset.calculator;
+        const uiModule = calc.dataset.uiModule || `${calcType}-ui`;
+        try {
+          const mod = await import(`/assets/js/ui/${uiModule}.js`);
+          mod.initCalculator?.(calc);
+        } catch (err) {
+          console.error(`Fejl ved indlæsning af beregner [${calcType}] via [${uiModule}]:`, err);
+        }
+      })
+    );
+  });
+</script>
+
+
+<script>
+(function () {
+  var CDN_URL = 'https://cdn.jsdelivr.net/npm/html2canvas-pro/dist/html2canvas-pro.min.js';
+  var loadPromise = null;
+
+  function loadHtml2Canvas() {
+    if (loadPromise) return loadPromise;
+    loadPromise = new Promise(function (resolve, reject) {
+      var s = document.createElement('script');
+      s.src = CDN_URL;
+      s.async = true;
+      s.onload = function () {
+        if (typeof window.html2canvas === 'function' && window.html2canvas !== lazyProxy) {
+          resolve(window.html2canvas);
+        } else {
+          reject(new Error('html2canvas blev indlæst, men registrerede ikke window.html2canvas'));
+        }
+      };
+      s.onerror = function () {
+        loadPromise = null;
+        reject(new Error('Kunne ikke hente html2canvas fra CDN'));
+      };
+      document.head.appendChild(s);
+    });
+    return loadPromise;
+  }
+
+  function lazyProxy() {
+    var args = arguments;
+    return loadHtml2Canvas().then(function (realFn) {
+      return realFn.apply(window, args);
+    });
+  }
+
+  if (typeof window.html2canvas !== 'function') {
+    window.html2canvas = lazyProxy;
+  }
+})();
+</script>
+
+
+<script>
+(function () {
+  var LEGACY_SELECTOR = 'form.calculator, map, #idealweight, #steps, #steps_to_km';
+
+  function loadScript(src) {
+    return new Promise(function (resolve, reject) {
+      var s = document.createElement('script');
+      s.src = src;
+      s.async = false;
+      s.onload = resolve;
+      s.onerror = reject;
+      document.body.appendChild(s);
+    });
+  }
+
+  document.addEventListener('DOMContentLoaded', function () {
+    if (!document.querySelector(LEGACY_SELECTOR)) return;
+
+    loadScript('https://cdn.jsdelivr.net/npm/jquery@3.7.1/dist/jquery.min.js')
+      .then(function () {
+        return loadScript('/assets/js/bundle.js');
+      })
+      .catch(function (err) {
+        console.error('Fejl ved indlæsning af legacy bundle:', err);
+      });
+  });
+})();
+</script>
+        
+<div class="page__footer-follow">
+  <ul class="social-icons">
+    
+      <li><strong>Følg:</strong></li>
+    
+    
+      
+        
+          <li><a href="/blog/" rel="nofollow noopener noreferrer"><i class="fas fa-fw fa-newspaper" aria-hidden="true"></i> Artikler</a></li>
+        
+      
+        
+          <li><a href="https://facebook.com/motionsplan" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-facebook-square" aria-hidden="true"></i> Facebook</a></li>
+        
+      
+        
+          <li><a href="https://www.pinterest.dk/motionsplan/" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-pinterest" aria-hidden="true"></i> Pinterest</a></li>
+        
+      
+        
+          <li><a href="https://www.instagram.com/motionsplan/" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-instagram" aria-hidden="true"></i> Instagram</a></li>
+        
+      
+        
+          <li><a href="https://www.buymeacoffee.com/lsolesen" rel="nofollow noopener noreferrer"><i class="fas fa-fw fa-mug-hot" aria-hidden="true"></i> Støt sitet</a></li>
+        
+      
+        
+          <li><a href="/privatlivspolitik/" rel="nofollow noopener noreferrer"><i class="fas fa-fw fa-exclamation-triangle" aria-hidden="true"></i> Privatlivspolitik</a></li>
+        
+      
+        
+          <li><a href="/om/" rel="nofollow noopener noreferrer"><i class="fas fa-fw fa-info-circle" aria-hidden="true"></i> Om</a></li>
+        
+      
+    
+    
+      <li><a href="/feed.xml"><svg class="mc-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11a9 9 0 0 1 9 9"/><path d="M4 4a16 16 0 0 1 16 16"/><circle cx="5" cy="19" r="1"/></svg> Feed</a></li>
+    
+  </ul>
+</div>
+
+
+<div class="page__footer-copyright">
+  &copy; 2026
+  <a href="https://www.motionsplan.dk">Motionsplan</a>.
+  Drives af
+  <a href="https://jekyllrb.com" rel="nofollow">Jekyll</a> &amp;
+  <a href="https://github.com/mmistakes/minimal-mistakes" rel="nofollow">Minimal Craft</a>.
+</div>
+
+      </footer>
+    </div>
+
+    
+  <script src="/assets/js/main.min.js" defer></script>
+
+
+
+<link rel="stylesheet" href="/pagefind/pagefind-ui.css">
+<script src="/pagefind/pagefind-ui.js" defer></script>
+<script>
+  window.addEventListener('DOMContentLoaded', function () {
+    var initPagefind = function () {
+      var target = document.getElementById('mc-pagefind-search');
+      if (!target || target.dataset.initialized || typeof PagefindUI === 'undefined') return;
+      target.dataset.initialized = 'true';
+      new PagefindUI({
+        element: '#mc-pagefind-search',
+        showSubResults: true,
+        showImages: false
+      });
+    };
+    initPagefind();
+    document.addEventListener('mc:search-open', initPagefind);
+  });
+</script>
+
+
+
+
+<script>
+  window.MathJax = {
+    tex: {
+      inlineMath: [['$', '$'], ['\\(', '\\)']],
+      displayMath: [['$$', '$$'], ['\\[', '\\]']]
+    },
+    svg: { fontCache: 'global' }
+  };
+</script>
+<script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+
+
+
+
+
+
+
+
+
+  </body>
+</html>
